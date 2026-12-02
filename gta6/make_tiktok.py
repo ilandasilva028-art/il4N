@@ -665,16 +665,18 @@ def render_pieces(src, info, pieces, work: Path, fps_out, punch, drift, crop_shi
             if f.get("censor") else (lambda w_, h_: "")
         rate = f"framerate=fps={fps_out}" if sp < 1.0 else f"fps={fps_out}"
         # un SEUL redimensionnement (lanczos) du recadrage vers la taille finale zoomée, puis netteté
-        sc = f"scale=w='trunc({W}*{zexpr}/2)*2':h=-2:eval=frame:flags=lanczos"
+        # hauteur fixée (et pas déduite) : évite un arrondi à 1 px sous la taille de découpe
+        def sc(h_):
+            return f"scale=w='trunc({W}*{zexpr}/2)*2':h='trunc({h_}*{zexpr}/2)*2':eval=frame:flags=lanczos"
         if f.get("full") and hq:
-            graph = (f"[0:v]{speed}{rate},crop={fw}:{ch}:{fxp}:{ct},{sc},crop={W}:{H},setsar=1,{SHARP}{g}"
+            graph = (f"[0:v]{speed}{rate},crop={fw}:{ch}:{fxp}:{ct},{sc(H)},crop={W}:{H},setsar=1,{SHARP}{g}"
                      f"{pix(W, H)},format=yuv420p[v]")
         else:
             if f.get("full"):   # 4:5 large sur source basse définition
                 pw_, ph_, py_, cw_, cx_ = W, WIDE_H, WIDE_Y, ww, wxp
             else:
                 pw_, ph_, py_, cw_, cx_ = W, ph, py, cw, cx
-            graph = (f"[0:v]{speed}{rate},crop={cw_}:{ch}:{cx_}:{ct},{sc},crop={pw_}:{ph_},setsar=1,{SHARP}"
+            graph = (f"[0:v]{speed}{rate},crop={cw_}:{ch}:{cx_}:{ct},{sc(ph_)},crop={pw_}:{ph_},setsar=1,{SHARP}"
                      f"{g}{pix(pw_, ph_)},split[p1][p2];"
                      f"[p1]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=28:2,"
                      f"eq=brightness=-0.18:saturation=1.2[bg];[bg][p2]overlay=0:{py_},format=yuv420p[v]")
