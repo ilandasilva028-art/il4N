@@ -1,0 +1,1 @@
+make_tiktok.py capture11.mp4 --no-subs --segments 0.0-1.15:full,0.55-1.7:full:slow,1.7-6.4:full:x2,6.4-13.0:full:x2 --hook "IL A PAS VU|LE PANNEAU 💀" --rehook "ATTENDS LA FIN…" --rehook-at 4 --cta "NOTE LE CRASH|SUR 10 👇" --cta-dur 2.5 --crop-top 120 --crop-bottom 150 --punch 1.1
