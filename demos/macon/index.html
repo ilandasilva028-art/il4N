@@ -1,32 +1,313 @@
-<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Maçonnerie Marin · Rénovation et extensions</title><style>@font-face{font-family:Pf;font-weight:400;src:url(../Playfair-400.woff2)}@font-face{font-family:Pf;font-weight:600;src:url(../Playfair-600.woff2)}
-@font-face{font-family:Inter;font-weight:400;src:url(../Inter-Regular.ttf)}@font-face{font-family:Inter;font-weight:600;src:url(../Inter-SemiBold.ttf)}@font-face{font-family:Inter;font-weight:800;src:url(../Inter-ExtraBold.ttf)}
-*{box-sizing:border-box;margin:0}body{font-family:Inter,sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}.w{width:min(1060px,100% - 36px);margin:0 auto}
-h1,h2,h3{font-family:Pf,Georgia,serif;font-weight:600}
-.badge{position:fixed;right:10px;bottom:10px;background:#000c;color:#fff;font:600 11px Inter;padding:6px 10px;border-radius:50px;z-index:9}
-body{background:#f3f5f7;color:#14202b}
-header{border-bottom:1px solid #e07b1f33}.hd{display:flex;justify-content:space-between;align-items:center;min-height:70px;gap:16px}
-.logo{font:600 24px Pf,Georgia,serif;color:#e07b1f}nav{display:flex;gap:26px;font-weight:600;font-size:14px}
-.btn{display:inline-block;background:#e07b1f;color:#fff;font-weight:800;padding:14px 26px;border-radius:50px;font-size:15px}
-.btn.o{background:none;border:2px solid #e07b1f;color:#e07b1f}
-.hero{padding:72px 0 64px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
-.eb{font:800 12px Inter;letter-spacing:.2em;text-transform:uppercase;color:#e07b1f}
-h1{font-size:clamp(34px,5.4vw,58px);line-height:1.08;margin:14px 0 16px}.sub{font-size:18px;opacity:.82;max-width:30em}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.vis{aspect-ratio:1;border-radius:22px;background:linear-gradient(135deg,#e07b1f,#dfe6ed);display:grid;place-items:center;position:relative;overflow:hidden}
-.vis:after{content:"";position:absolute;width:62%;aspect-ratio:1;border-radius:50%;background:#f3f5f755;right:-8%;bottom:-10%}
-.vis i{font:400 clamp(60px,10vw,120px) Pf,Georgia,serif;color:#fff;font-style:normal;opacity:.92}
-.band{background:#e07b1f;color:#fff;text-align:center;font-weight:800;padding:14px}
-section{padding:60px 0}h2{font-size:clamp(28px,4vw,40px);margin-bottom:22px}
-.g{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.c{background:#dfe6ed;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:8px}
-.c h3{font-size:22px}.c p{opacity:.8;font-size:15px;flex:1}.c b{color:#e07b1f}
-.inf{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;background:#dfe6ed;border-radius:16px;padding:26px 28px}.inf b{display:block;font:600 22px Pf,Georgia,serif}
-footer{padding:30px 0;opacity:.7;font-size:14px;text-align:center}
-@media(max-width:760px){nav{display:none}.hero,.g{grid-template-columns:1fr}.hero{padding:40px 0}.vis{aspect-ratio:16/9}}
-</style><body>
-<header><div class="w hd"><span class="logo">Maçonnerie Marin</span><nav><a href="#">Réalisations</a><a href="#">Services</a><a href="#">Devis</a></nav><a class="btn" href="#" style="padding:10px 18px;font-size:13px">Demander</a></div></header>
-<div class="w hero"><div><p class="eb">Rénovation · Extensions · Terrasses</p><h1>Votre projet, bien construit, du début à la fin.</h1><p class="sub">Extensions, murs, terrasses et rénovation. Devis gratuit sous 48 h, chantier propre et délais tenus.</p><div class="cta"><a class="btn" href="#">Demander un devis gratuit</a><a class="btn o" href="#">Voir les réalisations</a></div></div><div class="vis"><i>M</i></div></div>
-<div class="band">Devis gratuit sous 48 h</div>
-<section><div class="w"><h2>Réalisations</h2><div class="g"><article class="c"><h3>Extensions</h3><p>Agrandissez votre maison, ouverture de murs</p><b>Sur devis</b></article><article class="c"><h3>Terrasses</h3><p>Dalles, béton désactivé, murets, escaliers</p><b>Sur devis</b></article><article class="c"><h3>Rénovation</h3><p>Façades, enduits, reprise de maçonnerie</p><b>Sur devis</b></article></div></div></section>
-<section style="padding-top:0"><div class="w"><div class="inf"><div><b>Lundi au vendredi</b>7h30 – 18h</div><div><b>Contact</b>Exemple · coordonnées fictives</div><a class="btn" href="#">Demander un devis gratuit</a></div></div></section>
-<footer>Site d'exemple pour un commerce imaginaire · créé par il4n Studio</footer>
-</body></html>
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maçonnerie Marin · Rénovation, extensions, terrasses (exemple)</title>
+<meta name="description" content="Site d'exemple pour une entreprise de maçonnerie imaginaire, conçu par il4n Studio à Sarrians.">
+<meta name="robots" content="noindex">
+<!-- Exemple pour un commerce imaginaire. Chantiers dessinés en SVG (aucune photo). Polices OFL (voir fonts/LICENCES.txt). -->
+<style>
+@font-face{font-family:BarlowC;font-weight:700;src:url(fonts/barlow-condensed-latin-700-normal.woff2)}
+@font-face{font-family:BarlowC;font-weight:800;src:url(fonts/barlow-condensed-latin-800-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:400;src:url(fonts/barlow-latin-400-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:500;src:url(fonts/barlow-latin-500-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:600;src:url(fonts/barlow-latin-600-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:700;src:url(fonts/barlow-latin-700-normal.woff2)}
+:root{--anthracite:#1f2a33;--anth2:#2b3a46;--orange:#e8731c;--orange2:#c95e10;--beton:#e9ebed;--beton2:#d6dadf;--blanc:#fff;--gris:#56636e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--beton);color:var(--anthracite);font:400 18px/1.6 Barlow,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}
+.w{width:min(1180px,100% - 40px);margin:0 auto}
+h1,h2,h3{font-family:BarlowC,Impact,sans-serif;font-weight:800;text-transform:uppercase;line-height:.98;letter-spacing:.005em}
+.or{color:var(--orange)}
+.exemple{background:var(--orange);color:#1f2a33;text-align:center;font:700 16px/1 Barlow;letter-spacing:.1em;text-transform:uppercase;padding:9px 12px}
+header{position:sticky;top:0;z-index:20;background:var(--anthracite);color:#fff}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:48px;height:48px}
+.logo b{display:block;font:800 26px/1 BarlowC;text-transform:uppercase;letter-spacing:.02em}
+.logo small{display:block;font:500 16px/1.2 Barlow;color:#c4ccd3}
+nav{display:flex;gap:30px;font-weight:600}
+nav a{text-decoration:none;padding:6px 0;border-bottom:3px solid transparent;transition:border-color .2s}
+nav a:hover{border-color:var(--orange)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border:0;border-radius:6px;background:var(--orange);color:#fff;font:700 18px Barlow;text-decoration:none;cursor:pointer;transition:background .2s,transform .2s}
+.btn:hover{background:var(--orange2);transform:translateY(-2px)}
+.btn.ligne{background:transparent;box-shadow:inset 0 0 0 2px currentColor}
+.btn.ligne:hover{background:#ffffff14}
+.btn:disabled{opacity:.4;cursor:not-allowed;transform:none}
+/* hero */
+.hero{background:var(--anthracite);color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px);background-size:40px 40px}
+.hero .w{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:56px 0 64px}
+.bandeau{display:inline-flex;align-items:center;gap:10px;font:700 18px BarlowC;letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
+.bandeau:before{content:"";width:14px;height:14px;background:var(--orange)}
+h1{font-size:clamp(52px,7.6vw,96px);margin:16px 0 18px}
+.chapo{font-size:20px;color:#cfd6dc;max-width:28em;margin-bottom:30px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.atouts{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;color:#cfd6dc;font-weight:600}
+.atouts span{display:flex;align-items:center;gap:8px}
+.atouts svg{width:22px;height:22px}
+.hero-ill{width:100%;height:auto}
+.ruban{height:18px;background:repeating-linear-gradient(-45deg,var(--orange) 0 18px,var(--anthracite) 18px 36px)}
+section{padding:90px 0}
+.tete{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.tete h2{font-size:clamp(42px,5.6vw,68px)}
+.tete p{max-width:30em;color:var(--gris)}
+/* réalisations */
+.filtres{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.filtres button{min-height:46px;padding:0 18px;border-radius:6px;border:2px solid var(--anthracite);background:transparent;font-weight:700;cursor:pointer;transition:all .2s}
+.filtres button[aria-pressed=true]{background:var(--anthracite);color:#fff}
+.chantiers{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.chantier{background:var(--blanc);border-radius:10px;overflow:hidden;box-shadow:0 2px 0 var(--beton2);transition:transform .25s,box-shadow .25s}
+.chantier:hover{transform:translateY(-5px);box-shadow:0 16px 30px -18px #1f2a33}
+.chantier svg{display:block;width:100%;aspect-ratio:4/3}
+.chantier div{padding:18px 20px 22px}
+.chantier .type{font:700 16px Barlow;letter-spacing:.1em;text-transform:uppercase;color:var(--orange)}
+.chantier h3{font-size:30px;margin:4px 0 6px}
+.chantier p{color:var(--gris)}
+.chantier.cache{display:none}
+/* étapes */
+.process{background:var(--anthracite);color:#fff}
+.process .tete p{color:#cfd6dc}
+.frise{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;counter-reset:e}
+.frise:before{content:"";position:absolute;left:12%;right:12%;top:38px;height:4px;background:repeating-linear-gradient(90deg,var(--orange) 0 14px,transparent 14px 24px)}
+.pas{text-align:center;padding:0 14px;position:relative}
+.pas i{display:grid;place-items:center;width:80px;height:80px;margin:0 auto 18px;border-radius:50%;background:var(--anth2);border:4px solid var(--orange);font-style:normal}
+.pas i svg{width:38px;height:38px}
+.pas h3{font-size:30px}
+.pas h3:before{counter-increment:e;content:"0" counter(e) " · ";color:var(--orange)}
+.pas p{color:#cfd6dc;margin-top:6px}
+/* devis guidé */
+.devis{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
+.devis-info h2{font-size:clamp(42px,5.6vw,68px)}
+.devis-info p{color:var(--gris);margin-top:14px}
+.barre{height:8px;background:var(--beton2);border-radius:4px;margin-top:28px;overflow:hidden}
+.barre b{display:block;height:100%;width:33%;background:var(--orange);transition:width .4s}
+.barre-txt{margin-top:8px;font-weight:700}
+.form{background:var(--blanc);border-radius:12px;padding:30px;box-shadow:0 24px 40px -30px #1f2a33;border-top:6px solid var(--orange)}
+.form h3{font-size:34px;margin-bottom:16px}
+.types{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.types button{display:flex;align-items:center;gap:12px;min-height:72px;padding:12px 14px;border-radius:8px;border:2px solid var(--beton2);background:#fff;cursor:pointer;font-weight:700;text-align:left;transition:all .2s}
+.types button svg{width:40px;height:40px;flex:none}
+.types button:hover{border-color:var(--orange)}
+.types button[aria-pressed=true]{border-color:var(--orange);background:#fff3e8}
+.champ{margin-bottom:18px}
+.champ label,.champ .l{display:block;font-weight:700;margin-bottom:8px}
+.champ input,.champ textarea{width:100%;min-height:54px;border:2px solid var(--beton2);border-radius:8px;padding:12px 14px;background:#fff}
+.champ textarea{min-height:96px;resize:vertical}
+.champ input:focus,.champ textarea:focus{outline:none;border-color:var(--orange)}
+input[type=range]{width:100%;accent-color:var(--orange);min-height:44px;padding:0;border:0}
+.surface{font:800 42px/1 BarlowC;color:var(--orange)}
+.delais{display:flex;gap:8px;flex-wrap:wrap}
+.delais button{min-height:48px;padding:0 16px;border-radius:6px;border:2px solid var(--beton2);background:#fff;font-weight:600;cursor:pointer}
+.delais button[aria-pressed=true]{border-color:var(--anthracite);background:var(--anthracite);color:#fff}
+.nav-form{display:flex;justify-content:space-between;gap:12px;margin-top:22px;flex-wrap:wrap}
+.lien{background:none;border:0;min-height:48px;font-weight:700;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.pane{display:none}.pane.on{display:block;animation:entre .4s both}
+@keyframes entre{from{opacity:0;transform:translateX(16px)}}
+.recu{text-align:center;padding:24px 6px}
+.recu svg{width:90px;height:90px}
+.recu h3{margin-top:10px}
+.recu p{color:var(--gris)}
+footer{background:#151d24;color:#cfd6dc;padding:46px 0 120px}
+.ft{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.il4n{display:inline-flex;align-items:center;min-height:50px;padding:0 20px;border-radius:8px;background:#d6a96a;color:#111018;font-weight:700;text-decoration:none}
+.mobile-cta{display:none}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (max-width:880px){
+  nav,.hd .btn{display:none}
+  .hero .w{grid-template-columns:1fr;padding:30px 0 44px;gap:18px}
+  .hero-ill{max-width:480px;margin:0 auto}
+  .chantiers,.devis{grid-template-columns:1fr}
+  .frise{grid-template-columns:1fr;gap:26px}
+  .frise:before{left:58px;right:auto;top:40px;bottom:40px;width:4px;height:auto;background:repeating-linear-gradient(180deg,var(--orange) 0 14px,transparent 14px 24px)}
+  .pas{display:grid;grid-template-columns:80px 1fr;gap:0 18px;text-align:left;align-items:center;padding:0 18px}
+  .pas i{grid-row:span 2;margin:0}
+  .pas p{margin:0}
+  section{padding:60px 0}
+  .form{padding:22px 18px}
+  .types{grid-template-columns:1fr}
+  .mobile-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;box-shadow:0 12px 30px -10px #000a}
+}
+</style>
+</head>
+<body>
+<div class="exemple">Exemple · commerce imaginaire</div>
+<header>
+  <div class="w hd">
+    <a class="logo" href="#haut" aria-label="Maçonnerie Marin, accueil">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="6" fill="#e8731c"/><g fill="#1f2a33"><rect x="7" y="27" width="16" height="7" rx="1"/><rect x="25" y="27" width="16" height="7" rx="1"/><rect x="16" y="36" width="16" height="7" rx="1"/><rect x="7" y="36" width="7" height="7" rx="1"/><rect x="34" y="36" width="7" height="7" rx="1"/></g><path d="M7 23 L24 8 L41 23" fill="none" stroke="#1f2a33" stroke-width="4.5" stroke-linejoin="round"/></svg>
+      <span><b>Maçonnerie Marin</b><small>Rénovation · Extensions</small></span>
+    </a>
+    <nav aria-label="Menu"><a href="#realisations">Réalisations</a><a href="#comment">Comment ça se passe</a><a href="#devis">Devis</a></nav>
+    <a class="btn" href="#devis">Demander un devis</a>
+  </div>
+</header>
+
+<main id="haut">
+  <div class="hero">
+    <div class="w">
+      <div class="rv">
+        <p class="bandeau">Maçon · Vaucluse</p>
+        <h1>Du solide, <span class="or">fait pour durer.</span></h1>
+        <p class="chapo">Extensions, terrasses, murs et façades. Un seul interlocuteur, un devis clair et un chantier rendu propre.</p>
+        <div class="actions"><a class="btn" href="#devis">Demander un devis</a><a class="btn ligne" href="#realisations">Voir les réalisations</a></div>
+        <div class="atouts">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="#e8731c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>Visite gratuite</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="#e8731c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>Devis détaillé</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="#e8731c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>Chantier propre</span>
+        </div>
+      </div>
+      <!-- Illustration : maison avec extension en cours, échafaudage, grue -->
+      <svg class="hero-ill rv" viewBox="0 0 560 440" role="img" aria-label="Illustration : une maison avec son extension en construction">
+        <path d="M430 40 v300" stroke="#e8731c" stroke-width="8"/>
+        <path d="M300 48 H 540" stroke="#e8731c" stroke-width="8"/>
+        <path d="M430 40 l-60 8 M430 40 l60 8" stroke="#e8731c" stroke-width="3"/>
+        <path d="M330 48 v70" stroke="#c4ccd3" stroke-width="2"/>
+        <rect x="312" y="118" width="36" height="18" fill="#c95e10"/>
+        <rect x="520" y="48" width="26" height="32" fill="#2b3a46"/>
+        <!-- maison -->
+        <path d="M60 200 L170 120 L280 200 V360 H60z" fill="#e9ebed"/>
+        <path d="M44 206 L170 112 L296 206" fill="none" stroke="#c95e10" stroke-width="14" stroke-linejoin="round"/>
+        <rect x="140" y="270" width="54" height="90" fill="#1f2a33"/>
+        <rect x="88" y="220" width="40" height="40" fill="#8fb4cf"/><rect x="214" y="220" width="40" height="40" fill="#8fb4cf"/>
+        <path d="M108 220v40M88 240h40M234 220v40M214 240h40" stroke="#e9ebed" stroke-width="3"/>
+        <!-- extension en parpaings -->
+        <g id="parpaings"></g>
+        <!-- échafaudage -->
+        <g stroke="#c4ccd3" stroke-width="4"><path d="M286 190 V360 M392 190 V360 M286 250 H392 M286 300 H392 M286 250 L392 300"/></g>
+        <path d="M280 190 H 400" stroke="#e8731c" stroke-width="6"/>
+        <!-- sol -->
+        <rect x="0" y="360" width="560" height="14" fill="#56636e"/>
+        <rect x="0" y="374" width="560" height="66" fill="#2b3a46"/>
+        <!-- brouette -->
+        <g transform="translate(450 330)"><path d="M0 0 h56 l-10 22 h-40z" fill="#e8731c"/><circle cx="20" cy="30" r="9" fill="#1f2a33" stroke="#c4ccd3" stroke-width="3"/><path d="M56 2 l22 -10" stroke="#c4ccd3" stroke-width="4" stroke-linecap="round"/></g>
+      </svg>
+    </div>
+    <div class="ruban"></div>
+  </div>
+
+  <section id="realisations">
+    <div class="w">
+      <div class="tete rv"><h2>Nos <span class="or">réalisations</span></h2><p>Exemples de chantiers dessinés pour l'illustration. Sur votre site, ce seront vos vraies photos.</p></div>
+      <div class="filtres rv" id="filtres">
+        <button type="button" aria-pressed="true" data-f="tout">Tout</button>
+        <button type="button" aria-pressed="false" data-f="extension">Extensions</button>
+        <button type="button" aria-pressed="false" data-f="terrasse">Terrasses</button>
+        <button type="button" aria-pressed="false" data-f="facade">Façades</button>
+      </div>
+      <div class="chantiers">
+        <article class="chantier rv" data-c="extension">
+          <svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#cfe0ec"/><rect y="230" width="400" height="70" fill="#9bb07a"/><path d="M40 140 L130 80 L220 140 V240 H40z" fill="#f4f1ea"/><path d="M28 146 L130 72 L232 146" fill="none" stroke="#b8552a" stroke-width="12" stroke-linejoin="round"/><rect x="220" y="150" width="140" height="90" fill="#fdfbf6"/><rect x="214" y="140" width="152" height="12" fill="#56636e"/><rect x="236" y="168" width="108" height="58" fill="#8fb4cf"/><path d="M290 168v58" stroke="#fdfbf6" stroke-width="4"/><rect x="110" y="190" width="38" height="50" fill="#1f2a33"/><g transform="translate(330 40)"><circle r="22" fill="#e8731c"/><path d="M-9 0l6 6 12-12" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></g></svg>
+          <div><p class="type">Extension</p><h3>Pièce de vie de 25 m²</h3><p>Fondations, élévation en blocs, toit plat et grande baie.</p></div>
+        </article>
+        <article class="chantier rv" data-c="terrasse">
+          <svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#f1d9b5"/><circle cx="320" cy="70" r="34" fill="#f5b041"/><path d="M0 170 L400 140 V300 H0z" fill="#d8c3a0"/><g id="dalles"></g><path d="M40 190 L360 160" stroke="#b39a73" stroke-width="3"/><rect x="60" y="120" width="12" height="70" fill="#6b5a45"/><path d="M40 122 h52 l-26 -30z" fill="#e8731c"/><rect x="250" y="160" width="70" height="8" fill="#1f2a33"/><path d="M262 168 v24 M308 168 v24" stroke="#1f2a33" stroke-width="5"/></svg>
+          <div><p class="type">Terrasse</p><h3>Terrasse en dalles</h3><p>Terrassement, dalle béton, pose de dalles et muret.</p></div>
+        </article>
+        <article class="chantier rv" data-c="facade">
+          <svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#dbe4ea"/><rect x="60" y="60" width="280" height="200" fill="#f2e6d0"/><rect x="60" y="60" width="140" height="200" fill="#c9b79a"/><g fill="#8fb4cf"><rect x="90" y="100" width="44" height="54"/><rect x="266" y="100" width="44" height="54"/><rect x="90" y="180" width="44" height="54"/><rect x="266" y="180" width="44" height="54"/></g><path d="M200 50 V270" stroke="#e8731c" stroke-width="5" stroke-dasharray="10 8"/><text x="130" y="40" font-family="Barlow" font-weight="700" font-size="20" fill="#56636e" text-anchor="middle">AVANT</text><text x="270" y="40" font-family="Barlow" font-weight="700" font-size="20" fill="#e8731c" text-anchor="middle">APRÈS</text><rect y="260" width="400" height="40" fill="#56636e"/></svg>
+          <div><p class="type">Façade</p><h3>Ravalement complet</h3><p>Reprise des fissures, enduit à la chaux, finition talochée.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="process" id="comment">
+    <div class="w">
+      <div class="tete rv"><h2>Comment <span class="or">ça se passe</span></h2><p>Quatre étapes, un seul interlocuteur du début à la fin.</p></div>
+      <div class="frise">
+        <div class="pas rv"><i><svg viewBox="0 0 40 40" fill="none" stroke="#e8731c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 36s12-11 12-20a12 12 0 0 0-24 0c0 9 12 20 12 20z"/><circle cx="20" cy="16" r="4"/></svg></i><h3>Visite</h3><p>On vient voir le terrain et on écoute votre projet.</p></div>
+        <div class="pas rv"><i><svg viewBox="0 0 40 40" fill="none" stroke="#e8731c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4h14l8 8v24H10z"/><path d="M24 4v8h8M15 20h12M15 26h12"/></svg></i><h3>Devis</h3><p>Un devis détaillé poste par poste, sans jargon.</p></div>
+        <div class="pas rv"><i><svg viewBox="0 0 40 40" fill="none" stroke="#e8731c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 34h28M10 34V20h20v14M14 20v-6h12v6"/><path d="M4 12l8-6 8 4"/></svg></i><h3>Travaux</h3><p>Planning respecté, chantier tenu propre chaque soir.</p></div>
+        <div class="pas rv"><i><svg viewBox="0 0 40 40" fill="none" stroke="#e8731c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20l8 8 16-16"/></svg></i><h3>Livraison</h3><p>Visite de fin de chantier ensemble, point par point.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="devis">
+    <div class="w devis">
+      <div class="devis-info rv">
+        <h2>Votre <span class="or">devis</span> en 3 étapes</h2>
+        <p>Répondez à trois questions simples : l'artisan vous rappelle pour fixer la visite.</p>
+        <div class="barre"><b id="barre"></b></div>
+        <p class="barre-txt" id="barre-txt">Étape 1 sur 3</p>
+      </div>
+      <form class="form rv" id="form" novalidate>
+        <div class="pane on" data-pane="1">
+          <h3>Quel type de travaux&nbsp;?</h3>
+          <div class="types" id="types">
+            <button type="button" aria-pressed="false" data-t="Extension"><svg viewBox="0 0 40 40" fill="none" stroke="#1f2a33" stroke-width="2.5" stroke-linejoin="round"><path d="M4 18L16 8l12 10v16H4z"/><path d="M28 22h8v12h-8" stroke="#e8731c"/></svg>Extension</button>
+            <button type="button" aria-pressed="false" data-t="Terrasse"><svg viewBox="0 0 40 40" fill="none" stroke="#1f2a33" stroke-width="2.5"><path d="M4 26l32-6M4 32l32-6"/><path d="M10 25v6M20 23v6M30 21v6" stroke="#e8731c"/></svg>Terrasse</button>
+            <button type="button" aria-pressed="false" data-t="Mur / clôture"><svg viewBox="0 0 40 40" fill="none" stroke="#1f2a33" stroke-width="2.5"><path d="M4 12h32v22H4zM4 19h32M4 26h32M16 12v7M28 19v7M12 26v8M24 26v8"/></svg>Mur / clôture</button>
+            <button type="button" aria-pressed="false" data-t="Façade"><svg viewBox="0 0 40 40" fill="none" stroke="#1f2a33" stroke-width="2.5"><path d="M6 6h28v28H6z"/><path d="M12 12h6v6h-6zM22 12h6v6h-6zM12 22h6v6h-6zM22 22h6v6h-6z" stroke="#e8731c"/></svg>Façade</button>
+          </div>
+          <div class="nav-form"><span></span><button class="btn" type="button" id="s1" disabled>Suivant →</button></div>
+        </div>
+        <div class="pane" data-pane="2">
+          <h3>Votre projet</h3>
+          <div class="champ"><span class="l">Surface approximative</span><p class="surface"><span id="m2">20</span> m²</p><input type="range" id="surface" min="5" max="120" step="5" value="20" aria-label="Surface en mètres carrés"></div>
+          <div class="champ"><span class="l">Pour quand&nbsp;?</span>
+            <div class="delais" id="delais"><button type="button" aria-pressed="false">Dès que possible</button><button type="button" aria-pressed="true">Dans 3 mois</button><button type="button" aria-pressed="false">Pas pressé</button></div></div>
+          <div class="nav-form"><button class="lien" type="button" data-retour="1">← Retour</button><button class="btn" type="button" id="s2">Suivant →</button></div>
+        </div>
+        <div class="pane" data-pane="3">
+          <h3>Vos coordonnées</h3>
+          <div class="champ"><label for="nom">Nom</label><input id="nom" autocomplete="name" placeholder="Ex. : Dominique"></div>
+          <div class="champ"><label for="tel">Téléphone</label><input id="tel" type="tel" autocomplete="tel" placeholder="06 …"></div>
+          <div class="champ"><label for="msg">Un mot sur le projet (facultatif)</label><textarea id="msg" placeholder="Ex. : agrandir la cuisine côté jardin"></textarea></div>
+          <div class="nav-form"><button class="lien" type="button" data-retour="2">← Retour</button><button class="btn" type="submit" id="envoyer">Envoyer ma demande</button></div>
+        </div>
+        <div class="pane" data-pane="4">
+          <div class="recu">
+            <svg viewBox="0 0 90 90" aria-hidden="true"><circle cx="45" cy="45" r="42" fill="#e8731c"/><path d="M27 46l12 12 24-26" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Demande envoyée</h3>
+            <p id="recu-txt"></p>
+            <p>Démonstration : aucune demande n'est transmise.</p>
+            <button class="lien" type="button" data-retour="1">Faire une autre demande</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="w ft"><p>Site d'exemple pour une entreprise imaginaire.<br>Conçu par il4n Studio, à Sarrians.</p><a class="il4n" href="https://il4nstudio.netlify.app">Votre site dès 261 € ↗</a></div>
+</footer>
+<a class="btn mobile-cta" href="#devis">Demander un devis</a>
+
+<script>
+// parpaings de l'extension et dalles de la terrasse
+(function(){let p='';for(let r=0;r<6;r++)for(let c=0;c<4;c++){const x=290+c*26+(r%2?13:0);if(x>380)continue;p+=`<rect x="${x}" y="${334-r*24}" width="24" height="22" fill="${(r+c)%3?'#9aa5ae':'#b4bec6'}" stroke="#56636e" stroke-width="1"/>`;}
+document.getElementById('parpaings').innerHTML=p;
+let d='';for(let r=0;r<4;r++)for(let c=0;c<9;c++){d+=`<path d="M${c*46-r*6} ${196+r*26-c*3.2} l44 -4 l4 24 l-44 4z" fill="${(r+c)%2?'#e4d3b3':'#cdb894'}"/>`;}
+document.getElementById('dalles').innerHTML=d;})();
+// filtres des réalisations
+document.getElementById('filtres').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+document.querySelectorAll('#filtres button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+document.querySelectorAll('.chantier').forEach(c=>c.classList.toggle('cache',b.dataset.f!=='tout'&&c.dataset.c!==b.dataset.f));});
+// devis guidé
+let type='',delai='Dans 3 mois';
+function pane(n){document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',+p.dataset.pane===n));
+const k=Math.min(n,3);document.getElementById('barre').style.width=(n>3?100:k*33.3)+'%';
+document.getElementById('barre-txt').textContent=n>3?'Demande envoyée ✓':`Étape ${k} sur 3`;}
+document.querySelectorAll('#types button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#types button').forEach(x=>x.setAttribute('aria-pressed',x===b));type=b.dataset.t;document.getElementById('s1').disabled=false;}));
+document.getElementById('s1').onclick=()=>pane(2);
+document.getElementById('s2').onclick=()=>pane(3);
+document.querySelectorAll('[data-retour]').forEach(b=>b.onclick=()=>pane(+b.dataset.retour));
+const sf=document.getElementById('surface');sf.oninput=()=>document.getElementById('m2').textContent=sf.value;
+document.querySelectorAll('#delais button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#delais button').forEach(x=>x.setAttribute('aria-pressed',x===b));delai=b.textContent;}));
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();
+document.getElementById('recu-txt').textContent=`${type||'Travaux'} · environ ${sf.value} m² · ${delai.toLowerCase()}.`;pane(4);});
+// apparition douce
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

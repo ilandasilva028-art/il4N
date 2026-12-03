@@ -1,32 +1,308 @@
-<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atelier Ondine · Salon de coiffure</title><style>@font-face{font-family:Pf;font-weight:400;src:url(../Playfair-400.woff2)}@font-face{font-family:Pf;font-weight:600;src:url(../Playfair-600.woff2)}
-@font-face{font-family:Inter;font-weight:400;src:url(../Inter-Regular.ttf)}@font-face{font-family:Inter;font-weight:600;src:url(../Inter-SemiBold.ttf)}@font-face{font-family:Inter;font-weight:800;src:url(../Inter-ExtraBold.ttf)}
-*{box-sizing:border-box;margin:0}body{font-family:Inter,sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}.w{width:min(1060px,100% - 36px);margin:0 auto}
-h1,h2,h3{font-family:Pf,Georgia,serif;font-weight:600}
-.badge{position:fixed;right:10px;bottom:10px;background:#000c;color:#fff;font:600 11px Inter;padding:6px 10px;border-radius:50px;z-index:9}
-body{background:#14121a;color:#f1ece6}
-header{border-bottom:1px solid #d6a96a33}.hd{display:flex;justify-content:space-between;align-items:center;min-height:70px;gap:16px}
-.logo{font:600 24px Pf,Georgia,serif;color:#d6a96a}nav{display:flex;gap:26px;font-weight:600;font-size:14px}
-.btn{display:inline-block;background:#d6a96a;color:#1a1410;font-weight:800;padding:14px 26px;border-radius:50px;font-size:15px}
-.btn.o{background:none;border:2px solid #d6a96a;color:#d6a96a}
-.hero{padding:72px 0 64px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
-.eb{font:800 12px Inter;letter-spacing:.2em;text-transform:uppercase;color:#d6a96a}
-h1{font-size:clamp(34px,5.4vw,58px);line-height:1.08;margin:14px 0 16px}.sub{font-size:18px;opacity:.82;max-width:30em}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.vis{aspect-ratio:1;border-radius:22px;background:linear-gradient(135deg,#d6a96a,#221f2b);display:grid;place-items:center;position:relative;overflow:hidden}
-.vis:after{content:"";position:absolute;width:62%;aspect-ratio:1;border-radius:50%;background:#14121a55;right:-8%;bottom:-10%}
-.vis i{font:400 clamp(60px,10vw,120px) Pf,Georgia,serif;color:#1a1410;font-style:normal;opacity:.92}
-.band{background:#d6a96a;color:#1a1410;text-align:center;font-weight:800;padding:14px}
-section{padding:60px 0}h2{font-size:clamp(28px,4vw,40px);margin-bottom:22px}
-.g{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.c{background:#221f2b;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:8px}
-.c h3{font-size:22px}.c p{opacity:.8;font-size:15px;flex:1}.c b{color:#d6a96a}
-.inf{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;background:#221f2b;border-radius:16px;padding:26px 28px}.inf b{display:block;font:600 22px Pf,Georgia,serif}
-footer{padding:30px 0;opacity:.7;font-size:14px;text-align:center}
-@media(max-width:760px){nav{display:none}.hero,.g{grid-template-columns:1fr}.hero{padding:40px 0}.vis{aspect-ratio:16/9}}
-</style><body>
-<header><div class="w hd"><span class="logo">Atelier Ondine</span><nav><a href="#">Prestations</a><a href="#">Tarifs</a><a href="#">Contact</a></nav><a class="btn" href="#" style="padding:10px 18px;font-size:13px">Prendre</a></div></header>
-<div class="w hero"><div><p class="eb">Salon de coiffure · Mixte</p><h1>Votre style, votre rythme, votre salon.</h1><p class="sub">Coupe, couleur, soins et conseils personnalisés. Prenez rendez-vous en ligne, sans attendre.</p><div class="cta"><a class="btn" href="#">Prendre rendez-vous</a><a class="btn o" href="#">Voir les tarifs</a></div></div><div class="vis"><i>A</i></div></div>
-<div class="band">Offre bienvenue · −20 % première visite</div>
-<section><div class="w"><h2>Prestations</h2><div class="g"><article class="c"><h3>Coupes</h3><p>Femme · Homme · Enfant · Barbe</p><b>dès 18 €</b></article><article class="c"><h3>Couleurs</h3><p>Balayage · Couleur · Patine · Soin</p><b>dès 45 €</b></article><article class="c"><h3>Soins</h3><p>Soin profond · Lissage · Brushing</p><b>dès 25 €</b></article></div></div></section>
-<section style="padding-top:0"><div class="w"><div class="inf"><div><b>Mardi au samedi</b>9h – 18h30</div><div><b>Contact</b>Exemple · coordonnées fictives</div><a class="btn" href="#">Prendre rendez-vous</a></div></div></section>
-<footer>Site d'exemple pour un commerce imaginaire · créé par il4n Studio</footer>
-</body></html>
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atelier Ondine · Salon de coiffure (exemple)</title>
+<meta name="description" content="Site d'exemple pour un salon de coiffure imaginaire, conçu par il4n Studio à Sarrians.">
+<meta name="robots" content="noindex">
+<!-- Exemple pour un commerce imaginaire. Illustrations dessinées en SVG, équipe fictive sans visage. Polices OFL (voir fonts/LICENCES.txt). -->
+<style>
+@font-face{font-family:Cormorant;font-weight:500;src:url(fonts/cormorant-garamond-latin-500-normal.woff2)}
+@font-face{font-family:Cormorant;font-weight:600;src:url(fonts/cormorant-garamond-latin-600-normal.woff2)}
+@font-face{font-family:Cormorant;font-weight:500;font-style:italic;src:url(fonts/cormorant-garamond-latin-500-italic.woff2)}
+@font-face{font-family:Jost;font-weight:400;src:url(fonts/jost-latin-400-normal.woff2)}
+@font-face{font-family:Jost;font-weight:500;src:url(fonts/jost-latin-500-normal.woff2)}
+@font-face{font-family:Jost;font-weight:600;src:url(fonts/jost-latin-600-normal.woff2)}
+:root{--noir:#121015;--noir2:#1c1920;--noir3:#26222b;--or:#c9a46a;--or2:#e3c891;--poudre:#ead7cc;--texte:#efe8e1;--doux:#b9ada3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--noir);color:var(--texte);font:400 17px/1.65 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+.w{width:min(1160px,100% - 40px);margin:0 auto}
+h1,h2,h3{font-family:Cormorant,Georgia,serif;font-weight:500;line-height:1.02;letter-spacing:-.005em}
+em{font-family:Cormorant,Georgia,serif;font-style:italic;font-weight:500;color:var(--or2)}
+.exemple{border-bottom:1px solid #c9a46a40;color:var(--or2);text-align:center;font:500 16px/1 Jost;letter-spacing:.14em;text-transform:uppercase;padding:10px 12px}
+header{position:sticky;top:0;z-index:20;background:#121015ee;backdrop-filter:blur(8px)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:78px}
+.logo{display:flex;align-items:center;gap:14px;text-decoration:none}
+.logo svg{width:44px;height:44px}
+.logo b{font:500 28px/1 Cormorant,serif;letter-spacing:.02em}
+.logo small{display:block;font:500 16px/1.2 Jost;letter-spacing:.18em;text-transform:uppercase;color:var(--or)}
+nav{display:flex;gap:32px;font-weight:500;letter-spacing:.06em}
+nav a{text-decoration:none;opacity:.85;transition:opacity .2s,color .2s}
+nav a:hover{opacity:1;color:var(--or2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;border:1px solid var(--or);background:var(--or);color:var(--noir);font-weight:600;letter-spacing:.04em;text-decoration:none;cursor:pointer;transition:background .25s,color .25s,transform .25s}
+.btn:hover{background:transparent;color:var(--or2);transform:translateY(-2px)}
+.btn.ligne{background:transparent;color:var(--texte);border-color:#efe8e166}
+.btn.ligne:hover{border-color:var(--or);color:var(--or2)}
+/* hero éditorial */
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding:56px 0 90px;position:relative}
+.num{font:500 16px/1 Jost;letter-spacing:.24em;color:var(--or);text-transform:uppercase;display:flex;align-items:center;gap:14px}
+.num:after{content:"";height:1px;width:64px;background:var(--or)}
+h1{font-size:clamp(52px,8vw,104px);margin:20px 0 24px}
+.chapo{font-size:19px;color:var(--doux);max-width:29em;margin-bottom:34px}
+.actions{display:flex;gap:14px;flex-wrap:wrap}
+.arche{position:relative;aspect-ratio:3/4;border-radius:999px 999px 18px 18px;overflow:hidden;background:var(--noir3);border:1px solid #c9a46a55}
+.arche svg{position:absolute;inset:0;width:100%;height:100%}
+.signature{position:absolute;left:-36px;bottom:40px;background:var(--poudre);color:var(--noir);padding:16px 22px;border-radius:14px;font:500 italic 24px/1.1 Cormorant;box-shadow:0 20px 40px -20px #000}
+.signature small{display:block;font:500 16px Jost;font-style:normal;letter-spacing:.08em;margin-top:4px}
+section{padding:96px 0;border-top:1px solid #c9a46a22}
+.tete{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:46px}
+.tete h2{font-size:clamp(42px,5.6vw,68px);margin-top:14px}
+.tete p{color:var(--doux);max-width:30em}
+/* tarifs */
+.tarifs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.carte-t{background:var(--noir2);border:1px solid #c9a46a2e;border-radius:20px;padding:30px;transition:border-color .3s,transform .3s}
+.carte-t:hover{border-color:var(--or);transform:translateY(-4px)}
+.carte-t h3{font-size:34px;margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.carte-t h3 svg{width:30px;height:30px}
+.ligne-t{display:flex;align-items:baseline;gap:10px;padding:9px 0}
+.ligne-t span{white-space:nowrap}
+.ligne-t i{flex:1;border-bottom:1px dotted #efe8e155;transform:translateY(-4px)}
+.ligne-t b{font:600 18px Jost;color:var(--or2);white-space:nowrap}
+/* rendez-vous */
+.rdv{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+.etapes-rdv{list-style:none;display:grid;gap:18px;margin-top:26px}
+.etapes-rdv li{display:flex;gap:16px;align-items:center;color:var(--doux);transition:color .3s}
+.etapes-rdv li b{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid #c9a46a66;display:grid;place-items:center;font:500 18px Jost;transition:all .3s}
+.etapes-rdv li.actif{color:var(--texte)}
+.etapes-rdv li.actif b{background:var(--or);color:var(--noir);border-color:var(--or)}
+.etapes-rdv li.fait b{border-color:var(--or);color:var(--or2)}
+.panneau{background:var(--noir2);border:1px solid #c9a46a3a;border-radius:24px;padding:32px;min-height:440px}
+.panneau h3{font-size:32px;margin-bottom:6px}
+.panneau .aide{color:var(--doux);margin-bottom:20px}
+.choix{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.choix button,.jours button,.creneaux button{border:1px solid #efe8e133;background:transparent;border-radius:14px;cursor:pointer;transition:all .2s;text-align:left}
+.choix button{padding:16px 18px;min-height:76px}
+.choix button b{display:block;font-weight:600}
+.choix button span{color:var(--doux);font-size:16px}
+.choix button:hover,.jours button:hover,.creneaux button:hover:not(:disabled){border-color:var(--or)}
+.choix button[aria-pressed=true],.jours button[aria-pressed=true],.creneaux button[aria-pressed=true]{background:var(--or);border-color:var(--or);color:var(--noir)}
+.choix button[aria-pressed=true] span{color:#3a2c18}
+.jours{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;margin-bottom:18px}
+.jours button{flex:none;width:76px;min-height:80px;text-align:center;padding:8px 0}
+.jours button small{display:block;font-size:16px;letter-spacing:.06em;text-transform:uppercase;opacity:.8}
+.jours button b{font:600 26px/1.1 Cormorant}
+.creneaux{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.creneaux button{min-height:50px;text-align:center;font-weight:500}
+.creneaux button:disabled{opacity:.3;cursor:not-allowed;text-decoration:line-through}
+.recap{margin-top:22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid #c9a46a33;padding-top:20px}
+.recap p{color:var(--doux)}
+.recap p b{color:var(--texte)}
+.btn:disabled{opacity:.35;cursor:not-allowed;transform:none}
+.etape{display:none}
+.etape.on{display:block;animation:fondu .45s both}
+@keyframes fondu{from{opacity:0;transform:translateY(8px)}}
+.confirme{text-align:center;padding:30px 10px}
+.confirme svg{width:84px;height:84px;margin-bottom:12px}
+.confirme h3{font-size:40px}
+.confirme p{color:var(--doux);margin-top:8px}
+.retour{background:none;border:0;color:var(--or2);cursor:pointer;min-height:44px;padding:0 4px;text-decoration:underline;text-underline-offset:4px}
+/* avant / après */
+.aa{position:relative;aspect-ratio:16/8;border-radius:24px;overflow:hidden;border:1px solid #c9a46a44;user-select:none;touch-action:none}
+.aa svg{position:absolute;inset:0;width:100%;height:100%}
+.aa .apres{clip-path:inset(0 0 0 50%)}
+.aa .poignee{position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--or2);transform:translateX(-1px)}
+.aa .poignee button{position:absolute;top:50%;left:50%;width:56px;height:56px;border-radius:50%;transform:translate(-50%,-50%);background:var(--or);border:0;cursor:ew-resize;color:var(--noir);font:600 20px Jost}
+.aa .eti{position:absolute;top:16px;padding:6px 14px;border-radius:999px;background:#121015cc;font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:16px}
+.aa .eti.g{left:16px}.aa .eti.d{right:16px;color:var(--or2)}
+.note{color:var(--doux);margin-top:14px;font-size:16px}
+/* équipe */
+.equipe{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.membre{background:var(--noir2);border-radius:20px;overflow:hidden;border:1px solid #c9a46a22}
+.membre svg{display:block;width:100%;aspect-ratio:4/3}
+.membre div{padding:20px 22px 24px}
+.membre h3{font-size:30px}
+.membre p{color:var(--doux)}
+footer{border-top:1px solid #c9a46a33;padding:48px 0 120px}
+.ft{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;color:var(--doux)}
+.il4n{display:inline-flex;align-items:center;min-height:50px;padding:0 20px;border-radius:14px;background:#d6a96a;color:#111018;font-weight:600;text-decoration:none}
+.mobile-cta{display:none}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (max-width:880px){
+  nav,.hd .btn{display:none}
+  .num:after{display:none}
+  .hero{grid-template-columns:1fr;gap:34px;padding:30px 0 60px}
+  .arche{max-width:320px;margin:0 auto 10px;width:84%}
+  .signature{left:-14px;bottom:24px;font-size:21px}
+  .tete,.rdv{grid-template-columns:1fr;gap:16px}
+  .tarifs,.equipe{grid-template-columns:1fr}
+  section{padding:64px 0}
+  .panneau{padding:22px 18px}
+  .choix{grid-template-columns:1fr}
+  .creneaux{grid-template-columns:repeat(3,1fr)}
+  .aa{aspect-ratio:4/3}
+  .mobile-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;box-shadow:0 14px 30px -10px #000}
+}
+</style>
+</head>
+<body>
+<div class="exemple">Exemple · commerce imaginaire</div>
+<header>
+  <div class="w hd">
+    <a class="logo" href="#haut" aria-label="Atelier Ondine, accueil">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5" fill="none" stroke="#c9a46a" stroke-width="1.5"/><path d="M10 28c5-6 9-6 14 0s9 6 14 0" stroke="#e3c891" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M10 21c5-6 9-6 14 0s9 6 14 0" stroke="#c9a46a" stroke-width="2" fill="none" stroke-linecap="round" opacity=".6"/></svg>
+      <span><b>Atelier Ondine</b><small>Coiffure</small></span>
+    </a>
+    <nav aria-label="Menu"><a href="#tarifs">Tarifs</a><a href="#rdv">Rendez-vous</a><a href="#avant-apres">Avant / après</a><a href="#equipe">Équipe</a></nav>
+    <a class="btn" href="#rdv">Prendre rendez-vous</a>
+  </div>
+</header>
+
+<main id="haut">
+  <div class="w hero">
+    <div class="rv">
+      <p class="num">Salon de coiffure · Mixte</p>
+      <h1>L'art de la coupe, <em>tout en douceur.</em></h1>
+      <p class="chapo">Coupe, couleur, soins : un moment rien que pour vous, avec des conseils sur mesure. Choisissez votre prestation et votre créneau en ligne, en quelques secondes.</p>
+      <div class="actions"><a class="btn" href="#rdv">Prendre rendez-vous</a><a class="btn ligne" href="#tarifs">Voir les tarifs</a></div>
+    </div>
+    <div class="rv" style="position:relative">
+      <div class="arche">
+        <!-- Illustration abstraite : mèches ondulées et ciseaux (aucun visage) -->
+        <svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration : ondulations dorées et ciseaux">
+          <rect width="300" height="400" fill="#26222b"/>
+          <circle cx="150" cy="150" r="110" fill="#2f2a35"/>
+          <g fill="none" stroke-linecap="round" id="ondes"></g>
+          <g transform="translate(150 300) rotate(-30)">
+            <circle cx="-22" cy="40" r="14" fill="none" stroke="#e3c891" stroke-width="5"/>
+            <circle cx="22" cy="40" r="14" fill="none" stroke="#e3c891" stroke-width="5"/>
+            <path d="M-14 28 L 18 -60 M14 28 L -18 -60" stroke="#e3c891" stroke-width="6" stroke-linecap="round"/>
+            <circle cx="0" cy="6" r="4" fill="#121015"/>
+          </g>
+        </svg>
+      </div>
+      <p class="signature">Conseil offert<small>À chaque rendez-vous</small></p>
+    </div>
+  </div>
+
+  <section id="tarifs">
+    <div class="w">
+      <div class="tete rv"><div><p class="num">01 · Tarifs</p><h2>Des prix <em>clairs</em>, sans surprise.</h2></div><p>Tarifs indicatifs pour cheveux courts à mi-longs. Supplément possible pour cheveux longs, annoncé avant la prestation.</p></div>
+      <div class="tarifs">
+        <article class="carte-t rv"><h3><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M8 24 L22 6 M22 24 L8 6" stroke="#c9a46a" stroke-width="2" stroke-linecap="round"/><circle cx="7" cy="25" r="3" fill="none" stroke="#c9a46a" stroke-width="2"/><circle cx="23" cy="25" r="3" fill="none" stroke="#c9a46a" stroke-width="2"/></svg>Coupes</h3>
+          <p class="ligne-t"><span>Femme</span><i></i><b>38 €</b></p><p class="ligne-t"><span>Homme</span><i></i><b>24 €</b></p><p class="ligne-t"><span>Enfant</span><i></i><b>16 €</b></p><p class="ligne-t"><span>Barbe</span><i></i><b>14 €</b></p></article>
+        <article class="carte-t rv"><h3><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 4 C 22 12 24 16 24 20 a9 9 0 0 1 -18 0 c0-4 2-8 9-16z" fill="none" stroke="#c9a46a" stroke-width="2"/></svg>Couleurs</h3>
+          <p class="ligne-t"><span>Couleur racines</span><i></i><b>45 €</b></p><p class="ligne-t"><span>Balayage</span><i></i><b>75 €</b></p><p class="ligne-t"><span>Patine</span><i></i><b>30 €</b></p><p class="ligne-t"><span>Mèches</span><i></i><b>65 €</b></p></article>
+        <article class="carte-t rv"><h3><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 3 l3 8 8 1 -6 6 2 8 -7 -4 -7 4 2 -8 -6 -6 8 -1z" fill="none" stroke="#c9a46a" stroke-width="2" stroke-linejoin="round"/></svg>Soins</h3>
+          <p class="ligne-t"><span>Soin profond</span><i></i><b>25 €</b></p><p class="ligne-t"><span>Brushing</span><i></i><b>28 €</b></p><p class="ligne-t"><span>Lissage</span><i></i><b>120 €</b></p><p class="ligne-t"><span>Chignon</span><i></i><b>45 €</b></p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="rdv">
+    <div class="w rdv">
+      <div class="rv">
+        <p class="num">02 · Rendez-vous</p>
+        <h2 style="font-size:clamp(42px,5.6vw,68px);margin-top:14px">Votre créneau, <em>en trois gestes.</em></h2>
+        <ol class="etapes-rdv" id="suivi">
+          <li class="actif"><b>1</b>Choisissez la prestation</li>
+          <li><b>2</b>Choisissez le jour et l'heure</li>
+          <li><b>3</b>C'est réservé</li>
+        </ol>
+      </div>
+      <div class="panneau rv" id="panneau">
+        <div class="etape on" data-etape="1">
+          <h3>Quelle prestation&nbsp;?</h3><p class="aide">Une seule pour commencer, vous pourrez en ajouter au salon.</p>
+          <div class="choix" id="choix">
+            <button type="button" aria-pressed="false" data-p="Coupe femme" data-d="45 min"><b>Coupe femme</b><span>45 min · 38 €</span></button>
+            <button type="button" aria-pressed="false" data-p="Coupe homme" data-d="30 min"><b>Coupe homme</b><span>30 min · 24 €</span></button>
+            <button type="button" aria-pressed="false" data-p="Balayage" data-d="2 h"><b>Balayage</b><span>2 h · 75 €</span></button>
+            <button type="button" aria-pressed="false" data-p="Soin profond" data-d="30 min"><b>Soin profond</b><span>30 min · 25 €</span></button>
+          </div>
+          <div class="recap"><p id="choix-txt">Aucune prestation choisie</p><button class="btn" type="button" id="suite1" disabled>Continuer</button></div>
+        </div>
+        <div class="etape" data-etape="2">
+          <h3>Quel jour, quelle heure&nbsp;?</h3><p class="aide" id="rappel"></p>
+          <div class="jours" id="jours"></div>
+          <div class="creneaux" id="creneaux"></div>
+          <div class="recap"><button class="retour" type="button" id="retour">← Changer de prestation</button><button class="btn" type="button" id="suite2" disabled>Réserver</button></div>
+        </div>
+        <div class="etape" data-etape="3">
+          <div class="confirme">
+            <svg viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="40" fill="none" stroke="#c9a46a" stroke-width="2"/><path d="M26 43 l11 11 22 -24" fill="none" stroke="#e3c891" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>C'est <em>réservé.</em></h3>
+            <p id="confirme-txt"></p>
+            <p>Démonstration : aucun rendez-vous n'est envoyé.</p>
+            <button class="retour" type="button" id="recommencer">Recommencer</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="avant-apres">
+    <div class="w">
+      <div class="tete rv"><div><p class="num">03 · Avant / après</p><h2>Glissez pour <em>voir la différence.</em></h2></div><p>Illustration de principe : des pointes abîmées à une coupe nette et brillante. Faites glisser la poignée.</p></div>
+      <div class="aa rv" id="aa">
+        <svg class="avant" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="800" height="400" fill="#2a2530"/><g id="m-avant" fill="none" stroke-linecap="round"></g></svg>
+        <svg class="apres" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="800" height="400" fill="#33293a"/><g id="m-apres" fill="none" stroke-linecap="round"></g></svg>
+        <span class="eti g">Avant</span><span class="eti d">Après</span>
+        <div class="poignee" id="poignee"><button type="button" aria-label="Faire glisser pour comparer">⟷</button></div>
+      </div>
+      <p class="note">Visuel illustratif, pas une photo de cliente.</p>
+    </div>
+  </section>
+
+  <section id="equipe">
+    <div class="w">
+      <div class="tete rv"><div><p class="num">04 · L'équipe</p><h2>Trois paires de <em>mains expertes.</em></h2></div><p>Équipe fictive, pour l'exemple : chaque membre est représenté par son outil fétiche.</p></div>
+      <div class="equipe">
+        <article class="membre rv"><svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#2b2530"/><circle cx="200" cy="150" r="96" fill="#ead7cc"/><path d="M150 210 L250 90 M250 210 L150 90" stroke="#121015" stroke-width="10" stroke-linecap="round"/><circle cx="145" cy="218" r="18" fill="none" stroke="#121015" stroke-width="9"/><circle cx="255" cy="218" r="18" fill="none" stroke="#121015" stroke-width="9"/></svg><div><h3>Léa</h3><p>Coupes et conseils de style</p></div></article>
+        <article class="membre rv"><svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#2b2530"/><circle cx="200" cy="150" r="96" fill="#c9a46a"/><rect x="170" y="70" width="60" height="120" rx="12" fill="#121015"/><path d="M200 190 v40" stroke="#121015" stroke-width="16" stroke-linecap="round"/><path d="M178 92 h44 M178 112 h44 M178 132 h44" stroke="#c9a46a" stroke-width="6"/></svg><div><h3>Inès</h3><p>Couleur, balayage, patines</p></div></article>
+        <article class="membre rv"><svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#2b2530"/><circle cx="200" cy="150" r="96" fill="#8f7c9a"/><rect x="140" y="80" width="120" height="34" rx="10" fill="#121015"/><path d="M152 114 v70 M172 114 v80 M192 114 v70 M212 114 v80 M232 114 v70 M248 114 v60" stroke="#121015" stroke-width="7" stroke-linecap="round"/></svg><div><h3>Hugo</h3><p>Barbe et coupes homme</p></div></article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="w ft"><p>Site d'exemple pour un salon imaginaire.<br>Conçu par il4n Studio, à Sarrians.</p><a class="il4n" href="https://il4nstudio.netlify.app">Votre site dès 261 € ↗</a></div>
+</footer>
+<a class="btn mobile-cta" href="#rdv">Prendre rendez-vous</a>
+
+<script>
+// ondulations dorées du visuel d'en-tête
+(function(){let h='';for(let i=0;i<9;i++){const y=60+i*26,a=18+i*2;
+h+=`<path d="M-20 ${y} C 40 ${y-a} 90 ${y+a} 150 ${y} S 260 ${y-a} 320 ${y}" stroke="${i%3?'#c9a46a':'#e3c891'}" stroke-width="${i%3?2:3.5}" opacity="${.45+i*.06}"/>`;}
+document.getElementById('ondes').innerHTML=h;})();
+// avant / après : mèches irrégulières puis mèches nettes
+(function(){let a='',b='';for(let i=0;i<16;i++){const x=40+i*48;
+a+=`<path d="M${x} -10 C ${x+30} 100 ${x-30} 200 ${x+((i*37)%50)-25} ${300+((i*53)%70)} l ${(i%2?14:-14)} 24 m -6 -24 l -10 30" stroke="#8d7f73" stroke-width="7" opacity=".85"/>`;
+b+=`<path d="M${x} -10 C ${x+40} 110 ${x-40} 210 ${x} 330" stroke="${i%2?'#e3c891':'#c9a46a'}" stroke-width="9"/>`;}
+b+='<path d="M0 334 H800" stroke="#33293a" stroke-width="12"/>';
+document.getElementById('m-avant').innerHTML=a;document.getElementById('m-apres').innerHTML=b;})();
+const aa=document.getElementById('aa'),apres=aa.querySelector('.apres'),poignee=document.getElementById('poignee');
+function regle(x){const r=aa.getBoundingClientRect();const p=Math.max(4,Math.min(96,(x-r.left)/r.width*100));apres.style.clipPath=`inset(0 0 0 ${p}%)`;poignee.style.left=p+'%';}
+let tire=false;aa.addEventListener('pointerdown',e=>{tire=true;aa.setPointerCapture(e.pointerId);regle(e.clientX)});
+aa.addEventListener('pointermove',e=>{if(tire)regle(e.clientX)});aa.addEventListener('pointerup',()=>tire=false);
+// prise de rendez-vous en 3 étapes
+let presta='',duree='',jour='',heure='';
+const suivi=[...document.querySelectorAll('#suivi li')];
+function etape(n){document.querySelectorAll('.etape').forEach(e=>e.classList.toggle('on',+e.dataset.etape===n));
+suivi.forEach((li,i)=>{li.classList.toggle('actif',i===n-1);li.classList.toggle('fait',i<n-1)});}
+document.querySelectorAll('#choix button').forEach(b=>b.addEventListener('click',()=>{
+document.querySelectorAll('#choix button').forEach(x=>x.setAttribute('aria-pressed',x===b));presta=b.dataset.p;duree=b.dataset.d;
+document.getElementById('choix-txt').innerHTML=`<b>${presta}</b> · ${duree}`;document.getElementById('suite1').disabled=false;}));
+const J=['Dim','Lun','Mar','Mer','Jeu','Ven','Sam'];const jours=document.getElementById('jours');
+(function(){const d=new Date();let n=0;while(jours.children.length<6){d.setDate(d.getDate()+1);if(d.getDay()===0||d.getDay()===1)continue;
+const b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed','false');b.innerHTML=`<small>${J[d.getDay()]}</small><b>${d.getDate()}</b>`;
+b.dataset.j=d.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});b.dataset.i=n++;jours.appendChild(b);}})();
+const H=['9:00','9:30','10:00','10:30','11:00','11:30','14:00','14:30','15:00','15:30','16:00','17:00'];
+function creneaux(i){const c=document.getElementById('creneaux');c.innerHTML='';H.forEach((h,k)=>{const b=document.createElement('button');b.type='button';b.textContent=h;
+b.setAttribute('aria-pressed','false');if((k*7+i*3)%5===0)b.disabled=true;b.onclick=()=>{c.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));heure=h;document.getElementById('suite2').disabled=false;};c.appendChild(b);});}
+jours.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;jours.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));jour=b.dataset.j;heure='';document.getElementById('suite2').disabled=true;creneaux(+b.dataset.i);});
+document.getElementById('suite1').onclick=()=>{document.getElementById('rappel').textContent=`${presta} · ${duree}`;jours.children[0].click();etape(2);};
+document.getElementById('retour').onclick=()=>etape(1);
+document.getElementById('suite2').onclick=()=>{document.getElementById('confirme-txt').textContent=`${presta}, ${jour} à ${heure}.`;etape(3);};
+document.getElementById('recommencer').onclick=()=>etape(1);
+// apparition douce
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

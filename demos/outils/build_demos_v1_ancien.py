@@ -1,3 +1,5 @@
+# ANCIEN générateur (v1, trame commune). Ne plus lancer : les 3 sites sont désormais des index.html autonomes écrits à la main.
+import sys; sys.exit("Générateur v1 retiré : modifier directement demos/<site>/index.html")
 import os
 FONTS='''@font-face{font-family:Pf;font-weight:400;src:url(../Playfair-400.woff2)}@font-face{font-family:Pf;font-weight:600;src:url(../Playfair-600.woff2)}
 @font-face{font-family:Inter;font-weight:400;src:url(../Inter-Regular.ttf)}@font-face{font-family:Inter;font-weight:600;src:url(../Inter-SemiBold.ttf)}@font-face{font-family:Inter;font-weight:800;src:url(../Inter-ExtraBold.ttf)}
