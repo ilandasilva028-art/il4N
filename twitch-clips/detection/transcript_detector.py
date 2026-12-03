@@ -37,18 +37,31 @@ def model(name="small"):
     return _model
 
 
-def transcribe(path, start=0.0, end=None, model_name="small"):
-    """Segments with word timestamps (seconds relative to the file). Language auto-detected."""
-    kw = dict(word_timestamps=True, vad_filter=True)
+def _run(path, start, end, model_name, words):
+    kw = dict(word_timestamps=words, vad_filter=True)
     if start or end:
         kw["clip_timestamps"] = [float(start), float(end)] if end else [float(start)]
     segs, info = model(model_name).transcribe(path, **kw)
     out = []
     for s in segs:
-        words = [{"w": w.word, "s": round(w.start, 2), "e": round(w.end, 2), "p": round(w.probability, 2)}
-                 for w in (s.words or [])]
-        out.append({"start": round(s.start, 2), "end": round(s.end, 2), "text": s.text.strip(), "words": words})
+        ws = [{"w": w.word, "s": round(w.start, 2), "e": round(w.end, 2), "p": round(w.probability, 2)}
+              for w in (s.words or [])]
+        if not ws and s.text.strip():       # no word alignment: spread the words evenly over the segment
+            toks = s.text.split()
+            step = (s.end - s.start) / max(1, len(toks))
+            ws = [{"w": (" " if i else " ") + t, "s": round(s.start + i * step, 2),
+                   "e": round(s.start + (i + 1) * step, 2), "p": 0.6} for i, t in enumerate(toks)]
+        out.append({"start": round(s.start, 2), "end": round(s.end, 2), "text": s.text.strip(), "words": ws})
     return {"language": info.language, "lang_prob": round(info.language_probability, 2), "segments": out}
+
+
+def transcribe(path, start=0.0, end=None, model_name="small"):
+    """Segments with word timestamps (seconds relative to the file). Language auto-detected.
+    faster-whisper's word alignment can crash on odd audio: then retry with evenly spread word times."""
+    try:
+        return _run(path, start, end, model_name, True)
+    except (IndexError, ValueError):
+        return _run(path, start, end, model_name, False)
 
 
 def features(tr, t0=None, t1=None):
