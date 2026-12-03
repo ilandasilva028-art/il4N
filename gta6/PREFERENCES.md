@@ -49,6 +49,8 @@
 | Arrêtés (comédie) | ILS DEVAIENT JUSTE / LIVRER UN SAC… + C'ÉTAIT UN PIÈGE ? | TU T'ENFUIS OU TU TE RENDS ? | à recevoir |
 | Le flic ripou (suspense) | CE FLIC N'EST PAS / LÀ POUR AIDER + IL VEUT LE SAC… | T'AVAIS VU VENIR ? | à recevoir |
 | Pas pour les arrêter (action) | ILS NE VIENNENT PAS / POUR LES ARRÊTER + JASON EST TOUCHÉ… | ILS S'EN SORTENT ? | à recevoir |
+| Touristes (casier 17, vote A/B) | ILS JOUENT LES TOURISTES… / C'EST UN PIÈGE | TON AVIS ? A : TOURISTES · B : COMPLICES | à recevoir |
+| Dans le sac (devinette) | QU'Y A-T-IL / DANS CE SAC ? | DEVINE CE QU'IL Y A DEDANS | à recevoir |
 | Peinture — version dynamique | DANS GTA 6, TU PEUX / REPEINDRE TA MAISON | TU REPEINS EN QUELLE COULEUR ? | à recevoir (plein écran, accéléré, ralenti, sons) |
 
 ## Hashtags
@@ -118,6 +120,12 @@ Mise à jour le 18/11/2026, à partir de la recherche sur la rétention TikTok e
 - Phrases courtes (≤ 12 mots), placées sur les passages SANS dialogue du jeu.
 - Toujours relire le mix final avec Whisper : chaque mot doit être compris. Noms anglais en phonétique : Jason[Djéïssonne].
 - Créditer « Voix : SIWIS (CC-BY 4.0) ».
+
+### Clips interactifs (idées qui font commenter)
+- **Vote A/B** : « A : … · B : … » dans la question finale.
+- **Devinette** : un mystère (« qu'y a-t-il dans ce sac ? ») et « devine en commentaire ».
+- **Numéro** : listes #5→#1, « mets le numéro en commentaire ».
+- **Identification** : « identifie le pote qui… » (mèmes).
 
 ### Fin et rétention
 - [ ] Durée 20 à 30 s pour du gameplay, 22 à 30 s pour les beaux plans.

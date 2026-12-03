@@ -6,3 +6,9 @@ Interface du jeu : --crop-top 45 (boussole) --crop-bottom 110 (sous-titres). Pas
    --hook "CE FLIC N'EST PAS|LÀ POUR AIDER" --title "GTA 6|LE FLIC RIPOU" --rehook "IL VEUT LE SAC…" --rehook-at 0.5 --cta "T'AVAIS VU VENIR ?|OUI OU NON EN COMMENTAIRE" --cta-dur 4 --cta-top
 3. Pas pour les arrêter : --segments "404.4-407.2:full,346.8-352.2,359.5-363.5,377.2-381.0:full,383.8-388.3,398.9-404.4" --subs st_portes.srt
    --hook "ILS NE VIENNENT PAS|POUR LES ARRÊTER" --rehook "JASON EST TOUCHÉ…" --rehook-at 0.5 --cta "ILS S'EN SORTENT ?|DIS-LE EN COMMENTAIRE" --cta-dur 4 --cta-top
+
+NOUVELLES SCÈNES (03/12) :
+4. Touristes (casier 17, téléphone) : --segments "55.3-58.8,2.0-7.8,15.0-18.0:full,27.0-30.5:full,38.0-41.5,66.0-70.0,70.0-74.3" --subs st_casier.srt --crop-bottom 110 --crop-top 45 --cta-top
+   --hook "ILS JOUENT LES TOURISTES…|C'EST UN PIÈGE" --title "GTA 6|CASIER 17" --rehook "REGARDE SON TÉLÉPHONE…" --cta "TON AVIS ?|A : TOURISTES · B : COMPLICES"
+5. Dans le sac (interrogatoire) : --segments "171.7-174.8,147.0-152.0:full,155.9-158.8,160.0-165.4,165.4-171.5,174.8-177.6" --subs st_sac.srt
+   --hook "QU'Y A-T-IL|DANS CE SAC ?" --title "GTA 6|L'INTERROGATOIRE" --rehook "ILS VEULENT LE NOM…" --cta "DEVINE CE QU'IL Y A DEDANS|RÉPONDS EN COMMENTAIRE"

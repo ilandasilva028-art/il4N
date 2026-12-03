@@ -1,0 +1,27 @@
+1
+00:00:02,20 --> 00:00:05,40
+N'attends pas dans la voiture. Il faut qu'on soit deux.
+
+2
+00:00:05,50 --> 00:00:07,80
+Bon, finissons-en.
+
+3
+00:00:23,90 --> 00:00:26,30
+OK, le casier est juste là. Je le vois.
+
+4
+00:00:55,90 --> 00:00:58,50
+C'est là, le casier 17. Prends le sac.
+
+5
+00:00:58,60 --> 00:01:00,50
+Je surveille.
+
+6
+00:01:09,60 --> 00:01:12,50
+Eh, arrête ! Rends-moi mon téléphone !
+
+7
+00:01:12,60 --> 00:01:14,10
+Il y a tout l'itinéraire dedans.
