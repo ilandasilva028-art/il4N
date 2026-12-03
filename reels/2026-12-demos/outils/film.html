@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<!-- Montage des vidéos de promotion IL4N « exemples de sites ». Rendu image par image (render.mjs) : window.render(t) dessine l'instant t.
+     Les écrans de téléphone sont les vraies captures enregistrées (capture/piste.json), jamais de faux écrans. -->
+<style>
+@font-face{font-family:Inter;font-weight:500;src:url(fonts/inter-latin-500-normal.woff2)}
+@font-face{font-family:Inter;font-weight:700;src:url(fonts/inter-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:800;src:url(fonts/inter-latin-800-normal.woff2)}
+@font-face{font-family:Inter;font-weight:900;src:url(fonts/inter-latin-900-normal.woff2)}
+@font-face{font-family:Gelasio;font-style:italic;font-weight:500;src:url(fonts/gelasio-latin-500-italic.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#111018}
+body{font-family:Inter;color:#f4f0e8;position:relative}
+.abs{position:absolute}
+em{font-family:Gelasio;font-style:italic;font-weight:500;color:#d6a96a;letter-spacing:0}
+#halo{left:-300px;top:200px;width:1680px;height:1680px;border-radius:50%}
+#grain{inset:0;background-image:radial-gradient(#ffffff08 1px,transparent 1px);background-size:6px 6px}
+#ex{left:50%;top:276px;transform:translateX(-50%);font:800 30px Inter;letter-spacing:.14em;text-transform:uppercase;border:2px solid #f4f0e877;border-radius:60px;padding:12px 28px;white-space:nowrap;background:#111018aa}
+#exbas{left:0;right:0;top:1418px;text-align:center;font:700 28px Inter;letter-spacing:.12em;text-transform:uppercase;color:#f4f0e8a0}
+#hook{left:60px;right:60px;top:640px;text-align:center}
+#hook p{font:900 104px/1.06 Inter;letter-spacing:-.025em;will-change:transform}
+#hook em{font-size:112px}
+.phone{width:446px;border-radius:64px;background:#0b0a0e;padding:13px;box-shadow:0 60px 120px -30px #000,0 0 0 2px #ffffff24;transform-origin:50% 50%}
+.phone .ecran{position:relative;width:420px;height:909px;border-radius:52px;overflow:hidden;background:#fff}
+.phone img{display:block;width:420px;height:909px}
+.phone .encoche{position:absolute;left:50%;top:10px;width:120px;height:30px;margin-left:-60px;border-radius:20px;background:#0b0a0e}
+.tap{position:absolute;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;border:5px solid #fff;background:#ffffff40;box-shadow:0 0 0 3px #11101866}
+#cap{left:0;right:0;top:1262px;display:flex;justify-content:center}
+#cap span{font:900 66px/1.1 Inter;letter-spacing:-.015em;background:#111018e8;border:2px solid #d6a96a55;border-radius:28px;padding:18px 34px;white-space:nowrap}
+#cap span.ok{border-color:#3f8a62}
+#cap em{font-size:72px}
+#cap .vert{color:#5fbf8a;font-family:Inter;font-style:normal;font-weight:900}
+#offre{left:70px;right:70px;top:520px;text-align:center}
+#offre .a{font:800 76px Inter;letter-spacing:-.02em}
+#offre .b{font:900 200px/1 Inter;letter-spacing:-.04em;color:#d6a96a;margin:8px 0 6px}
+#offre .c{font:800 58px Inter;letter-spacing:-.01em}
+#offre .d{display:inline-flex;align-items:center;gap:18px;margin-top:46px;font:800 52px Inter;background:#3f8a6226;border:3px solid #3f8a62;border-radius:30px;padding:20px 32px}
+#offre .d i{display:inline-grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#3f8a62;font-style:normal;font-size:38px}
+#fin{left:60px;right:60px;top:600px;text-align:center}
+#fin .pill{display:inline-block;background:#d6a96a;color:#111018;font:900 78px Inter;letter-spacing:-.02em;border-radius:44px;padding:34px 54px;box-shadow:0 30px 60px -20px #d6a96a88}
+#fin .sig{margin-top:56px;font:800 56px Inter}
+#fin .sig em{font-size:62px}
+#fin .ex2{display:inline-block;margin-top:34px;font:800 30px Inter;letter-spacing:.14em;text-transform:uppercase;border:2px solid #f4f0e877;border-radius:60px;padding:12px 28px}
+</style></head>
+<body>
+<div id="halo" class="abs"></div><div id="grain" class="abs"></div>
+<div id="hook" class="abs"></div>
+<div id="phones"></div>
+<div id="cap" class="abs"></div>
+<div id="offre" class="abs"><p class="a">Votre site</p><p class="b">dès 261 €</p><p class="c">jusqu'au 31 décembre</p><p class="d"><i>✓</i>Vous validez avant de payer.</p></div>
+<div id="fin" class="abs"><p class="pill">Écrivez-moi en privé ↗</p><p class="sig">il4n <em>Studio</em> · Sarrians</p><p class="ex2">Exemple · commerce imaginaire</p></div>
+<div id="exbas" class="abs">Exemple · commerce imaginaire</div>
+<div id="ex" class="abs">Exemple · commerce imaginaire</div>
+<script>
+// ---------- outils ----------
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const p = (t, a, b) => cl((t - a) / (b - a));
+const eOut = x => 1 - Math.pow(1 - x, 3), eIn = x => x * x * x;
+const eIO = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const back = x => { const c = 1.7; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const md = s => s.replace(/\*(.+?)\*/g, '<em>$1</em>').replace(/✓/g, '<b class="vert">✓</b>');
+const $ = id => document.getElementById(id);
+const Q = new URLSearchParams(location.search), FILM = Q.get('film');
+const BPM = 124, BEAT = 60 / BPM;
+
+// ---------- films ----------
+const SITES = {
+  bistrot: { ac: '#b4452c', hook: ['Votre carte,', 'sur le *téléphone*', 'de vos clients.'],
+    caps: [['accueil', 'Lisible sur *téléphone*'], ['carte', 'La *carte* en onglets'], ['resa', 'Réserver en *3 gestes*'], ['fin', 'Table *demandée* ✓']] },
+  coiffeur: { ac: '#c9a46a', hook: ['Un salon sans site&nbsp;?', 'Les *rendez-vous*', 'vont ailleurs.'],
+    caps: [['accueil', 'Élégant sur *téléphone*'], ['tarifs', 'Des tarifs *clairs*'], ['rdv', 'Choisir son *créneau*'], ['fin', 'Rendez-vous *pris* ✓']] },
+  macon: { ac: '#e8731c', hook: ['Un artisan', 'sans site', 'perd des *devis.*'],
+    caps: [['accueil', 'Solide sur *téléphone*'], ['real', 'Vos *chantiers* en vitrine'], ['devis', 'Un *devis* guidé'], ['fin', 'Demande *envoyée* ✓']] },
+};
+let PISTES = {};
+async function charge(site) { if (!PISTES[site]) PISTES[site] = await (await fetch(`../${site}/capture/piste.json`)).json(); return PISTES[site]; }
+
+// un téléphone = un élément DOM réutilisé
+const phones = {};
+function phone(site) {
+  if (phones[site]) return phones[site];
+  const d = document.createElement('div'); d.className = 'phone abs';
+  d.innerHTML = '<div class="ecran"><img></div>';
+  $('phones').appendChild(d); phones[site] = d; return d;
+}
+// place un téléphone : centre (cx, cy), échelle, rotation, flou ; montre l'image du temps d'enregistrement tr
+async function pose(site, tr, { cx = 540, cy = 768, s = 1, r = 0, blur = 0, vis = true } = {}) {
+  const d = phone(site), P = PISTES[site];
+  d.style.display = vis ? 'block' : 'none'; if (!vis) return;
+  d.style.left = (cx - 223) + 'px'; d.style.top = (cy - 467) + 'px';
+  d.style.transform = `scale(${s}) rotate(${r}deg)`; d.style.filter = blur ? `blur(${blur}px)` : 'none';
+  const i = cl(Math.floor(tr * P.fps), 0, P.images.length - 1), src = `../${site}/capture/${P.images[i]}`;
+  const img = d.querySelector('img'); if (!img.src.endsWith(src.slice(2))) { img.src = src; await img.decode().catch(() => {}); }
+  // touchers
+  d.querySelectorAll('.tap').forEach(e => e.remove());
+  for (const tp of P.taps) { const k = (tr - tp.t) / 0.5; if (k < -0.36 || k > 1) continue;
+    const e = document.createElement('div'); e.className = 'tap'; const kk = cl(k, 0, 1);
+    e.style.left = tp.x * 420 / 390 + 'px'; e.style.top = tp.y * 909 / 844 + 'px';
+    e.style.transform = k < 0 ? `scale(${1.25 + k})` : `scale(${1 + kk * .6})`; e.style.opacity = k < 0 ? 1 + k * 2.2 : 1 - kk;
+    d.querySelector('.ecran').appendChild(e); }
+}
+function hideAll() { Object.values(phones).forEach(d => d.style.display = 'none'); }
+let capTxt = '';
+function caption(txt, t0, t, sortie = 1e9) {
+  const c = $('cap');
+  if (!txt || t < t0 || t > sortie) { c.style.opacity = 0; return; }
+  if (txt !== capTxt) { c.innerHTML = `<span class="${txt.includes('✓') ? 'ok' : ''}">${md(txt)}</span>`; capTxt = txt; }
+  const k = eOut(p(t, t0, t0 + .2)), ks = p(t, sortie - .15, sortie);
+  c.style.opacity = k * (1 - ks); c.style.transform = `translateY(${(1 - k) * 30}px) scale(${.92 + .08 * back(p(t, t0, t0 + .26))})`;
+}
+function hook(lines, t, hEnd) {
+  const h = $('hook');
+  if (!h.dataset.ok) { h.innerHTML = lines.map(l => `<p>${md(l)}</p>`).join(''); h.dataset.ok = 1; }
+  const ps = h.querySelectorAll('p');
+  ps.forEach((e, i) => { const t0 = i * BEAT; const k = t >= t0 ? eOut(p(t, t0, t0 + .22)) : 0;
+    e.style.opacity = i === 0 ? 1 : k; e.style.transform = `translateY(${(1 - k) * (i ? 60 : 0)}px) scale(${i === 0 ? 1.08 - .08 * eOut(p(t, 0, .4)) : .9 + .1 * k})`; });
+  const w = eIn(p(t, hEnd - .02, hEnd + .26));
+  h.style.transform = `translateY(${-w * 1100}px)`; h.style.filter = w > .02 && w < .98 ? `blur(${w * 16}px)` : 'none'; h.style.opacity = t > hEnd + .3 ? 0 : 1;
+}
+function ex(t, fin) { const e = $('ex'); e.style.opacity = 1 - p(t, fin - .2, fin); }
+function offre(t, t0, t1) {
+  const o = $('offre'); if (t < t0 - .01 || t > t1 + .3) { o.style.opacity = 0; return; }
+  const kin = eOut(p(t, t0, t0 + .3)), kout = eIn(p(t, t1 - .22, t1 + .02));
+  o.style.opacity = 1 - kout; o.style.transform = `translateX(${(1 - kin) * 1100}px) translateY(${-kout * 900}px)`;
+  o.style.filter = (kin > .02 && kin < .95) ? `blur(${(1 - kin) * 14}px)` : (kout > .02 ? `blur(${kout * 16}px)` : 'none');
+  const [a, b, c, d] = o.children;
+  b.style.transform = `scale(${.7 + .3 * back(p(t, t0 + .15, t0 + .5))})`;
+  c.style.opacity = eOut(p(t, t0 + .5, t0 + .75));
+  d.style.opacity = eOut(p(t, t0 + 1.0, t0 + 1.25)); d.style.transform = `translateY(${(1 - eOut(p(t, t0 + 1.0, t0 + 1.3))) * 40}px)`;
+}
+function fin(t, t0) {
+  const f = $('fin'); if (t < t0) { f.style.opacity = 0; return; }
+  f.style.opacity = 1; const [pill, sig, ex2] = f.children;
+  pill.style.transform = `scale(${.4 + .6 * back(p(t, t0, t0 + .38))})`; pill.style.opacity = p(t, t0, t0 + .08);
+  sig.style.opacity = eOut(p(t, t0 + .25, t0 + .45)); ex2.style.opacity = eOut(p(t, t0 + .35, t0 + .55));
+}
+function fond(ac, t) {
+  $('halo').style.background = `radial-gradient(circle, ${ac}38 0%, ${ac}10 38%, transparent 62%)`;
+  $('halo').style.transform = `translateY(${Math.sin(t * .6) * 40}px) scale(${1 + .05 * Math.sin(t * .9)})`;
+}
+function exbas(t, a, b) { $('exbas').style.opacity = cl(p(t, a, a + .3) - p(t, b - .2, b)); }
+
+// ---------- film d'un site (14 s) ----------
+async function filmSite(site, t) {
+  const S = SITES[site], P = PISTES[site], H = 3 * BEAT, OFF = 10.4, END = 12.9;
+  fond(S.ac, t); ex(t, H + .45); hook(S.hook, t, H);
+  const rs = H + .15, k = P.duree / (OFF - rs);                      // vitesse de lecture de l'enregistrement
+  const tr = cl((t - rs) * k, 0, P.duree);
+  const tv = r => rs + r / k;                                         // temps vidéo d'un instant d'enregistrement
+  // entrée (fouet vertical), coups de zoom aux changements de section, sortie (fouet horizontal)
+  const kin = eOut(p(t, H, H + .38)), kout = eIn(p(t, OFF - .02, OFF + .28));
+  let s = 1;
+  for (const m of Object.keys(P.marques)) { if (m === 'accueil') continue; const a = tv(P.marques[m]); s += .05 * Math.sin(Math.PI * p(t, a - .05, a + .3)); }
+  const vis = t >= H - .02 && t < OFF + .3;
+  await pose(site, tr, { cy: 768 + (1 - kin) * 1300 - kout * 60, cx: 540 - kout * 1250, s, r: kout * -8, blur: (kin > .02 && kin < .9 ? (1 - kin) * 18 : 0) + (kout > .02 ? kout * 22 : 0), vis });
+  exbas(t, H + .4, OFF);
+  // sous-titres
+  const lastTap = P.taps[P.taps.length - 1].t;
+  const cs = S.caps.map(([m, txt]) => [m === 'fin' ? tv(lastTap + .3) : (m === 'accueil' ? H + .45 : tv(P.marques[m]) + .05), txt]);
+  let cur = null; for (let i = 0; i < cs.length; i++) if (t >= cs[i][0]) cur = [cs[i], cs[i + 1] ? cs[i + 1][0] - .02 : OFF];
+  caption(cur && cur[0][1], cur ? cur[0][0] : 0, t, cur ? cur[1] : 0);
+  offre(t, OFF + .05, END); fin(t, END + .05);
+}
+// ---------- film bonus « 3 métiers, 3 sites » (15 s) ----------
+async function filmBonus(t) {
+  const H = 3 * BEAT, TRIO = H + 2.2, SEG = 2.35, OFF = TRIO + 3 * SEG, END = OFF + 2.6;
+  const ordre = ['bistrot', 'coiffeur', 'macon'], acs = ordre.map(s => SITES[s].ac);
+  const seg = cl(Math.floor((t - TRIO) / SEG), 0, 2);
+  fond(t < TRIO ? '#d6a96a' : acs[seg], t); ex(t, H + .45);
+  hook(['3 métiers.', '3 *sites.*', 'Et le vôtre&nbsp;?'], t, H);
+  hideAll();
+  const kin = eOut(p(t, H, H + .4));
+  if (t >= H - .02 && t < TRIO + .35) {        // trio côte à côte, stable
+    const kz = eIO(p(t, TRIO - .05, TRIO + .35));
+    for (let i = 0; i < 3; i++) {
+      const sx = 540 + (i - 1) * 330, s0 = .66;
+      const focus = i === 0;                      // le bistrot grandit vers le centre
+      await pose(ordre[i], .5 + (t - H) * .3, { cx: focus ? sx + (540 - sx) * kz : sx - kz * (i === 1 ? 900 : 300) * (i === 2 ? -1 : 1), cy: 760 + (1 - kin) * (1300 + i * 120), s: focus ? s0 + (1 - s0) * kz : s0, r: (i - 1) * 4 * (1 - kz), vis: true });
+    }
+  }
+  for (let i = 0; i < 3; i++) {                  // gros plan de chaque site : la fin de son enregistrement (l'action et la confirmation)
+    const a = TRIO + i * SEG, b = a + SEG; if (t < a - .3 || t > b + .3) continue; if (i === 0 && t < TRIO + .35) continue;
+    const P = PISTES[ordre[i]], k = 1.3, tr = cl(P.duree - SEG * k + (t - a) * k, 0, P.duree);
+    const kin2 = i === 0 ? 1 : eOut(p(t, a - .05, a + .3)), kout2 = i === 2 ? eIn(p(t, OFF - .02, OFF + .28)) : eIn(p(t, b - .05, b + .25));
+    await pose(ordre[i], tr, { cx: 540 + (1 - kin2) * 1200 - kout2 * 1250, cy: 768, r: (1 - kin2) * 8 - kout2 * 8, blur: (kin2 < .9 && kin2 > .02 ? (1 - kin2) * 18 : 0) + (kout2 > .02 ? kout2 * 22 : 0), vis: true });
+  }
+  exbas(t, H + .4, OFF);
+  const caps = [[H + .45, 'Restaurant · coiffeur · *artisan*'], [TRIO + .1, 'Réserver une *table*'], [TRIO + SEG + .1, 'Prendre *rendez-vous*'], [TRIO + 2 * SEG + .1, 'Demander un *devis*']];
+  let cur = null; for (let i = 0; i < caps.length; i++) if (t >= caps[i][0]) cur = [caps[i], caps[i + 1] ? caps[i + 1][0] - .12 : OFF];
+  caption(cur && cur[0][1], cur ? cur[0][0] : 0, t, cur ? cur[1] : 0);
+  offre(t, OFF + .05, END); fin(t, END + .05);
+}
+window.DUREE = FILM === 'bonus' ? 15 : 14;
+window.pret = (async () => { await document.fonts.ready; for (const s of (FILM === 'bonus' ? Object.keys(SITES) : [FILM])) await charge(s); })();
+window.render = async t => { await window.pret; if (FILM === 'bonus') await filmBonus(t); else await filmSite(FILM, t); };
+window.evenements = () => {           // instants des effets sonores (transitions, touchers, confirmations)
+  const H = 3 * BEAT, ev = [];
+  if (FILM === 'bonus') { const TRIO = H + 2.2, SEG = 2.35, OFF = TRIO + 7.05; ev.push(['whoosh', H], ['whoosh', TRIO], ['whoosh', TRIO + SEG], ['whoosh', TRIO + 2 * SEG], ['whoosh', OFF], ['pop', OFF + .2], ['ok', OFF + 1.05], ['cta', OFF + 2.65]); return ev; }
+  const P = PISTES[FILM], OFF = 10.4, rs = H + .15, k = P.duree / (OFF - rs);
+  ev.push(['whoosh', H]); for (const m of Object.keys(P.marques)) if (m !== 'accueil') ev.push(['punch', rs + P.marques[m] / k]);
+  P.taps.forEach(tp => ev.push(['tap', rs + tp.t / k])); ev.push(['ok', rs + (P.taps[P.taps.length - 1].t + .3) / k]);
+  ev.push(['whoosh', OFF], ['pop', OFF + .2], ['ok', OFF + 1.05], ['cta', 12.95]); return ev;
+};
+</script>
+</body></html>

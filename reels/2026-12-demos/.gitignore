@@ -1,0 +1,6 @@
+# images de rendu et captures brutes : se régénèrent (outils/enregistre.mjs, outils/render.mjs)
+*/images/
+*/planche/
+*/capture/*.jpg
+*/audio_brut.wav
+*/audio.wav
