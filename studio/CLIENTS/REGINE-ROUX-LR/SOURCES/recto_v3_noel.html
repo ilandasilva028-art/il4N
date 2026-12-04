@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Régine ROUX · flyer A5 Noël recto v3</title>
+<link rel="stylesheet" href="print-base.css">
+<link rel="stylesheet" href="commun.css">
+<style>
+:root { --w: 148mm; --h: 210mm; --bleed: 3mm; --safe: 6mm; --bg: #e3efe1; }
+body { color: var(--encre); }
+.fond img { width: 100%; height: 100%; }
+.deco { position: absolute; }
+.f1 { left: 8mm; top: 52mm; width: 11mm; } .f2 { right: 10mm; top: 56mm; width: 8mm; } .f3 { left: 22mm; top: 72mm; width: 6mm; }
+.f4 { right: 22mm; top: 76mm; width: 12mm; } .f5 { left: 4mm; top: 100mm; width: 7mm; }
+.h1 { right: -9mm; top: -7mm; width: 44mm; transform: rotate(200deg); }
+.h2 { left: -12mm; top: 138mm; width: 40mm; transform: rotate(8deg); z-index: 5; }
+.bande { position: absolute; left: 0; right: 0; bottom: 0; height: calc(64mm + var(--bleed)); background: var(--rouge); }
+.fb { position: absolute; } .fb1 { left: 6mm; bottom: 46mm; width: 9mm; } .fb2 { right: 8mm; bottom: 50mm; width: 7mm; } .fb3 { left: 40mm; bottom: 52mm; width: 5mm; } .fb4 { right: 40mm; bottom: 44mm; width: 6mm; }
+
+.tete { display: flex; align-items: flex-start; gap: 4mm; position: relative; z-index: 2; }
+.logo { width: 17mm; flex: none; margin-top: 1mm; margin-left: 9mm; }
+.titres { flex: 1; text-align: center; padding-right: 16mm; }
+.l1 { font-family: "Jost"; font-weight: 400; font-size: 14pt; text-transform: uppercase; letter-spacing: .02em; }
+.noel { font-family: "Great Vibes"; font-size: 54pt; line-height: 1; color: var(--rouge); margin-top: 1.5mm; }
+.l2 { font-family: "Jost"; font-weight: 600; font-size: 17pt; line-height: 1.08; text-transform: uppercase; margin-top: 2mm; color: var(--sapin); }
+.infos { text-align: center; margin-top: 3mm; position: relative; z-index: 2; }
+.i1 { font-family: "Barlow Condensed"; font-weight: 700; font-size: 14.5pt; text-transform: uppercase; letter-spacing: .02em; }
+.i2 { font-family: "Barlow Condensed"; font-weight: 400; font-size: 13pt; text-transform: uppercase; margin-top: .5mm; }
+
+.produits { position: absolute; left: 0; right: 0; top: 60mm; height: 82mm; z-index: 3; }
+.produits img { position: absolute; bottom: 0; }
+.pg { left: 38mm; height: 80mm; z-index: 3; }
+.pc { left: 70mm; height: 58mm; z-index: 4; }
+.ps { left: 2mm; height: 48mm; z-index: 2; bottom: 1mm !important; }
+.ph { left: 99mm; height: 51mm; z-index: 2; bottom: 2mm !important; }
+
+.accroche { position: absolute; left: 0; right: 0; top: 152mm; text-align: center; color: #fff; font-family: "Barlow Condensed"; font-weight: 500; font-size: 16pt; z-index: 4; }
+.boite { position: absolute; left: 6mm; right: 6mm; bottom: 0; background: #fbfdfa; border-radius: 4mm; padding: 3.5mm 4mm 3.5mm 6mm;
+  display: flex; align-items: center; justify-content: space-between; z-index: 4; }
+.boite .t { font-family: "Barlow Condensed"; font-weight: 500; font-size: 15.5pt; line-height: 1.12; text-transform: uppercase; }
+.boite .t span { text-transform: none; }
+.boite .m { font-family: "Barlow Condensed"; font-weight: 400; font-size: 11.5pt; margin-top: 1mm; color: #3d4c41; }
+.boite .qr { width: 23mm; text-align: center; flex: none; }
+.boite .qr img { width: 100%; }
+.boite .qr p { font-family: "Barlow Condensed"; font-weight: 600; font-size: 8.5pt; margin-top: .8mm; text-transform: uppercase; letter-spacing: .03em; color: var(--rouge); }
+.maquette { position: absolute; left: 0; bottom: -4.5mm; color: #f1c9cc !important; font-family: "Jost"; font-size: 6.5pt; letter-spacing: .12em; color: #8a9a86; text-transform: uppercase; z-index: 6; }
+</style></head>
+<body><div class="page">
+  <div class="bleed fond"><img src="fond_neige.svg" alt=""></div>
+  <div class="bande"></div>
+  <div class="bleed">
+    <img class="deco f1" src="flocon_menthe.svg" alt=""><img class="deco f2" src="flocon_menthe.svg" alt=""><img class="deco f3" src="flocon_menthe.svg" alt="">
+    <img class="deco f4" src="flocon_menthe.svg" alt=""><img class="deco f5" src="flocon_menthe.svg" alt="">
+    <img class="deco fb fb1" src="flocon_blanc.svg" alt=""><img class="deco fb fb2" src="flocon_blanc.svg" alt=""><img class="deco fb fb3" src="flocon_blanc.svg" alt=""><img class="deco fb fb4" src="flocon_blanc.svg" alt="">
+    <img class="deco h1" src="houx.svg" alt=""><img class="deco h2" src="houx.svg" alt="">
+  </div>
+  <div class="safe">
+    <p class="maquette">Maquette · à valider</p>
+    <div class="tete">
+      <img class="logo" src="ORIGINAUX/logo-lr.svg" alt="LR Health &amp; Beauty">
+      <div class="titres">
+        <p class="l1">Idées cadeaux de</p>
+        <p class="noel">Noël</p>
+        <p class="l2">Offrez du bien-être<br>&amp; de la beauté</p>
+      </div>
+    </div>
+    <div class="infos">
+      <p class="i1">Soins | Parfums | Make-up | Bien-être</p>
+      <p class="i2">Conseils personnalisés &amp; boutique en ligne</p>
+    </div>
+    <div class="produits">
+      <img class="ps" src="ORIGINAUX/detoure_set_cheveux_aloe_vera.png" alt="">
+      <img class="pg" src="ORIGINAUX/detoure_drinking_gel_peche.png" alt="">
+      <img class="pc" src="ORIGINAUX/detoure_creme_propolis.png" alt="">
+      <img class="ph" src="ORIGINAUX/detoure_set_pour_homme_aloe_vera.png" alt="">
+    </div>
+    <p class="accroche">On choisit ensemble le cadeau qui fera plaisir</p>
+    <div class="boite">
+      <div>
+        <p class="t">Votre conseillère : <span>Régine Roux</span></p>
+        <p class="t">Téléphone : 06 67 28 43 24</p>
+        <p class="m">rouxregine@hotmail.fr</p>
+      </div>
+      <div class="qr"><img src="qr_boutique.svg" alt="QR code boutique"><p>Ma boutique</p></div>
+    </div>
+  </div>
+</div></body></html>

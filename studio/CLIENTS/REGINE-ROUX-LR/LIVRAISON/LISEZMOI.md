@@ -1,5 +1,22 @@
 # Régine ROUX, conseillère LR : flyer A5 + post réseaux
 
+## v3 NOËL (04/12/2026) : demandée par la cliente
+Même identité que la v2 (logo LR, encadré blanc « Votre conseillère », produits détourés, QR boutique) en version Noël :
+fond neige, bandeau rouge (#a51f29), vert sapin, « Noël » en script (Great Vibes, OFL), flocons et houx dessinés par il4n (`SOURCES/noel_deco.py`).
+
+| Fichier | Contenu |
+|---|---|
+| `REGINE-ROUX_flyerA5_noel_v3_print.pdf` | Flyer A5 Noël recto-verso, 148 × 210 mm + 3 mm de fond perdu, polices incorporées |
+| `REGINE-ROUX_flyerA5_noel_recto_v3.png` / `_verso_v3.png` | PNG 300 dpi |
+| `REGINE-ROUX_post_noel_v3.png` | Post 1080 × 1350 |
+| `A-ENVOYER/REGINE-ROUX_NOEL_*_MAQUETTE.jpg` | Aperçus filigranés IL4N STUDIO, basse définition : **les seuls à envoyer avant validation** |
+
+Recto : « Idées cadeaux de Noël · Offrez du bien-être & de la beauté ». Verso : « Cette année, offrez un cadeau pour chacun » :
+Pour elle / Pour lui / Sets à offrir / Bien-être (rubriques et produits relevés sur sa boutique), 3 étapes, contact + QR.
+Aucun prix, aucune promo, aucune date limite de commande (non connue).
+
+---
+
 ## v2 (04/12/2026) : version à présenter, dans l'identité de son flyer « Save the date »
 Référence : notre premier travail pour elle (`SOURCES/ORIGINAUX/reference_flyer_save-the-date_nov.jpg`).
 Repris : fond vert d'eau, aloe dessiné en trait (dessin original `SOURCES/aloe_trait.svg`), logo LR officiel en haut à gauche (fichier du site LR, non modifié),

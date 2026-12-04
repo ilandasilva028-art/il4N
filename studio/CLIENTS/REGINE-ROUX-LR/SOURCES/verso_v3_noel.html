@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Régine ROUX · flyer A5 Noël verso v3</title>
+<link rel="stylesheet" href="print-base.css">
+<link rel="stylesheet" href="commun.css">
+<style>
+:root { --w: 148mm; --h: 210mm; --bleed: 3mm; --safe: 6mm; --bg: #a51f29; }
+.fond { background: var(--rouge); }
+.deco { position: absolute; }
+.f1 { left: 7mm; top: 9mm; width: 9mm; } .f2 { right: 9mm; top: 14mm; width: 12mm; } .f3 { left: 30mm; top: 4mm; width: 5mm; }
+.f4 { right: 5mm; top: 74mm; width: 6mm; } .f5 { left: 6mm; top: 118mm; width: 7mm; } .f6 { right: 6mm; top: 122mm; width: 8mm; }
+.h1 { right: -10mm; bottom: 50mm; width: 40mm; transform: rotate(-18deg); }
+.safe { color: #fff; }
+.titres { text-align: center; padding-top: 2mm; }
+.l1 { font-family: "Jost"; font-weight: 400; font-size: 14pt; text-transform: uppercase; letter-spacing: .02em; }
+.script { font-family: "Great Vibes"; font-size: 40pt; line-height: 1.05; margin-top: 1mm; }
+.chapo { text-align: center; font-family: "Barlow Condensed"; font-weight: 400; font-size: 14pt; line-height: 1.3; margin: 2mm auto 0; width: 116mm; color: #fbe3e4; }
+
+.cartes { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin-top: 7mm; }
+.c { background: #fbfdfa; color: var(--encre); border-radius: 3.5mm; padding: 4mm 4.5mm; }
+.c p:first-child { font-family: "Barlow Condensed"; font-weight: 700; font-size: 15pt; text-transform: uppercase; letter-spacing: .02em; color: var(--rouge); }
+.c p + p { font-family: "Barlow Condensed"; font-weight: 400; font-size: 12.5pt; line-height: 1.2; color: #3d4c41; margin-top: .6mm; }
+
+.etapes { margin-top: 8mm; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; text-align: center; }
+.e .n { width: 9mm; height: 9mm; border-radius: 50%; background: #fbfdfa; color: var(--rouge); margin: 0 auto;
+  font-family: "Barlow Condensed"; font-weight: 700; font-size: 15pt; line-height: 9mm; }
+.e p + p { font-family: "Barlow Condensed"; font-weight: 500; font-size: 13.5pt; line-height: 1.2; margin-top: 2.5mm; }
+
+.boite { position: absolute; left: 6mm; right: 6mm; bottom: 0; background: #fbfdfa; color: var(--encre); border-radius: 4mm; padding: 4mm 5mm;
+  display: flex; align-items: center; gap: 5mm; }
+.boite .qr { width: 30mm; flex: none; }
+.boite .qr img { width: 100%; }
+.boite .logo { width: 12mm; margin-bottom: 1.5mm; }
+.boite .t { font-family: "Barlow Condensed"; font-weight: 500; font-size: 15pt; line-height: 1.14; text-transform: uppercase; }
+.boite .t span { text-transform: none; }
+.boite .m { font-family: "Barlow Condensed"; font-weight: 400; font-size: 12pt; margin-top: 1mm; color: #3d4c41; }
+.boite .s { font-family: "Barlow Condensed"; font-weight: 600; font-size: 11.5pt; margin-top: 2mm; color: var(--rouge); text-transform: uppercase; letter-spacing: .03em; }
+.maquette { position: absolute; left: 0; bottom: -4.5mm; font-family: "Jost"; font-size: 6.5pt; letter-spacing: .12em; color: #f1c9cc; text-transform: uppercase; }
+</style></head>
+<body><div class="page">
+  <div class="bleed fond"></div>
+  <div class="bleed">
+    <img class="deco f1" src="flocon_blanc.svg" alt=""><img class="deco f2" src="flocon_rose.svg" alt=""><img class="deco f3" src="flocon_rose.svg" alt="">
+    <img class="deco f5" src="flocon_rose.svg" alt=""><img class="deco f6" src="flocon_blanc.svg" alt="">
+    <img class="deco h1" src="houx.svg" alt="">
+  </div>
+  <div class="safe">
+    <div class="titres">
+      <p class="l1">Cette année, offrez</p>
+      <p class="script">un cadeau pour chacun</p>
+    </div>
+    <p class="chapo">Dites-moi pour qui vous cherchez : je vous conseille et vous commandez sur ma boutique LR.</p>
+
+    <div class="cartes">
+      <div class="c"><p>Pour elle</p><p>Parfums pour elle, soins du visage et du corps, make-up</p></div>
+      <div class="c"><p>Pour lui</p><p>Parfums pour lui, soins pour homme à l'Aloe Vera</p></div>
+      <div class="c"><p>Sets à offrir</p><p>Set cheveux, set pour homme Aloe Vera…</p></div>
+      <div class="c"><p>Bien-être</p><p>Gammes Health Mission et Body Mission</p></div>
+    </div>
+
+    <div class="etapes">
+      <div class="e"><p class="n">1</p><p>Appelez-moi : on choisit ensemble</p></div>
+      <div class="e"><p class="n">2</p><p>Ou scannez le QR code pour ouvrir ma boutique</p></div>
+      <div class="e"><p class="n">3</p><p>Commandez en ligne</p></div>
+    </div>
+
+    <div class="boite">
+      <div class="qr"><img src="qr_boutique.svg" alt="QR code boutique"></div>
+      <div>
+        <img class="logo" src="ORIGINAUX/logo-lr.svg" alt="LR Health &amp; Beauty">
+        <p class="t">Votre conseillère : <span>Régine Roux</span></p>
+        <p class="t">Téléphone : 06 67 28 43 24</p>
+        <p class="m">rouxregine@hotmail.fr</p>
+        <p class="s">Scannez le code : ma boutique LR</p>
+      </div>
+    </div>
+    <p class="maquette">Maquette · à valider</p>
+  </div>
+</div></body></html>
