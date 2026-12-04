@@ -17,8 +17,8 @@ calque = calque.rotate(32, resample=Image.BICUBIC).crop((W // 2, H // 2, W // 2 
 # grand bandeau central
 g = Image.new('RGBA', (W * 2, H * 2), (0, 0, 0, 0)); dg = ImageDraw.Draw(g)
 gros = ImageFont.truetype(F, W // 7); t = 'IL4N STUDIO'
-bw = dg.textlength(t, font=gros); dg.text(((W * 2 - bw) / 2, H - gros.size / 2), t, font=gros, fill=(220, 30, 30, 115))
-dg.text(((W * 2 - dg.textlength('Maquette · non utilisable', font=petit)) / 2, H + gros.size * 1.1), 'Maquette · non utilisable', font=petit, fill=(220, 30, 30, 140))
+bw = dg.textlength(t, font=gros); dg.text(((W * 2 - bw) / 2, H - gros.size / 2), t, font=gros, fill=(220, 30, 30, 62))
+dg.text(((W * 2 - dg.textlength('Maquette · non utilisable', font=petit)) / 2, H + gros.size * 1.1), 'Maquette · non utilisable', font=petit, fill=(220, 30, 30, 75))
 g = g.rotate(32, resample=Image.BICUBIC).crop((W // 2, H // 2, W // 2 + W, H // 2 + H))
-res = Image.alpha_composite(Image.alpha_composite(im.convert('RGBA'), calque), g).convert('RGB')
+res = Image.alpha_composite(im.convert('RGBA'), g).convert('RGB')  # un seul filigrane central, discret
 res.save(out, quality=72, dpi=(72, 72)); print(out, res.size)
