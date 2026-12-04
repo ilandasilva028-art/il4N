@@ -1,0 +1,17 @@
+/* Régine ROUX · conseillère LR : styles communs flyer + post (maquette il4n Studio) */
+@font-face { font-family: "Cormorant"; font-weight: 500; src: url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2"); }
+@font-face { font-family: "Cormorant"; font-weight: 600; src: url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: "Cormorant"; font-weight: 500; font-style: italic; src: url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2"); }
+@font-face { font-family: "Jost"; font-weight: 400; src: url(fonts/jost-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Jost"; font-weight: 500; src: url(fonts/jost-latin-500-normal.woff2) format("woff2"); }
+@font-face { font-family: "Jost"; font-weight: 600; src: url(fonts/jost-latin-600-normal.woff2) format("woff2"); }
+:root {
+  --creme: #f5f2ea;
+  --sauge: #8fae8b;
+  --sauge-clair: #dfe8dc;
+  --vert: #2f4a35;
+  --texte: #26332a;
+}
+.serif { font-family: "Cormorant", serif; font-weight: 500; }
+.sans { font-family: "Jost", sans-serif; }
+em { font-style: italic; }

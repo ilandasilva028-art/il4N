@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Régine ROUX · flyer A5 verso v1</title>
+<link rel="stylesheet" href="print-base.css">
+<link rel="stylesheet" href="commun.css">
+<style>
+:root { --w: 148mm; --h: 210mm; --bleed: 3mm; --safe: 6mm; --bg: #2f4a35; }
+.fond { background: var(--vert); }
+.safe { color: var(--creme); }
+.sur { font-family: "Jost"; font-weight: 500; font-size: 8.5pt; letter-spacing: .22em; text-transform: uppercase; color: var(--sauge); }
+h2 { font-family: "Cormorant"; font-weight: 500; font-size: 30pt; line-height: 1.02; margin-top: 5mm; }
+h2 em { color: #b9cfb5; }
+.chapo { font-family: "Jost"; font-size: 10.5pt; line-height: 1.45; margin-top: 4mm; color: #dfe8dc; width: 118mm; }
+
+.gammes { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin-top: 8mm; }
+.g { border: .35mm solid #5f7d62; border-radius: 3mm; padding: 3.2mm 4mm; }
+.g p:first-child { font-family: "Cormorant"; font-weight: 600; font-size: 15pt; color: var(--creme); }
+.g p + p { font-family: "Jost"; font-size: 9pt; color: #b9cfb5; margin-top: .6mm; }
+
+.etapes { margin-top: 8mm; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+.e .n { font-family: "Cormorant"; font-weight: 500; font-style: italic; font-size: 24pt; color: var(--sauge); line-height: 1; }
+.e p + p { font-family: "Jost"; font-size: 9.5pt; line-height: 1.35; margin-top: 1.5mm; color: #dfe8dc; }
+
+.carte-contact { position: absolute; left: 0; right: 0; bottom: 0; background: var(--creme); color: var(--texte); border-radius: 4mm;
+  padding: 6mm; display: flex; align-items: center; gap: 6mm; }
+.carte-contact .qr { width: 34mm; flex: none; }
+.carte-contact .qr img { width: 100%; }
+.carte-contact .sur { color: #5c7a59; }
+.carte-contact .nom { font-family: "Cormorant"; font-weight: 600; font-size: 21pt; color: var(--vert); margin-top: 1.5mm; }
+.carte-contact .tel { font-family: "Jost"; font-weight: 500; font-size: 17pt; margin-top: 1.5mm; color: var(--vert); }
+.carte-contact .mail { font-family: "Jost"; font-size: 9.5pt; margin-top: 1mm; }
+.carte-contact .scan { font-family: "Jost"; font-size: 9pt; margin-top: 2.5mm; color: #5c7a59; }
+.maquette { position: absolute; right: 0; top: 0; font-family: "Jost"; font-size: 6.5pt; letter-spacing: .12em; color: #8aa38c; text-transform: uppercase; }
+</style></head>
+<body><div class="page">
+  <div class="bleed fond"></div>
+  <div class="safe">
+    <p class="maquette">Maquette · à valider</p>
+    <p class="sur">Une question ?</p>
+    <h2>Un produit, sa composition, la livraison&nbsp;? <em>Je vous réponds avec plaisir.</em></h2>
+    <p class="chapo">Je suis votre conseillère LR. Vous commandez sur ma boutique en ligne et vous pouvez m'appeler ou m'écrire pour être conseillé·e.</p>
+
+    <div class="gammes">
+      <div class="g"><p>Bien-être</p><p>Gammes Health Mission et Body Mission</p></div>
+      <div class="g"><p>Soins</p><p>Visage, corps, cheveux, homme, enfant</p></div>
+      <div class="g"><p>Parfums</p><p>Pour elle et pour lui</p></div>
+      <div class="g"><p>Make-up</p><p>Teint, regard, lèvres</p></div>
+    </div>
+
+    <div class="etapes">
+      <div class="e"><p class="n">1</p><p>Scannez le QR code pour ouvrir ma boutique.</p></div>
+      <div class="e"><p class="n">2</p><p>Choisissez vos produits et commandez en ligne.</p></div>
+      <div class="e"><p class="n">3</p><p>Un doute&nbsp;? Appelez-moi, on choisit ensemble.</p></div>
+    </div>
+
+    <div class="carte-contact">
+      <div class="qr"><img src="qr_boutique.svg" alt="QR code boutique"></div>
+      <div>
+        <p class="sur">Votre conseillère</p>
+        <p class="nom">Régine ROUX</p>
+        <p class="tel">06 67 28 43 24</p>
+        <p class="mail">rouxregine@hotmail.fr</p>
+        <p class="scan">Scannez le code pour accéder à ma boutique LR</p>
+      </div>
+    </div>
+  </div>
+</div></body></html>

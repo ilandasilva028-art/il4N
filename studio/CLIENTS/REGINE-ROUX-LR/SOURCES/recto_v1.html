@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Régine ROUX · flyer A5 recto v1</title>
+<link rel="stylesheet" href="print-base.css">
+<link rel="stylesheet" href="commun.css">
+<style>
+:root { --w: 148mm; --h: 210mm; --bleed: 3mm; --safe: 5mm; --bg: #f5f2ea; }
+body { color: var(--texte); }
+.fond { background: var(--creme); }
+/* bande verte du bas, jusqu'au fond perdu */
+.bande { position: absolute; left: 0; right: 0; bottom: 0; height: calc(46mm + var(--bleed)); background: var(--vert); }
+/* arche sauge derrière les produits */
+.arche { position: absolute; left: calc(var(--bleed) + 14mm); right: calc(var(--bleed) + 14mm); top: calc(var(--bleed) + 66mm);
+  height: 96mm; background: var(--sauge-clair); border-radius: 60mm 60mm 0 0; }
+
+.sur { font-family: "Jost"; font-weight: 500; font-size: 8.5pt; letter-spacing: .22em; text-transform: uppercase; color: #5c7a59; }
+.sur .pt { display: inline-block; width: 1.6mm; height: 1.6mm; border-radius: 50%; background: var(--sauge); vertical-align: middle; margin: 0 2.2mm; }
+h1 { font-family: "Cormorant"; font-weight: 500; font-size: 40pt; line-height: .98; color: var(--vert); margin-top: 6mm; letter-spacing: -.01em; }
+h1 em { color: #5c7a59; }
+.chapo { font-family: "Jost"; font-weight: 400; font-size: 10.5pt; line-height: 1.42; margin-top: 4.5mm; width: 112mm; }
+
+.produits { position: absolute; left: 0; right: 0; top: 64mm; height: 80mm; }
+.carte { position: absolute; bottom: 0; background: #fff; border-radius: 4mm; overflow: hidden; }
+.carte img { width: 100%; height: 100%; object-fit: cover; }
+.p1 { left: 3mm;  width: 30mm; height: 41mm; bottom: 4mm; }
+.p2 { left: 29mm; width: 40mm; height: 55mm; z-index: 2; }
+.p3 { left: 65mm; width: 40mm; height: 55mm; z-index: 1; bottom: 7mm; }
+.p4 { left: 102mm; width: 31mm; height: 42mm; bottom: 2mm; }
+.legende { position: absolute; left: 0; right: 0; top: 147.5mm; text-align: center; font-family: "Jost"; font-size: 8.5pt; letter-spacing: .04em; color: #5c7a59; }
+
+.contact { position: absolute; left: 0; right: 0; bottom: 0; height: 37mm; color: var(--creme); display: flex; align-items: center; justify-content: space-between; }
+.contact .nom { font-family: "Cormorant"; font-weight: 500; font-size: 13pt; letter-spacing: .02em; }
+.contact .nom b { font-weight: 600; }
+.contact .tel { font-family: "Jost"; font-weight: 500; font-size: 21pt; letter-spacing: .02em; margin-top: 1mm; }
+.contact .mail { font-family: "Jost"; font-weight: 400; font-size: 9pt; margin-top: 1.2mm; color: #cfdccb; }
+.qr { width: 30mm; text-align: center; }
+.qr .boite { background: var(--creme); border-radius: 2.5mm; padding: 2.4mm; }
+.qr img { width: 100%; }
+.qr p { font-family: "Jost"; font-size: 8pt; margin-top: 1.4mm; color: #cfdccb; line-height: 1.2; }
+.maquette { position: absolute; right: 0; top: 0; font-family: "Jost"; font-size: 6.5pt; letter-spacing: .12em; color: #9a9a8f; text-transform: uppercase; }
+</style></head>
+<body><div class="page">
+  <div class="bleed fond"></div>
+  <div class="arche"></div>
+  <div class="bande"></div>
+  <div class="safe">
+    <div class="maquette">Maquette · à valider</div>
+    <p class="sur">Votre conseillère LR</p>
+    <h1>Prenez soin de vous,<br><em>Régine vous conseille.</em></h1>
+    <p class="chapo">Bien-être, soins, parfums, make-up : choisissez vos produits LR sur ma boutique en ligne, je réponds à toutes vos questions.</p>
+
+    <div class="produits">
+      <div class="carte p1"><img src="ORIGINAUX/produit_aloe_vera_nutri-repair_en_masque.jpg" alt=""></div>
+      <div class="carte p2"><img src="ORIGINAUX/produit_set_cheveux_aloe_vera.jpg" alt=""></div>
+      <div class="carte p3"><img src="ORIGINAUX/produit_set_pour_homme_aloe_vera.jpg" alt=""></div>
+      <div class="carte p4"><img src="ORIGINAUX/produit_cure_aloe_vera_nutri-repair_leave-in.jpg" alt=""></div>
+    </div>
+    <p class="legende">Gamme Aloe Vera · cheveux, soins homme et bien plus sur la boutique</p>
+
+    <div class="contact">
+      <div>
+        <p class="nom"><b>Régine ROUX</b> · conseillère LR</p>
+        <p class="tel">06 67 28 43 24</p>
+        <p class="mail">rouxregine@hotmail.fr</p>
+      </div>
+      <div class="qr"><div class="boite"><img src="qr_boutique.svg" alt="QR code boutique"></div><p>Scannez pour voir<br>ma boutique</p></div>
+    </div>
+  </div>
+</div></body></html>
