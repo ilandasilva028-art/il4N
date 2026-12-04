@@ -1,5 +1,11 @@
 # Régine ROUX, conseillère LR : flyer A5 + post réseaux
 
+## v5 NOËL + PARFUMS (04/12/2026) : version retenue
+Flyer Noël v4 repris à la demande de la cliente, avec les parfums ajoutés :
+- recto et post : Famous Elixir pour elle et Glorious Elixir pour lui ajoutés au premier plan, parmi les produits ;
+- verso : les 3 étapes remplacées par un encadré « Nos parfums de Noël · collection Elixir » (les 4 Elixir, pour elle / pour lui).
+Fichiers propres, sans filigrane ni mention « Maquette » : `FINAL-NOEL-AVEC-PARFUMS/`. Aperçus filigranés : `A-ENVOYER/REGINE-ROUX_NOEL_v5_*_MAQUETTE.jpg`.
+
 ## PARFUMS DE NOËL (04/12/2026) : demandé par la cliente
 Flyer A5 recto-verso + 2 posts 1080×1350.
 - Recto « Offrez un parfum d'exception » : collection Elixir sur fond brun et or (Glorious Elixir pour elle / pour lui, Famous Elixir pour elle / pour lui). Familles olfactives et notes reprises mot pour mot de ses captures LR.

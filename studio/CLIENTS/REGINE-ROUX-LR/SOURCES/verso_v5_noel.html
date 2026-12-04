@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Régine ROUX · flyer A5 Noël verso v5 parfums</title>
+<link rel="stylesheet" href="print-base.css">
+<link rel="stylesheet" href="commun.css">
+<style>
+:root { --w: 148mm; --h: 210mm; --bleed: 3mm; --safe: 6mm; --bg: #a51f29; --or: #c9a24a; }
+.fond { background: var(--rouge); }
+.deco { position: absolute; }
+.cadre { position: absolute; left: calc(var(--bleed) + 3.2mm); right: calc(var(--bleed) + 3.2mm); top: calc(var(--bleed) + 3.2mm); bottom: calc(var(--bleed) + 3.2mm);
+  border: .35mm solid var(--or); border-radius: 3mm; z-index: 7; }
+.fil { position: absolute; top: 0; width: .3mm; background: var(--or); z-index: 6; }
+.b { position: absolute; z-index: 6; }
+.fil1 { left: 14mm; height: 12mm; } .b1 { left: calc(14mm - 3.6mm); top: 10.5mm; width: 7.2mm; }
+.fil2 { left: 24mm; height: 20mm; } .b2 { left: calc(24mm - 4.5mm); top: 18.5mm; width: 9mm; }
+.fil3 { right: 14mm; height: 16mm; } .b3 { right: calc(14mm - 4mm); top: 14.5mm; width: 8mm; }
+.fil4 { right: 25mm; height: 9mm; } .b4 { right: calc(25mm - 3mm); top: 7.6mm; width: 6mm; }
+.f1 { left: 34mm; top: 38mm; width: 5mm; } .f2 { right: 34mm; top: 33mm; width: 7mm; } .f5 { left: 8mm; top: 128mm; width: 6mm; } .f6 { right: 4mm; top: 120mm; width: 6mm; }
+.e1 { left: 40mm; top: 14mm; width: 3.4mm; } .e2 { right: 40mm; top: 19mm; width: 2.8mm; } .e3 { right: 12mm; top: 138mm; width: 3mm; }
+.h1 { right: -12mm; bottom: 52mm; width: 36mm; transform: rotate(-18deg); z-index: 5; }
+.safe { color: #fff; }
+.titres { text-align: center; padding-top: 7mm; position: relative; z-index: 4; }
+.l1 { font-family: "Jost"; font-weight: 400; font-size: 13pt; text-transform: uppercase; letter-spacing: .14em; }
+.script { font-family: "Great Vibes"; font-size: 40pt; line-height: 1.08; margin-top: .5mm; }
+.sep { display: flex; align-items: center; justify-content: center; gap: 2.5mm; margin: 1.5mm auto 0; width: 70mm; }
+.sep span { flex: 1; height: .3mm; background: var(--or); }
+.sep img { width: 3.4mm; }
+.chapo { text-align: center; font-family: "Barlow Condensed"; font-weight: 400; font-size: 13.5pt; line-height: 1.3; margin: 2.5mm auto 0; width: 112mm; color: #fbe3e4; }
+
+.cartes { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin: 4.5mm 2mm 0; }
+.c { position: relative; background: #fbfdfa; color: var(--encre); border-radius: 3.5mm; padding: 3.6mm 4mm 3.6mm 15.5mm; outline: .3mm solid var(--or); outline-offset: -1.3mm; }
+.c img { position: absolute; left: 3.6mm; top: 3.8mm; width: 9mm; }
+.c p:first-of-type { font-family: "Barlow Condensed"; font-weight: 700; font-size: 14.5pt; text-transform: uppercase; letter-spacing: .03em; color: var(--rouge); }
+.c p + p { font-family: "Barlow Condensed"; font-weight: 400; font-size: 12pt; line-height: 1.2; color: #3d4c41; margin-top: .6mm; }
+
+.etapes { margin: 7mm 2mm 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; text-align: center; }
+.e .n { width: 9mm; height: 9mm; border-radius: 50%; background: #fbfdfa; color: var(--rouge); margin: 0 auto; outline: .3mm solid var(--or); outline-offset: .8mm;
+  font-family: "Barlow Condensed"; font-weight: 700; font-size: 15pt; line-height: 9mm; }
+.e p + p { font-family: "Barlow Condensed"; font-weight: 500; font-size: 13pt; line-height: 1.2; margin-top: 2.6mm; }
+
+.parfums { margin: 4mm 2mm 0; background: #fbfdfa; color: var(--encre); border-radius: 3.5mm; padding: 2.6mm 3mm 2.4mm; outline: .3mm solid var(--or); outline-offset: -1.3mm; position: relative; z-index: 4; }
+.pt { text-align: center; font-family: "Barlow Condensed"; font-weight: 700; font-size: 12.5pt; text-transform: uppercase; letter-spacing: .05em; color: var(--rouge); }
+.pl { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 1.5mm; text-align: center; }
+.pl img { height: 20mm; margin: 0 auto; }
+.pl p { font-family: "Cormorant"; font-weight: 600; font-size: 8.6pt; line-height: 1.05; text-transform: uppercase; letter-spacing: .01em; margin-top: 1mm; }
+.pl i { font-weight: 500; font-style: italic; text-transform: none; color: #8a6a24; font-size: 9.5pt; }
+.boite { position: absolute; left: 5mm; right: 5mm; bottom: 1mm; background: #fbfdfa; color: var(--encre); border-radius: 4mm; padding: 4mm 5mm 4mm 6mm;
+  display: flex; align-items: center; gap: 5mm; z-index: 8; outline: .35mm solid var(--or); outline-offset: -1.6mm; }
+.noeud { position: absolute; right: -2mm; top: -6mm; width: 15mm; transform: rotate(12deg); }
+.boite .qr { width: 29mm; flex: none; }
+.boite .qr img { width: 100%; }
+.boite .logo { width: 11mm; margin-bottom: 1.5mm; }
+.boite .t { font-family: "Barlow Condensed"; font-weight: 500; font-size: 15pt; line-height: 1.14; text-transform: uppercase; }
+.boite .t span { text-transform: none; }
+.boite .m { font-family: "Barlow Condensed"; font-weight: 400; font-size: 11.5pt; margin-top: 1mm; color: #3d4c41; }
+.boite .s { font-family: "Barlow Condensed"; font-weight: 600; font-size: 11pt; margin-top: 2mm; color: var(--rouge); text-transform: uppercase; letter-spacing: .04em; }
+.maquette { position: absolute; left: 50%; transform: translateX(-50%); bottom: -4.6mm; font-family: "Jost"; font-size: 6pt; letter-spacing: .12em; color: #f1c9cc; text-transform: uppercase; z-index: 9; white-space: nowrap; }
+</style></head>
+<body><div class="page">
+  <div class="bleed fond"></div>
+  <div class="bleed">
+    <img class="deco f1" src="flocon_rose.svg" alt=""><img class="deco f2" src="flocon_blanc.svg" alt=""><img class="deco f5" src="flocon_rose.svg" alt=""><img class="deco f6" src="flocon_blanc.svg" alt="">
+    <img class="deco e1" src="etincelle_or.svg" alt=""><img class="deco e2" src="etincelle_blanche.svg" alt=""><img class="deco e3" src="etincelle_or.svg" alt="">
+    
+    <div class="fil fil1"></div><img class="b b1" src="boule_or.svg" alt="">
+    <div class="fil fil2"></div><img class="b b2" src="boule_verte.svg" alt="">
+    <div class="fil fil3"></div><img class="b b3" src="boule_or.svg" alt="">
+    <div class="fil fil4"></div><img class="b b4" src="boule_verte.svg" alt="">
+  </div>
+  <div class="cadre"></div>
+  <div class="safe">
+    <div class="titres">
+      <p class="l1">Cette année, offrez</p>
+      <p class="script">un cadeau pour chacun</p>
+      <div class="sep"><span></span><img src="etincelle_or.svg" alt=""><span></span></div>
+    </div>
+    <p class="chapo">Dites-moi pour qui vous cherchez : je vous conseille et vous commandez sur ma boutique LR.</p>
+    <div class="cartes">
+      <div class="c"><img src="picto_elle.svg" alt=""><p>Pour elle</p><p>Parfums pour elle, soins du visage et du corps, make-up</p></div>
+      <div class="c"><img src="picto_lui.svg" alt=""><p>Pour lui</p><p>Parfums pour lui, soins pour homme à l'Aloe Vera</p></div>
+      <div class="c"><img src="picto_set.svg" alt=""><p>Sets à offrir</p><p>Set cheveux, set pour homme Aloe Vera…</p></div>
+      <div class="c"><img src="picto_bienetre.svg" alt=""><p>Bien-être</p><p>Gammes Health Mission et Body Mission</p></div>
+    </div>
+    <div class="parfums">
+      <p class="pt">Nos parfums de Noël · collection Elixir</p>
+      <div class="pl">
+        <div><img src="ORIGINAUX/parfums/detoure_glorious_elixir_edp_pour_elle.png" alt=""><p>Glorious Elixir<br><i>pour elle</i></p></div>
+        <div><img src="ORIGINAUX/parfums/detoure_glorious_elixir_edp_pour_lui.png" alt=""><p>Glorious Elixir<br><i>pour lui</i></p></div>
+        <div><img src="ORIGINAUX/parfums/detoure_famous_elixir_edp_pour_elle.png" alt=""><p>Famous Elixir<br><i>pour elle</i></p></div>
+        <div><img src="ORIGINAUX/parfums/detoure_famous_elixir_edp_pour_lui.png" alt=""><p>Famous Elixir<br><i>pour lui</i></p></div>
+      </div>
+    </div>
+    <div class="boite">
+      <img class="noeud" src="noeud.svg" alt="">
+      <div class="qr"><img src="qr_boutique.svg" alt="QR code boutique"></div>
+      <div>
+        <img class="logo" src="ORIGINAUX/logo-lr.svg" alt="LR Health &amp; Beauty">
+        <p class="t">Votre conseillère : <span>Régine Roux</span></p>
+        <p class="t">Téléphone : 06 67 28 43 24</p>
+        <p class="m">rouxregine@hotmail.fr</p>
+        <p class="s">Scannez le code : ma boutique LR</p>
+      </div>
+    </div>
+    
+  </div>
+</div></body></html>

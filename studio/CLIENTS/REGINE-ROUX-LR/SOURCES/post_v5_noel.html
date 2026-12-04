@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Régine ROUX · post 1080×1350 Noël v4</title>
+<link rel="stylesheet" href="commun.css">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --or: #c9a24a; }
+html, body { width: 1080px; height: 1350px; overflow: hidden; background: #e3efe1; color: var(--encre); }
+.page { position: relative; width: 1080px; height: 1350px; padding: 60px 60px; }
+.abs { position: absolute; }
+.fond { inset: 0; width: 100%; height: 100%; }
+.bande { left: 0; right: 0; bottom: 0; height: 450px; z-index: 1; }
+.bande img { width: 100%; height: 100%; }
+.cadre { left: 24px; right: 24px; top: 24px; bottom: 24px; border: 2.5px solid var(--or); border-radius: 22px; z-index: 7; }
+.fil { top: 0; width: 2px; background: var(--or); z-index: 6; }
+.b { z-index: 6; }
+.fil1 { right: 220px; height: 110px; } .b1 { right: 188px; top: 99px; width: 66px; }
+.fil2 { right: 140px; height: 190px; } .b2 { right: 100px; top: 179px; width: 80px; }
+.fil3 { right: 70px; height: 80px; } .b3 { right: 44px; top: 69px; width: 52px; }
+.fil4 { left: 250px; height: 60px; } .b4 { left: 228px; top: 50px; width: 44px; }
+.f1 { left: 70px; top: 640px; width: 40px; } .f2 { right: 70px; top: 470px; width: 50px; } .f3 { left: 190px; top: 560px; width: 32px; } .f4 { right: 160px; top: 600px; width: 70px; }
+.e1 { left: 300px; top: 180px; width: 34px; } .e2 { right: 120px; top: 360px; width: 24px; } .e3 { left: 360px; top: 300px; width: 20px; }
+.fb1 { left: 50px; bottom: 300px; width: 56px; } .fb2 { right: 60px; bottom: 330px; width: 44px; } .fb3 { left: 330px; bottom: 310px; width: 30px; } .fb4 { right: 330px; bottom: 340px; width: 36px; }
+.eb1 { right: 150px; bottom: 290px; width: 22px; } .eb2 { left: 180px; bottom: 345px; width: 20px; }
+.houx { left: -95px; top: 470px; width: 230px; transform: rotate(14deg); z-index: 5; }
+.tete { position: relative; display: flex; align-items: flex-start; gap: 24px; z-index: 4; }
+.logo { width: 118px; flex: none; margin: 14px 0 0 24px; }
+.titres { flex: 1; text-align: center; padding-right: 170px; }
+.l1 { font-family: "Jost"; font-weight: 400; font-size: 40px; text-transform: uppercase; letter-spacing: .14em; margin-top: 6px; }
+.noel { font-family: "Great Vibes"; font-size: 170px; line-height: 1; color: var(--rouge); }
+.l2 { font-family: "Jost"; font-weight: 600; font-size: 46px; line-height: 1.08; text-transform: uppercase; color: var(--sapin); margin-top: 4px; }
+.sep { position: relative; z-index: 4; display: flex; align-items: center; justify-content: center; gap: 18px; margin: 22px auto 0; width: 600px; }
+.sep span { flex: 1; height: 2px; background: var(--or); }
+.sep img { width: 26px; }
+.i1 { position: relative; z-index: 4; text-align: center; font-family: "Barlow Condensed"; font-weight: 700; font-size: 40px; text-transform: uppercase; letter-spacing: .04em; margin-top: 14px; }
+.mont { left: 110px; right: 110px; top: 1000px; height: 62px; z-index: 2; }
+.mont img { width: 100%; height: 100%; }
+.produits { left: 0; right: 0; top: 520px; height: 520px; z-index: 3; }
+.produits img { position: absolute; bottom: 0; }
+.pg { left: 360px; height: 480px; z-index: 3; }
+.pc { left: 525px; height: 340px; z-index: 4; bottom: 6px !important; }
+.ps { left: 85px; height: 270px; z-index: 2; bottom: 20px !important; }
+.ph { left: 815px; height: 300px; z-index: 2; bottom: 20px !important; }
+.pf1 { left: 255px; height: 290px; z-index: 5; bottom: -6px !important; }
+.pf2 { left: 680px; height: 290px; z-index: 5; bottom: -6px !important; }
+.accroche { left: 0; right: 0; top: 1085px; text-align: center; color: #fff; font-family: "Barlow Condensed"; font-weight: 500; font-size: 44px; z-index: 4; }
+.boite { left: 60px; right: 60px; bottom: 56px; background: #fbfdfa; border-radius: 28px; padding: 26px 40px 26px 50px;
+  display: flex; align-items: center; justify-content: space-between; z-index: 8; outline: 2.5px solid var(--or); outline-offset: -11px; }
+.noeud { position: absolute; left: -22px; top: -44px; width: 106px; transform: rotate(-12deg); }
+.boite .t { font-family: "Barlow Condensed"; font-weight: 500; font-size: 42px; line-height: 1.12; text-transform: uppercase; }
+.boite .t span { text-transform: none; }
+.boite .cta { font-family: "Barlow Condensed"; font-weight: 600; font-size: 32px; text-align: right; line-height: 1.2; color: var(--rouge); text-transform: uppercase; }
+.maquette { left: 0; right: 0; bottom: 30px; text-align: center; font-family: "Jost"; font-size: 15px; letter-spacing: .12em; color: #f1c9cc; text-transform: uppercase; z-index: 9; }
+</style></head>
+<body><div class="page">
+  <img class="abs fond" src="fond_neige.svg" alt="">
+  <div class="abs bande"><img src="bandeau_neige.svg" alt=""></div>
+  <img class="abs f1" src="flocon_menthe.svg" alt=""><img class="abs f2" src="flocon_menthe.svg" alt=""><img class="abs f3" src="flocon_menthe.svg" alt=""><img class="abs f4" src="flocon_menthe.svg" alt="">
+  <img class="abs e1" src="etincelle_or.svg" alt=""><img class="abs e2" src="etincelle_or.svg" alt=""><img class="abs e3" src="etincelle_or.svg" alt="">
+  <img class="abs fb1" src="flocon_blanc.svg" alt=""><img class="abs fb2" src="flocon_blanc.svg" alt=""><img class="abs fb3" src="flocon_blanc.svg" alt=""><img class="abs fb4" src="flocon_blanc.svg" alt="">
+  <img class="abs eb1" src="etincelle_blanche.svg" alt=""><img class="abs eb2" src="etincelle_blanche.svg" alt="">
+  <img class="abs houx" src="houx.svg" alt="">
+  <div class="abs fil fil1"></div><img class="abs b b1" src="boule_rouge.svg" alt="">
+  <div class="abs fil fil2"></div><img class="abs b b2" src="boule_or.svg" alt="">
+  <div class="abs fil fil3"></div><img class="abs b b3" src="boule_verte.svg" alt="">
+  <div class="abs fil fil4"></div><img class="abs b b4" src="boule_or.svg" alt="">
+  <div class="abs cadre"></div>
+  <div class="tete">
+    <img class="logo" src="ORIGINAUX/logo-lr.svg" alt="LR Health &amp; Beauty">
+    <div class="titres"><p class="l1">Idées cadeaux de</p><p class="noel">Noël</p><p class="l2">Offrez du bien-être<br>&amp; de la beauté</p></div>
+  </div>
+  <div class="sep"><span></span><img src="etincelle_or.svg" alt=""><span></span></div>
+  <p class="i1">Soins · Parfums · Make-up · Bien-être</p>
+  <div class="abs mont"><img src="monticule.svg" alt=""></div>
+  <div class="abs produits">
+    <img class="ps" src="ORIGINAUX/detoure_set_cheveux_aloe_vera.png" alt="">
+    <img class="pg" src="ORIGINAUX/detoure_drinking_gel_peche.png" alt="">
+    <img class="pc" src="ORIGINAUX/detoure_creme_propolis.png" alt="">
+    <img class="ph" src="ORIGINAUX/detoure_set_pour_homme_aloe_vera.png" alt="">
+    <img class="pf1" src="ORIGINAUX/parfums/detoure_famous_elixir_edp_pour_elle.png" alt="">
+    <img class="pf2" src="ORIGINAUX/parfums/detoure_glorious_elixir_edp_pour_lui.png" alt="">
+  </div>
+  <p class="abs accroche">On choisit ensemble le cadeau qui fera plaisir</p>
+  <div class="abs boite">
+    <img class="noeud" src="noeud.svg" alt="">
+    <div><p class="t">Votre conseillère : <span>Régine Roux</span></p><p class="t">Téléphone : 06 67 28 43 24</p></div>
+    <p class="cta">Ma boutique<br>en message privé</p>
+  </div>
+  
+</div></body></html>
