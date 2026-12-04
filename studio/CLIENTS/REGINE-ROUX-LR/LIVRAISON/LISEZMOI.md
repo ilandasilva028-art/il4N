@@ -1,5 +1,14 @@
 # Régine ROUX, conseillère LR : flyer A5 + post réseaux
 
+## PARFUMS DE NOËL (04/12/2026) : demandé par la cliente
+Flyer A5 recto-verso + 2 posts 1080×1350.
+- Recto « Offrez un parfum d'exception » : collection Elixir sur fond brun et or (Glorious Elixir pour elle / pour lui, Famous Elixir pour elle / pour lui). Familles olfactives et notes reprises mot pour mot de ses captures LR.
+- Verso : 6 eaux de parfum (BE CHEERFUL, BE MAGICAL, THINK BIG, FEEL SHINY pour elle ; IN FOCUS, THINK WILD pour lui), contact et QR code.
+- Noms vérifiés sur sa boutique (« IN FOCUS » et non « Focus in »). Photos : visuels officiels LR 440×600 détourés (`ORIGINAUX/parfums/`).
+- Aucun prix, aucune promo.
+Fichiers propres : `FINAL-PARFUMS/`. Aperçus filigranés : `A-ENVOYER/REGINE-ROUX_PARFUMS_*_MAQUETTE.jpg`.
+Sources : `SOURCES/recto_parfums.html`, `verso_parfums.html`, `post_parfums_elixir.html`, `post_parfums_couleurs.html`, `parfums_assets.py`.
+
 ## v4 NOËL DÉTAILLÉE (04/12/2026) : version à présenter
 Même contenu que la v3, finition plus poussée :
 - liseré doré intérieur, boules suspendues (rouge, verte, dorée), étincelles dorées ;

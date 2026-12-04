@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Régine ROUX · flyer A5 parfums recto</title>
+<link rel="stylesheet" href="print-base.css">
+<link rel="stylesheet" href="commun.css">
+<style>
+:root { --w: 148mm; --h: 210mm; --bleed: 3mm; --safe: 6mm; --bg: #1a120c; --or: #c9a24a; --or-c: #e7cf8a; --creme: #f6efe2; --brun: #2a1d13; }
+.fond img, .pl img { width: 100%; height: 100%; }
+.deco { position: absolute; }
+.pl { position: absolute; left: 0; right: 0; top: 116mm; bottom: 0; }
+.cadre { position: absolute; left: calc(var(--bleed) + 3.2mm); right: calc(var(--bleed) + 3.2mm); top: calc(var(--bleed) + 3.2mm); bottom: calc(var(--bleed) + 3.2mm);
+  border: .35mm solid var(--or); border-radius: 3mm; z-index: 7; }
+.f1 { left: 12mm; top: 30mm; width: 6mm; } .f2 { right: 13mm; top: 52mm; width: 8mm; } .f3 { left: 20mm; top: 82mm; width: 4.5mm; } .f4 { right: 22mm; top: 92mm; width: 5mm; }
+.e1 { left: 30mm; top: 16mm; width: 3.6mm; } .e2 { right: 28mm; top: 22mm; width: 3mm; } .e3 { right: 14mm; top: 74mm; width: 2.6mm; } .e4 { left: 11mm; top: 60mm; width: 2.8mm; }
+.safe { color: var(--creme); }
+.logo { position: absolute; left: 1mm; top: 1mm; width: 17mm; height: 17mm; border-radius: 50%; background: var(--creme); outline: .3mm solid var(--or); outline-offset: .8mm; display: flex; align-items: center; justify-content: center; z-index: 4; }
+.logo img { width: 11mm; }
+.titres { text-align: center; padding-top: 3mm; position: relative; z-index: 4; }
+.l1 { font-family: "Jost"; font-weight: 400; font-size: 11pt; text-transform: uppercase; letter-spacing: .24em; color: var(--or-c); }
+.noel { font-family: "Great Vibes"; font-size: 50pt; line-height: .95; color: var(--or); margin-top: 1mm; }
+.l2 { font-family: "Cormorant"; font-weight: 500; font-style: italic; font-size: 21pt; line-height: 1.05; margin-top: 1mm; }
+.sep { display: flex; align-items: center; justify-content: center; gap: 2.5mm; margin: 2.6mm auto 0; width: 80mm; }
+.sep span { flex: 1; height: .25mm; background: var(--or); }
+.sep img { width: 3.2mm; }
+.l3 { font-family: "Jost"; font-weight: 500; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .2em; color: var(--or-c); margin-top: 2.2mm; }
+.l3 b { font-weight: 600; color: var(--creme); }
+
+.flacons { position: absolute; left: 0; right: 0; top: 60mm; height: 64mm; display: grid; grid-template-columns: repeat(4, 1fr); align-items: end; z-index: 3; }
+.flacons img { height: 62mm; margin: 0 auto; }
+.fiches { position: absolute; left: 0; right: 0; top: 127mm; display: grid; grid-template-columns: repeat(4, 1fr); color: var(--brun); text-align: center; z-index: 3; }
+.fi { padding: 0 1.2mm; }
+.fi + .fi { border-left: .25mm solid #d6bf8e; }
+.fi .n { font-family: "Cormorant"; font-weight: 600; font-size: 12.5pt; line-height: 1; letter-spacing: .04em; text-transform: uppercase; }
+.fi .p { font-family: "Cormorant"; font-weight: 500; font-style: italic; font-size: 11.5pt; color: #8a6a24; margin-top: .3mm; }
+.fi .fam { font-family: "Barlow Condensed"; font-weight: 600; font-size: 8.2pt; text-transform: uppercase; letter-spacing: .03em; margin-top: 1.4mm; line-height: 1.2; }
+.fi .no { font-family: "Barlow Condensed"; font-weight: 400; font-size: 9pt; line-height: 1.2; color: #5a4a3a; margin-top: 1.2mm; }
+
+.conseil { position: absolute; left: 0; right: 0; top: 161.5mm; text-align: center; font-family: "Cormorant"; font-weight: 500; font-style: italic; font-size: 14pt; color: #6b4f1f; z-index: 3; }
+.boite { position: absolute; left: 4mm; right: 4mm; bottom: 1mm; background: var(--brun); border-radius: 3.5mm; padding: 3mm 4mm 3mm 6mm;
+  display: flex; align-items: center; justify-content: space-between; z-index: 8; outline: .3mm solid var(--or); outline-offset: -1.4mm; color: var(--creme); }
+.boite .t { font-family: "Barlow Condensed"; font-weight: 500; font-size: 13.5pt; line-height: 1.15; text-transform: uppercase; letter-spacing: .02em; }
+.boite .t span { text-transform: none; color: var(--or-c); }
+.boite .m { font-family: "Barlow Condensed"; font-weight: 400; font-size: 10.5pt; margin-top: .6mm; color: #d9cbb3; }
+.boite .qr { width: 20mm; flex: none; text-align: center; }
+.boite .qr div { background: var(--creme); padding: 1.2mm; border-radius: 1.5mm; }
+.boite .qr img { width: 100%; }
+.boite .qr p { font-family: "Barlow Condensed"; font-weight: 600; font-size: 7.5pt; margin-top: .8mm; text-transform: uppercase; letter-spacing: .06em; color: var(--or-c); }
+</style></head>
+<body><div class="page">
+  <div class="bleed fond"><img src="fond_elixir.svg" alt=""></div>
+  <div class="pl"><img src="plinthe.svg" alt=""></div>
+  <div class="bleed">
+    <img class="deco f1" src="flocon_or.svg" alt=""><img class="deco f2" src="flocon_or.svg" alt=""><img class="deco f3" src="flocon_or.svg" alt=""><img class="deco f4" src="flocon_or.svg" alt="">
+    <img class="deco e1" src="etincelle_or.svg" alt=""><img class="deco e2" src="etincelle_or.svg" alt=""><img class="deco e3" src="etincelle_or.svg" alt=""><img class="deco e4" src="etincelle_or.svg" alt="">
+  </div>
+  <div class="cadre"></div>
+  <div class="safe">
+    <div class="logo"><img src="ORIGINAUX/logo-lr.svg" alt="LR Health &amp; Beauty"></div>
+    <div class="titres">
+      <p class="l1">Idées cadeaux de</p>
+      <p class="noel">Noël</p>
+      <p class="l2">Offrez un parfum d'exception</p>
+      <div class="sep"><span></span><img src="etincelle_or.svg" alt=""><span></span></div>
+      <p class="l3">La collection <b>Elixir</b> · eaux de parfum</p>
+    </div>
+    <div class="flacons">
+      <img src="ORIGINAUX/parfums/reflet_glorious_elixir_edp_pour_elle.png" alt="Glorious Elixir pour elle">
+      <img src="ORIGINAUX/parfums/reflet_glorious_elixir_edp_pour_lui.png" alt="Glorious Elixir pour lui">
+      <img src="ORIGINAUX/parfums/reflet_famous_elixir_edp_pour_elle.png" alt="Famous Elixir pour elle">
+      <img src="ORIGINAUX/parfums/reflet_famous_elixir_edp_pour_lui.png" alt="Famous Elixir pour lui">
+    </div>
+    <div class="fiches">
+      <div class="fi"><p class="n">Glorious<br>Elixir</p><p class="p">pour elle</p><p class="fam">Floral · Fruité<br>Gourmand</p><p class="no">Jasmin d'Égypte, vanille, bois de santal</p></div>
+      <div class="fi"><p class="n">Glorious<br>Elixir</p><p class="p">pour lui</p><p class="fam">Boisé · Épicé<br>Ambré</p><p class="no">Cèdre de Virginie, prune, cuir, ambre balsamique</p></div>
+      <div class="fi"><p class="n">Famous<br>Elixir</p><p class="p">pour elle</p><p class="fam">Floral · Fleurs<br>blanches · Ambré</p><p class="no">Amande, poivre rose, fève tonka du Brésil</p></div>
+      <div class="fi"><p class="n">Famous<br>Elixir</p><p class="p">pour lui</p><p class="fam">Boisé · Aromatique<br>Épicé</p><p class="no">Vétiver d'Haïti</p></div>
+    </div>
+    <p class="conseil">Je vous conseille pour trouver le parfum qui lui ressemble</p>
+    <div class="boite">
+      <div>
+        <p class="t">Votre conseillère : <span>Régine Roux</span></p>
+        <p class="t">Téléphone : 06 67 28 43 24</p>
+        <p class="m">rouxregine@hotmail.fr</p>
+      </div>
+      <div class="qr"><div><img src="qr_boutique.svg" alt="QR code boutique"></div><p>Ma boutique</p></div>
+    </div>
+  </div>
+</div></body></html>
