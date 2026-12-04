@@ -1,5 +1,15 @@
 # Régine ROUX, conseillère LR : flyer A5 + post réseaux
 
+## v4 NOËL DÉTAILLÉE (04/12/2026) : version à présenter
+Même contenu que la v3, finition plus poussée :
+- liseré doré intérieur, boules suspendues (rouge, verte, dorée), étincelles dorées ;
+- recto : fond neige, bandeau rouge à crête de neige, produits posés sur un monticule de neige, houx, nœud rouge sur l'encadré contact ;
+- verso rouge : 4 cartes avec pictogrammes (Pour elle, Pour lui, Sets à offrir, Bien-être), 3 étapes, encadré contact avec logo LR et QR code ;
+- post 1080×1350 dans le même style.
+Fichiers : `EXPORTS/REGINE-ROUX_flyerA5_noel_v4_print.pdf` (recto + verso, 154×216 mm avec 3 mm de fond perdu, polices incorporées), PNG 300 dpi, `EXPORTS/REGINE-ROUX_post_noel_v4.png`.
+Aperçus filigranés à envoyer : `A-ENVOYER/REGINE-ROUX_NOEL_v4_*_MAQUETTE.jpg`.
+QR code vérifié au décodage sur recto et verso (lien exact de sa boutique).
+
 ## v3 NOËL (04/12/2026) : demandée par la cliente
 Même identité que la v2 (logo LR, encadré blanc « Votre conseillère », produits détourés, QR boutique) en version Noël :
 fond neige, bandeau rouge (#a51f29), vert sapin, « Noël » en script (Great Vibes, OFL), flocons et houx dessinés par il4n (`SOURCES/noel_deco.py`).
