@@ -1,4 +1,26 @@
-# Régine ROUX, conseillère LR : flyer A5 + post réseaux (maquette v1, à valider)
+# Régine ROUX, conseillère LR : flyer A5 + post réseaux
+
+## v2 (04/12/2026) : version à présenter, dans l'identité de son flyer « Save the date »
+Référence : notre premier travail pour elle (`SOURCES/ORIGINAUX/reference_flyer_save-the-date_nov.jpg`).
+Repris : fond vert d'eau, aloe dessiné en trait (dessin original `SOURCES/aloe_trait.svg`), logo LR officiel en haut à gauche (fichier du site LR, non modifié),
+titre en capitales (léger + gras), lignes d'info en condensé, encadré blanc « VOTRE CONSEILLÈRE : Régine Roux / TÉLÉPHONE », produits détourés sur le fond,
+avec ses produits phares : Aloe Vera Drinking Gel pêche et Crème Propolis.
+
+| Fichier | Contenu |
+|---|---|
+| `REGINE-ROUX_flyerA5_v2_print.pdf` | Flyer A5 recto-verso, 148 × 210 mm + 3 mm de fond perdu, polices incorporées |
+| `REGINE-ROUX_flyerA5_recto_v2.png` / `_verso_v2.png` | PNG 300 dpi |
+| `REGINE-ROUX_post_v2.png` | Post 1080 × 1350 « Idées cadeaux de Noël : offrez du bien-être » |
+| `REGINE-ROUX_apercu_v2.jpg` | Les 3 visuels côte à côte |
+
+Non repris volontairement : les fruits et le bol de son visuel (image dont on n'a pas la source), l'adresse 970 rue du Carrosse, St Gély du Fesc
+(adresse de l'événement du 1er novembre : à n'ajouter que si Régine le souhaite).
+
+La v1 (crème et vert sapin, sans logo) reste ci-dessous et dans `SOURCES/*_v1.html`.
+
+---
+
+## v1 (maquette initiale)
 
 Prospect : boutique LR de Régine ROUX (https://shop.lrworld.com/?PHP=t7jwfxHufXYlwAFsE7MIpQ%3D%3D&casrnc=f6905).
 Rien n'a été envoyé ni publié.
@@ -28,11 +50,12 @@ Volontairement absents : aucun prix, aucune promo (les offres de la boutique s'a
 4. Le choix des 4 produits mis en avant.
 5. Retirer la mention « Maquette · à valider » avant impression.
 
-## Légende proposée pour le post
+## Légende proposée pour le post (v1 et v2)
 🎁 Noël approche : et si vous offriez du soin ?
 Soins, parfums, make-up et bien-être LR : dites-moi pour qui vous cherchez, on choisit ensemble le cadeau qui fera plaisir.
 📞 06 67 28 43 24 · lien de ma boutique en message privé
 #LR #AloeVera #idéescadeaux #Noël #soins
 
 ## Refaire les exports
+v2 : mêmes commandes avec `_v2`. Détourage des produits : `python3 SOURCES/detourage.py <photo.jpg> <sortie.png> [--seul]`.
 Depuis ce dossier : `NODE_PATH=$(npm root -g) node SOURCES/rendu.cjs SOURCES/recto_v1.html 154 216 EXPORTS/REGINE-ROUX_flyerA5_recto_v1 pdf` (idem verso), `node SOURCES/rendu.cjs SOURCES/post_v1.html post EXPORTS/REGINE-ROUX_post_v1`, puis `pdfunite` des deux PDF.

@@ -15,3 +15,9 @@
 .serif { font-family: "Cormorant", serif; font-weight: 500; }
 .sans { font-family: "Jost", sans-serif; }
 em { font-style: italic; }
+@font-face { font-family: "Barlow Condensed"; font-weight: 400; src: url(fonts/barlow-condensed-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 500; src: url(fonts/barlow-condensed-latin-500-normal.woff2) format("woff2"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 600; src: url(fonts/barlow-condensed-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 700; src: url(fonts/barlow-condensed-latin-700-normal.woff2) format("woff2"); }
+/* v2 : identité reprise du flyer « Save the date » de Régine (fond vert d'eau, aloe en trait, encadré blanc) */
+:root { --menthe: #d3e7ca; --menthe-clair: #e6f1e0; --encre: #1d2620; --trait: #a9c99e; }
