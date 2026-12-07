@@ -110,10 +110,25 @@ background-size:80px 26px;background-repeat:repeat-x;animation:noelblink 2.4s ea
 @media(prefers-reduced-motion:reduce){.noel-garland,.noel-sticker{animation:none}#noel-snow{display:none}}
 .noel-cd{display:inline-flex;gap:6px;font-variant-numeric:tabular-nums}.noel-cd i{font-style:normal;background:#17131d;color:#ffe9b8;border-radius:8px;padding:4px 8px;font-size:15px;min-width:46px;text-align:center}.noel-cd i small{display:block;font-size:8px;letter-spacing:.1em;color:#d6a96a;text-transform:uppercase}.noel-bar .santa{flex:none}
 .logo .hat{position:absolute;margin:-12px 0 0 -4px;font-size:15px;transform:rotate(-14deg)}
+.noel-on .site-header{border-bottom:3px solid #b0482f}
+.noel-on .eyebrow:before{content:"🎄 "}
+.noel-on .web-service .eyebrow:before,.noel-on .contact .eyebrow:before{content:"🎁 "}
+.noel-on .ticker i{font-size:0}.noel-on .ticker i:after{content:"❄";font-size:16px}
+.noel-on .product .art{position:relative}
+.noel-on .product .art:after{content:"";position:absolute;left:0;right:0;top:0;height:22px;pointer-events:none;background:radial-gradient(circle at 10px 8px,#d6a96a 0 4px,transparent 5px),radial-gradient(circle at 30px 14px,#b0482f 0 4px,transparent 5px),radial-gradient(circle at 50px 8px,#3f8a62 0 4px,transparent 5px),radial-gradient(circle at 70px 14px,#fffdf8 0 3px,transparent 4px);background-size:80px 22px;background-repeat:repeat-x;animation:noelblink 2.4s ease-in-out infinite}
+.noel-on .product .art:before{content:"🎀";position:absolute;right:12px;bottom:10px;font-size:26px;z-index:2}
+.noel-on .web-card h3:after{content:" 🎄";font-size:.8em}
+.noel-on .work{position:relative}.noel-on .work:before{content:"🎁";position:absolute;top:8px;left:10px;z-index:2;font-size:22px;filter:drop-shadow(0 2px 4px #0005)}
+.noel-on .faq summary:before{content:"❄ ";color:#b0482f}
+.noel-on .btn:not(.btn-outline){box-shadow:0 0 0 2px #d6a96a}
+.noel-on footer{position:relative;padding-top:38px}
+.noel-on footer:before{content:"";position:absolute;left:0;right:0;top:0;height:26px;background:radial-gradient(circle at 10px 8px,#d6a96a 0 4px,transparent 5px),radial-gradient(circle at 30px 14px,#b0482f 0 4px,transparent 5px),radial-gradient(circle at 50px 8px,#3f8a62 0 4px,transparent 5px),radial-gradient(circle at 70px 14px,#fffdf8 0 3px,transparent 4px);background-size:80px 26px;background-repeat:repeat-x;animation:noelblink 2.4s ease-in-out infinite}
+.noel-wish{text-align:center;font-weight:800;color:#b0482f;margin:0 0 14px;font-size:15px}
+@media(prefers-reduced-motion:reduce){.noel-on .product .art:after,.noel-on footer:before{animation:none}}
 .noel-web{margin:0 0 22px;border:1px solid #d6a96a55}.web-price .old{font-size:.45em;color:#bdb6c3;margin-right:6px}.web-price .promo-note{display:block;color:#ffb199;font-size:13px;font-weight:800}</style></head>
 <body>
   <a class="skip" href="#contact">Aller au formulaire de devis</a>
-  <div class="noel-bar promo-only" role="region" aria-label="Offre de Noël"><svg class="santa" viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><circle cx="32" cy="38" r="17" fill="#f6d2b0"/><path d="M13 40c0 14 8 22 19 22s19-8 19-22c-4 6-10 8-19 8s-15-2-19-8z" fill="#fffdf8"/><path d="M14 30C14 12 24 4 40 6c6 1 8 6 6 10-6-2-14-1-20 6z" fill="#b0482f"/><path d="M12 28c8-5 32-5 40 0 0 5-2 7-5 7-9-4-21-4-30 0-3 0-5-2-5-7z" fill="#fffdf8"/><circle cx="46" cy="8" r="6" fill="#fffdf8"/><circle cx="26" cy="38" r="2" fill="#17131d"/><circle cx="38" cy="38" r="2" fill="#17131d"/><circle cx="32" cy="43" r="3" fill="#e08b7a"/><path d="M26 49c4 3 8 3 12 0-2 4-10 4-12 0z" fill="#b0482f"/></svg><span id="noel-title">Offre flash de Noël</span><b>−20 %</b><span>sur les 3 flyers · se termine dans</span><span class="noel-cd" id="noel-cd" aria-live="off">--</span><a href="#offres">Voir les prix</a></div><div class="noel-garland promo-only" aria-hidden="true"></div>
+  <div class="noel-bar noel-deco" role="region" aria-label="Offre de Noël"><svg class="santa" viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><circle cx="32" cy="38" r="17" fill="#f6d2b0"/><path d="M13 40c0 14 8 22 19 22s19-8 19-22c-4 6-10 8-19 8s-15-2-19-8z" fill="#fffdf8"/><path d="M14 30C14 12 24 4 40 6c6 1 8 6 6 10-6-2-14-1-20 6z" fill="#b0482f"/><path d="M12 28c8-5 32-5 40 0 0 5-2 7-5 7-9-4-21-4-30 0-3 0-5-2-5-7z" fill="#fffdf8"/><circle cx="46" cy="8" r="6" fill="#fffdf8"/><circle cx="26" cy="38" r="2" fill="#17131d"/><circle cx="38" cy="38" r="2" fill="#17131d"/><circle cx="32" cy="43" r="3" fill="#e08b7a"/><path d="M26 49c4 3 8 3 12 0-2 4-10 4-12 0z" fill="#b0482f"/></svg><span id="noel-title">Offre flash de Noël</span><b>−20 %</b><span id="noel-when">sur les 3 flyers · se termine dans</span><span class="noel-cd" id="noel-cd" aria-live="off">--</span><a href="#offres">Voir les prix</a></div><div class="noel-garland noel-deco" aria-hidden="true"></div>
 
   <header class="site-header"><div class="wrap header-inner"><a class="logo" href="#top" aria-label="il4n Studio, accueil">il4n<span>.</span></a><div class="header-right"><nav aria-label="Navigation principale"><a href="#offres">Prestations</a><a href="#realisations">Réalisations</a><a href="#sites">Sites web</a><a class="m-hide" href="#faq">FAQ</a><a href="#contact">Contact</a></nav><a class="header-cta" href="#contact">Parlons de votre projet ↗</a></div></div></header>
   <main id="top">
@@ -132,8 +147,8 @@ background-size:80px 26px;background-repeat:repeat-x;animation:noelblink 2.4s ea
       <figure class="work"><a href="realisations/menu-restaurant.jpg" target="_blank" rel="noopener"><img src="realisations/menu-restaurant.jpg" alt="Menu de bistrot provençal : entrées, plats et desserts avec prix alignés, formule du midi mise en avant" loading="lazy" width="1080" height="1350"></a><figcaption><b>Menu · Bistrot provençal</b>Carte claire, formule du midi en avant</figcaption></figure>
       <figure class="work wide"><a href="realisations/carrousel-boutique.jpg" target="_blank" rel="noopener"><img src="realisations/carrousel-boutique.jpg" alt="Trois visuels d’un carrousel Instagram pour une boutique de vêtements : nouvelle collection, 3 pièces coups de cœur, -15 % ce week-end" loading="lazy" width="1440" height="900"></a><figcaption><b>Carrousel Instagram · Boutique</b>Collection, coups de cœur et promo en 4 visuels</figcaption></figure>
     </div><p class="disclaimer">Commerces, noms et numéros inventés pour l’exemple.</p></section>
-    <section class="offers wrap" id="offres"><div class="section-head"><div><p class="eyebrow">01 / Prestations</p><h2>À chaque idée,<br>son format.</h2></div><p class="intro">Une annonce à faire, un événement à lancer ou une marque à faire grandir ? Choisissez un point de départ et racontez-nous votre projet.</p></div><div class="promo-banner promo-only"><strong>Offre de Noël</strong><span>−20 % sur les 3 formules flyer : du 16 au 25 novembre, puis du 1er au 31 décembre inclus.</span></div><div class="offer-grid" id="products"></div>
-      <div class="compare"><h3>Quel flyer choisir ?</h3><p>Les 3 formules côte à côte : plus vous montez, plus vous avez de choix, de retouches et de formats.</p><div class="table-scroll"><table><thead><tr><th scope="col"></th><th scope="col">Flyer Start<span data-old="21 €" data-promo="17 €">21 €</span></th><th scope="col" class="hl">Flyer Pro<span data-old="35 €" data-promo="28 €">35 €</span></th><th scope="col">Flyer Prestige<span data-old="49 €" data-promo="39 €">49 €</span></th></tr></thead><tbody>
+    <section class="offers wrap" id="offres"><div class="section-head"><div><p class="eyebrow">01 / Prestations</p><h2>À chaque idée,<br>son format.</h2></div><p class="intro">Une annonce à faire, un événement à lancer ou une marque à faire grandir ? Choisissez un point de départ et racontez-nous votre projet.</p></div><div class="promo-banner promo-only"><strong>Offre de Noël</strong><span>−20 % sur les 3 formules flyer : du 15 au 25 novembre, puis du 1er au 31 décembre inclus.</span></div><div class="offer-grid" id="products"></div>
+      <div class="compare"><h3>Quel flyer choisir ?</h3><p>Les 3 formules côte à côte : plus vous montez, plus vous avez de choix, de retouches et de formats.</p><div class="table-scroll"><table><thead><tr><th scope="col"></th><th scope="col">Flyer Start<span data-old="21 €" data-promo="16 €">21 €</span></th><th scope="col" class="hl">Flyer Pro<span data-old="35 €" data-promo="28 €">35 €</span></th><th scope="col">Flyer Prestige<span data-old="49 €" data-promo="39 €">49 €</span></th></tr></thead><tbody>
         <tr><td>Propositions de design</td><td>1</td><td class="hl">2 au choix</td><td>3 au choix</td></tr>
         <tr><td>Retouches incluses</td><td>1</td><td class="hl">3</td><td>Jusqu’à validation</td></tr>
         <tr><td>Recto-verso</td><td class="no">—</td><td class="hl yes">✓</td><td class="yes">✓</td></tr>
@@ -182,8 +197,8 @@ background-size:80px 26px;background-repeat:repeat-x;animation:noelblink 2.4s ea
         feats:['<strong>1 Flyer Pro</strong> (recto-verso)','<strong>3 visuels</strong> réseaux sociaux','<strong>1 story</strong> + 1 bannière de profil','Le même style sur tous les supports','Traitement prioritaire']}
     ];
     // Promo : visible uniquement entre ces deux dates (prix de référence = prix pratiqués en novembre)
-    // Offre réelle : flash 10 jours (16-25 nov) puis offre de décembre (1-31 déc)
-    const PROMO_WINDOWS=[['2026-11-16T00:00:00+01:00','2026-11-25T23:59:59+01:00'],['2026-12-01T00:00:00+01:00','2026-12-31T23:59:59+01:00']].map(w=>[new Date(w[0]).getTime(),new Date(w[1]).getTime()]);
+    // Offre réelle : flash 10 jours (15-25 nov) puis offre de décembre (1-31 déc)
+    const PROMO_WINDOWS=[['2026-11-15T00:00:00+01:00','2026-11-25T23:59:59+01:00'],['2026-12-01T00:00:00+01:00','2026-12-31T23:59:59+01:00']].map(w=>[new Date(w[0]).getTime(),new Date(w[1]).getTime()]);
     const promoOn=PROMO_WINDOWS.some(w=>Date.now()>=w[0]&&Date.now()<=w[1]);
     if(!promoOn)document.querySelectorAll('.promo-only').forEach(el=>el.remove());
     else document.querySelectorAll('[data-promo]').forEach(el=>{el.innerHTML=`<s class="old">${el.dataset.old}</s> ${el.dataset.promo}`});
@@ -399,18 +414,23 @@ background-size:80px 26px;background-repeat:repeat-x;animation:noelblink 2.4s ea
   </script>
 <script>
 (function(){
-  var W=[['2026-11-16T00:00:00+01:00','2026-11-25T23:59:59+01:00'],['2026-12-01T00:00:00+01:00','2026-12-31T23:59:59+01:00']].map(function(w){return[new Date(w[0]).getTime(),new Date(w[1]).getTime()]});
+  var W=[['2026-11-15T00:00:00+01:00','2026-11-25T23:59:59+01:00'],['2026-12-01T00:00:00+01:00','2026-12-31T23:59:59+01:00']].map(function(w){return[new Date(w[0]).getTime(),new Date(w[1]).getTime()]});
   function cur(){var n=Date.now();for(var i=0;i<W.length;i++)if(n>=W[i][0]&&n<=W[i][1])return W[i];return null}
-  var w=cur();if(!w)return;
-  var cd=document.getElementById('noel-cd'),ti=document.getElementById('noel-title');
+  function next(){var n=Date.now();for(var i=0;i<W.length;i++)if(n<W[i][0])return W[i];return null}
+  var w=cur(),up=w?null:next();
+  /* Décors visibles dès maintenant et jusqu'au 31/12 ; prix réduits seulement pendant l'offre */
+  if(!w&&!up){document.querySelectorAll('.noel-deco').forEach(function(e){e.remove()});return}
+  var cd=document.getElementById('noel-cd'),ti=document.getElementById('noel-title'),wh=document.getElementById('noel-when');
   if(w===W[1]&&ti)ti.textContent='Offre de Noël';
+  if(up){if(up===W[1]&&ti)ti.textContent='Offre de Noël';if(wh)wh.textContent=up===W[0]?'sur les 3 flyers · commence dans':'sur les 3 flyers · revient dans';}
+  var target=w?w[1]:up[0];
   function pad(n){return n<10?'0'+n:''+n}
-  function tick(){var r=w[1]-Date.now();
-    if(r<=0){document.querySelectorAll('.promo-only,.noel-sticker,#noel-snow').forEach(function(e){e.remove()});return}
+  function tick(){var r=target-Date.now();
+    if(r<=0){if(up){location.reload();return}document.querySelectorAll('.promo-only,.noel-deco,.noel-sticker,#noel-snow').forEach(function(e){e.remove()});return}
     if(cd)cd.innerHTML='<i>'+pad(Math.floor(r/864e5))+'<small>jours</small></i><i>'+pad(Math.floor(r%864e5/36e5))+'<small>h</small></i><i>'+pad(Math.floor(r%36e5/6e4))+'<small>min</small></i><i>'+pad(Math.floor(r%6e4/1e3))+'<small>s</small></i>';
     setTimeout(tick,1000)}
   tick();
-  /* −10 % création de site et abonnement (1re année), pendant l'offre seulement */
+  if(w)/* −10 % création de site et abonnement (1re année), pendant l'offre seulement */
   (function(){
     var cards=document.querySelectorAll('.web-card .web-price');
     if(cards.length>=2){
@@ -427,8 +447,10 @@ background-size:80px 26px;background-repeat:repeat-x;animation:noelblink 2.4s ea
     }
     document.querySelectorAll('.btn').forEach(function(x){if(/Votre site à 290/.test(x.textContent)){x.innerHTML='Votre site à 261 € <small style="opacity:.75">(−10 %)</small> <span class="arrow" aria-hidden="true">↗</span>';}});
   })();
+  document.documentElement.classList.add('noel-on');
+  var ft=document.querySelector('footer');if(ft){var wi=document.createElement('p');wi.className='noel-wish';wi.textContent='🎅 Joyeux Noël et bonnes fêtes de fin d’année ! 🎄';ft.insertBefore(wi,ft.firstChild);}
   var hero=document.querySelector('.hero');
-  if(hero){var s=document.createElement('div');s.className='noel-sticker';s.setAttribute('aria-hidden','true');s.innerHTML='<b>−20 %</b><span>Noël · flyers</span>';hero.appendChild(s);}
+  if(hero){var s=document.createElement('div');s.className='noel-sticker';s.setAttribute('aria-hidden','true');s.innerHTML=up?'<b>−20 %</b><span>'+(up===W[0]?'dès le 15 nov.':'dès le 1er déc.')+'</span>':'<b>−20 %</b><span>Noël · flyers</span>';hero.appendChild(s);}
   var lg=document.querySelector('.logo');if(lg){var hat=document.createElement('span');hat.className='hat';hat.setAttribute('aria-hidden','true');hat.textContent='🎅';lg.style.position='relative';lg.insertBefore(hat,lg.firstChild);}
   if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)return;
   var c=document.createElement('canvas');c.id='noel-snow';c.setAttribute('aria-hidden','true');document.body.appendChild(c);
@@ -450,3 +472,4 @@ background-size:80px 26px;background-repeat:repeat-x;animation:noelblink 2.4s ea
 </script>
 </body>
 </html>
+<script async src="/.netlify/scripts/ar" data-netlify-deploy-id="6af9f4e0db95b54e62bfc8b6" data-netlify-site-id="0a5a4a4c-1caf-4fcd-9105-3f94b4124833" data-agent-runner-id="6af9f4a88b2754ebda23b028"></script>

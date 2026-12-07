@@ -59,3 +59,8 @@ Aucun autre agent n'a été lancé. Voici l'agent compétent pour chaque mission
 
 ## Correctif (15/11/2026, après lecture de Gmail)
 Le constat du 14/11 « aucune prospection sortante » était **faux** : il reposait sur le seul dépôt. Gmail montre une vague de prospection e-mail déjà envoyée (2-13 novembre, ~15 commerces) avec relance finale le 13/11, et **un client réel** : LuZo Head Spa (dépliant + facture le 14/11, site prévu en janvier). Bilan de la vague : 0 acceptation de maquette, 4 refus ou « stop », 1 e-mail non distribué. Le canal e-mail seul ne convertit pas, d'où la bascule décidée vers téléphone, visites et messages privés. Détail dans `reports/suivi-contacts.md`.
+
+## 07/12 — SEO (vidéo outils) : fait / à faire par Ilan
+**Fait (dans `site-noel/`, prêt à déployer, rien de publié)** : `mentions-legales.html` créée (le lien du pied de page et le sitemap pointaient vers une page 404), `llms.txt` (pour être cité par ChatGPT/Claude/Gemini), `sitemap.xml` corrigé, `index.html` resynchronisé avec le site en ligne (il contient des décors de Noël plus récents que ma copie).
+**⚠ Netlify glisser-déposer remplace TOUT le site** : déposer le dossier `site-noel` complet (index, images, réalisations, mentions-legales, llms.txt, sitemap, robots).
+**À faire par Ilan (comptes perso)** : Search Console (ajouter le site, envoyer le sitemap), fiche Google Business Profile (catégorie « Graphiste », zone Vaucluse, photos, demander des vrais avis), PageSpeed Insights sur il4nstudio.netlify.app, Rich Results Test (pas de fausses étoiles : seulement de vrais avis), Keyword Planner pour « graphiste Sarrians / flyer Carpentras / site internet commerçant Vaucluse ». « Ankh » = probablement Ahrefs (payant, inutile pour l'instant).
