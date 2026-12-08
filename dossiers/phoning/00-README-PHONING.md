@@ -26,4 +26,4 @@ Autre question : « Ilan vous répond directement, je lui transmets. »
 Remplir `03-fiche-appel.md` (1 min) et envoyer le compte rendu du jour à Ilan (modèle en bas de `03-fiche-appel.md`).
 
 ## Contenu du dossier
-`01-script-appel.md` · `02-liste-appels.md` · `03-fiche-appel.md` · `04-remuneration.md`
+`01-script-appel.md` · `02-liste-appels.md` · `03-fiche-appel.md` · `04-remuneration.md` · `06-entrainement-sites-internet.md` (liste de 100 commerces, sites internet)

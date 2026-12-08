@@ -1,4 +1,4 @@
-# Appels du jour
+# Appels du jour (sites internet — entraînement : `dossiers/phoning/06-entrainement-sites-internet.md`)
 *(copie du jour en cours du planning ; mise à jour chaque matin)*
 
 ## Script (à lire lentement)
