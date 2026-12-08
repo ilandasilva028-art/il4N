@@ -1,0 +1,26 @@
+# IL4N STUDIO — mémoire permanente (lue à chaque session)
+
+## Qui / quoi
+Ilan Da Silva, micro-entreprise (graphiste + sites), 36 chemin de Saint-Turquat, 84260 Sarrians. SIRET 13228120500014. TVA non applicable (art. 293 B). Tél 06 10 55 71 25 · ilandasilva028@gmail.com · Instagram @il4n_studio · site https://il4nstudio.netlify.app.
+Objectif : **clients et chiffre d'affaires avec le minimum de dépenses.** Parle français, tutoie, phrases courtes, va droit au but.
+
+## Prix (seule source : le site, ne jamais en inventer)
+Flyers Start/Pro/Prestige 21/35/49 € (offre −20 % : 16/28/39 jusqu'au 31/12/2026) · site 290 € (261 € en offre) · gestion/hébergement/domaine 100 €/an (90 € la 1re année en offre) · menu 39 € · carte de visite 25 € · visuel réseaux 15 € · affiche 39 € · carte fidélité + QR + autocollant 30 € (design seul, sans impression).
+
+## Règles absolues
+1. **Rien n'est envoyé, publié ni déployé sans l'accord d'Ilan.** Gmail : brouillons seulement (create_draft), jamais d'envoi.
+2. Ne jamais inventer : prix, avis, clients, chiffres, horaires. Info manquante = « à compléter ».
+3. Ne dis qu'un agent/outil a servi que s'il a vraiment servi. Dis ce qui est vérifié et ce qui ne l'est pas.
+4. Netlify glisser-déposer remplace TOUT le site : toujours déposer le dossier COMPLET.
+5. `comptabilite/` est privé (IBAN), jamais versionné ni publié.
+6. Impression : fond perdu 3 mm, PDF mesuré après rendu (une forme qui dépasse rétrécit le PDF Chrome ; tout dans un conteneur `overflow:hidden`). Regarde le rendu avant de montrer. **UNE version propre**, pas dix.
+7. Ne pas contacter les refus ni les « stop ». Google interdit les avis incités.
+
+## Où est quoi
+`README.md` (plan) · `reports/direction.md` (ÉTAT + priorités, le lire en premier) · `reports/` (prospects, script d'appel, suivi) · `site-noel/` (site à déployer) · `docs/AGENT-ARTISTIQUE-SITES.md` + `taches/AGENT-ARTISTIQUE-TOUT-EN-UN.md` (agent artistique) · `docs/GUIDE-OUTILS-SKILLS.md` (quel outil quand) · `obsidian/` (copie des notes) · `comptabilite/` (privé).
+
+## Économie de tokens
+Lire seulement le nécessaire (offset/limit), regrouper les appels, ne pas relire un fichier qu'on vient d'écrire, réponses courtes, pas de sous-agents sauf demande. En fin de session : mettre à jour `reports/direction.md` (3-5 lignes) et le journal Obsidian.
+
+## Tenue à jour
+Quand un fait change (client, paiement, prix, déploiement), le noter dans `reports/direction.md` et `reports/suivi-contacts.md` le jour même. Commit sur la branche en cours après `git pull --rebase`.
