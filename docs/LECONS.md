@@ -22,6 +22,8 @@ Format : date · contexte · leçon. Ajouter une ligne après chaque retour clie
 - 2026-12 · Texte blanc sur un encadré blanc = invisible : vérifier les superpositions après chaque déplacement.
 - 2026-12 · Photos produits LR : 440×600 max → OK en A5 (~170 ppp), pas pour une affiche.
 - 2026-12 · Répondre en français, même pour un message court.
+- 2026-12 · Site mobile : un bouton « Appeler » fixe ne doit pas recouvrir les boutons du premier écran (le faire apparaître après défilement).
+- 2026-12 · Maquette de site pour un prospect : pas d'horaires, avis, « devis gratuit » ou zone d'intervention inventés → emplacements marqués « à valider ».
 
 ## Techniques qui marchent
 - Détourage photo sur fond blanc : remplissage depuis les bords + dilatation sur les pixels ≥ 236 + plus grand composant (`detourage.py`). Sur fond sombre, rogner 2 px le contour (sinon liseré blanc).
@@ -29,3 +31,4 @@ Format : date · contexte · leçon. Ajouter une ligne après chaque retour clie
 - Story à partir d'un post 4:5 : post centré + titre factuel dans la bande du haut (« Vous êtes invités ! » + dates).
 - PDF Chromium : polices TTF statiques, pas de dégradé CSS/opacité/ombre si on veut du vectoriel (sinon rasterisé).
 - Calendrier : vérifier le jour de la semaine des dates annoncées.
+- Site vitrine : HTML une page, polices woff2 locales, JSON-LD LocalBusiness, `noindex` tant que non validé, test Playwright ordi 1440 + iPhone 13 (débordement horizontal = 0).
