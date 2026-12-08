@@ -32,3 +32,5 @@ Format : date · contexte · leçon. Ajouter une ligne après chaque retour clie
 - PDF Chromium : polices TTF statiques, pas de dégradé CSS/opacité/ombre si on veut du vectoriel (sinon rasterisé).
 - Calendrier : vérifier le jour de la semaine des dates annoncées.
 - Site vitrine : HTML une page, polices woff2 locales, JSON-LD LocalBusiness, `noindex` tant que non validé, test Playwright ordi 1440 + iPhone 13 (débordement horizontal = 0).
+- Rendu Playwright de plusieurs modes d'une même page : un `goto` qui ne change que le `#` ne recharge pas la page → appliquer le mode avec `page.evaluate` (sinon tous les calques sont identiques).
+- Fausses maquettes en vidéo : calques séparés (fond / objets transparents / titre) → parallaxe ; mention « Exemples · commerces imaginaires » à côté du titre (pas en bas : elle recouvre les objets).

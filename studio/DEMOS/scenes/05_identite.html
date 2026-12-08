@@ -1,0 +1,72 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><link rel="stylesheet" href="demo.css">
+<style>
+body{background:#cfc6d9}
+.surface{background:linear-gradient(165deg,#ddd5e4,#b9aecb)}
+.titre{color:#2e2a45;text-shadow:none}.titre small{color:#7d6aa8}.titre h1 em{color:#7d6aa8}
+svg.logo-def{position:absolute;width:0;height:0}
+.obj{position:absolute}
+/* carte logo */
+.clogo{left:90px;top:600px;width:560px;height:560px;background:#f6f1e7;transform:rotate(-3deg);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.clogo .nom{font:italic 400 70px/1 Fraunces;color:#2e2a45;margin-top:10px;letter-spacing:-.01em}
+.clogo .nom b{font-weight:400;color:#7d6aa8}
+.clogo .sous{font:500 17px Jost;letter-spacing:.5em;text-transform:uppercase;color:#7d6aa8;margin-top:16px;margin-right:-.5em}
+/* nuancier */
+.chip{width:150px;height:250px;background:#fff;padding:10px;display:flex;flex-direction:column}
+.chip div{flex:1}
+.chip b{font:600 15px Jost;color:#2e2a45;margin-top:10px;letter-spacing:.04em}
+.chip span{font:400 13px Jost;color:#7a7488}
+.ch1{left:690px;top:590px;transform:rotate(6deg)}.ch2{left:820px;top:640px;transform:rotate(-4deg)}
+.ch3{left:700px;top:880px;transform:rotate(-7deg)}.ch4{left:845px;top:920px;transform:rotate(5deg)}
+/* typo */
+.ctypo{left:640px;top:1200px;width:370px;height:250px;background:#2e2a45;color:#f6f1e7;padding:28px 32px;transform:rotate(4deg)}
+.ctypo .aa{font:italic 400 96px/1 Fraunces}
+.ctypo .aa span{font:400 60px Jost;font-style:normal;color:#b9a9dc;margin-left:14px}
+.ctypo p{font:400 16px/1.5 Jost;color:#cfc6e6;margin-top:14px;letter-spacing:.06em}
+/* sac kraft */
+.sac{left:110px;top:1150px;width:330px;height:420px;transform:rotate(-5deg)}
+.sac .corps{position:absolute;left:0;right:0;bottom:0;height:360px;background:linear-gradient(90deg,#7d6aa8 0 82%,#6b5996 82%);clip-path:polygon(0 0,100% 0,100% 100%,0 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#f6f1e7}
+.sac .corps::before{content:"";position:absolute;left:0;right:0;top:0;height:26px;background:rgba(0,0,0,.12)}
+.sac .anse{position:absolute;left:70px;top:0;width:150px;height:120px;border:10px solid #2e2a45;border-bottom:none;border-radius:80px 80px 0 0}
+.sac .corps .nom{font:italic 400 40px Fraunces;margin-top:8px}
+/* sticker + étiquette */
+.sticker{left:470px;top:1180px;width:190px;height:190px;border-radius:50%;background:#2e2a45;display:grid;place-items:center;transform:rotate(-12deg)}
+.etiq{left:430px;top:1400px;width:200px;height:120px;background:#f6f1e7;clip-path:polygon(18% 0,100% 0,100% 100%,18% 100%,0 50%);transform:rotate(10deg);display:flex;align-items:center;justify-content:center;padding-left:30px;font:italic 400 26px Fraunces;color:#2e2a45}
+.etiq::before{content:"";position:absolute;left:24px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;background:#cfc6d9}
+.ficelle{left:230px;top:1440px;width:230px;height:120px;border-top:3px solid #a88f6a;border-radius:50%;transform:rotate(-18deg)}
+.dshadow{filter:drop-shadow(0 18px 20px rgba(46,42,69,.35)) drop-shadow(0 4px 4px rgba(46,42,69,.2))}
+.pose{box-shadow:0 1px 1px rgba(46,42,69,.15),0 20px 40px -10px rgba(46,42,69,.4),0 50px 80px -30px rgba(46,42,69,.45)}
+</style></head><body>
+<svg class="logo-def"><defs>
+ <symbol id="logo" viewBox="0 0 200 200">
+  <mask id="lune"><rect width="200" height="200" fill="#fff"/><circle cx="128" cy="78" r="70" fill="#000"/></mask>
+  <circle cx="100" cy="100" r="78" fill="var(--c1)" mask="url(#lune)"/>
+  <path d="M118 182 C122 140 132 100 150 60" stroke="var(--c2)" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <g fill="var(--c2)">
+   <ellipse cx="150" cy="56" rx="7" ry="11" transform="rotate(25 150 56)"/>
+   <ellipse cx="141" cy="72" rx="7" ry="11" transform="rotate(-35 141 72)"/><ellipse cx="156" cy="76" rx="7" ry="11" transform="rotate(40 156 76)"/>
+   <ellipse cx="136" cy="92" rx="7" ry="11" transform="rotate(-35 136 92)"/><ellipse cx="151" cy="96" rx="7" ry="11" transform="rotate(40 151 96)"/>
+   <ellipse cx="132" cy="112" rx="6.5" ry="10" transform="rotate(-35 132 112)"/><ellipse cx="146" cy="116" rx="6.5" ry="10" transform="rotate(40 146 116)"/>
+  </g>
+  <path d="M120 160 C100 150 92 136 96 124 C108 130 118 144 120 160Z" fill="var(--c3)"/>
+ </symbol></defs></svg>
+<div class="surface grain"><div class="lumiere" style="opacity:.5"></div></div>
+<div class="titre"><small>05 · Identité visuelle</small><h1>Une identité<br><em>qui marque.</em></h1></div>
+<div class="objets">
+ <div class="obj clogo pose reflet">
+  <svg width="230" height="230" style="--c1:#2e2a45;--c2:#7d6aa8;--c3:#9aa57f"><use href="#logo"/></svg>
+  <div class="nom">Lune <b>&</b> Lavande</div><div class="sous">Fleuriste</div>
+ </div>
+ <div class="obj chip ch1 pose"><div style="background:#7d6aa8"></div><b>Lavande</b><span>#7D6AA8</span></div>
+ <div class="obj chip ch2 pose"><div style="background:#2e2a45"></div><b>Nuit</b><span>#2E2A45</span></div>
+ <div class="obj chip ch3 pose"><div style="background:#9aa57f"></div><b>Sauge</b><span>#9AA57F</span></div>
+ <div class="obj chip ch4 pose"><div style="background:#f6f1e7;outline:1px solid #e4dccd"></div><b>Ivoire</b><span>#F6F1E7</span></div>
+ <div class="obj ctypo pose"><div class="aa">Aa<span>Aa</span></div><p>FRAUNCES ITALIQUE · titres<br>JOST · textes</p></div>
+ <div class="obj sac dshadow"><div class="anse"></div><div class="corps">
+  <svg width="120" height="120" style="--c1:#f6f1e7;--c2:#2e2a45;--c3:#9aa57f"><use href="#logo"/></svg>
+  <div class="nom">Lune & Lavande</div></div></div>
+ <div class="obj sticker dshadow"><svg width="130" height="130" style="--c1:#f6f1e7;--c2:#b9a9dc;--c3:#9aa57f"><use href="#logo"/></svg></div>
+ <div class="obj etiq dshadow">Pour vous</div>
+</div>
+<div class="mention" style="top:1660px;left:760px">Exemple · commerce imaginaire</div>
+<script>document.body.className=location.hash.slice(1).split(',').join(' ')</script>
+</body></html>

@@ -1,0 +1,32 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><link rel="stylesheet" href="demo.css">
+<style>
+body{background:#d9d2c2}
+.surface{background:linear-gradient(170deg,#e8e1d2,#c9c0ad)}
+.feuilles{position:absolute;inset:0;filter:blur(16px);opacity:.22}
+.feuilles i{position:absolute;background:#203024;border-radius:50% 0 50% 0}
+.table{position:absolute;left:0;right:0;top:1300px;bottom:0;background:linear-gradient(#cbbfa6,#b3a68b);box-shadow:0 -1px 0 rgba(255,255,255,.4)}
+/* ordinateur */
+.mac{position:absolute;left:40px;top:640px;width:1000px}
+.mac .cadre{background:#16171a;border-radius:26px 26px 0 0;padding:22px 22px 30px;box-shadow:inset 0 0 0 2px #3b3c40}
+.mac .cadre img{display:block;width:100%;border-radius:4px}
+.mac .socle{height:30px;margin:0 -50px;background:linear-gradient(#d7d8db,#9fa1a6 60%,#7b7d82);border-radius:0 0 26px 26px;position:relative;box-shadow:0 40px 60px -20px rgba(0,0,0,.45)}
+.mac .socle::before{content:"";position:absolute;left:50%;top:0;width:160px;height:10px;margin-left:-80px;background:#a9abb0;border-radius:0 0 10px 10px}
+/* téléphone */
+.tel{left:700px;top:900px;width:330px;height:690px;border-radius:52px;padding:11px}
+.tel .ecran{border-radius:42px}
+.tel .ilot{top:22px;width:96px;height:28px}
+.tel .ecran img{display:block;width:100%}
+</style></head><body>
+<div class="surface grain"><div class="feuilles">
+ <i style="left:620px;top:80px;width:220px;height:90px;transform:rotate(30deg)"></i><i style="left:760px;top:160px;width:260px;height:100px;transform:rotate(-20deg)"></i>
+ <i style="left:880px;top:20px;width:200px;height:80px;transform:rotate(60deg)"></i><i style="left:540px;top:220px;width:180px;height:70px;transform:rotate(-50deg)"></i>
+ <i style="left:950px;top:300px;width:220px;height:90px;transform:rotate(15deg)"></i></div>
+ <div class="table"></div><div class="lumiere" style="opacity:.6"></div></div>
+<div class="titre sombre"><small>06 · Sites vitrines</small><h1>Un site<br><em>à votre image.</em></h1></div>
+<div class="objets">
+ <div class="mac"><div class="cadre"><img src="../rendus/site_ordi_ecran.png"></div><div class="socle"></div></div>
+ <div class="tel"><div class="ilot"></div><div class="ecran"><img src="../rendus/site_mobile_ecran.png"></div></div>
+</div>
+<div class="mention" style="top:1690px">Exemple · commerce imaginaire</div>
+<script>document.body.className=location.hash.slice(1).split(',').join(' ')</script>
+</body></html>

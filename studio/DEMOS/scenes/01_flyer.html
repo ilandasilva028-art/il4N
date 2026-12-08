@@ -1,0 +1,64 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><link rel="stylesheet" href="demo.css">
+<style>
+body{background:#8d857c}
+.surface{background:linear-gradient(160deg,#a59d93,#7d756c)}
+.titre{top:250px}
+.flyer{position:absolute;width:560px;height:792px;overflow:hidden}
+/* ---- recto ---- */
+.recto{left:60px;top:590px;transform:rotate(-6deg);background:#b5281f;color:#fbefdc;z-index:3}
+.recto .disque{position:absolute;left:50%;top:-250px;transform:translateX(-50%);width:560px;height:560px;border-radius:50%;
+ background:repeating-radial-gradient(circle,#161214 0 3px,#221c1f 3px 6px);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.recto .disque::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 20deg,rgba(255,255,255,0),rgba(255,255,255,.16) 8%,rgba(255,255,255,0) 18%,rgba(255,255,255,0) 50%,rgba(255,255,255,.12) 58%,rgba(255,255,255,0) 68%)}
+.recto .etiq{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:190px;height:190px;border-radius:50%;background:#f2b23a;display:grid;place-items:center}
+.recto .etiq::after{content:"";width:16px;height:16px;border-radius:50%;background:#161214}
+.recto .etiq span{position:absolute;bottom:30px;font:800 15px Bricolage;letter-spacing:.2em;color:#161214}
+.recto .soiree{position:absolute;left:44px;top:350px;font:600 74px Caveat;color:#f2b23a;transform:rotate(-6deg)}
+.recto h2{position:absolute;left:40px;right:30px;top:430px;font:800 104px/.9 Bricolage;letter-spacing:-.04em;text-transform:uppercase}
+.recto h2 b{color:#f2b23a;font-weight:800}
+.recto .quand{position:absolute;left:44px;bottom:118px;font:600 29px Bricolage;letter-spacing:.02em}
+.recto .bas{position:absolute;left:0;right:0;bottom:0;height:78px;background:#161214;display:flex;align-items:center;justify-content:space-between;padding:0 40px;font:800 25px Bricolage;letter-spacing:.14em;text-transform:uppercase}
+.recto .bas i{font-style:normal;color:#f2b23a}
+.recto .pastille{position:absolute;right:34px;top:300px;width:120px;height:120px;border-radius:50%;background:#fbefdc;color:#b5281f;display:grid;place-items:center;text-align:center;font:800 22px/1 Bricolage;transform:rotate(12deg)}
+/* ---- verso ---- */
+.verso{left:470px;top:650px;transform:rotate(7deg);background:#fbefdc;color:#161214;z-index:2;padding:56px 48px}
+.verso .haut{font:800 22px Bricolage;letter-spacing:.24em;text-transform:uppercase;color:#b5281f}
+.verso h3{font:800 64px/.95 Bricolage;letter-spacing:-.03em;margin:18px 0 30px}
+.verso ul{list-style:none}
+.verso li{display:flex;gap:18px;align-items:baseline;padding:16px 0;border-bottom:2px dashed rgba(22,18,20,.25);font:400 27px Bricolage}
+.verso li b{font:800 25px Bricolage;color:#b5281f;min-width:40px}
+.verso .note{margin-top:34px;font:600 44px Caveat;color:#b5281f;transform:rotate(-3deg)}
+.verso .pied{position:absolute;left:48px;right:48px;bottom:44px;display:flex;justify-content:space-between;align-items:flex-end;font:600 20px Bricolage;letter-spacing:.06em}
+.verso .logo{font:800 34px/1 Bricolage;letter-spacing:-.02em;text-transform:uppercase}
+.verso .logo span{display:block;font:600 16px Bricolage;letter-spacing:.3em;color:#b5281f}
+/* pile en dessous */
+.pile{left:90px;top:620px;transform:rotate(-3deg);background:#b5281f;z-index:1}
+.pile2{left:110px;top:630px;transform:rotate(1deg);background:#a8241c;z-index:0}
+</style></head><body>
+<div class="surface grain grain-fort"><div class="matiere"></div><div class="lumiere"></div></div>
+<div class="titre"><small>01 · Flyers</small><h1>Des flyers<br>qu'on <em>garde.</em></h1></div>
+<div class="objets">
+ <div class="flyer pile2 pose"></div><div class="flyer pile pose"></div>
+ <div class="flyer verso pose reflet">
+  <div class="haut">Au programme</div>
+  <h3>Chaque vendredi soir</h3>
+  <ul>
+   <li><b>19h</b>Ouverture, vins du coin</li>
+   <li><b>20h</b>Planches & tapas à partager</li>
+   <li><b>21h</b>Sélection vinyles en direct</li>
+   <li><b>+</b>Terrasse sous les platanes</li>
+  </ul>
+  <div class="note">Venez à plusieurs !</div>
+  <div class="pied"><div class="logo">Le Zinc Rouge<span>bar à vin</span></div><div>Entrée libre</div></div>
+ </div>
+ <div class="flyer recto pose reflet">
+  <div class="disque"><div class="etiq"><span>FACE A</span></div></div>
+  <div class="pastille">Entrée<br>libre</div>
+  <div class="soiree">Soirée</div>
+  <h2>Tapas &<br><b>vinyles</b></h2>
+  <div class="quand">Tous les vendredis · dès 19 h</div>
+  <div class="bas"><span>Le Zinc Rouge</span><i>bar à vin</i></div>
+ </div>
+</div>
+<div class="mention">Exemple · commerce imaginaire</div>
+<script>document.body.className=location.hash.slice(1).split(',').join(' ')</script>
+</body></html>

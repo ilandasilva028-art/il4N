@@ -1,0 +1,92 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><link rel="stylesheet" href="demo.css">
+<style>
+body{background:#c4693a}
+.surface{background:radial-gradient(ellipse 80% 60% at 50% 55%,#d98450,#a44f25 85%)}
+.surface .ondes{position:absolute;inset:0;background:repeating-radial-gradient(circle at 50% 62%,rgba(255,255,255,.05) 0 2px,transparent 2px 70px)}
+/* ---- post 540×675 ---- */
+.post{position:absolute;width:540px;height:675px;overflow:hidden;font-family:Fraunces}
+.p-cafe{background:#f4e9d8;color:#2b1a12}
+.p-cafe .tasse{position:absolute;left:44%;top:56px;transform:translateX(-50%);width:310px;height:310px;border-radius:50%;background:#fffaf2;box-shadow:0 18px 40px rgba(43,26,18,.22),inset 0 0 0 14px #f8efe2}
+.p-cafe .tasse::before{content:"";position:absolute;inset:44px;border-radius:50%;background:radial-gradient(circle at 50% 55%,#c28a5a 0 18%,#8a4f2a 19% 40%,#5a2e17 41% 100%)}
+.p-cafe .tasse::after{content:"";position:absolute;right:-58px;top:118px;width:80px;height:94px;border-radius:0 50px 50px 0;border:16px solid #fffaf2;border-left:none}
+.p-cafe .coeur{position:absolute;left:44%;top:218px;transform:translate(-50%,-50%) rotate(-45deg);width:60px;height:60px;background:#f3dcc0;z-index:2}
+.p-cafe .coeur::before,.p-cafe .coeur::after{content:"";position:absolute;width:60px;height:60px;border-radius:50%;background:#f3dcc0}
+.p-cafe .coeur::before{top:-30px;left:0}.p-cafe .coeur::after{left:30px;top:0}
+.p-cafe small{position:absolute;left:0;right:0;top:405px;text-align:center;font:600 16px SpaceG;letter-spacing:.34em;text-transform:uppercase;color:#c8642c}
+.p-cafe h3{position:absolute;left:0;right:0;top:440px;text-align:center;font:italic 400 58px/1 Fraunces}
+.p-cafe p{position:absolute;left:0;right:0;top:584px;text-align:center;font:500 20px SpaceG;color:#6d5443}
+.p-atelier{background:#2b1a12;color:#f4e9d8;padding:56px 50px}
+.p-atelier small{font:700 18px SpaceG;letter-spacing:.3em;text-transform:uppercase;color:#e39a5e}
+.p-atelier h3{font:800 104px/.88 Fraunces;letter-spacing:-.04em;margin-top:30px}
+.p-atelier h3 i{font-weight:400;color:#e39a5e}
+.p-atelier .bas{position:absolute;left:50px;right:50px;bottom:56px;display:flex;justify-content:space-between;align-items:flex-end}
+.p-atelier .bas b{font:700 30px SpaceG;line-height:1.2}
+.p-atelier .bas span{font:500 18px SpaceG;color:#c9b59d}
+.p-atelier .grain-c{position:absolute;right:-60px;top:250px;width:260px;height:340px;border-radius:50%;background:#7a3e1c;transform:rotate(30deg);opacity:.9}
+.p-atelier .grain-c::after{content:"";position:absolute;left:50%;top:8%;bottom:8%;width:14px;margin-left:-7px;border-radius:10px;background:#2b1a12;transform:skewY(10deg)}
+.p-ocre{background:#c8642c;color:#fff4e6;display:flex;flex-direction:column;justify-content:center;padding:60px}
+.p-ocre q{font:italic 400 60px/1.05 Fraunces;quotes:"« " " »"}
+.p-ocre span{margin-top:34px;font:700 18px SpaceG;letter-spacing:.3em;text-transform:uppercase}
+.p-sauge{background:#8d9a7a;color:#22180f;display:grid;place-items:center;text-align:center}
+.p-sauge h3{font:800 86px/.9 Fraunces;letter-spacing:-.03em}
+.p-sauge p{font:600 18px SpaceG;letter-spacing:.3em;text-transform:uppercase;margin-top:20px}
+.p-motif{background:#f4e9d8;background-image:radial-gradient(ellipse 22px 30px at 50% 50%,#7a3e1c 98%,transparent 100%);background-size:90px 90px}
+.p-motif .pastille{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:330px;height:330px;border-radius:50%;background:#2b1a12;color:#f4e9d8;display:grid;place-items:center;text-align:center;font:italic 400 52px/1 Fraunces}
+.p-motif .pastille small{display:block;font:700 15px SpaceG;letter-spacing:.3em;font-style:normal;color:#e39a5e;margin-top:14px}
+/* ---- téléphone ---- */
+.tel{left:330px;top:600px}
+.prof{padding:6px 26px 0;color:#1d1714}
+.prof .l1{display:flex;align-items:center;justify-content:space-between;font:700 22px Inter;margin:4px 0 14px}
+.prof .av{width:98px;height:98px;border-radius:50%;background:#2b1a12;border:3px solid #fff;box-shadow:0 0 0 3px #c8642c;display:grid;place-items:center;color:#f4e9d8;font:italic 400 44px Fraunces}
+.prof .l2{display:flex;gap:18px;align-items:center}
+.prof .nom b{display:block;font:700 21px Inter}.prof .nom span{font:500 16px Inter;color:#6b625c}
+.prof .bio{font:500 16px/1.4 Inter;margin:14px 0 14px;color:#2a2421}
+.prof .btns{display:flex;gap:8px}.prof .btns div{flex:1;height:40px;border-radius:10px;background:#eee8e3;display:grid;place-items:center;font:700 15px Inter}
+.prof .btns div:first-child{background:#c8642c;color:#fff}
+.onglets{display:flex;margin-top:16px;border-top:1px solid #e6e0db}.onglets div{flex:1;height:44px;display:grid;place-items:center}.onglets div:first-child{border-top:2px solid #1d1714}
+.onglets i{width:20px;height:20px;border:2px solid #1d1714;border-radius:3px;opacity:.8}
+.grille{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.case{position:relative;aspect-ratio:4/5;overflow:hidden}
+.case .post{transform:scale(.2463);transform-origin:0 0}
+/* posts flottants */
+.f1{left:20px;top:830px;transform:rotate(-8deg) scale(.56);transform-origin:0 0;z-index:3}
+.f2{left:740px;top:640px;transform:rotate(7deg) scale(.53);transform-origin:0 0;z-index:3}
+.f3{left:730px;top:1150px;transform:rotate(-5deg) scale(.5);transform-origin:0 0;z-index:3}
+.ombre{box-shadow:0 30px 60px -10px rgba(60,20,5,.55),0 10px 20px rgba(60,20,5,.25)}
+</style></head><body>
+<div class="surface grain"><div class="ondes"></div><div class="lumiere"></div></div>
+<div class="titre"><small>04 · Réseaux sociaux</small><h1>Des posts<br>qu'on <em>remarque.</em></h1></div>
+<div class="objets">
+ <div class="tel"><div class="ilot"></div><div class="ecran">
+  <div class="barre-etat"><span>9:41</span><span>●●● ▮</span></div>
+  <div class="prof">
+   <div class="l1"><span>brulerie.ocre</span><span>☰</span></div>
+   <div class="l2"><div class="av">O</div><div class="nom"><b>Brûlerie Ocre</b><span>Torréfacteur · café de spécialité</span></div></div>
+   <div class="bio">Torréfié ici, chaque semaine ☕<br>Grains, moulu, dégustations le samedi.</div>
+   <div class="btns"><div>Suivre</div><div>Message</div></div>
+  </div>
+  <div class="onglets"><div><i></i></div><div><i style="border-radius:50%"></i></div><div><i></i></div></div>
+  <div class="grille" id="grille"></div>
+ </div></div>
+ <div class="post p-atelier f1 ombre" id="m1"></div>
+ <div class="post p-cafe f2 ombre" id="m2"></div>
+ <div class="post p-ocre f3 ombre" id="m3"></div>
+</div>
+<div class="mention" style="top:1640px">Exemple · commerce imaginaire</div>
+<template id="t-cafe"><div class="tasse"></div><div class="coeur"></div><small>Le café du mois</small><h3>Fruits rouges<br>& cacao</h3><p>En grains ou moulu pour vous</p></template>
+<template id="t-atelier"><small>Atelier dégustation</small><h3>Le <i>samedi</i><br>matin</h3><div class="grain-c"></div><div class="bas"><b>Apprenez à<br>goûter le café</b><span>Places limitées</span></div></template>
+<template id="t-ocre"><q>Torréfié ici, chaque semaine.</q><span>Brûlerie Ocre</span></template>
+<template id="t-sauge"><div><h3>Nouveau<br>moulin</h3><p>Mouture à la demande</p></div></template>
+<template id="t-motif"><div class="pastille"><div>Bienvenue<small>Brûlerie Ocre</small></div></div></template>
+<script>
+const T=id=>document.getElementById('t-'+id).innerHTML;
+[['m1','atelier'],['m2','cafe'],['m3','ocre']].forEach(([e,t])=>document.getElementById(e).innerHTML=T(t));
+const g=document.getElementById('grille');
+['cafe','atelier','ocre','sauge','motif','cafe','ocre','sauge','atelier'].forEach((t,i)=>{const c=document.createElement('div');c.className='case';
+ const p=document.createElement('div');p.className='post p-'+t;p.innerHTML=T(t);
+ if(i==5){p.style.background='#2b1a12';p.style.color='#f4e9d8'}
+ if(i==6){p.style.background='#2b1a12'}
+ c.appendChild(p);g.appendChild(c)});
+document.body.className=location.hash.slice(1).split(',').join(' ');
+</script>
+</body></html>

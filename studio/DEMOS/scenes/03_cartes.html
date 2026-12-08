@@ -1,0 +1,48 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><link rel="stylesheet" href="demo.css">
+<style>
+body{background:#1b1b1d}
+.surface{background:radial-gradient(ellipse 90% 70% at 40% 45%,#3a3836,#161517 80%)}
+.scene3d{position:absolute;inset:0;perspective:1800px}
+.carte{position:absolute;width:620px;height:401px;border-radius:10px;overflow:hidden;transform-style:preserve-3d}
+.or{background:linear-gradient(100deg,#8a6a2f 0%,#e9cf8f 22%,#b48a3e 40%,#f6e3ae 55%,#9c7534 75%,#d9b56a 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* recto noir */
+.recto{background:#121113;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.recto::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 30% 20%,rgba(255,255,255,.07),transparent 60%)}
+.mono{width:110px;height:110px;border-radius:50%;border:2.5px solid #c9a356;display:grid;place-items:center;margin-bottom:26px;box-shadow:0 0 0 7px #121113,0 0 0 8.5px rgba(201,163,86,.5)}
+.mono span{font:700 62px Playfair;line-height:1}
+.recto h2{font:700 64px Playfair;letter-spacing:.32em;margin-right:-.32em}
+.recto p{font:500 17px Jost;letter-spacing:.5em;color:#b9b2a6;margin-top:12px;margin-right:-.5em;text-transform:uppercase}
+/* verso sable */
+.verso{background:#e9e1d3;color:#1a191b;padding:52px 56px;display:flex;flex-direction:column;justify-content:space-between}
+.verso .h{display:flex;justify-content:space-between;align-items:flex-start}
+.verso .nom{font:700 40px Playfair;letter-spacing:.18em}
+.verso .nom small{display:block;font:italic 500 22px Playfair;letter-spacing:0;color:#8a6a2f;margin-top:4px}
+.verso .m{width:62px;height:62px;border-radius:50%;background:#121113;display:grid;place-items:center}
+.verso .m span{font:700 34px Playfair}
+.verso ul{list-style:none;font:500 21px Jost;letter-spacing:.04em}
+.verso li{display:flex;gap:16px;align-items:center;margin-top:10px}
+.verso li i{width:26px;height:2px;background:#8a6a2f;display:inline-block}
+/* placement 3D */
+.c1{left:250px;top:640px;transform:rotateX(38deg) rotateZ(-24deg);z-index:1}
+.c1b{left:254px;top:648px;transform:rotateX(38deg) rotateZ(-24deg) translateZ(-4px);z-index:0;background:#0d0c0e}
+.c1c{left:258px;top:656px;transform:rotateX(38deg) rotateZ(-24deg) translateZ(-8px);z-index:0;background:#0d0c0e}
+.c2{left:180px;top:1040px;transform:rotateX(38deg) rotateZ(14deg);z-index:2}
+.c3{left:520px;top:1160px;transform:rotateX(38deg) rotateZ(-6deg);z-index:3}
+.ombre3d{box-shadow:0 2px 2px rgba(0,0,0,.5),0 30px 60px -10px rgba(0,0,0,.7),0 80px 120px -30px rgba(0,0,0,.6)}
+.brillance::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.18) 45%,rgba(255,255,255,0) 60%);pointer-events:none}
+.titre{top:260px}
+</style></head><body>
+<div class="surface grain"><div class="matiere"></div><div class="lumiere"></div></div>
+<div class="titre"><small>03 · Cartes de visite</small><h1>Une carte<br>qui fait <em>effet.</em></h1></div>
+<div class="objets"><div class="scene3d">
+ <div class="carte recto c1c ombre3d"></div><div class="carte recto c1b"></div>
+ <div class="carte recto c1 brillance"><div class="mono"><span class="or">É</span></div><h2 class="or">ÉBÈNE</h2><p>Coiffure · Barbier</p></div>
+ <div class="carte verso c2 ombre3d brillance">
+  <div class="h"><div class="nom">ÉBÈNE<small>Studio de coiffure</small></div><div class="m"><span class="or">É</span></div></div>
+  <ul><li><i></i>Sur rendez-vous</li><li><i></i>06 •• •• •• ••</li><li><i></i>@studio.ebene</li></ul>
+ </div>
+ <div class="carte recto c3 ombre3d brillance"><div class="mono"><span class="or">É</span></div><h2 class="or">ÉBÈNE</h2><p>Coiffure · Barbier</p></div>
+</div></div>
+<div class="mention" style="top:1680px">Exemple · commerce imaginaire</div>
+<script>document.body.className=location.hash.slice(1).split(',').join(' ')</script>
+</body></html>

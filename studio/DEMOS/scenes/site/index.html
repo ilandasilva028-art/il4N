@@ -1,0 +1,115 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les Jardins de Clémence · exemple</title><meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Fraunces;font-weight:400;src:url(../../fonts/fraunces-latin-400-normal.woff2)}
+@font-face{font-family:Fraunces;font-style:italic;src:url(../../fonts/fraunces-latin-400-italic.woff2)}
+@font-face{font-family:Fraunces;font-weight:600;src:url(../../fonts/fraunces-latin-600-normal.woff2)}
+@font-face{font-family:Jost;font-weight:400;src:url(../../fonts/jost-latin-400-normal.woff2)}
+@font-face{font-family:Jost;font-weight:500;src:url(../../fonts/jost-latin-500-normal.woff2)}
+:root{--vert:#2f4a35;--sauge:#a9b98f;--creme:#f5f0e4;--terre:#c9773f;--encre:#1f2a22}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font:400 17px/1.6 Jost,sans-serif;color:var(--encre);background:var(--creme)}
+a{color:inherit;text-decoration:none}
+.w{max-width:1180px;margin:0 auto;padding:0 28px}
+.demo{background:#ffe27a;text-align:center;font:500 13px Jost;padding:6px}
+header{position:sticky;top:0;z-index:9;background:rgba(245,240,228,.94);backdrop-filter:blur(8px);border-bottom:1px solid #e2dccb}
+header .w{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:12px;font:600 22px Fraunces;color:var(--vert)}
+.logo i{width:40px;height:40px;border-radius:50% 50% 50% 0;background:var(--vert);transform:rotate(-45deg);display:block}
+.logo small{display:block;font:500 11px Jost;letter-spacing:.3em;text-transform:uppercase;color:var(--terre)}
+nav{display:flex;gap:30px;font-weight:500;font-size:15px}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;background:var(--terre);color:#fff;font:500 15px Jost;padding:13px 24px;border-radius:40px}
+.btn.l{background:transparent;color:var(--vert);box-shadow:inset 0 0 0 1.5px var(--vert)}
+.hero{background:var(--vert);color:var(--creme);overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;min-height:560px;padding-top:40px;padding-bottom:40px}
+.sur{font:500 13px Jost;letter-spacing:.3em;text-transform:uppercase;color:var(--sauge)}
+h1{font:400 64px/1.02 Fraunces;margin:18px 0 22px;letter-spacing:-.02em}
+h1 em{color:#e7b27f}
+.hero p{font-size:19px;color:#d8dfcf;max-width:470px}
+.hero .ctas{display:flex;gap:14px;margin-top:30px}
+.hero .ctas .l{color:var(--creme);box-shadow:inset 0 0 0 1.5px rgba(245,240,228,.6)}
+.illu{border-radius:220px 220px 24px 24px;overflow:hidden;aspect-ratio:4/4.3;box-shadow:0 30px 60px rgba(0,0,0,.3)}
+.illu svg{display:block;width:100%;height:100%}
+section{padding:90px 0}
+h2{font:400 44px/1.1 Fraunces;letter-spacing:-.01em;max-width:620px}
+h2 em{color:var(--terre)}
+.cartes{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px}
+.c{background:#fff;border-radius:22px;padding:30px 26px;border:1px solid #e6e0cf}
+.c .ic{width:54px;height:54px;border-radius:16px;background:#eaf0df;display:grid;place-items:center;margin-bottom:20px}
+.c h3{font:600 22px Fraunces;margin-bottom:6px}
+.c p{font-size:15px;color:#5d655a}
+.real{background:#ece5d3}
+.galerie{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:16px;margin-top:40px}
+.galerie div{border-radius:20px;overflow:hidden;aspect-ratio:1/1.05}
+.galerie div:first-child{grid-row:span 2;aspect-ratio:auto}
+.galerie svg{width:100%;height:100%;display:block}
+.contact .w{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.form{background:#fff;border-radius:24px;padding:34px;border:1px solid #e6e0cf}
+.form label{display:block;font:500 14px Jost;margin:0 0 6px}
+.form div{height:48px;border-radius:12px;background:#f6f3ea;border:1px solid #e3dccb;margin-bottom:16px}
+footer{background:var(--encre);color:#b9c2b2;font-size:14px;padding:30px 0}
+footer .w{display:flex;justify-content:space-between}
+@media(max-width:700px){
+ nav,header .btn{display:none}
+ .hero .w{grid-template-columns:1fr;padding-top:34px}
+ .hero .ctas{gap:10px}.hero .btn{padding:12px 18px;font-size:14px}
+ h1{font-size:44px}
+ .cartes{grid-template-columns:1fr 1fr;gap:12px}.c{padding:20px 16px}.c h3{font-size:18px}
+ .galerie{grid-template-columns:1fr 1fr}.galerie div:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:1.4/1}
+ .contact .w{grid-template-columns:1fr}
+ h2{font-size:34px} section{padding:60px 0}
+ footer .w{flex-direction:column;gap:6px}
+}
+</style></head><body>
+<div class="demo">Exemple · commerce imaginaire · site réalisé par IL4N STUDIO</div>
+<header><div class="w">
+ <a class="logo" href="#"><i></i><span>Les Jardins de Clémence<small>Paysagiste</small></span></a>
+ <nav><a>Services</a><a>Réalisations</a><a>Méthode</a><a>Contact</a></nav>
+ <a class="btn">Demander un devis</a>
+</div></header>
+<div class="hero"><div class="w">
+ <div>
+  <div class="sur">Paysagiste · Vaucluse</div>
+  <h1>Des extérieurs<br>où l'on a <em>envie de vivre.</em></h1>
+  <p>Création, entretien et embellissement de jardins, terrasses et espaces verts. On imagine votre jardin avec vous, puis on s'occupe de tout.</p>
+  <div class="ctas"><a class="btn">Demander un devis</a><a class="btn l">Voir nos jardins</a></div>
+ </div>
+ <div class="illu"><svg viewBox="0 0 400 430" preserveAspectRatio="xMidYMid slice">
+  <rect width="400" height="430" fill="#f2c98f"/>
+  <circle cx="270" cy="150" r="70" fill="#f7e3b5"/>
+  <path d="M0 250 C80 200 160 215 240 190 C300 172 350 180 400 160 L400 430 L0 430Z" fill="#b7a5c9"/>
+  <path d="M0 290 C90 250 190 270 270 240 C330 220 370 230 400 215 L400 430 L0 430Z" fill="#8fa27a"/>
+  <path d="M0 330 C120 300 230 320 400 280 L400 430 L0 430Z" fill="#5e7a52"/>
+  <g fill="#7b68a6"><rect x="0" y="360" width="400" height="70" fill="#4a6542"/>
+   <path d="M20 360 q8 -22 16 0z M50 362 q8 -22 16 0z M80 360 q8 -22 16 0z M110 362 q8 -22 16 0z M140 360 q8 -22 16 0z M170 362 q8 -22 16 0z M200 360 q8 -22 16 0z M230 362 q8 -22 16 0z M260 360 q8 -22 16 0z M290 362 q8 -22 16 0z M320 360 q8 -22 16 0z M350 362 q8 -22 16 0z M380 360 q8 -22 16 0z"/></g>
+  <g fill="#2f4a35"><path d="M300 330 C292 280 296 220 306 190 C316 220 320 280 312 330Z"/><path d="M335 336 C329 296 331 250 339 226 C347 250 349 296 343 336Z"/><path d="M80 320 C74 284 76 240 84 218 C92 240 94 284 88 320Z"/></g>
+  <path d="M150 430 C170 380 200 350 230 340 C210 370 200 400 205 430Z" fill="#e8d9b8"/>
+ </svg></div>
+</div></div>
+<section><div class="w">
+ <div class="sur" style="color:var(--terre)">Nos services</div>
+ <h2>Un seul interlocuteur, <em>de l'idée à l'entretien.</em></h2>
+ <div class="cartes">
+  <div class="c"><div class="ic">🌿</div><h3>Création</h3><p>Plans, plantations, massifs et allées.</p></div>
+  <div class="c"><div class="ic">✂️</div><h3>Entretien</h3><p>Tonte, taille et soins au fil des saisons.</p></div>
+  <div class="c"><div class="ic">💧</div><h3>Arrosage</h3><p>Systèmes goutte-à-goutte économes.</p></div>
+  <div class="c"><div class="ic">🪵</div><h3>Terrasses</h3><p>Bois, pierre, pergolas et clôtures.</p></div>
+ </div>
+</div></section>
+<section class="real"><div class="w">
+ <div class="sur" style="color:var(--terre)">Réalisations</div>
+ <h2>Quelques jardins <em>imaginés ensemble.</em></h2>
+ <div class="galerie">
+  <div><svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice"><rect width="300" height="400" fill="#cfe0c0"/><rect y="250" width="300" height="150" fill="#7f9a6a"/><path d="M120 400 L150 250 L180 250 L210 400Z" fill="#e6d5b0"/><g fill="#2f4a35"><ellipse cx="60" cy="230" rx="45" ry="60"/><ellipse cx="250" cy="220" rx="50" ry="70"/></g><g fill="#9a83c4"><circle cx="40" cy="300" r="14"/><circle cx="70" cy="310" r="12"/><circle cx="240" cy="300" r="14"/><circle cx="268" cy="312" r="12"/></g></svg></div>
+  <div><svg viewBox="0 0 200 210" preserveAspectRatio="xMidYMid slice"><rect width="200" height="210" fill="#f0d6ad"/><rect y="130" width="200" height="80" fill="#c9a27a"/><g stroke="#8d6a4a" stroke-width="3"><line x1="0" y1="150" x2="200" y2="150"/><line x1="0" y1="175" x2="200" y2="175"/></g><rect x="60" y="60" width="80" height="70" fill="#2f4a35" rx="40"/></svg></div>
+  <div><svg viewBox="0 0 200 210" preserveAspectRatio="xMidYMid slice"><rect width="200" height="210" fill="#b9cfe0"/><ellipse cx="100" cy="150" rx="90" ry="40" fill="#6fa3c7"/><g fill="#4a6542"><circle cx="30" cy="110" r="30"/><circle cx="175" cy="105" r="34"/></g></svg></div>
+  <div><svg viewBox="0 0 200 210" preserveAspectRatio="xMidYMid slice"><rect width="200" height="210" fill="#e7dcc6"/><g fill="#5e7a52"><circle cx="50" cy="150" r="40"/><circle cx="110" cy="140" r="46"/><circle cx="165" cy="155" r="36"/></g><g fill="#c9773f"><circle cx="70" cy="120" r="7"/><circle cx="130" cy="110" r="7"/><circle cx="160" cy="135" r="6"/></g></svg></div>
+  <div><svg viewBox="0 0 200 210" preserveAspectRatio="xMidYMid slice"><rect width="200" height="210" fill="#2f4a35"/><g fill="#a9b98f"><path d="M100 200 C60 150 60 80 100 20 C140 80 140 150 100 200Z"/></g><line x1="100" y1="200" x2="100" y2="40" stroke="#2f4a35" stroke-width="4"/></svg></div>
+ </div>
+</div></section>
+<section class="contact"><div class="w">
+ <div><div class="sur" style="color:var(--terre)">Contact</div><h2>Parlons de <em>votre jardin.</em></h2><p style="margin-top:18px;color:#5d655a">Décrivez votre projet, on vous rappelle pour en discuter.</p></div>
+ <div class="form"><label>Nom</label><div></div><label>Téléphone</label><div></div><label>Votre projet</label><div style="height:90px"></div><a class="btn" style="width:100%;justify-content:center">Envoyer</a></div>
+</div></section>
+<footer><div class="w"><span>Les Jardins de Clémence · exemple fictif</span><span>Site réalisé par IL4N STUDIO</span></div></footer>
+</body></html>

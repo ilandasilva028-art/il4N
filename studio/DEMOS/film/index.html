@@ -1,0 +1,96 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:700;src:url(../fonts/Inter-700.ttf)}
+@font-face{font-family:Inter;font-weight:900;src:url(../fonts/Inter-900.ttf)}
+@font-face{font-family:Inter;font-weight:500;src:url(../fonts/Inter-500.ttf)}
+@font-face{font-family:Gelasio;font-style:italic;src:url(../fonts/Gelasio-Italic-400.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#111018}
+.plan{position:absolute;inset:0;overflow:hidden;will-change:transform}
+.calque{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:50% 55%}
+.nuit{background:#111018}
+.nuit::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 90% 60% at 50% 40%,rgba(214,169,106,.13),transparent 70%)}
+.grain{position:absolute;inset:0;opacity:.18;mix-blend-mode:overlay;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* intro */
+.l{position:absolute;left:90px;right:90px;color:#fffdf8;font:900 132px/0.95 Inter;letter-spacing:-.05em}
+.l em{font:italic 400 150px Gelasio;color:#d6a96a;letter-spacing:-.02em}
+.mot{position:absolute;left:0;right:0;top:1120px;text-align:center;font:900 150px Inter;letter-spacing:-.05em;color:#fffdf8;opacity:0}
+.mot.or{color:#d6a96a;font:italic 400 160px Gelasio}
+.compteur{position:absolute;left:90px;top:1330px;font:700 26px Inter;letter-spacing:.3em;color:#d6a96a;opacity:0}
+/* mention */
+.mention{position:absolute;right:80px;top:262px;font:700 18px Inter;letter-spacing:.06em;color:#fffdf8;background:rgba(17,16,24,.55);padding:8px 16px;border-radius:40px;white-space:nowrap;z-index:50;opacity:0}
+/* fin */
+.fin{display:flex;flex-direction:column;align-items:center}
+.fin img{position:absolute;left:50%;top:560px;width:560px;margin-left:-280px}
+.fin .acc{position:absolute;top:900px;left:0;right:0;text-align:center;font:italic 400 76px Gelasio;color:#d6a96a}
+.fin .ligne{position:absolute;top:1060px;left:0;right:0;text-align:center;font:500 34px Inter;color:#cfc8bb}
+.fin .cta{position:absolute;top:1180px;left:50%;transform:translateX(-50%);background:#d6a96a;color:#111018;font:900 46px Inter;letter-spacing:-.02em;padding:26px 52px;border-radius:80px;white-space:nowrap}
+.fin .url{position:absolute;top:1360px;left:0;right:0;text-align:center;font:700 26px Inter;letter-spacing:.12em;color:#8f887c}
+</style></head><body>
+<div id="film"></div>
+<script>
+const B=60/128, BAR=4*B;
+const SC=['01_flyer','02_menu','03_cartes','04_reseaux','05_identite','06_site'];
+const T0=8*B, DS=6*B, TFIN=T0+6*DS, DUREE=TFIN+8*B;   // 3.75 · 2.8125/scène · fin 20.625 → 24.375
+const R='../rendus/film/';
+const f=document.getElementById('film');
+const el=(h)=>{const d=document.createElement('div');d.innerHTML=h.trim();return d.firstChild};
+// intro
+const intro=el(`<div class="plan nuit"><div class="grain"></div>
+ <div class="l" id="i1" style="top:520px">Votre<br>commerce</div>
+ <div class="l" id="i2" style="top:780px">mérite une</div>
+ <div class="l" id="i3" style="top:905px"><em>image pro.</em></div>
+ <div class="mot" id="mot"></div></div>`);
+f.appendChild(intro);
+const plans=SC.map(n=>{const p=el(`<div class="plan"><img class="calque fond" src="${R}${n}__fond.png"><img class="calque obj" src="${R}${n}__objets-seuls.png"><img class="calque tit" src="${R}${n}__titre-seul.png"></div>`);f.appendChild(p);return p});
+const fin=el(`<div class="plan nuit fin"><div class="grain"></div><img src="../../CLIENTS/IL4N-STUDIO/LOGO/il4n_logo_blanc.svg" id="flogo">
+ <div class="acc" id="facc">Faites bonne impression.</div>
+ <div class="ligne" id="fl">Maquette d'abord, vous validez avant de payer.</div>
+ <div class="cta" id="fcta">Écrivez-moi en privé ↗</div><div class="url" id="furl">IL4NSTUDIO.NETLIFY.APP</div></div>`);
+f.appendChild(fin);
+const mention=el(`<div class="mention">Exemples · commerces imaginaires</div>`);f.appendChild(mention);
+
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const eo=x=>1-Math.pow(1-cl(x),4);           // ease out
+const eio=x=>{x=cl(x);return x<.5?8*x**4:1-Math.pow(-2*x+2,4)/2};
+const back=x=>{x=cl(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const W=0.13; // demi-durée du whip
+function poser(p,y,blur){p.style.transform=`translateY(${y}px)`;p.style.filter=blur>0.3?`blur(${blur}px)`:'none';p.style.visibility='visible'}
+function cacher(p){p.style.visibility='hidden'}
+// coupes : intro→1, 1→2, …, 6→fin
+const coupes=[T0,...SC.map((_,i)=>T0+(i+1)*DS)];
+const seq=[intro,...plans,fin];
+window.setTime=function(t){
+ // position de chaque plan (whip vertical : le plan sortant monte, l'entrant arrive par le bas)
+ seq.forEach((p,i)=>{
+  const debut=i==0?-1:coupes[i-1], finp=i==seq.length-1?1e9:coupes[i];
+  if(t<debut-W||t>finp+W){cacher(p);return}
+  let y=0,bl=0;
+  if(i>0&&t<debut+W){const q=eio((t-(debut-W))/(2*W));y=(1-q)*1920;bl=Math.sin(Math.PI*q)*28}
+  if(t>finp-W){const q=eio((t-(finp-W))/(2*W));y=-q*1920;bl=Math.sin(Math.PI*q)*28}
+  poser(p,y,bl);p.style.zIndex=i;
+ });
+ // intro
+ const ia=[[ 'i1',0],[ 'i2',2*B],[ 'i3',3*B]];
+ ia.forEach(([id,s])=>{const e=document.getElementById(id),k=t-s+0.06;const q=eo(k/0.32);
+  e.style.opacity=k<0?0:1;e.style.transform=`translateY(${(1-q)*70}px) scale(${1.12-0.12*q})`;e.style.transformOrigin='0 50%'});
+ const mots=['Flyers','Menus','Cartes','Posts','Logos','Sites'],m=document.getElementById('mot');
+ const km=Math.floor((t-5*B)/(B/2));
+ if(t>=5*B&&km<6){m.textContent=mots[km];m.className='mot'+(km%2?' or':'');m.style.opacity=1;const k=(t-5*B)-km*B/2;m.style.transform=`scale(${1.18-0.18*eo(k/0.15)})`}else m.style.opacity=0;
+ 
+ // plans services
+ plans.forEach((p,i)=>{const s=coupes[i],k=t-s;const [fd,ob,ti]=p.children;
+  fd.style.transform=`scale(${1.08-0.06*eo(k/DS)})`;
+  const q=back(k/0.62);ob.style.transform=`translateY(${(1-q)*240}px) scale(${0.9+0.1*cl(q,0,1.2)+0.035*cl((k-0.6)/DS)}) rotate(${(1-q)*-3}deg)`;
+  const qt=eo((k-0.08)/0.45);ti.style.opacity=cl((k-0.08)/0.2);ti.style.transform=`translateX(${(1-qt)*-90}px)`});
+ mention.style.opacity=(t>T0+0.25&&t<TFIN-0.1)?1:0;
+ // fin
+ const k=t-TFIN;const g=id=>document.getElementById(id);
+ [['flogo',0.05,60],['facc',0.35,40],['fl',0.6,30],['fcta',0.9,0],['furl',1.1,20]].forEach(([id,s,dy])=>{const e=g(id),q=eo((k-s)/0.45);
+  e.style.opacity=cl((k-s)/0.25);
+  e.style.transform=(id=='fcta'?'translateX(-50%) ':'')+`translateY(${(1-q)*dy}px)`+(id=='fcta'?` scale(${0.85+0.15*back((k-s)/0.5)})`:'');});
+};
+window.DUREE=DUREE;window.COUPES=coupes;window.B=B;
+setTime(+(location.hash.slice(1)||0));
+</script></body></html>

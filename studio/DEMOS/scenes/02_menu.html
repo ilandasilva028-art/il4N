@@ -1,0 +1,80 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><link rel="stylesheet" href="demo.css">
+<style>
+body{background:#6b4a2e}
+.surface{background:linear-gradient(170deg,#8a6240,#5a3c24)}
+.bois{position:absolute;inset:0;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1080' height='1920'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004 .09' numOctaves='3' seed='3'/%3E%3CfeColorMatrix values='0 0 0 0 .18 0 0 0 0 .1 0 0 0 0 .04 0 0 0 1.1 -.35'/%3E%3C/filter%3E%3Crect width='1080' height='1920' filter='url(%23w)'/%3E%3C/svg%3E");
+ opacity:.85;mix-blend-mode:multiply}
+.planches{position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 268px,rgba(30,16,6,.55) 268px 270px,rgba(255,220,180,.08) 270px 272px)}
+.carte{position:absolute;width:470px;height:1000px;overflow:hidden}
+/* couverture */
+.couv{left:40px;top:640px;transform:rotate(-9deg);background:#46552a;color:#f3ead2;z-index:1;display:flex;flex-direction:column;align-items:center;padding-top:120px;text-align:center}
+.couv .cadre{position:absolute;inset:22px;border:2px solid rgba(214,184,116,.7)}
+.couv .cadre::after{content:"";position:absolute;inset:8px;border:1px solid rgba(214,184,116,.4)}
+.couv small{font:500 19px Jost;letter-spacing:.42em;text-transform:uppercase;color:#d6b874}
+.couv h2{font:italic 400 96px/.92 Fraunces;margin:26px 0 20px;letter-spacing:-.02em}
+.couv .bp{font:500 22px Jost;letter-spacing:.3em;text-transform:uppercase}
+.couv svg{margin-top:60px}
+.couv .annee{position:absolute;bottom:70px;font:500 18px Jost;letter-spacing:.35em;color:#d6b874}
+/* intérieur */
+.inter{left:470px;top:600px;transform:rotate(5deg);background:#f7f1e3;color:#2d2a1f;z-index:2;padding:70px 56px}
+.inter .entete{text-align:center;margin-bottom:34px}
+.inter .entete b{display:block;font:italic 400 52px Fraunces;color:#46552a}
+.inter .entete span{font:500 15px Jost;letter-spacing:.4em;text-transform:uppercase;color:#9a7b3c}
+.inter h4{display:flex;align-items:center;gap:16px;font:500 17px Jost;letter-spacing:.38em;text-transform:uppercase;color:#9a7b3c;margin:30px 0 14px}
+.inter h4::before,.inter h4::after{content:"";flex:1;height:1px;background:#cdbb8f}
+.plat{display:flex;justify-content:space-between;gap:12px;margin:12px 0}
+.plat b{font:600 23px Fraunces;display:block}
+.plat i{font:400 17px Jost;color:#6c6553;font-style:normal}
+.plat em{font:600 23px Fraunces;font-style:normal;color:#46552a}
+.inter .sign{text-align:center;margin-top:34px;font:italic 400 20px Fraunces;color:#6c6553}
+.branche{position:absolute;filter:drop-shadow(0 14px 10px rgba(0,0,0,.35));z-index:4}
+</style></head><body>
+<div class="surface"><div class="bois"></div><div class="planches"></div><div class="lumiere"></div></div>
+<div class="titre"><small>02 · Menus</small><h1>Des menus<br><em>appétissants.</em></h1></div>
+<div class="objets">
+ <div class="carte couv pose reflet">
+  <div class="cadre"></div>
+  <small>Bistrot provençal</small>
+  <h2>Maison<br>Olivette</h2>
+  <div class="bp">— La carte —</div>
+  <svg width="240" height="200" viewBox="0 0 240 200" fill="none" stroke="#d6b874" stroke-width="2.4" stroke-linecap="round">
+   <path d="M20 180 C80 140 140 90 220 20"/>
+   <g fill="#d6b874" stroke="none">
+    <ellipse cx="60" cy="140" rx="30" ry="9" transform="rotate(-60 60 140)"/><ellipse cx="78" cy="146" rx="30" ry="9" transform="rotate(10 78 146)"/>
+    <ellipse cx="100" cy="112" rx="32" ry="9" transform="rotate(-70 100 112)"/><ellipse cx="122" cy="116" rx="32" ry="9" transform="rotate(0 122 116)"/>
+    <ellipse cx="142" cy="80" rx="30" ry="8.5" transform="rotate(-75 142 80)"/><ellipse cx="164" cy="82" rx="30" ry="8.5" transform="rotate(-8 164 82)"/>
+    <ellipse cx="190" cy="48" rx="26" ry="8" transform="rotate(-50 190 48)"/>
+   </g>
+   <g fill="#f3ead2" stroke="none"><ellipse cx="92" cy="150" rx="11" ry="14"/><ellipse cx="152" cy="104" rx="10" ry="13"/></g>
+  </svg>
+  <div class="annee">Cuisine du marché</div>
+ </div>
+ <div class="carte inter pose reflet">
+  <div class="entete"><b>Maison Olivette</b><span>Cuisine du marché</span></div>
+  <h4>Entrées</h4>
+  <div class="plat"><div><b>Tapenade maison</b><i>pain grillé, huile d'olive</i></div><em>7</em></div>
+  <div class="plat"><div><b>Velouté de potimarron</b><i>crème de noisette</i></div><em>8</em></div>
+  <h4>Plats</h4>
+  <div class="plat"><div><b>Daube provençale</b><i>polenta crémeuse</i></div><em>19</em></div>
+  <div class="plat"><div><b>Dorade rôtie</b><i>fenouil confit, citron</i></div><em>21</em></div>
+  <div class="plat"><div><b>Risotto aux cèpes</b><i>parmesan affiné</i></div><em>17</em></div>
+  <h4>Desserts</h4>
+  <div class="plat"><div><b>Tarte au citron</b><i>meringue flambée</i></div><em>8</em></div>
+  <div class="plat"><div><b>Navettes & glace</b><i>thym et miel</i></div><em>7</em></div>
+  <div class="sign">Fait maison, selon le marché</div>
+ </div>
+ <svg class="branche" style="left:640px;top:1640px;transform:rotate(-18deg)" width="380" height="200" viewBox="0 0 380 200">
+  <path d="M10 170 C120 140 230 90 370 30" stroke="#5d4a2a" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <g fill="#6f7d3c"><ellipse cx="70" cy="140" rx="46" ry="13" transform="rotate(-40 70 140)"/><ellipse cx="96" cy="162" rx="44" ry="12" transform="rotate(18 96 162)"/>
+  <ellipse cx="150" cy="104" rx="48" ry="13" transform="rotate(-48 150 104)"/><ellipse cx="180" cy="128" rx="46" ry="12" transform="rotate(8 180 128)"/>
+  <ellipse cx="232" cy="70" rx="46" ry="12" transform="rotate(-50 232 70)"/><ellipse cx="262" cy="90" rx="44" ry="12" transform="rotate(-4 262 90)"/>
+  <ellipse cx="320" cy="44" rx="40" ry="11" transform="rotate(-36 320 44)"/></g>
+  <g fill="#8a9a4c" opacity=".55"><ellipse cx="150" cy="100" rx="40" ry="4" transform="rotate(-48 150 100)"/><ellipse cx="232" cy="66" rx="40" ry="4" transform="rotate(-50 232 66)"/></g>
+  <g fill="#3b3a1e"><ellipse cx="128" cy="150" rx="16" ry="20"/><ellipse cx="214" cy="112" rx="15" ry="19"/></g>
+  <g fill="#fff" opacity=".35"><ellipse cx="123" cy="143" rx="4" ry="6"/><ellipse cx="209" cy="105" rx="4" ry="6"/></g>
+ </svg>
+</div>
+<div class="mention" style="top:1720px;left:330px">Exemple · commerce imaginaire</div>
+<script>document.body.className=location.hash.slice(1).split(',').join(' ')</script>
+</body></html>
