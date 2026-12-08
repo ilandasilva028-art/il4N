@@ -49,4 +49,8 @@ Voir `reports/script-appel.md` (10 commerces). Commencer par les lignes 1 à 7. 
 Ne PAS rappeler les refus déjà notés dans `reports/suivi-contacts.md`.
 
 ## 10. Rémunération des appelants
-**À compléter par Ilan** (rien n'est fixé dans le dépôt : à décider et dire clairement avant de commencer).
+**60 € par commerçant qui signe un devis** (décision d'Ilan, 08/12/2026).
+- Un commerce = une prime, même s'il signe plusieurs devis.
+- « Signé » = devis accepté par écrit (signature ou e-mail d'accord) après la maquette. Un « oui » à l'appel ne suffit pas.
+- Ilan confirme chaque signature à l'appelant par message, le jour même. Versement : à compléter (date, moyen).
+- Le commerçant doit avoir été obtenu par l'appelant (noté dans son compte rendu d'appel).
