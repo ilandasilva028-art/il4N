@@ -8,6 +8,8 @@
 **Site il4nstudio.netlify.app** : décors de Noël, dépliant LuZo en réalisations, avis Google corrigés. SEO préparé dans `site-noel/` (mentions légales, llms.txt, sitemap) : **pas encore déployé**, déposer le dossier COMPLET (Netlify remplace tout).
 **Contenus prêts** : 3 vidéos « sites exemples » + bonus (`reels/2026-12-demos/`), posts de démos, maquettes de sites (`demos/`), agent artistique documenté (`docs/AGENT-ARTISTIQUE-SITES.md`, fichier tout-en-un `taches/AGENT-ARTISTIQUE-TOUT-EN-UN.md`).
 
+**Appels (08/12)** : liste de 100 commerces sans site (`documents/liste-100-commerces.xlsx`) + `documents/Portfolio.html` ajoutés ; planning de 5 appels/jour du 09/12 au 19/01 dans `reports/planning-appels.md`, appels du jour dans `reports/appels-du-jour.md`. Aucun appel fait pour l'instant.
+
 ### Priorités jusqu'au 31/12
 1. **Appeler** les commerces de `reports/prospects.md` avec `reports/script-appel.md` (10 appels = levier n°1, plus rentable que tout nouvel outil).
 2. **Déployer le site mis à jour** (SEO + mentions légales) puis créer la fiche Google Business et ajouter le site à Search Console.
