@@ -1,5 +1,7 @@
 # Contexte Claude Code · Client Régine ROUX (conseillère LR)
 
+> Lis aussi `/CLAUDE.md` (racine) et `docs/LECONS.md`. Outils communs : `studio/OUTILS/`.
+
 Tu travailles pour **Ilan Da Silva, IL4N STUDIO** (studio de graphisme, Sarrians 84). Ilan écrit en français, souvent depuis son téléphone : **réponds toujours en français**, simplement.
 
 ## Règles absolues
@@ -23,7 +25,15 @@ Tu travailles pour **Ilan Da Silva, IL4N STUDIO** (studio de graphisme, Sarrians
 - **v5 = version actuelle** : flyer Noël v4 + parfums Elixir ajoutés (`LIVRAISON/FINAL-NOEL-AVEC-PARFUMS/`).
   Sources : `SOURCES/recto_v5_noel.html`, `verso_v5_noel.html`, `post_v5_noel.html`.
 
-## DEMANDE EN COURS
+## Invitation découverte de Noël (faite par Ilan, finalisée le 05/12/2026)
+- Dossier : `LIVRAISON/FINAL-INVITATION-NOEL/` (+ zip) : PDF CMJN imprimeur, post, story, carrousel, légende.
+- Infos de l'événement (fournies par Ilan) : vendredi 11, samedi 12 & dimanche 13 décembre, à partir de 14h00,
+  970 Rue du Carrosse, 34980 Saint-Gély-du-Fesc.
+
+## Ce qu'elle aime
+- Couleurs vives, flashy, esprit visuels parfums LR. « Ajoute X » = dans le support existant.
+
+## DEMANDE EN COURS (peut-être déjà traitée par Ilan avec l'invitation : lui demander)
 La cliente veut **beaucoup plus de couleur, un style flashy**, dans l'esprit des photos de parfums LR qu'elle aime :
 dégradés vifs rose fuchsia / orange / jaune / bleu / violet / vert, avec effets de lumière (light leaks, reflets).
 Voir les visuels « BE CHEERFUL, THINK BIG, IN FOCUS, THINK WILD, BE MAGICAL, FEEL SHINY ».

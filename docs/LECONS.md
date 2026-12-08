@@ -1,0 +1,31 @@
+# Leçons apprises · à relire au début de chaque session
+
+Format : date · contexte · leçon. Ajouter une ligne après chaque retour client ou erreur (commande `/retour-client`).
+
+## Préférences d'Ilan
+- 2026-12 · Ilan veut un rendu « vraiment pro », détaillé et soigné : liseré, décors, mise en scène produit, ombres/reflets. Une maquette « propre mais simple » ne suffit pas.
+- 2026-12 · Toujours livrer un **dossier final complet** (imprimeur + réseaux + aperçus + zip), pas des fichiers isolés.
+- 2026-12 · Aperçus à envoyer avant validation : **un seul** filigrane « IL4N STUDIO », **rouge, transparent**, basse définition. Pas de filigrane répété partout.
+- 2026-12 · Quand il dit « finalise », enlever filigrane ET mention « Maquette · à valider ».
+- 2026-12 · Il travaille aussi avec Claude Code sur son PC et avec Grok : garder les fichiers de contexte (`CLAUDE.md`) à jour.
+
+## Préférences clients
+- 2026-12 · Régine Roux (LR) : aime **les couleurs vives, flashy**, dans l'esprit des visuels parfums LR (dégradés rose/orange/bleu/vert, reflets de lumière). Le sobre ne lui plaît pas.
+- 2026-12 · Régine : quand elle dit « ajoute X », c'est **dans le flyer existant**, pas un nouveau support à part. Demander si doute.
+
+## Erreurs à ne pas refaire
+- 2026-12 · Noms produits : vérifier sur la boutique officielle (« IN FOCUS » et non « Focus in » lu sur une photo).
+- 2026-12 · Ne pas réordonner les infos client (familles olfactives : garder l'ordre « Floral – Fleurs blanches – Ambré »).
+- 2026-12 · Ne pas inventer de promesse de service (« disponible à tout moment » retiré).
+- 2026-12 · `pdfunite` perd la TrimBox → utiliser `studio/OUTILS/assembler.py`. Toujours passer `verif_print.py` avant de livrer.
+- 2026-12 · Décors (houx, flocons, étincelles) : vérifier qu'ils ne cachent ni texte, ni logo, ni produit, ni le bas d'un mot.
+- 2026-12 · Texte blanc sur un encadré blanc = invisible : vérifier les superpositions après chaque déplacement.
+- 2026-12 · Photos produits LR : 440×600 max → OK en A5 (~170 ppp), pas pour une affiche.
+- 2026-12 · Répondre en français, même pour un message court.
+
+## Techniques qui marchent
+- Détourage photo sur fond blanc : remplissage depuis les bords + dilatation sur les pixels ≥ 236 + plus grand composant (`detourage.py`). Sur fond sombre, rogner 2 px le contour (sinon liseré blanc).
+- Reflet produit : copie retournée, alpha 30 % → 0 (voir `REGINE-ROUX-LR/SOURCES/parfums_assets.py`).
+- Story à partir d'un post 4:5 : post centré + titre factuel dans la bande du haut (« Vous êtes invités ! » + dates).
+- PDF Chromium : polices TTF statiques, pas de dégradé CSS/opacité/ombre si on veut du vectoriel (sinon rasterisé).
+- Calendrier : vérifier le jour de la semaine des dates annoncées.
