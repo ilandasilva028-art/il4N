@@ -15,4 +15,4 @@
 | 11-Docs | [[11-Docs/ROUTINE-QUOTIDIENNE]] · [[11-Docs/REFERENCE-REEL]] · [[11-Docs/Textes du site (copy)]] |
 | 12-Site-Noel | [[12-Site-Noel/LISEZ-MOI]] (le site lui-même est dans `site-noel/` du dépôt) |
 
-Non copiés (trop lourds pour Obsidian) : `voix/`, `reel/` (vidéos, polices), `visuel/` (images), `site-noel/` (HTML + images). Ils restent dans le dépôt Git et dans `il4n-site-noel.zip`.
+Non copiés (trop lourds pour Obsidian) : `voix/`, `reel/` (vidéos, polices), `visuel/` (images), `site-noel/` (HTML + images). Ils restent dans le dépôt Git et dans `archives/il4n-site-noel.zip`.

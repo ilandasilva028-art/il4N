@@ -11,7 +11,9 @@
 | `posts/`, `visuel/`, `reel/`, `voix/` | Contenus Noël, visuels, reel de référence, voix |
 | `taches/` | Prompts des agents. **Fichier à donner à l'agent artistique : `AGENT-ARTISTIQUE-TOUT-EN-UN.md`** |
 | `docs/` | Consignes permanentes, routine, référence reel |
-| `obsidian/`, `il4n-obsidian.zip` | Coffre Obsidian (copie des textes) |
+| `obsidian/` | Coffre Obsidian (copie des textes) |
 | `comptabilite/` | Factures, registre, URSSAF : **privé, non versionné** (contient l'IBAN) |
 
 Règles : rien n'est envoyé ni publié sans validation d'Ilan · prix = grille du site · Netlify glisser-déposer remplace tout le site.
+
+**`archives/`** : anciens zips (régénérables), plan d'envoi du 17/11. `affiches/luzo-head-spa/archives/` : anciennes versions de l'affiche (rien n'est supprimé). Fichiers finaux de l'affiche : les 2 PDF « IMPRIMEUR-fond-perdu-3mm ».
