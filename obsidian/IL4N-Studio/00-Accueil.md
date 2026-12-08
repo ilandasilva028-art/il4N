@@ -2,23 +2,22 @@
 
 > Priorité : clients et chiffre d'affaires, sans dépense inutile.
 
-## Objectifs de la semaine
+## Objectifs de la semaine (08/12)
 - [ ] 7 appels aboutis ([[04-Scripts/Script d'appel]])
-- [ ] 2 maquettes gratuites acceptées
-- [ ] 1 devis envoyé
-- [ ] Paiement LuZo Head Spa encaissé ([[01-Clients/LuZo Head Spa]])
-- [ ] Alerte Stripe vérifiée
-- [ ] Site Noël déployé sur Netlify ([[03-Offres/Site Noël]])
-- [ ] Prompt envoyé à l'agent artistique ([[04-Scripts/Agent artistique - vidéos]])
-- [ ] Posts Noël validés et publiés ([[04-Scripts/Posts Noël]])
+- [ ] Déployer le site mis à jour (dossier `site-noel` COMPLET) : [[03-Offres/Site Noël]]
+- [ ] Fiche Google Business + Search Console
+- [ ] Confirmer la formule d'Alex et mettre son site en ligne avant d'imprimer le QR ([[01-Clients/Alex Pellegrino]])
+- [ ] Facturer et encaisser le flyer Pro d'Aloe Vera ([[01-Clients/Aloe Vera]])
+- [ ] Publier les vidéos de démos ([[09-Posts/Vidéos démos - livraison]])
+- [ ] Lancer l'agent artistique avec `AGENT-ARTISTIQUE-TOUT-EN-UN` ([[10-Taches/AGENT-ARTISTIQUE-TOUT-EN-UN]])
 
 ## Navigation
 - Tous les dossiers : [[13-Index-Dossiers]]
-- Clients : [[01-Clients/LuZo Head Spa]]
+- Clients : [[01-Clients/LuZo Head Spa]] · [[01-Clients/Alex Pellegrino]] · [[01-Clients/Aloe Vera]]
 - Prospects : [[02-Prospects/Suivi des prospects]]
 - Offres et prix : [[03-Offres/Offres et tarifs]] · [[03-Offres/Offre de Noël 2026]]
 - Scripts : [[04-Scripts/Script d'appel]] · [[04-Scripts/Messages types]]
-- Journal : [[05-Journal/2026-11-15]]
+- Journal : [[05-Journal/2026-12-08]] · [[05-Journal/2026-11-17]] · [[05-Journal/2026-11-15]]
 
 ## Règles
 - Aucun message envoyé sans validation d'Ilan.

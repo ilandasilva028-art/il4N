@@ -1,4 +1,26 @@
 # Rapport de direction — IL4N STUDIO
+**Dernière mise à jour : 08/12/2026** (l'historique daté est conservé plus bas)
+
+## ÉTAT ACTUEL (08/12/2026)
+**Chiffre d'affaires encaissé : 91 €** (FA-2026-001 25 € · 002 21 € · 003 15 €, toutes payées) **+ 30 € Aloe Vera** (flyer Pro, à facturer et encaisser selon le registre).
+**Clients** : LuZo Head Spa (dépliant + affiche 40×60, payés) · Association Souffre-Douleurs (carte de visite) · Aloe Vera (flyer événement, nouveau flyer Pro du 04/12) · Alex Pellegrino (carte de fidélité + QR + autocollant à 30 € design seul ; site de commande sur devis 290 €, maquette faite).
+**Offre en cours** : flyers −20 % (16/28/39 €) et site 261 € jusqu'au 31/12/2026 ; gestion 100 €/an (90 € la 1re année pendant l'offre).
+**Site il4nstudio.netlify.app** : décors de Noël, dépliant LuZo en réalisations, avis Google corrigés. SEO préparé dans `site-noel/` (mentions légales, llms.txt, sitemap) : **pas encore déployé**, déposer le dossier COMPLET (Netlify remplace tout).
+**Contenus prêts** : 3 vidéos « sites exemples » + bonus (`reels/2026-12-demos/`), posts de démos, maquettes de sites (`demos/`), agent artistique documenté (`docs/AGENT-ARTISTIQUE-SITES.md`, fichier tout-en-un `taches/AGENT-ARTISTIQUE-TOUT-EN-UN.md`).
+
+### Priorités jusqu'au 31/12
+1. **Appeler** les commerces de `reports/prospects.md` avec `reports/script-appel.md` (10 appels = levier n°1, plus rentable que tout nouvel outil).
+2. **Déployer le site mis à jour** (SEO + mentions légales) puis créer la fiche Google Business et ajouter le site à Search Console.
+3. **Boucler les clients en cours** : confirmer le pack d'Alex (design 30 € + site 290 €), facturer Aloe Vera, vérifier que le QR d'Alex pointe vers un site en ligne avant impression.
+4. **Publier** les vidéos selon `reels/2026-12-demos/LIVRAISON.md` (calendrier du 04 au 22/12).
+5. **Suivi** : tenir `reports/suivi-contacts.md` et le registre à jour (date d'encaissement pour l'URSSAF, ~24,6 % estimé à confirmer).
+
+### Points ouverts
+Taux URSSAF à confirmer · n° et date de la facture Aloe Vera · accord de Marie (LuZo) pour montrer le dépliant sur le site · alerte Stripe du 14/11 · résultat des appels (aucun noté pour l'instant).
+
+---
+## Historique
+
 Date : 2026-11-14 · Rédigé par : Directeur IA (analyse seule, aucun autre agent lancé)
 
 ## 1. Situation actuelle
@@ -59,3 +81,8 @@ Aucun autre agent n'a été lancé. Voici l'agent compétent pour chaque mission
 
 ## Correctif (15/11/2026, après lecture de Gmail)
 Le constat du 14/11 « aucune prospection sortante » était **faux** : il reposait sur le seul dépôt. Gmail montre une vague de prospection e-mail déjà envoyée (2-13 novembre, ~15 commerces) avec relance finale le 13/11, et **un client réel** : LuZo Head Spa (dépliant + facture le 14/11, site prévu en janvier). Bilan de la vague : 0 acceptation de maquette, 4 refus ou « stop », 1 e-mail non distribué. Le canal e-mail seul ne convertit pas, d'où la bascule décidée vers téléphone, visites et messages privés. Détail dans `reports/suivi-contacts.md`.
+
+## 07/12 — SEO (vidéo outils) : fait / à faire par Ilan
+**Fait (dans `site-noel/`, prêt à déployer, rien de publié)** : `mentions-legales.html` créée (le lien du pied de page et le sitemap pointaient vers une page 404), `llms.txt` (pour être cité par ChatGPT/Claude/Gemini), `sitemap.xml` corrigé, `index.html` resynchronisé avec le site en ligne (il contient des décors de Noël plus récents que ma copie).
+**⚠ Netlify glisser-déposer remplace TOUT le site** : déposer le dossier `site-noel` complet (index, images, réalisations, mentions-legales, llms.txt, sitemap, robots).
+**À faire par Ilan (comptes perso)** : Search Console (ajouter le site, envoyer le sitemap), fiche Google Business Profile (catégorie « Graphiste », zone Vaucluse, photos, demander des vrais avis), PageSpeed Insights sur il4nstudio.netlify.app, Rich Results Test (pas de fausses étoiles : seulement de vrais avis), Keyword Planner pour « graphiste Sarrians / flyer Carpentras / site internet commerçant Vaucluse ». « Ankh » = probablement Ahrefs (payant, inutile pour l'instant).
