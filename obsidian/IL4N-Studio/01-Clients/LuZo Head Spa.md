@@ -10,3 +10,7 @@ statut: client
 - [x] FA-2026-003 (affiche grand format, 15 €) : payée
 - [ ] Envoyer l'affiche 40×60 (complète + légère), brouillon Gmail prêt
 - [ ] Récupérer l'avis et l'afficher en réalisation (« Pour un vrai client »)
+
+
+## Mise à jour 09/12/2026
+- FA-2026-002 (21 €, 13/11) et FA-2026-003 (15 €, payée 17/11) : payées. Date d'encaissement de la FA-002 à compléter. Site prévu en janvier : tarif à confirmer (tâche au 05/01/2027).

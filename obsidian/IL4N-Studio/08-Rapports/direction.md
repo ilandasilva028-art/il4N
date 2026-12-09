@@ -8,15 +8,22 @@
 **Site il4nstudio.netlify.app** : décors de Noël, dépliant LuZo en réalisations, avis Google corrigés. SEO préparé dans `site-noel/` (mentions légales, llms.txt, sitemap) : **pas encore déployé**, déposer le dossier COMPLET (Netlify remplace tout).
 **Contenus prêts** : 3 vidéos « sites exemples » + bonus (`reels/2026-12-demos/`), posts de démos, maquettes de sites (`demos/`), agent artistique documenté (`docs/AGENT-ARTISTIQUE-SITES.md`, fichier tout-en-un `taches/AGENT-ARTISTIQUE-TOUT-EN-UN.md`).
 
+**Appels (08/12)** : liste de 100 commerces sans site (`documents/liste-100-commerces.xlsx`) + `documents/Portfolio.html` ajoutés ; planning de 5 appels/jour du 09/12 au 19/01 dans `reports/planning-appels.md`, appels du jour dans `reports/appels-du-jour.md`. Aucun appel fait pour l'instant.
+
+**ACRE (09/12)** : début d'activité 02/11/2026 → demande possible jusqu'au 01/01/2027 (à confirmer URSSAF). À déposer cette semaine.
+
 ### Priorités jusqu'au 31/12
 1. **Appeler** les commerces de `reports/prospects.md` avec `reports/script-appel.md` (10 appels = levier n°1, plus rentable que tout nouvel outil).
 2. **Déployer le site mis à jour** (SEO + mentions légales) puis créer la fiche Google Business et ajouter le site à Search Console.
 3. **Boucler les clients en cours** : confirmer le pack d'Alex (design 30 € + site 290 €), facturer Aloe Vera, vérifier que le QR d'Alex pointe vers un site en ligne avant impression.
 4. **Publier** les vidéos selon `reels/2026-12-demos/LIVRAISON.md` (calendrier du 04 au 22/12).
-5. **Suivi** : tenir `reports/suivi-contacts.md` et le registre à jour (date d'encaissement pour l'URSSAF, ~24,6 % estimé à confirmer).
+5. **Suivi** : tenir `reports/suivi-contacts.md` et le registre à jour (date d'encaissement pour l'URSSAF, ~24,6 % estimé (25,6 % pour les BNC en 2026 selon les sources : à confirmer)).
 
 ### Points ouverts
 Taux URSSAF à confirmer · n° et date de la facture Aloe Vera · accord de Marie (LuZo) pour montrer le dépliant sur le site · alerte Stripe du 14/11 · résultat des appels (aucun noté pour l'instant).
+
+### REPRISE (08/12) : demande en attente pour la prochaine conversation
+Créer les .md manquants et les ajouter à Obsidian + mettre à jour les infos : `docs/ENSEIGNEMENTS-SITES.md`, `docs/references/README.md`, `docs/blocs/README.md`, `clients/{luzo-head-spa,alex-pellegrino,aloe-vera}/STYLE.md`, `docs/CHECKLIST-GOOGLE-BUSINESS-SEO.md`, `docs/PROCEDURE-CLIENT.md` (devis → maquette → facture → livraison → avis), `reports/finances.md` (CA, méthode URSSAF, SANS IBAN). Puis copier dans `obsidian/IL4N-Studio/` et mettre à jour `13-Index-Dossiers.md`. Faits à reprendre : LuZo = Marie, dépliant 21 € + affiche 15 € payés, site prévu en janvier, avis à récupérer ; Aloe Vera = conseillère LR, flyer 30 € payé + nouveau flyer Pro 04/12 ; Alex = voir `obsidian/.../Alex Pellegrino.md`.
 
 ---
 ## Historique
