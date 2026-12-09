@@ -1,33 +1,37 @@
 # Audit du site — Le Terrassier du Ventoux (leterrassierduventoux.com)
-**Statut : audit PARTIEL.** Je n'ai pas pu ouvrir le site depuis cette session (accès bloqué). Ce fichier contient (1) ce qu'Ilan a observé, (2) les améliorations à proposer, (3) une grille à vérifier sur le site avant le rendez-vous. **Rien n'est affirmé sur le contenu du site au-delà des observations d'Ilan.**
+Audit du 09/12/2026, fait sur le **code source de la page d'accueil** (HTML complet lu) et sur 6 fichiers du site (robots.txt, sitemap.xml, llms.txt, og-image.png, favicon.svg, dossier photos). **Non testés** : rendu visuel, animations, vitesse, affichage mobile, envoi réel du formulaire. À vérifier à l'écran avant le RDV.
 
-## 1. Observations d'Ilan (à garder comme base)
-- Beau site, belles animations.
-- Manque de détails.
-- Réalisations : à remplacer par de **vraies photos de vrais chantiers**.
-- Carte : à remplacer par une **vraie carte**.
-- Avis : ajouter un **bouton avis**.
+## Verdict
+Le site est déjà **solide techniquement** (SEO, mentions légales, formulaire détaillé). Il ne faut pas lui vendre une refonte. Ce qui manque, c'est la **preuve** : vraies photos, vraie carte, avis, garanties. C'est exactement ce que tu as vu.
 
-## 2. Améliorations à proposer
-| Sujet | Proposition |
-|---|---|
-| **Réalisations** | Vraies photos de chantiers : type de travaux, lieu (commune), avant/après, année. 6 à 12 réalisations. Demander l'accord du client avant de publier. |
-| **Carte** | Vraie carte (Google Maps ou OpenStreetMap) avec la **zone d'intervention** (communes autour du Mont Ventoux), adresse et lien d'itinéraire. |
-| **Avis** | Bouton « Laisser un avis Google » + lien vers la fiche Google. Pas d'avis inventés, pas d'incitation (règle Google). |
-| **Détails des services** | Une fiche par prestation (terrassement, VRD, assainissement, accès, etc. : à compléter avec lui), avec ce qui est inclus, délais, matériel. |
-| **Contact** | Téléphone cliquable, bouton « Devis gratuit » visible partout, formulaire court, horaires. |
-| **Confiance** | SIRET, assurance décennale/RC si il l'a (à compléter), années d'expérience, photos de l'équipe/du matériel. |
-| **SEO local** | Titre et description par page, communes citées, fiche Google Business, Search Console. |
-| **Mentions légales / RGPD** | Page mentions légales, politique de confidentialité, bandeau cookies si nécessaire. |
-| **Performance et mobile** | Animations légères, images compressées, test sur téléphone. |
-| **Accessibilité** | Contrastes, textes alternatifs sur les images, navigation au clavier. |
+## Ce qui est bien (à ne pas casser, à lui dire)
+- Titre et description Google par page, ville et téléphone inclus, balise canonique, aperçu de partage (Open Graph).
+- Données structurées (type « entreprise de travaux », zone desservie, FAQ), robots.txt, sitemap.xml et llms.txt présents.
+- Mentions légales complètes (société, siège, SIREN/SIRET, TVA, hébergeur, données personnelles, cookies).
+- 9 services, matériel détaillé, 5 étapes, FAQ « Avant de creuser », calculateur de volume, horaires (lun.–ven. 7 h 30–18 h, samedi sur rendez-vous).
+- Formulaire de devis en plusieurs étapes avec photos jointes ; barre mobile « téléphone + devis gratuit » ; respect de `prefers-reduced-motion`.
 
-## 3. Grille à vérifier sur le site (cocher avant le RDV)
-☐ Nombre de pages et menu · ☐ Réalisations : combien, vraies photos ? · ☐ Photos de chantiers ou visuels génériques ? · ☐ Carte : vraie ou dessin ? · ☐ Zone d'intervention écrite ? · ☐ Avis : lien Google présent ? · ☐ Téléphone et e-mail cliquables · ☐ Formulaire de devis · ☐ Horaires · ☐ SIRET et mentions légales · ☐ Titre/description Google (taper le nom sur Google) · ☐ Fiche Google Business trouvée ? · ☐ Test mobile · ☐ Vitesse d'ouverture.
+## Ce qu'il faut améliorer (par priorité)
+| # | Constat vérifié | Amélioration |
+|---|---|---|
+| 1 | **Réalisations = 6 « exemples » illustrés** (dessins SVG, étiquette « Exemple », `photo: ""`). Le code dit lui-même : « Pour publier vos vrais chantiers… ». Le dossier `/photos/` n'existe pas (404). Lieux, durées et détails précis (Aubignan 8 jours, Monteux, Bédoin…) | Vraies photos de vrais chantiers : avant/pendant/après, commune, type de travaux, durée. 6 à 12 réalisations. Accord du client avant publication. **Ne pas garder des fiches inventées présentées comme réelles.** |
+| 2 | **Carte = schéma SVG** (3 cercles 15/30/45 km, villes dessinées), pas de vraie carte | Vraie carte Google Maps ou OpenStreetMap avec la zone et le siège (Sarrians), lien « Itinéraire ». |
+| 3 | **Aucun avis** (0 mention d'avis ni de témoignages ; pas de note dans les données structurées). Seul lien externe : page Facebook | Bouton « Laisser un avis Google » + lien vers la fiche Google. Avis réels uniquement, sans incitation. Ne pas ajouter de note (étoiles) sans vrais avis. |
+| 4 | **Aucune mention d'assurance / garantie / décennale** | Section « Garanties et assurances » si il les a (à compléter avec lui). |
+| 5 | **Pas d'e-mail affiché** (téléphone + formulaire + Facebook seulement) | Ajouter une adresse e-mail pro. |
+| 6 | **Formulaire à tester** : le code n'affiche pas l'attribut Netlify habituel (`data-netlify`) | Envoyer une demande de test ; vérifier qu'elle arrive et que l'envoi de photos marche. |
+| 7 | **Pas de médiateur de la consommation** dans les mentions | À vérifier avec lui (obligation pour les ventes aux particuliers) : ne rien affirmer avant vérification. |
+| 8 | **Polices Google Fonts chargées depuis Google** | Héberger les polices sur le site (confidentialité, vitesse). Détail technique, faible priorité. |
+| 9 | Pas de lien « aller au contenu » (accessibilité) | À ajouter ; vérifier contrastes et textes alternatifs des images. |
+| 10 | Pas de fiche Google Business constatée ici | Vérifier qu'elle existe ; sinon la créer (visibilité locale + avis). |
 
-## 4. À dire au RDV
-« Votre site est beau et vivant. Pour qu'un client vous appelle, il lui faut de la preuve : vos vrais chantiers, votre zone sur une vraie carte, vos avis. C'est ce que je peux ajouter. »
-Proposition : formule A (gestion 100 €/an, 90 € la 1re année en offre) pour les mises à jour ; l'ajout de contenu et les refontes sur devis. Aucun prix nouveau ici : à décider par Ilan après le RDV.
+## Questions à lui poser au RDV
+Qui a créé le site et qui l'héberge (Netlify) ? Qui a les accès ? A-t-il de vrais chantiers en photos ? Une fiche Google ? Des avis clients ? Une assurance décennale ? Quel est son objectif (plus de devis, plus de chantiers, d'autres secteurs) ?
 
-## 5. Pour finir l'audit
-Envoie-moi une des choses suivantes : le texte copié de chaque page, des captures d'écran, ou le fichier HTML enregistré (clic droit → Enregistrer sous). Je complète alors la section 3 avec des constats vérifiés.
+## Ce que tu peux lui proposer (sans prix inventé)
+- **Formule A (gestion 100 €/an, 90 € la 1re année en offre)** : mises à jour, hébergement, galerie, avis.
+- **Travaux ponctuels sur devis** : vraie galerie photos, vraie carte, bouton avis, section garanties. Prix à décider par Ilan après le RDV.
+- Accroche : « Votre site est beau et rapide. Pour qu'un client vous appelle, il lui faut de la preuve : vos chantiers, votre zone sur une vraie carte, vos avis. »
+
+## Limites de cet audit
+Constats tirés du code et de 6 fichiers. Je n'ai pas vu le rendu à l'écran, ni testé le formulaire, la vitesse ou le mobile. Les autres pages du site, s'il y en a, n'ont pas été lues (c'est un site d'une seule page).
