@@ -52,3 +52,6 @@ Faux avis, faux chiffres, faux client, texte copié d'un concurrent, photos sous
 
 ## 9. Amélioration continue
 Après chaque projet, ajouter dans `docs/ENSEIGNEMENTS-SITES.md` : ce qui a plu au client, ce qu'il a fallu corriger, le temps passé. Réutiliser les composants qui marchent (réservation, devis guidé, panier) au lieu de les réécrire.
+
+## 10. Mises à jour à lire
+`docs/ENSEIGNEMENTS-SITES.md` (preuve réelle, carte, avis, garanties) · `docs/PROCEDURE-CLIENT.md` · `docs/CHECKLIST-GOOGLE-BUSINESS-SEO.md` · `docs/blocs/README.md` · `taches/AGENT-ARTISTIQUE-MISE-A-JOUR-2026-12-09.md`.

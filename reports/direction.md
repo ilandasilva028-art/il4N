@@ -22,7 +22,7 @@
 ### Points ouverts
 Taux URSSAF à confirmer · n° et date de la facture Aloe Vera · accord de Marie (LuZo) pour montrer le dépliant sur le site · alerte Stripe du 14/11 · résultat des appels (aucun noté pour l'instant).
 
-### REPRISE (08/12) : demande en attente pour la prochaine conversation
+### REPRISE (08/12) : en grande partie FAIT le 09/12 (ENSEIGNEMENTS-SITES, CHECKLIST-GOOGLE-BUSINESS-SEO, PROCEDURE-CLIENT, STYLE.md clients, references, blocs, finances.md). Reste : copie complète dans obsidian. Demande d'origine :
 Créer les .md manquants et les ajouter à Obsidian + mettre à jour les infos : `docs/ENSEIGNEMENTS-SITES.md`, `docs/references/README.md`, `docs/blocs/README.md`, `clients/{luzo-head-spa,alex-pellegrino,aloe-vera}/STYLE.md`, `docs/CHECKLIST-GOOGLE-BUSINESS-SEO.md`, `docs/PROCEDURE-CLIENT.md` (devis → maquette → facture → livraison → avis), `reports/finances.md` (CA, méthode URSSAF, SANS IBAN). Puis copier dans `obsidian/IL4N-Studio/` et mettre à jour `13-Index-Dossiers.md`. Faits à reprendre : LuZo = Marie, dépliant 21 € + affiche 15 € payés, site prévu en janvier, avis à récupérer ; Aloe Vera = conseillère LR, flyer 30 € payé + nouveau flyer Pro 04/12 ; Alex = voir `obsidian/.../Alex Pellegrino.md`.
 
 ---
