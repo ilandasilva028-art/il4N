@@ -33,7 +33,7 @@ Gestion 100 €/an par client = 8,33 €/mois. 12 clients avec gestion ≈ 100 �
 ## 5. Charges et dépenses
 | Poste | Montant |
 |---|---|
-| Cotisations URSSAF (micro) | ~24,6 % estimé, **à confirmer** : 300 € de CA → ~226 € net avant dépenses |
+| Cotisations URSSAF (micro) | 25,6 % (BNC, 2026, à confirmer sur ton espace URSSAF) : 300 € de CA → ~223 € net avant dépenses |
 | Primes appelants | 60 € par devis signé (si versées) ; déclaration à vérifier |
 | Hébergement / domaine (coût réel) | à compléter |
 | Outils payants (Claude, autres) | à compléter |

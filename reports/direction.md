@@ -15,7 +15,7 @@
 2. **Déployer le site mis à jour** (SEO + mentions légales) puis créer la fiche Google Business et ajouter le site à Search Console.
 3. **Boucler les clients en cours** : confirmer le pack d'Alex (design 30 € + site 290 €), facturer Aloe Vera, vérifier que le QR d'Alex pointe vers un site en ligne avant impression.
 4. **Publier** les vidéos selon `reels/2026-12-demos/LIVRAISON.md` (calendrier du 04 au 22/12).
-5. **Suivi** : tenir `reports/suivi-contacts.md` et le registre à jour (date d'encaissement pour l'URSSAF, ~24,6 % estimé à confirmer).
+5. **Suivi** : tenir `reports/suivi-contacts.md` et le registre à jour (date d'encaissement pour l'URSSAF, ~24,6 % estimé (25,6 % pour les BNC en 2026 selon les sources : à confirmer)).
 
 ### Points ouverts
 Taux URSSAF à confirmer · n° et date de la facture Aloe Vera · accord de Marie (LuZo) pour montrer le dépliant sur le site · alerte Stripe du 14/11 · résultat des appels (aucun noté pour l'instant).
