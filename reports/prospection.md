@@ -328,3 +328,17 @@ Ensuite 5, 10, 2, 6 et 9, une fois le canal confirmé.
 5. **Maquette gratuite :** une seule par prospect, faite après un « oui » explicite. Jamais envoyée sans accord.
 6. **Tarifs :** ne pas en annoncer tant que la grille n'est pas validée. Proposer « un devis après échange ».
 7. **Doublons :** avant d'ajouter un prospect, chercher son nom dans ce fichier et dans Gmail.
+
+---
+
+## 11. Top Maki 3 (ajouté le 09/12/2026)
+
+- **Ville :** Carpentras (1700 avenue Dwight Eisenhower, 84200)
+- **Secteur :** restaurant asiatique : ramen, sushis, bobun, plats chauds, sur place ou à emporter
+- **Source :** texte de leur publication (post de présentation « Le goût d'Asie, à Carpentras »), fourni par Ilan
+- **Détail observé :** trois ramen préparées à la minute ; ouvert du lundi au samedi, 11h30–14h30 et 18h–22h
+- **Coordonnées publiques :** 04 90 41 93 07 · site www.topmaki3.fr
+- **Doublon :** **oui, probable** avec « Restaurant Le 1700 » (même adresse, même numéro). Le restaurant a sans doute changé de nom ou de gérant. Le mail prévu pour « Le 1700 » (site eatbu) est annulé.
+- **Besoin potentiel :** à déterminer. Le site topmaki3.fr existe : ouvre-le avant de contacter, et cherche un détail réel (carte, photos, horaires, commande). Le post lui-même montre qu'ils font déjà de la communication : l'angle le plus sûr est une proposition de visuels (menu, flyer, affiche des trois ramen).
+- **Statut :** À qualifier, pas de message préparé tant que le site n'a pas été examiné
+- **Doublon vérifié :** oui

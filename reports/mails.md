@@ -22,7 +22,7 @@ Préparés le 16/11/2026. **Aucun mail envoyé.** Tu relis, tu valides, puis tu 
 | 1 | Domaine Dames de Lune | Sarrians | domainedamesdelune@orange.fr ✅ | **Envoyé 16/11 (Gmail) — relance 23/11** |
 | 2 | La Petite Fontaine | Carpentras | lapetitefontaine84@gmail.com ✅ | **Envoyé 16/11 (Gmail) — relance 23/11** |
 | 3 | La Perle d'Asie | Carpentras | laperledasiecarpentras@gmail.com ✅ (site + office de tourisme) | À valider |
-| 4 | Restaurant Le 1700 | Carpentras | Pas d'email public fiable : formulaire eatbu ou Facebook, tél. 04 90 41 93 07 | À valider |
+| 4 | Restaurant Le 1700 → **Top Maki 3** (même adresse et même numéro) | Carpentras | **À ne plus envoyer tel quel** : le restaurant a maintenant son site topmaki3.fr, le mail sur le site eatbu est obsolète. Voir prospection.md | Annulé |
 | 5 | Petit Japon | Carpentras | petitjaponcp@gmail.com ✅ (site + Facebook) | À valider |
 | 6 | AGORA Artisans Brasseurs | Carpentras | theo@agora-biere.com ✅ (site + office de tourisme) | À valider |
 | 7 | Bistrot La Place | Carpentras | contact@bistrotlaplace.com (guides ; non confirmé sur leur site) | À valider |
