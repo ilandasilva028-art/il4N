@@ -19,7 +19,7 @@ Les 3 questions viennent du guichet de création. Réponses sourcées ou marqué
 ## 3. Les aides
 | Aide | Ce que j'ai trouvé | À faire |
 |---|---|---|
-| **ACRE** (exonération partielle de cotisations) | Depuis le décret du 06/02/2026, la demande doit être déposée **dans les 60 jours** après la date d'ouverture d'activité ; taux d'exonération ramené de 50 % à **25 %** pour les créations à partir du 01/07/2026 ([Propulse by CA](https://propulsebyca.fr/aides-creation-entreprise/acre/conditions-formalites), [portail auto-entrepreneur](https://www.portail-autoentrepreneur.fr/actualites/suppression-exoneration-acre)) | Vérifier la date de ton début d'activité (SIRET 13228120500014) : si le délai est dépassé, l'aide est probablement perdue. Vérifier sur l'URSSAF. |
+| **ACRE** (exonération partielle de cotisations) | Depuis le décret du 06/02/2026, la demande doit être déposée **dans les 60 jours** après la date d'ouverture d'activité ; taux d'exonération ramené de 50 % à **25 %** pour les créations à partir du 01/07/2026 ([Propulse by CA](https://propulsebyca.fr/aides-creation-entreprise/acre/conditions-formalites), [portail auto-entrepreneur](https://www.portail-autoentrepreneur.fr/actualites/suppression-exoneration-acre)) | **Début d'activité : 02/11/2026 (donnée par Ilan).** 60 jours → date limite **01/01/2027** (calcul fait ici, à confirmer sur l'URSSAF, qui compte à partir de la date inscrite sur le justificatif de création). **Délai NON dépassé : faire la demande cette semaine.** Aucune tolérance si le délai est dépassé, même de quelques jours. |
 | Prêt d'honneur (réseaux type Initiative, etc.) | Non vérifié dans cette session | Se renseigner : certaines aides demandent un dépôt **avant** l'immatriculation. Si c'est le cas, elles sont sans doute perdues pour cette entreprise. |
 | Aides de la Région / CCI / Pôle emploi (France Travail) | Non vérifié | À demander à un conseiller (CCI Vaucluse, Initiative Vaucluse, France Travail) |
 | Formations gratuites / accompagnement | Non vérifié | Même démarche |
@@ -29,3 +29,10 @@ Ne rien promettre à personne sur des aides non confirmées.
 1. Ouvrir ton espace URSSAF (autoentrepreneur.urssaf.fr) : taux appliqué, date d'activité.
 2. Appeler la CCI Vaucluse ou Initiative Vaucluse : « Quelles aides restent possibles pour une micro déjà immatriculée ? »
 3. Noter les réponses ici et dans `reports/direction.md`.
+
+## ACRE : à faire maintenant (début d'activité 02/11/2026)
+1. Vérifier que la date inscrite sur ton justificatif de création (avis de situation INSEE / guichet unique) est bien le 02/11/2026.
+2. Déposer la demande d'ACRE depuis ton espace sur autoentrepreneur.urssaf.fr, **avant le 31/12/2026** pour garder de la marge.
+3. Vérifier ton éligibilité : pas d'ACRE reçue dans les 3 dernières années pour une autre création.
+4. L'URSSAF répond sous ~30 jours ; sans réponse, l'aide est réputée accordée (sources secondaires, à confirmer).
+Gain estimé (à confirmer) : exonération de 25 % → taux autour de 19,2 % au lieu de 25,6 %, soit environ 19 € de moins sur 300 € de chiffre d'affaires. Petit mais gratuit.

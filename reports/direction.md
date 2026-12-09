@@ -10,6 +10,8 @@
 
 **Appels (08/12)** : liste de 100 commerces sans site (`documents/liste-100-commerces.xlsx`) + `documents/Portfolio.html` ajoutés ; planning de 5 appels/jour du 09/12 au 19/01 dans `reports/planning-appels.md`, appels du jour dans `reports/appels-du-jour.md`. Aucun appel fait pour l'instant.
 
+**ACRE (09/12)** : début d'activité 02/11/2026 → demande possible jusqu'au 01/01/2027 (à confirmer URSSAF). À déposer cette semaine.
+
 ### Priorités jusqu'au 31/12
 1. **Appeler** les commerces de `reports/prospects.md` avec `reports/script-appel.md` (10 appels = levier n°1, plus rentable que tout nouvel outil).
 2. **Déployer le site mis à jour** (SEO + mentions légales) puis créer la fiche Google Business et ajouter le site à Search Console.
