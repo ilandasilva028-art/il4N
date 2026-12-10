@@ -11,6 +11,9 @@
 - [ ] Publier les vidéos de démos ([[09-Posts/Vidéos démos - livraison]])
 - [ ] Lancer l'agent artistique avec `AGENT-ARTISTIQUE-TOUT-EN-UN` ([[10-Taches/AGENT-ARTISTIQUE-TOUT-EN-UN]])
 
+## Aujourd'hui (10/12)
+- Machine du matin : [[16-Machine/PLAN-MACHINE]] · Suivi : [[08-Rapports/suivi-prospection]] · Leads : [[02-Prospects/Leads classés 2026-12-10]] · Vidéos : [[09-Posts/Vidéos - inventaire]]
+
 ## Navigation
 - Tous les dossiers : [[13-Index-Dossiers]]
 - Clients : [[01-Clients/LuZo Head Spa]] · [[01-Clients/Alex Pellegrino]] · [[01-Clients/Aloe Vera]]

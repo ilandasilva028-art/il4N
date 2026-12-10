@@ -4,7 +4,7 @@
 |---|---|
 | [[00-Accueil]] | Tableau de bord, objectifs de la semaine |
 | 01-Clients | [[01-Clients/LuZo Head Spa]] · [[01-Clients/Alex Pellegrino]] · [[01-Clients/Aloe Vera]] |
-| 02-Prospects | [[02-Prospects/Suivi des prospects]] |
+| 02-Prospects | [[02-Prospects/Suivi des prospects]] · [[02-Prospects/Leads classés 2026-12-10]] · [[08-Rapports/suivi-prospection]] |
 | 03-Offres | [[03-Offres/Offres et tarifs]] · [[03-Offres/Offre de Noël 2026]] · [[03-Offres/Site Noël]] |
 | 04-Scripts | [[04-Scripts/Script d'appel]] · [[04-Scripts/Messages types]] · [[04-Scripts/Posts Noël]] · [[04-Scripts/Agent artistique - vidéos]] |
 | 05-Journal | [[05-Journal/2026-12-10]] · [[05-Journal/2026-12-09]] · [[05-Journal/2026-12-08]] · [[05-Journal/2026-11-17]] · [[05-Journal/2026-11-15]] |

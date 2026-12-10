@@ -97,3 +97,4 @@ Le constat du 14/11 « aucune prospection sortante » était **faux** : il repos
 ## 10/12 — Carnet d'appels et agents
 **Fait** : carnet de 100 fiches, 10 appels/jour (mar–ven, 10/12 → 30/12), Vaucluse d'abord ; version poche « balades-appels » (`dossiers/appels-prets/`). Obsidian mis à jour : journal 10/12, `15-Agents/Agents IL4N`, copie du carnet. Aucun appel passé à ce jour ; aucun agent artistique lancé ce matin.
 **À faire par Ilan** : premiers appels ; ACRE avant le 31/12 ; décider la prime des appelants (à l'encaissement ou devis minimum).
+**10/12 après-midi** : suivi de prospection (`reports/suivi-prospection.md`), relances = tableau de bord (pas de doublons), brouillon Mme Akpa, 1 brouillon Facebook Buffer, machine du matin programmée (mar–ven 7h41, brouillons seulement), 6 vidéos recensées (cadrage à revoir), 22 leads du 84 classés (`documents/leads-classes-2026-12-10.xlsx`). Instagram déconnecté de Buffer.
