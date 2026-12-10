@@ -32,7 +32,7 @@ export const HITS = [
   [29.4, 'votre projet', 'bell', { pitch: 'A6' }],
   [32.6, 'cadre', 'swell', { len: 0.8 }],
   [33.2, 'logo', 'bell', { pitch: 'E6' }],
-  [34.4, 'pastille', 'pop', { pitch: 'A6' }],
+  [33.3, 'pastille', 'pop', { pitch: 'A6' }],
   [36.4, 'respiration', 'tick'],
   [38.4, 'respiration', 'tick'],
 ];
@@ -213,7 +213,7 @@ function sAvis(ctx, u, t, IMG) {
   const k1 = springU(u, 15.0, SPRING.bouncy), k2 = springU(u, 17.0, SPRING.bouncy);
   const f1 = Math.sin(t * 1.2) * 8, f2 = Math.sin(t * 1.2 + 1.5) * 8;
   floatCard(ctx, IMG.avis1, [0, 0, 1179, 560], W / 2 - 20, 860 + f1 + (1 - k1) * 1100, 880, -0.025, k1, { r: 28 });
-  floatCard(ctx, IMG.avis2, [0, 0, 1179, 380], W / 2 + 30, 1225 + f2 + (1 - k2) * 1100, 860, 0.03, k2, { r: 28 });
+  floatCard(ctx, IMG.avis2, [0, 0, 1179, 380], W / 2 + 30, 1300 + f2 + (1 - k2) * 1100, 860, 0.03, k2, { r: 28 });
 }
 
 // ---------------------------------------------------------------- S4 « Mon propre site. » (u 19.7..26.7)
@@ -281,7 +281,7 @@ function sEnd(ctx, u, t, IMG) {
   text(ctx, 'Merci pour cette première année.', W / 2, 980 - (1 - t1) * 30, font(60, 400, A), C.goldL, 'center');
   text(ctx, 'Graphisme & sites internet · Sarrians', W / 2, 1050 - (1 - t1) * 30, font(34, 600, D), C.muted, 'center', 1);
   ctx.restore();
-  const kp = springU(u, 34.4, SPRING.bouncy);
+  const kp = springU(u, 33.3, SPRING.bouncy);
   if (kp > 0) {
     const br = (0.7 + 0.3 * clamp(kp, 0, 1.1)) * (1 + 0.035 * bump(u, 36.4, 0.6) + 0.03 * bump(u, 38.4, 0.6));
     ctx.save(); ctx.translate(PILL.x + PILL.w / 2, PILL.y + PILL.h / 2); ctx.scale(br, br); ctx.translate(-(PILL.x + PILL.w / 2), -(PILL.y + PILL.h / 2));
