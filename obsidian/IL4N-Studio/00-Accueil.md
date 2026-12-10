@@ -17,7 +17,8 @@
 - Prospects : [[02-Prospects/Suivi des prospects]]
 - Offres et prix : [[03-Offres/Offres et tarifs]] · [[03-Offres/Offre de Noël 2026]]
 - Scripts : [[04-Scripts/Script d'appel]] · [[04-Scripts/Messages types]]
-- Journal : [[05-Journal/2026-12-08]] · [[05-Journal/2026-11-17]] · [[05-Journal/2026-11-15]]
+- Agents : [[15-Agents/Agents IL4N]] · Carnet d'appels : [[14-Dossiers/appels-prets/00-LISEZ-MOI]]
+- Journal : [[05-Journal/2026-12-10]] · [[05-Journal/2026-12-08]] · [[05-Journal/2026-11-17]] · [[05-Journal/2026-11-15]]
 
 ## Règles
 - Aucun message envoyé sans validation d'Ilan.

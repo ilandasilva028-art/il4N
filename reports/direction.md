@@ -93,3 +93,7 @@ Le constat du 14/11 « aucune prospection sortante » était **faux** : il repos
 **Fait (dans `site-noel/`, prêt à déployer, rien de publié)** : `mentions-legales.html` créée (le lien du pied de page et le sitemap pointaient vers une page 404), `llms.txt` (pour être cité par ChatGPT/Claude/Gemini), `sitemap.xml` corrigé, `index.html` resynchronisé avec le site en ligne (il contient des décors de Noël plus récents que ma copie).
 **⚠ Netlify glisser-déposer remplace TOUT le site** : déposer le dossier `site-noel` complet (index, images, réalisations, mentions-legales, llms.txt, sitemap, robots).
 **À faire par Ilan (comptes perso)** : Search Console (ajouter le site, envoyer le sitemap), fiche Google Business Profile (catégorie « Graphiste », zone Vaucluse, photos, demander des vrais avis), PageSpeed Insights sur il4nstudio.netlify.app, Rich Results Test (pas de fausses étoiles : seulement de vrais avis), Keyword Planner pour « graphiste Sarrians / flyer Carpentras / site internet commerçant Vaucluse ». « Ankh » = probablement Ahrefs (payant, inutile pour l'instant).
+
+## 10/12 — Carnet d'appels et agents
+**Fait** : carnet de 100 fiches, 10 appels/jour (mar–ven, 10/12 → 30/12), Vaucluse d'abord ; version poche « balades-appels » (`dossiers/appels-prets/`). Obsidian mis à jour : journal 10/12, `15-Agents/Agents IL4N`, copie du carnet. Aucun appel passé à ce jour ; aucun agent artistique lancé ce matin.
+**À faire par Ilan** : premiers appels ; ACRE avant le 31/12 ; décider la prime des appelants (à l'encaissement ou devis minimum).
