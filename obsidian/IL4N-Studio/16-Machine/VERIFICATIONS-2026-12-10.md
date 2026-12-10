@@ -2,9 +2,9 @@
 
 ## 1. E-mails automatiques : PARTIS
 Boîte « Envoyés » (étiquette SENT, donc bien envoyés, pas en brouillon) :
-- **08/12** : ~17 mails « Un site pour … ? » (restaurants, boulangerie, fromagerie, salon ; Grenoble, Rouen, Valenciennes, Clermont-Ferrand, Caromb, Malaucène, Cavaillon…).
+- **08/12** : 17 mails (et d'autres avant : la liste continue, ~200 envoyés sur 10 jours) « Un site pour … ? » (restaurants, boulangerie, fromagerie, salon ; Grenoble, Rouen, Valenciennes, Clermont-Ferrand, Caromb, Malaucène, Cavaillon…).
 - **09/12** : 4 mails (La Maison du Cheveu, Au Fil d'un Ange Traiteur, Bistro Berlioz, Bistro Vivant).
-- **10/12 (11h44–12h00)** : 8 mails « … : une maquette gratuite ? » (Maison Solea, Pizzeria de Mazan, La Perle d'Asie, Petit Japon, Camion Pizza, Les Gerardies, Orange Pizzas, Atelier Lechantoux, Atelier Michael Mari).
+- **10/12 (11h44–12h00)** : 9 mails « … : une maquette gratuite ? » (Maison Solea, Pizzeria de Mazan, La Perle d'Asie, Petit Japon, Camion Pizza, Les Gerardies, Orange Pizzas, Atelier Lechantoux, Atelier Michael Mari).
 - Brouillons restants dans Gmail : **0**.
 - **Réponses reçues : non vérifiées** (je n'ai lu que les envoyés). À regarder : boîte de réception, filtre « réponse à Un site pour ».
 - Ces mails ne viennent pas de cette session : ils viennent de ton tableau de bord / de tes IA e-mail. Contenu envoyé = à relire (certains mails citent une adresse « workers.dev » ou « eatbu » : à vérifier que le texte est exact).
