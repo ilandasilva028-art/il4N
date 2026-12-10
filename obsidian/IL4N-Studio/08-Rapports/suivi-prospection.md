@@ -1,0 +1,36 @@
+# Suivi de prospection IL4N STUDIO (mis à jour chaque matin par la machine)
+Dernière mise à jour : 10/12/2026 15h. Source : Gmail (lu, rien envoyé). Pas d'adresses e-mail ici : elles restent dans Gmail et le tableau de bord.
+
+## Comment marchent les relances (constaté dans « Envoyés »)
+Ton tableau de bord envoie déjà tout seul : **mail 1** → **relance J+7** (« Je me permets de revenir vers vous… ») → **dernier message** (« Ce message sera le dernier de ma part »). La machine **n'ajoute pas** de relances par-dessus (sinon doublons). Elle s'occupe des **vraies demandes** et des **réponses**.
+
+## Chiffres
+| | Nombre |
+|---|---|
+| Mails envoyés depuis le 01/12 | ~200 (estimation Gmail) |
+| Vagues récentes | 08/12 : 17 « Un site pour… ? » · 09/12 : 4 · 10/12 : 9 « maquette gratuite ? » |
+| Réponses positives | **0** |
+| Refus / « stop » reçus (oct.–nov.) | 15 (liste ci-dessous) |
+| Réponses aux vagues de décembre | 0 à ce jour |
+
+## 🔥 Pistes chaudes (à traiter à la main)
+| Qui | Quoi | État | Action |
+|---|---|---|---|
+| **Mme Akpa** (formulaire du site, 01/12) | Logo + identité visuelle, marque vêtements femmes + déco | Tu as répondu le 01/12 et le 03/12, pas de réponse | **Brouillon de relance prêt dans Gmail** (3 questions + ton numéro). Relis et envoie. ⚠ Le logo n'a pas de prix sur ton site : à fixer avant le devis. |
+| **Louis, Label Autolink** (ouverture d'un local à Carpentras) | Même mail envoyé **2 fois** (02/12 et 03/12) | Pas de réponse | Ne plus écrire. **Appeler** ou passer (Carpentras = proche). |
+| **Le terrassier** (RDV) | Gestion du site | RDV à fixer à partir du 17/12 | Envoyer le SMS de `dossiers/rdv-site-prospect/05-message-fixer-rdv.md` |
+
+## 🚫 Ne plus jamais contacter (refus ou « stop »)
+Pink Rabbit Event · Amarigot Traiteur · The Square Studio · Pâtisserie Peyrerol (Vaison) · Camille Créart · Au P'tit Sorgues · Back Bay (Nantes) · La Rôtisserie de la Mer · Bourgeon · Le Bœuf d'Argent · Les Nuances de Céline · Selva · Mont-Saint-Michel Shop (Aux 3 Croissants) · Restaurant Moon · La Komu.
+> À recopier dans le tableau de bord (statut « stop ») si ce n'est pas déjà fait.
+
+## ⚠ Points à corriger dans ton automate e-mail
+1. **Ciblage trop loin** : beaucoup de mails partent à Grenoble, Rouen, Valenciennes, Nantes, Neuilly… Ces gens ne te rencontreront pas. Mieux : Vaucluse et départements voisins d'abord.
+2. **Doublon** : Label Autolink a reçu le même mail 2 fois.
+3. **Volume** : ~200 mails en 10 jours pour 0 réponse positive. Moins de mails, plus proches, plus personnalisés, et un appel derrière.
+4. Certains mails affichent des liens Google bizarres (`google.com/url?q=…eatbu.com`) : à vérifier dans le modèle.
+
+## Journal quotidien (une ligne par jour, rempli par la machine)
+| Date | Mails partis (veille) | Réponses | Stop | Pistes chaudes | Post Buffer | Appels faits |
+|---|---|---|---|---|---|---|
+| 10/12 | 9 | 0 | 0 | Akpa (brouillon prêt) | 1 brouillon Facebook | à remplir par Ilan |

@@ -29,3 +29,8 @@ Envoi des mails, publication, appels, devis, factures : toi. Contacter les refus
 
 ## Limites honnêtes
 Je ne peux pas ouvrir ton tableau de bord (accès réseau bloqué) ni poster sur Instagram tant qu'il est déconnecté. Les « pépites » viennent de ta liste de 100 : je n'ai pas encore de source qui en trouve de nouvelles chaque jour.
+
+## Mise en route (10/12)
+- Relances : déjà faites par le tableau de bord (J+7 puis message final). La machine ne fait que les relances « à la main » (vraies demandes, réponses).
+- Suivi : [[08-Rapports/suivi-prospection]] (journal quotidien, pistes chaudes, liste « ne plus contacter »).
+- Tâche programmée : mardi → vendredi à 7h41 (heure de Paris), dans cette conversation.
