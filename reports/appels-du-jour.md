@@ -1,3 +1,5 @@
+> **Remplacé le 10/12/2026 par `dossiers/appels-prets/` (carnet complet, 100 fiches avec script détaillé, créneau conseillé et erreur détectée). Utiliser ce dossier.**
+
 # Appels du jour (sites internet — entraînement : `dossiers/phoning/06-entrainement-sites-internet.md`)
 *(copie du jour en cours du planning ; mise à jour chaque matin)*
 

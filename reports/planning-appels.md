@@ -1,3 +1,5 @@
+> **Remplacé le 10/12/2026 par `dossiers/appels-prets/` (carnet complet, 100 fiches avec script détaillé, créneau conseillé et erreur détectée). Utiliser ce dossier.**
+
 # Planning d'appels — liste de 100 commerces (5 par jour)
 Ordre : Vaucluse d'abord (proche de Sarrians), puis sud-est, puis le reste. Jours : mardi à vendredi, hors 24, 25 et 31/12 et 1er/01. Source : `documents/liste-100-commerces.xlsx` (vérifiée le 08/12/2026, à re-vérifier à l'appel).
 
