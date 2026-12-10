@@ -49,3 +49,7 @@ Le dossier de sortie contient `rapport.html` (à ouvrir dans un navigateur) et `
 ```bash
 npm test
 ```
+
+## Prospection : qualifier des sites et récupérer les coordonnées publiées
+
+`node prospect.mjs sites.txt prospects.csv` : pour chaque site de la liste (une adresse par ligne), donne un score de « besoin de refonte » avec les constats vérifiables (pas de mobile, pas de HTTPS, pied de page daté, pas de bouton d'appel...), et relève l'e-mail et le téléphone que l'entreprise publie elle-même sur sa page d'accueil, de contact ou de mentions légales. À lancer depuis ton ordinateur, avec des sites que tu as trouvés toi-même. Utilise les coordonnées uniquement pour une proposition en rapport avec l'activité de l'entreprise, et respecte tout refus.
