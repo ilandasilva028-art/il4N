@@ -52,4 +52,17 @@ npm test
 
 ## Prospection : qualifier des sites et récupérer les coordonnées publiées
 
-`node prospect.mjs sites.txt prospects.csv` : pour chaque site de la liste (une adresse par ligne), donne un score de « besoin de refonte » avec les constats vérifiables (pas de mobile, pas de HTTPS, pied de page daté, pas de bouton d'appel...), et relève l'e-mail et le téléphone que l'entreprise publie elle-même sur sa page d'accueil, de contact ou de mentions légales. À lancer depuis ton ordinateur, avec des sites que tu as trouvés toi-même. Utilise les coordonnées uniquement pour une proposition en rapport avec l'activité de l'entreprise, et respecte tout refus.
+```
+node prospect.mjs sites.txt prospects.csv [--min-score 5] [--avec-contact] [--simultane 3]
+```
+
+`sites.txt` : une adresse par ligne (trouvées par toi sur Google ou Google Maps), `#` pour un commentaire. Les doublons sont retirés.
+
+Pour chaque site, l'outil :
+- classe le type : domaine propre, adresse gratuite (Wix, Jimdo, e-monsite…), simple page de réseau social, ou annuaire (ignoré) ;
+- relève des constats vérifiables (pas de mobile, pas de HTTPS, pied de page daté, WordPress ancien, chargement lent, pas de bouton d'appel ni de devis, titre générique, images sans texte alternatif…) et en tire un score ;
+- recommande une offre : `creation`, `refonte` (score ≥ 6), `tranquillite` (3 à 5) ou `tranquillite_legere` ;
+- relève l'e-mail et le téléphone publiés par l'entreprise sur sa page d'accueil, de contact ou de mentions légales ;
+- respecte `robots.txt` et espace ses requêtes.
+
+Sorties : `prospects.csv` trié par score décroissant, et `prospects.md` avec un message suggéré par entreprise qui ne cite que des constats relevés. Vérifie-les à la main avant d'écrire. Utilise les coordonnées uniquement pour une proposition liée à l'activité de l'entreprise, relance au maximum une fois, et arrête-toi au premier refus.

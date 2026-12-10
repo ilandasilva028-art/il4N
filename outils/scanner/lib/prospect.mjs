@@ -51,6 +51,53 @@ export function evaluerSite(html, url) {
   return { score, constats };
 }
 
+const RESEAUX = /^(?:[a-z0-9-]+\.)*(?:facebook|instagram|linktr|linkedin|tiktok|youtube)\.[a-z]+$/i;
+const GRATUIT = /(?:wixsite\.com|jimdofree\.com|e-monsite\.com|over-blog|sitew\.(?:com|fr)|free\.fr|webnode|weebly\.com|blogspot\.com|googlesites|business\.site|mystrikingly\.com)$/i;
+const ANNUAIRES = /(?:pagesjaunes|societe\.com|pappers|infogreffe|verif\.com|mappy|yelp|tripadvisor|doctolib)\./i;
+
+// Catégorie d'hébergement : détermine quelle offre faire.
+export function typeSite(url) {
+  let h = '';
+  try { h = new URL(url).hostname; } catch { return 'inconnu'; }
+  if (ANNUAIRES.test(h)) return 'annuaire';
+  if (RESEAUX.test(h)) return 'reseau_social';
+  if (GRATUIT.test(h)) return 'gratuit';
+  return 'domaine_propre';
+}
+
+// Détails techniques supplémentaires (CMS, version, poids, temps de réponse).
+export function detailsTechniques(html, tempsMs) {
+  const constats = [];
+  let score = 0;
+  const gen = html.match(/<meta[^>]+name=["']generator["'][^>]+content=["']([^"']+)/i);
+  if (gen) {
+    const wp = gen[1].match(/WordPress\s+(\d+)\.(\d+)/i);
+    if (wp && Number(wp[1]) < 6) { score += 2; constats.push(`WordPress ${wp[1]}.${wp[2]} (version ancienne, risque de sécurité)`); }
+  }
+  if (/jquery[-.]?(?:1\.|2\.)\d/i.test(html)) { score += 1; constats.push('jQuery ancien'); }
+  if (html.length > 400000) { score += 1; constats.push('page très lourde'); }
+  if (tempsMs > 3000) { score += 2; constats.push(`chargement lent (${(tempsMs / 1000).toFixed(1)} s)`); }
+  const imgs = [...html.matchAll(/<img\b[^>]*>/gi)].map((m) => m[0]);
+  const sansAlt = imgs.filter((t) => !/\balt=["'][^"']+/i.test(t)).length;
+  if (imgs.length >= 3 && sansAlt / imgs.length > 0.5) { score += 1; constats.push('images sans texte alternatif'); }
+  if (/<title>\s*(?:accueil|home|index|untitled|sans titre)\s*<\/title>/i.test(html)) { score += 1; constats.push('titre de page générique'); }
+  return { score, constats };
+}
+
+// Offre à proposer + message prêt à adapter, uniquement fondé sur les constats relevés.
+export function proposition(type, score, constats) {
+  if (type === 'annuaire') return { offre: 'ignorer', message: '' };
+  if (type === 'reseau_social')
+    return { offre: 'creation', message: 'Je vois que votre activité est présentée uniquement sur un réseau social. Un site à vous, avec un bouton d\'appel et vos réalisations, vous rendrait visible sur Google. Je peux vous envoyer une maquette gratuite.' };
+  if (type === 'gratuit')
+    return { offre: 'creation', message: 'Votre site est hébergé sur une adresse gratuite, ce qui rassure moins les clients et ressort mal sur Google. Je peux vous proposer un site à votre nom de domaine, avec maquette gratuite.' };
+  if (score >= 6)
+    return { offre: 'refonte', message: `En regardant votre site, j'ai relevé : ${constats.slice(0, 3).join(', ')}. Je propose une refonte en 7 jours avec maquette gratuite, sans engagement.` };
+  if (score >= 3)
+    return { offre: 'tranquillite', message: `Votre site fonctionne, mais j'ai relevé : ${constats.slice(0, 2).join(', ')}. Je peux m'en occuper (mises à jour, sauvegardes, petites modifications) pour un forfait mensuel simple, sans engagement.` };
+  return { offre: 'tranquillite_legere', message: 'Votre site est en bon état. Si vous n\'avez pas le temps de le gérer, je peux m\'occuper des mises à jour et des modifications pour un forfait mensuel, sans engagement.' };
+}
+
 export function lienContact(html, base) {
   const liens = [];
   for (const m of html.matchAll(/<a[^>]+href=["']([^"'#]+)["'][^>]*>([^<]*)/gi)) {
