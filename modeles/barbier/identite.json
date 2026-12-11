@@ -1,0 +1,50 @@
+{
+  "type": "barbier",
+  "nom": "",
+  "activite": "Barbier",
+  "ville": "",
+  "zone": [],
+  "telephone": "",
+  "email": "",
+  "adresse": "",
+  "horaires": {
+    "Lundi": "",
+    "Mardi": "",
+    "Mercredi": "",
+    "Jeudi": "",
+    "Vendredi": "",
+    "Samedi": "",
+    "Dimanche": ""
+  },
+  "distinction": "",
+  "annees": "",
+  "delai_reponse": "",
+  "services": [
+    {
+      "nom": "Coupe",
+      "desc": "",
+      "prix": ""
+    },
+    {
+      "nom": "Barbe",
+      "desc": "",
+      "prix": ""
+    }
+  ],
+  "realisations": [],
+  "avis": [],
+  "faq": {},
+  "place_id": "",
+  "reseaux": {},
+  "reservation_url": "",
+  "url_site": "",
+  "couleurs": {},
+  "nom_legal": "",
+  "statut": "",
+  "siret": "",
+  "directeur_publication": "",
+  "hebergeur": "Netlify, Inc.",
+  "mediateur": "",
+  "duree_conservation": "",
+  "_aide": "Remplir UNIQUEMENT avec des informations vraies fournies par le client. Laisser vide = « à compléter » visible sur le site. couleurs : {principale, accent, fond, texte} en #hex (facultatif). faq : {\"question\":\"réponse\"} avec les questions listées dans A_COMPLETER. Supprimer les clés null."
+}
