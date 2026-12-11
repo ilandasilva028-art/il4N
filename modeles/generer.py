@@ -9,6 +9,7 @@ from datetime import date
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TBD_LIST = []
+WARNED = set()
 
 def e(x): return html.escape(str(x), quote=True)
 def tbd(label):
@@ -20,12 +21,12 @@ def val(d, k, label=None):
 def digits(p): return re.sub(r"[^\d+]", "", p or "")
 
 THEMES = {
- "artisan": dict(bg="#f6f3ee", ink="#1c1f23", main="#1f3a4d", accent="#d9632b", head="sans",
+ "artisan": dict(bg="#f6f3ee", ink="#1c1f23", main="#1f3a4d", accent="#b04512", head="sans",
     cta="Demander mon devis", cta_link="#contact", besoin="Votre projet (travaux, adresse, délai souhaité)", photos=True,
     etapes=[("Vous nous contactez","Par téléphone ou avec le formulaire, en décrivant votre projet. Des photos aident."),("Nous établissons un devis","Nous regardons votre demande et vous envoyons un devis écrit."),("Les travaux","Une fois le devis accepté, nous convenons ensemble d'une date et du déroulé.")],
     faq=["Quelle est votre zone d'intervention ?","Le devis est-il gratuit ?","Quel est le délai pour obtenir un devis ?","Êtes-vous assuré pour vos travaux ?","Comment se passe le paiement ?"],
     services_titre="Nos prestations", realisations_titre="Nos réalisations"),
- "commerce": dict(bg="#fbf7f0", ink="#2a2420", main="#2f5d46", accent="#b9732f", head="serif",
+ "commerce": dict(bg="#fbf7f0", ink="#2a2420", main="#2f5d46", accent="#8a5418", head="serif",
     cta="Nous appeler", cta_link="#contact", besoin="Votre message (produit recherché, question…)", photos=False,
     etapes=[("Vous nous contactez","Par téléphone, par message ou en passant à la boutique."),("Nous vous conseillons","Nous répondons à vos questions et vous orientons vers le bon produit."),("Vous récupérez votre achat","En boutique, aux horaires d'ouverture. Autres modalités : à confirmer avec le commerçant.")],
     faq=["Où se trouve la boutique et comment s'y rendre ?","Quels sont vos horaires ?","Comment passer commande ou réserver un produit ?","Quels moyens de paiement acceptez-vous ?","Faites-vous des retours ou des échanges ?"],
@@ -39,9 +40,9 @@ THEMES = {
 TYPES = {"artisan": "artisan", "commerce": "commerce", "vendeur": "commerce", "barbier": "barbier"}
 
 CSS = """
-@font-face{font-family:Inter;src:url(assets/fonts/Inter-Regular.ttf);font-weight:400;font-display:swap}
-@font-face{font-family:Inter;src:url(assets/fonts/Inter-SemiBold.ttf);font-weight:600;font-display:swap}
-@font-face{font-family:Inter;src:url(assets/fonts/Inter-ExtraBold.ttf);font-weight:800;font-display:swap}
+@font-face{font-family:Inter;src:url(assets/fonts/Inter-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(assets/fonts/Inter-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Inter;src:url(assets/fonts/Inter-ExtraBold.woff2) format("woff2");font-weight:800;font-display:swap}
 @font-face{font-family:Playfair;src:url(assets/fonts/Playfair-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Playfair;src:url(assets/fonts/Playfair-600.woff2) format("woff2");font-weight:600;font-display:swap}
 :root{--bg:%(bg)s;--ink:%(ink)s;--main:%(main)s;--accent:%(accent)s;--card:%(card)s;--line:%(line)s;--oncta:%(oncta)s;--head:%(headfont)s}
@@ -62,7 +63,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
 .prix{font-weight:800;color:var(--accent)}.steps{counter-reset:s}.steps .card::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%%;background:var(--accent);color:var(--oncta);font-weight:800;margin-bottom:10px}
-details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}summary{cursor:pointer;font-weight:600;min-height:28px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}summary{cursor:pointer;font-weight:600;min-height:44px;padding:10px 0}
 form{display:grid;gap:14px;max-width:560px}label{font-weight:600;font-size:.95rem}
 input,textarea{width:100%%;min-height:48px;padding:12px;border-radius:10px;border:1px solid var(--line);font:inherit;background:#fff;color:#111}
 .tbd{background:#fff3a8;color:#5a4a00;border-radius:6px;padding:1px 8px;font-size:.85em;font-weight:600}
@@ -75,6 +76,13 @@ footer{border-top:1px solid var(--line);padding:28px 0 90px;font-size:.9rem}foot
 table{border-collapse:collapse}td{padding:4px 18px 4px 0;vertical-align:top}
 """
 
+def _lum(h):
+    h = h.lstrip("#"); r, g, b = [int(h[i:i+2], 16) / 255 for i in (0, 2, 4)]
+    f = lambda v: v / 12.92 if v <= .03928 else ((v + .055) / 1.055) ** 2.4
+    return .2126 * f(r) + .7152 * f(g) + .0722 * f(b)
+def contrast(a, b):
+    x, y = _lum(a), _lum(b); return (max(x, y) + .05) / (min(x, y) + .05)
+
 def build_css(t, ident):
     c = ident.get("couleurs", {})
     dark = t["bg"].startswith("#1")
@@ -82,6 +90,12 @@ def build_css(t, ident):
              accent=c.get("accent", t["accent"]), card="#1d1d1d" if dark else "#ffffff", line="#2e2e2e" if dark else "#e3ddd2",
              oncta="#111111" if dark else "#ffffff",
              headfont="Playfair,Georgia,serif" if t["head"] == "serif" else "Inter,system-ui,sans-serif")
+    for fg, bgc, nom in ((d["accent"], d["card"], "accent sur fond de carte"), (d["oncta"], d["accent"], "texte de bouton sur accent"), (d["ink"], d["bg"], "texte sur fond")):
+        try:
+            r = contrast(fg, bgc)
+            if r < 4.5 and nom not in WARNED:
+                WARNED.add(nom); print(f"ATTENTION contraste {nom} = {r:.2f} (< 4,5) : changer la couleur dans l'identité")
+        except ValueError: print(f"ATTENTION couleur invalide ({nom}) : utiliser #rrggbb")
     return CSS % d
 
 def services_html(ident, t):
@@ -128,7 +142,7 @@ def faq_html(ident, t):
     out = ""
     for q in t["faq"]:
         a = rep.get(q)
-        out += f'<details><summary>{e(q)}</summary><p>{e(a) if a else tbd("réponse du client")}</p></details>'
+        out += f'<details><summary>{e(q)}</summary><p>{e(a) if a else tbd("réponse à « " + q + " »")}</p></details>'
     for q, a in rep.items():
         if q not in t["faq"]:
             out += f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>'
@@ -196,7 +210,7 @@ def build_index(ident, t):
 <section id="faq"><div class="wrap"><h2>Questions fréquentes</h2>{faq_html(ident, t)}</div></section>
 </main>{footer(ident)}
 <div class="callbar"><a class="btn" href="{telhref}">Appeler {tel_aff}</a></div>'''
-    return page(ident, t, title, desc, body, f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')
+    return page(ident, t, title, desc, body, f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace('</', '<\\/')}</script>')
 
 def build_legal(ident, t):
     nl = val(ident, "nom_legal", "nom légal"); siret = val(ident, "siret", "SIRET"); st = val(ident, "statut", "statut juridique")

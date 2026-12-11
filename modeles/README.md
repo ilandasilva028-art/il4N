@@ -11,8 +11,13 @@ Accueil « métier + ville + action » · bouton principal + téléphone cliquab
 
 Avant le glisser-déposer Netlify : **supprimer `A_COMPLETER.md`** du dossier, déposer le dossier COMPLET, tester le formulaire en vrai, relire le rendu à 390 px et 1280 px, remplir la grille `docs/CONVERSION-SITES.md` §8. Rien n'est déployé sans l'accord d'Ilan.
 
+## Contrôle qualité (fait, à refaire sur chaque site livré)
+`node modeles/qa.js sortie/` : erreurs console, débordement à 390 px, 1 seul h1, alt, ancres et fichiers liés, zones tactiles ≥ 44 px, contraste ≥ 4,5, formulaire Netlify (name, data-netlify, honeypot, form-name), JSON-LD valide.
+Mesuré le 11/12/2026 sur les 3 modèles remplis avec une identité d'essai, Lighthouse mobile (simulé) : **Performance 100 · Accessibilité 100 · Bonnes pratiques 100 · SEO 100** (poids réduit : polices Inter converties en WOFF2, 37 Ko au lieu de 1,5 Mo). Le générateur avertit si une couleur d'identité a un contraste < 4,5.
+Les scores sont ceux du modèle avec contenu d'essai : à remesurer avec les vraies photos du client (≤ 200 Ko chacune).
+
 ## À faire à la main (pas dans le générateur)
 Photos réelles (6 à 10, accord du client), vrais avis, Place ID Google, assurance (artisan), image de partage 1200×630, logo du client si il en a un. Couleurs : champ `couleurs` de l'identité (sinon palette du modèle).
 
 ## Limites connues
-Une seule page + mentions/confidentialité/merci. Pas de panier ni de réservation en ligne intégrée (lien externe possible via `reservation_url`). Le médiateur de la consommation et l'adresse de l'hébergeur sont à vérifier. Modèle testé : génération sans erreur console, pas de débordement à 390 px ; formulaire non testé en ligne.
+Une seule page + mentions/confidentialité/merci. Pas de panier ni de réservation en ligne intégrée (lien externe possible via `reservation_url`). Le médiateur de la consommation et l'adresse de l'hébergeur sont à vérifier. Modèle testé : génération sans erreur console, pas de débordement à 390 px ; **le formulaire n'a pas été testé en ligne** : aucun déploiement possible depuis cette session (Netlify non connecté). Test à faire au premier déploiement : demande avec photo, réception de l'e-mail de notification.
