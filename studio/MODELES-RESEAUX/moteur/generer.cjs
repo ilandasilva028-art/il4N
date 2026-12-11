@@ -15,7 +15,7 @@ const modele='file://'+path.resolve(__dirname,'modele.html');
 const abs=p=>!p?p:(/^(https?:|data:|file:)/.test(p)?p:'file://'+path.resolve(briefDir,p));
 
 const REQUIS={choc:['titre'],photo:['photo','titre'],evenement:['date.jour','date.mois','titre'],offre:['offre','conditions','titre'],
- nouveau:['produit','titre'],liste:['titre','items'],avis:['citation','auteur','source_avis'],info:['titre']};
+ nouveau:['produit','titre'],couv:['titre'],etape:['titre'],fin:['titre'],liste:['titre','items'],avis:['citation','auteur','source_avis'],info:['titre']};
 const get=(o,k)=>k.split('.').reduce((a,b)=>a&&a[b],o);
 const mots=s=>String(s||'').replace(/\*/g,'').trim().split(/\s+/).filter(Boolean).length;
 
@@ -23,7 +23,15 @@ const erreurs=[],avert=[],faits=[];
 if(!brief.fictif&&!brief.source) erreurs.push('BRIEF : champ "source" obligatoire (d\'où viennent les infos ? message, capture, site…). Sinon "fictif": true.');
 for(const champ of ['tel','adresse','web']) if(brief.contact&&brief.contact[champ]&&!brief.fictif&&!brief.source) erreurs.push('contact.'+champ+' sans source');
 
-const posts=(brief.posts||[]).map((p,i)=>({...brief,...p,posts:undefined,n:String(i+1).padStart(2,'0')}));
+// carrousel : { "modele":"carrousel", "sur_titre", "titre", "etapes":[{titre,texte}], "fin":{titre,cta} } -> couverture + étapes + page finale
+const bruts=[];(brief.posts||[]).forEach((p,i)=>{
+ if(p.modele!=='carrousel'){bruts.push({...p,_i:i+1});return}
+ const et=p.etapes||[];const total=1+et.length+(p.fin?1:0);const nn=String(i+1).padStart(2,'0');
+ bruts.push({...p,modele:'couv',etapes:undefined,fin:undefined,idx:1,total,_n:nn+'-1',formats:p.formats||['post'],_carr:true});
+ et.forEach((e,k)=>bruts.push({...p,...e,modele:'etape',sur_titre:undefined,texte:e.texte,etapes:undefined,fin:undefined,idx:k+2,total,num:k+1,_n:nn+'-'+(k+2),formats:p.formats||['post'],_carr:true}));
+ if(p.fin) bruts.push({...p,...p.fin,modele:'fin',sur_titre:undefined,texte:p.fin.texte,etapes:undefined,idx:total,total,_n:nn+'-'+total,formats:p.formats||['post'],_carr:true});
+});
+const posts=bruts.map((p,i)=>({...brief,...p,posts:undefined,n:p._n||String(p._i||i+1).padStart(2,'0')}));
 posts.forEach(p=>{
  for(const k of REQUIS[p.modele]||[]) if(!get(p,k)||(Array.isArray(get(p,k))&&!get(p,k).length)) erreurs.push(`post ${p.n} (${p.modele}) : « ${k} » manquant. Ne pas l'inventer : le demander au client.`);
  if(!REQUIS[p.modele]) erreurs.push(`post ${p.n} : modèle inconnu « ${p.modele} » (choc, photo, evenement, offre, nouveau, liste, avis, info)`);
@@ -76,6 +84,25 @@ if(erreurs.length){console.error('ARRÊT :\n- '+erreurs.join('\n- '));process.ex
   }
  }
  await b.close();
+ // légendes : uniquement avec les infos du brief (rien d'inventé)
+ const nu=s=>String(s||'').replace(/\*/g,'').replace(/\n/g,' ').trim();
+ const hs=[...(brief.hashtags||[]),brief.ville,brief.activite].filter(Boolean).map(h=>'#'+String(h).replace(/^#/,'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zA-Z0-9]+/g,'').toLowerCase()).filter((h,i,a)=>h.length>2&&a.indexOf(h)===i);
+ const C=brief.contact||{};const leg=[];const plan=[];
+ for(const p of posts){ if(['etape','fin'].includes(p.modele)) continue;
+  const L=[];const d=p.date||{};
+  if(p.modele==='avis'){L.push('« '+nu(p.citation)+' »','— '+nu(p.auteur)+(p.source_avis?' ('+nu(p.source_avis)+')':''))}
+  else{L.push(nu(p.titre).toUpperCase());if(p.modele==='offre')L.push([p.offre,p.offre_sous].filter(Boolean).join(' ')+(p.conditions?' · '+p.conditions:''));
+   if(p.texte)L.push(nu(p.texte));
+   if(d.jour)L.push('📅 '+[d.semaine,d.jour,d.mois].filter(Boolean).join(' '));if(p.heure)L.push('🕖 '+p.heure);if(p.lieu)L.push('📍 '+p.lieu);
+   if(p.modele==='liste')(p.items||[]).forEach(i=>L.push('• '+i.nom+(i.prix?' : '+i.prix:'')));
+   if(p.modele==='couv'){const et=posts.filter(x=>x.n.startsWith(p.n.split('-')[0]+'-')&&x.modele==='etape');et.forEach((e,k)=>L.push((k+1)+'. '+nu(e.titre)+(e.texte?' : '+nu(e.texte):'')));L.push('Glissez pour tout voir →')}}
+  if(p.cta||(p.fin&&p.fin.cta))L.push('👉 '+(p.cta||p.fin.cta));
+  const co=[C.tel&&'📞 '+C.tel,C.adresse&&'📍 '+C.adresse,C.web&&'🔗 '+C.web,C.insta&&C.insta].filter(Boolean);if(co.length)L.push(co.join(' · '));
+  if(hs.length)L.push(hs.join(' '));
+  leg.push(`=== Post ${p.n}${p.modele==='couv'?' (carrousel)':''} · ${p.modele}${p.jour?' · '+p.jour:''} ===\n`+L.join('\n\n'));
+  if(p.jour)plan.push(`${p.jour} : post ${p.n} (${p.modele}) · ${nu(p.titre)}${p.heure_pub?' · à '+p.heure_pub:''}`);}
+ fs.writeFileSync(path.join(sortie,'LEGENDES.txt'),(brief.fictif?'EXEMPLE · commerce imaginaire\n\n':'')+leg.join('\n\n')+'\n');
+ if(plan.length)fs.writeFileSync(path.join(sortie,'PLANNING.txt'),'Planning proposé (rien n\'est publié sans accord)\n\n'+plan.join('\n')+'\n');
  // planche contact
  execFileSync('python3',['-c',`
 import sys,os

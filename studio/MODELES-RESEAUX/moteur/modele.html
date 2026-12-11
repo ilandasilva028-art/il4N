@@ -139,6 +139,18 @@ body{position:relative;background:var(--fond);color:var(--encre);font-family:var
 .f-story.m-liste .item b{font-size:54px}.f-story.m-liste .item small{font-size:32px}.f-story.m-liste .item .p{font-size:52px}.f-story.m-liste .item{padding:26px 0}.f-story.m-liste .note{font-size:52px}
 .f-story.m-avis .auteur{font-size:40px}.f-story.m-avis .src{font-size:30px}
 .f-story.m-nouveau .prix{font-size:52px}
+/* ========== CARROUSEL : couverture / étapes / fin ========== */
+.pts{display:flex;gap:12px;align-items:center;margin-top:30px}
+.pts i{width:16px;height:16px;border-radius:50%;background:var(--encre);opacity:.28}
+.pts i.on{width:46px;border-radius:10px;background:var(--accent);opacity:1}
+.glisse{display:inline-flex;align-self:flex-start;align-items:center;gap:14px;font:700 34px var(--f-texte);color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+.glisse::after{content:"→";font-size:46px}
+.m-couv .rond{position:absolute;width:130%;aspect-ratio:1;border-radius:50%;background:var(--fond2);left:-30%;top:-55%}
+.m-etape .num{font:var(--p-titre) 440px/.8 var(--f-titre);letter-spacing:-.05em;color:var(--accent);margin:34px 0 10px}
+.m-etape .bloc{position:absolute;right:-140px;top:-140px;width:520px;height:520px;border-radius:50%;background:var(--fond2)}
+.m-etape .titre{margin:10px 0 24px}
+.m-fin .rond{position:absolute;width:120%;aspect-ratio:1;border-radius:50%;background:var(--fond2);right:-50%;bottom:-60%}
+.f-story .num{font-size:480px}
 </style></head><body>
 <div id="toile"></div>
 <script>
@@ -186,7 +198,25 @@ const ICONES={
 };
 const etoile=(n=18,ri=.78)=>{let p='';for(let i=0;i<n*2;i++){const a=Math.PI*i/n-Math.PI/2,rr=i%2?ri:1;p+=`${50+50*rr*Math.cos(a)},${50+50*rr*Math.sin(a)} `}return `<svg viewBox="0 0 100 100"><polygon points="${p}" fill="var(--accent)"/></svg>`};
 
+const pts=()=>P.total?`<div class="pts">${Array.from({length:P.total},(_,i)=>`<i class="${i+1===P.idx?'on':''}"></i>`).join('')}</div>`:'';
 const M={
+ couv:()=>`<div class="deco"><div class="rond"></div></div>
+  <div class="zone"><div class="ligne">${marque()}</div><div class="flex"></div>
+  ${si(P.sur_titre,`<div class="tag">${esc(P.sur_titre)}</div>`)}
+  <div class="titre" data-fit data-max="200" data-lignes="4" style="margin:26px 0 24px">${riche(P.titre)}</div>
+  ${si(P.texte,`<div class="texte">${riche(P.texte)}</div>`)}
+  <div class="flex" style="max-height:60px"></div><div class="glisse">${esc(P.glisse||'Glissez')}</div>${pts()}</div>`,
+ etape:()=>`<div class="deco"><div class="bloc"></div></div>
+  <div class="zone"><div class="ligne">${marque()}<div style="font:700 34px var(--f-texte);opacity:.7">${P.idx}/${P.total}</div></div><div class="flex"></div>
+  <div class="num">${String(P.num||P.idx-1).padStart(2,'0')}</div>
+  <div class="titre" data-fit data-max="130" data-lignes="3">${riche(P.titre)}</div>
+  ${si(P.texte,`<div class="texte">${riche(P.texte)}</div>`)}
+  <div class="flex"></div>${pts()}</div>`,
+ fin:()=>`<div class="deco"><div class="rond"></div></div>
+  <div class="zone"><div class="ligne">${marque()}${qr()}</div><div class="flex"></div>
+  <div class="titre" data-fit data-max="170" data-lignes="3" style="margin:0 0 24px">${riche(P.titre)}</div>
+  ${si(P.texte,`<div class="texte">${riche(P.texte)}</div>`)}
+  <div style="height:36px"></div>${cta()}${pied()}<div class="flex" style="max-height:30px"></div>${pts()}</div>`,
  choc:()=>`<div class="deco"><div class="rond"></div><div class="rond2"></div></div>
   <div class="zone"><div class="ligne">${marque()}${qr()}</div><div class="flex"></div>
   ${si(P.sur_titre,`<div class="tag">${esc(P.sur_titre)}</div>`)}

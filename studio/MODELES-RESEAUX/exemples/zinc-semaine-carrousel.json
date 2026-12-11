@@ -1,0 +1,21 @@
+{
+  "client": "Le Zinc Rouge Semaine",
+  "fictif": true,
+  "activite": "Bar à vin",
+  "ville": "Sarrians",
+  "hashtags": ["barAVin", "apero"],
+  "theme": "bistrot",
+  "logo": "../images/demo_logo_zinc.svg",
+  "contact": { "insta": "@lezincrouge", "adresse": "Place du marché" },
+  "formats": ["post", "story"],
+  "posts": [
+    { "jour": "Lundi", "modele": "choc", "sur_titre": "Cette semaine", "titre": "Le Zinc *vous attend*", "cta": "Passez nous voir" },
+    { "jour": "Mercredi", "modele": "carrousel", "sur_titre": "3 idées", "titre": "Un apéro *réussi*", "texte": "Exemple de carrousel.",
+      "etapes": [
+        { "titre": "Des planches *à partager*", "texte": "Chacun pioche, tout le monde discute." },
+        { "titre": "Un vin *à deux*", "texte": "Demandez conseil au comptoir." },
+        { "titre": "Un *vinyle* en fond", "texte": "L'ambiance fait le reste." } ],
+      "fin": { "titre": "On *réserve* ?", "cta": "Écrivez-nous" } },
+    { "jour": "Vendredi", "modele": "evenement", "date": { "jour": "19", "mois": "Déc.", "semaine": "Vendredi" }, "sur_titre": "Soirée spéciale", "titre": "Le *grand* quiz", "heure": "À partir de 20 h", "cta": "Réservez" }
+  ]
+}

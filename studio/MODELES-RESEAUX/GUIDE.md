@@ -46,6 +46,12 @@ Le contrôle automatique arrête ou signale : champ obligatoire manquant, titre 
 texte < 21 px, texte dans les zones cachées de la story, contraste insuffisant, image manquante.
 **Toujours regarder `_planche.jpg` soi-même avant de livrer.**
 
-## 5. Livraison
+## 5. Carrousels, légendes, semaine, aperçu
+- **Carrousel** : un seul post `"modele":"carrousel"` avec `sur_titre`, `titre`, `etapes:[{titre,texte}]`, `fin:{titre,cta}` → couverture + une page par étape (numérotée, points de progression) + page finale. Exemple : `exemples/zinc-semaine-carrousel.json`.
+- **Légendes** : `LEGENDES.txt` est écrit à chaque génération, avec seulement les infos du brief (titre, détails, date, CTA, contact). Hashtags = `hashtags`, `ville`, `activite` du brief. Relire avant d'envoyer.
+- **Semaine** : mettre `"jour":"Lundi"` (et `heure_pub`) sur chaque post → `PLANNING.txt`. C'est une proposition : rien n'est publié sans l'accord d'Ilan.
+- **Aperçu fil Instagram** : `python3 moteur/apercu_feed.py post.jpg "compte" sortie.jpg` pour présenter au client.
+
+## 6. Livraison
 Copier les JPG dans `CLIENTS/<CLIENT>/LIVRAISON/FINAL-<PROJET>/2-RESEAUX/` + `LEGENDE.txt` (les détails, hashtags locaux).
 Aperçu filigrané avant paiement : `OUTILS/filigrane.py`.

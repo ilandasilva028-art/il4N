@@ -1,23 +1,114 @@
 {
-  "client": "NOM EXACT DU CLIENT",
-  "source": "D'où viennent les infos : SMS du 12/12, capture Insta, site… (OBLIGATOIRE sauf démo)",
-  "fictif": false,
-  "activite": "Boulangerie",
-  "theme": "peps",
-  "couleurs": { "accent": "#E63946" },
-  "logo": "../../CLIENTS/NOM-CLIENT/LOGO/logo.png",
-  "logo_pastille": false,
-  "logo_avec_nom": false,
-  "contact": { "tel": "", "web": "", "insta": "", "adresse": "" },
-  "formats": ["post", "story"],
-  "posts": [
-    { "modele": "choc", "sur_titre": "Petit mot au-dessus", "titre": "2 à 6 mots, *un* mot en script", "texte": "Une phrase courte.", "cta": "Appel à l'action" },
-    { "modele": "photo", "photo": "chemin/photo.jpg", "pastille": "Nouveau", "titre": "Titre sur la photo", "cta": "Réservez" },
-    { "modele": "evenement", "date": { "jour": "19", "mois": "Déc.", "semaine": "Vendredi" }, "titre": "Nom de l'événement", "heure": "", "lieu": "", "cta": "" },
-    { "modele": "offre", "offre": "-15 %", "offre_sous": "sur …", "titre": "Titre", "conditions": "Conditions EXACTES données par le client", "cta": "" },
-    { "modele": "nouveau", "produit": "chemin/produit_detoure.png", "badge": "Nouveau", "titre": "Nom exact du produit", "prix": "" },
-    { "modele": "liste", "titre": "Nos formules", "items": [ { "nom": "", "detail": "", "prix": "" } ], "note": "" },
-    { "modele": "avis", "citation": "Avis recopié MOT POUR MOT", "auteur": "Prénom", "source_avis": "Avis Google" },
-    { "modele": "info", "icone": "horloge", "sur_titre": "Pendant les fêtes", "titre": "Ouvert le *lundi*", "texte": "", "qr": "https://…" }
-  ]
+ "client": "NOM EXACT DU CLIENT",
+ "source": "D'où viennent les infos : SMS du 12/12, capture Insta, site… (OBLIGATOIRE sauf démo)",
+ "fictif": false,
+ "activite": "Boulangerie",
+ "theme": "peps",
+ "couleurs": {
+  "accent": "#E63946"
+ },
+ "logo": "../../CLIENTS/NOM-CLIENT/LOGO/logo.png",
+ "logo_pastille": false,
+ "logo_avec_nom": false,
+ "contact": {
+  "tel": "",
+  "web": "",
+  "insta": "",
+  "adresse": ""
+ },
+ "formats": [
+  "post",
+  "story"
+ ],
+ "posts": [
+  {
+   "modele": "choc",
+   "sur_titre": "Petit mot au-dessus",
+   "titre": "2 à 6 mots, *un* mot en script",
+   "texte": "Une phrase courte.",
+   "cta": "Appel à l'action"
+  },
+  {
+   "modele": "photo",
+   "photo": "chemin/photo.jpg",
+   "pastille": "Nouveau",
+   "titre": "Titre sur la photo",
+   "cta": "Réservez"
+  },
+  {
+   "modele": "evenement",
+   "date": {
+    "jour": "19",
+    "mois": "Déc.",
+    "semaine": "Vendredi"
+   },
+   "titre": "Nom de l'événement",
+   "heure": "",
+   "lieu": "",
+   "cta": ""
+  },
+  {
+   "modele": "offre",
+   "offre": "-15 %",
+   "offre_sous": "sur …",
+   "titre": "Titre",
+   "conditions": "Conditions EXACTES données par le client",
+   "cta": ""
+  },
+  {
+   "modele": "nouveau",
+   "produit": "chemin/produit_detoure.png",
+   "badge": "Nouveau",
+   "titre": "Nom exact du produit",
+   "prix": ""
+  },
+  {
+   "modele": "liste",
+   "titre": "Nos formules",
+   "items": [
+    {
+     "nom": "",
+     "detail": "",
+     "prix": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "modele": "avis",
+   "citation": "Avis recopié MOT POUR MOT",
+   "auteur": "Prénom",
+   "source_avis": "Avis Google"
+  },
+  {
+   "modele": "info",
+   "icone": "horloge",
+   "sur_titre": "Pendant les fêtes",
+   "titre": "Ouvert le *lundi*",
+   "texte": "",
+   "qr": "https://…"
+  },
+  {
+   "modele": "carrousel",
+   "jour": "Mercredi",
+   "sur_titre": "3 conseils",
+   "titre": "Titre de couverture",
+   "etapes": [
+    {
+     "titre": "Étape 1",
+     "texte": ""
+    },
+    {
+     "titre": "Étape 2",
+     "texte": ""
+    }
+   ],
+   "fin": {
+    "titre": "Une question ?",
+    "cta": ""
+   }
+  }
+ ],
+ "ville": "",
+ "hashtags": []
 }
