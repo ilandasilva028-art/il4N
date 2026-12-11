@@ -20,6 +20,7 @@ Si une info manque, mettre un **repère visible « à compléter »** dans la ma
 - Formulaire court (nom, téléphone, besoin). Un message de confirmation clair. Les demandes arrivent par **Netlify Forms** (`data-netlify`, champ anti-spam) avec notification e-mail ; prévoir un repli `mailto:`.
 - Preuve sociale **réelle seulement** : vrais avis (avec accord), vraies réalisations, années d'expérience vraies. Sinon rien.
 - Horaires et coordonnées identiques partout (site, Google, réseaux).
+- **Lire `docs/CONVERSION-SITES.md` avant de dessiner** (objectif unique, accueil en 5 secondes, structure, friction, confiance) et remplir sa **grille de contrôle (10 points)** avant livraison.
 
 ## 4. Référencement local (SEO) : à faire sur chaque site
 - `<title>` « Métier à Ville | Nom » (≈ 60 caractères) et meta description (≈ 150) uniques.
@@ -45,7 +46,8 @@ Si une info manque, mettre un **repère visible « à compléter »** dans la ma
 2. Captures desktop 1280 px et mobile 390 px, **fichiers de rendu relus** (pas seulement le code).
 3. Test Playwright : parcours principal (réserver / demander un devis / commander) du début à la confirmation, **aucune erreur console**.
 4. Rapport Lighthouse (4 scores) et liste des points « à compléter » restants.
-5. Vérifier tous les liens, le formulaire en conditions réelles après déploiement, et le QR code (lu avec un lecteur) s'il y en a un.
+5. Grille de conversion de `docs/CONVERSION-SITES.md` §8 remplie (≥ 8/10, sinon ne pas livrer).
+6. Vérifier tous les liens, le formulaire en conditions réelles après déploiement, et le QR code (lu avec un lecteur) s'il y en a un.
 
 ## 8. Ce qu'on ne fait jamais
 Faux avis, faux chiffres, faux client, texte copié d'un concurrent, photos sous droits, promesse de résultat (« +50 % de clients »), prix autres que ceux validés par Ilan, publication ou déploiement sans accord d'Ilan.
@@ -54,4 +56,4 @@ Faux avis, faux chiffres, faux client, texte copié d'un concurrent, photos sous
 Après chaque projet, ajouter dans `docs/ENSEIGNEMENTS-SITES.md` : ce qui a plu au client, ce qu'il a fallu corriger, le temps passé. Réutiliser les composants qui marchent (réservation, devis guidé, panier) au lieu de les réécrire.
 
 ## 10. Mises à jour à lire
-`docs/ENSEIGNEMENTS-SITES.md` (preuve réelle, carte, avis, garanties) · `docs/PROCEDURE-CLIENT.md` · `docs/CHECKLIST-GOOGLE-BUSINESS-SEO.md` · `docs/blocs/README.md` · `taches/AGENT-ARTISTIQUE-MISE-A-JOUR-2026-12-09.md`.
+`docs/CONVERSION-SITES.md` (conversion) · `docs/ENSEIGNEMENTS-SITES.md` (preuve réelle, carte, avis, garanties) · `docs/PROCEDURE-CLIENT.md` · `docs/CHECKLIST-GOOGLE-BUSINESS-SEO.md` · `docs/blocs/README.md` · `taches/AGENT-ARTISTIQUE-MISE-A-JOUR-2026-12-09.md`.

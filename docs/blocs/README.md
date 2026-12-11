@@ -8,4 +8,7 @@
 | **Carte réelle (OpenStreetMap) + zone d'intervention** | à créer | à créer |
 | **Avis : bouton Google + témoignages** | à créer | à créer |
 | **Garanties / assurance** | à créer | à créer |
+| **Bandeau d'appel (bouton principal + téléphone, répété par section)** | à créer | à créer |
+| **3 étapes « comment ça se passe »** | à créer | à créer |
+| **FAQ des objections du métier** | à créer | à créer |
 Chaque bloc : HTML + CSS autonomes, sans bibliothèque lourde, accessible, testé mobile.

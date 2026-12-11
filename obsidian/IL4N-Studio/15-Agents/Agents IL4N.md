@@ -19,3 +19,5 @@ Tableau de bord (Cloudflare Workers, IA Gemini plafonnée à 5 €/mois, 40 mail
 
 ## Règles communes à tous les agents
 Rien envoyé ni publié sans l'accord d'Ilan · prix = ceux du site · jamais d'invention (« à compléter ») · `comptabilite/` privé · pas de contact avec les refus/« stop ».
+
+- Conversion : voir [[Conversion-sites]] (règles + grille de 10 points avant livraison).
