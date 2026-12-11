@@ -45,3 +45,8 @@ Pink Rabbit Event · Amarigot Traiteur · The Square Studio · Pâtisserie Peyre
 - Je n'y ai rien touché. Décision à prendre : les laisser, ou les repasser en brouillon.
 - Le texte d'un post dit « Offrir un café contre un avis Google ? C'est interdit » : à relire au regard de la règle 7 (pas d'avis incités).
 - Le kit (PDF Google) était une idée non décidée. Le prix de 17 € n'est pas sur le site.
+
+## Notes d'appel (Ilan, 11/12)
+- **Pâtisserie Coulais** (Entraigues-sur-la-Sorgue) : appeler le matin pour avoir la responsable. Numéro : 04 90 23 40 13.
+- **Boulangerie Pâtisserie Caractères de Pain** (Piolenc) : préparer une maquette, puis aller la voir.
+- **Carnet de poche, appels 1 à 6** (balade du matin) : pas de réponse. À rappeler plus tard ou à repasser.
