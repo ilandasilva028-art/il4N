@@ -13,7 +13,7 @@
 | 09-Posts | [[09-Posts/Vidéos - inventaire]] · [[09-Posts/Posts Noël - texte complet]] · [[09-Posts/Vidéos démos - livraison]] |
 | 10-Taches | [[10-Taches/AGENT-ARTISTIQUE-TOUT-EN-UN]] · [[10-Taches/prompt-agent-artistique]] · [[10-Taches/agent-marketing-video-noel]] |
 | 11-Docs | [[11-Docs/ROUTINE-QUOTIDIENNE]] · [[11-Docs/REFERENCE-REEL]] · [[11-Docs/Textes du site (copy)]] |
-| 14-Dossiers | [[14-Dossiers/TOUT-EN-UN]] · [[14-Dossiers/etude-de-marche/00-ETUDE-DE-MARCHE]] · [[14-Dossiers/plan-d-affaires/00-PLAN-D-AFFAIRES]] · [[14-Dossiers/bilan-semaine-2026-12-08/00-BILAN-SEMAINE]] · [[14-Dossiers/appels-prets/00-LISEZ-MOI]] (carnet d'appels) · phoning · RDV site |
+| 14-Dossiers | [[14-Dossiers/TOUT-EN-UN]] · [[14-Dossiers/etude-de-marche/00-ETUDE-DE-MARCHE]] · [[14-Dossiers/plan-d-affaires/00-PLAN-D-AFFAIRES]] · [[14-Dossiers/bilan-semaine-2026-12-08/00-BILAN-SEMAINE]] · [[14-Dossiers/appels-prets/00-LISEZ-MOI]] (carnet d'appels) · phoning · RDV site · [[02-Prospects/Listes appelants]] (2 dossiers de 20 commerces pour les appelants) |
 | 15-Agents | [[15-Agents/Agents IL4N]] |
 | 12-Site-Noel | [[12-Site-Noel/LISEZ-MOI]] (le site lui-même est dans `site-noel/` du dépôt) |
 

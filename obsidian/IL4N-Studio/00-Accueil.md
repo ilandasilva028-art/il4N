@@ -21,6 +21,7 @@
 | | Je veux… | Je vais dans… |
 |:-:|---|---|
 | 📞 | Savoir qui appeler, avec le script | [[14-Dossiers/appels-prets/00-LISEZ-MOI\|Mode d'emploi]] → note du jour |
+| 🧑‍🤝‍🧑 | Les 2 dossiers à donner aux appelants | [[02-Prospects/Listes appelants]] |
 | 🔥 | Les prospects et pistes chaudes | [[08-Rapports/suivi-prospection]] |
 | 📋 | La liste des commerces classés | [[02-Prospects/Leads classés 2026-12-10]] |
 | 🤖 | Ce que fait la machine chaque matin | [[16-Machine/PLAN-MACHINE]] |
