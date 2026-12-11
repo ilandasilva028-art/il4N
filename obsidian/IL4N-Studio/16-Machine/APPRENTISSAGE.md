@@ -1,0 +1,11 @@
+# Apprentissage de la machine
+
+Une ligne par action : ce qui a été fait → résultat réel. Rempli chaque matin.
+
+| Date | Action | Résultat réel |
+|---|---|---|
+| 10/12 | 9 mails de prospection partis (Vaucluse + villes lointaines) | 0 réponse à ce jour. Le ciblage loin de Sarrians est à corriger. |
+| 11/12 | Contrôle Gmail (envoyés, réponses, brouillons) | 0 réponse de prospect. Un seul brouillon en attente : Akpa (non envoyé). |
+| 11/12 | Contrôle Buffer | 7 posts 17 € programmés sans validation trouvés, signalés, non modifiés. |
+
+Bilan du vendredi (à faire le 11/12 et chaque vendredi) : 1 idée à tester la semaine suivante.

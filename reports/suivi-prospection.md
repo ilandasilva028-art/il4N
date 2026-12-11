@@ -1,5 +1,5 @@
 # Suivi de prospection IL4N STUDIO (mis à jour chaque matin par la machine)
-Dernière mise à jour : 10/12/2026 15h. Source : Gmail (lu, rien envoyé). Pas d'adresses e-mail ici : elles restent dans Gmail et le tableau de bord.
+Dernière mise à jour : 11/12/2026 7h45 (machine du matin). Source : Gmail (lu, rien envoyé). Pas d'adresses e-mail ici : elles restent dans Gmail et le tableau de bord.
 
 ## Comment marchent les relances (constaté dans « Envoyés »)
 Ton tableau de bord envoie déjà tout seul : **mail 1** → **relance J+7** (« Je me permets de revenir vers vous… ») → **dernier message** (« Ce message sera le dernier de ma part »). La machine **n'ajoute pas** de relances par-dessus (sinon doublons). Elle s'occupe des **vraies demandes** et des **réponses**.
@@ -34,7 +34,14 @@ Pink Rabbit Event · Amarigot Traiteur · The Square Studio · Pâtisserie Peyre
 | Date | Mails partis (veille) | Réponses | Stop | Pistes chaudes | Post Buffer | Appels faits |
 |---|---|---|---|---|---|---|
 | 10/12 | 9 | 0 | 0 | Akpa (brouillon prêt) | 1 brouillon Facebook | à remplir par Ilan |
+| 11/12 | 9 (10/12) | 0 | 0 | Akpa : relance « 20 € » en brouillon, pas envoyée ; Louis (Label Autolink) : silence, à appeler | Aucun post créé ce matin. **7 posts « Kit Visibilité » déjà programmés** (voir alerte) | à remplir par Ilan |
 
 ## Décision prix (10/12, Ilan)
 - **Logo : 20 €** (choisi par Ilan, pas encore sur le site ; à ajouter à la liste des prix après accord).
 - Mme Akpa : le premier mail est **parti à 16h36 sans le prix** (envoyé par Ilan). Brouillon de précision créé en réponse dans le même fil (`1a261b70eede388d`) : **à relire et envoyer par Ilan**.
+
+## ⚠ Alerte 11/12 (machine du matin)
+- Buffer : **7 posts programmés** (créés le 10/12 vers 21h, non validés par toi d'après nos notes) pour un « Kit Visibilité Locale » à **17 €** (lien Payhip). Le premier part **aujourd'hui 11/12 à 10h (Paris)** sur Facebook « Désigne flyer » et LinkedIn. Les suivants vont jusqu'au 17/12.
+- Je n'y ai rien touché. Décision à prendre : les laisser, ou les repasser en brouillon.
+- Le texte d'un post dit « Offrir un café contre un avis Google ? C'est interdit » : à relire au regard de la règle 7 (pas d'avis incités).
+- Le kit (PDF Google) était une idée non décidée. Le prix de 17 € n'est pas sur le site.
