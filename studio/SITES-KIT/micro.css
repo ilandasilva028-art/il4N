@@ -1,0 +1,61 @@
+/* IL4N · micro-interactions premium (sites vitrines) — CSS seul, aucune librairie.
+   Brancher : <link rel="stylesheet" href="micro.css"> + <script src="micro.js" defer></script>
+   Règles : 150–400 ms, transform/opacity uniquement, effets souris desktop seulement, prefers-reduced-motion respecté. */
+:root{--mi-ease:cubic-bezier(.22,1,.36,1);--mi-ressort:cubic-bezier(.34,1.56,.64,1)}
+
+/* 1. Bouton qui s'enfonce (ressort) — tous les boutons/liens-boutons */
+.btn,button,[role=button]{transition:transform .18s var(--mi-ressort),background-color .2s,color .2s;-webkit-tap-highlight-color:transparent}
+.btn:active,button:active,[role=button]:active{transform:scale(.96)}
+
+/* 2. Onglets : surlignage qui glisse (position + largeur) */
+[data-onglets]{position:relative;display:inline-flex;isolation:isolate}
+[data-onglets] .onglet-fond{position:absolute;left:0;top:0;height:100%;z-index:-1;border-radius:inherit;background:var(--mi-onglet,currentColor);
+ transition:transform .35s var(--mi-ease),width .35s var(--mi-ease);will-change:transform}
+
+/* 3. Compteurs : chiffres qui ne tremblent pas */
+[data-compteur]{font-variant-numeric:tabular-nums}
+
+/* 4. Cartes / accordéons qui grandissent sur place */
+[data-depliable] .depli{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s var(--mi-ease)}
+[data-depliable] .depli>*{overflow:hidden;min-height:0}
+[data-depliable].ouvert .depli{grid-template-rows:1fr}
+
+/* 7. Icônes qui se transforment : burger → croix, flèche, + → − */
+.burger{width:28px;height:20px;position:relative;display:inline-block}
+.burger i{position:absolute;left:0;right:0;height:2px;background:currentColor;border-radius:2px;transition:transform .3s var(--mi-ease),opacity .2s}
+.burger i:nth-child(1){top:0}.burger i:nth-child(2){top:9px}.burger i:nth-child(3){top:18px}
+.ouvert>.burger i:nth-child(1),.burger.ouvert i:nth-child(1){transform:translateY(9px) rotate(45deg)}
+.ouvert>.burger i:nth-child(2),.burger.ouvert i:nth-child(2){opacity:0;transform:scaleX(.2)}
+.ouvert>.burger i:nth-child(3),.burger.ouvert i:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
+.fleche{display:inline-block;transition:transform .3s var(--mi-ease)}
+.ouvert .fleche{transform:rotate(180deg)}
+.plus{position:relative;width:16px;height:16px;display:inline-block}
+.plus::before,.plus::after{content:"";position:absolute;left:0;right:0;top:7px;height:2px;background:currentColor;transition:transform .3s var(--mi-ease)}
+.plus::after{transform:rotate(90deg)}
+.ouvert .plus::after{transform:rotate(0)}
+
+/* 9. Sens de navigation (formulaire en étapes) : droite = avancer, gauche = retour */
+.etape-entre-droite{animation:mi-droite .35s var(--mi-ease)}
+.etape-entre-gauche{animation:mi-gauche .35s var(--mi-ease)}
+@keyframes mi-droite{from{opacity:0;transform:translateX(40px)}}
+@keyframes mi-gauche{from{opacity:0;transform:translateX(-40px)}}
+
+/* 8. Bouton icône qui révèle son libellé (survol + clavier) */
+.btn-revele{display:inline-flex;align-items:center;overflow:hidden;white-space:nowrap}
+.btn-revele .libelle{display:inline-block;overflow:hidden;vertical-align:middle;max-width:0;opacity:0;transition:max-width .35s var(--mi-ease),opacity .25s,margin .35s var(--mi-ease)}
+.btn-revele:hover .libelle,.btn-revele:focus-visible .libelle{max-width:16em;opacity:1;margin-left:.5em}
+
+/* 5–6. Effets souris : desktop uniquement */
+@media (hover:hover) and (pointer:fine){
+ [data-magnet]{transform:translate(var(--mx,0),var(--my,0));transition:transform .35s var(--mi-ease)}
+ [data-magnet]:active{transform:translate(var(--mx,0),var(--my,0)) scale(.96)}
+ [data-spot]{position:relative;overflow:hidden}
+ [data-spot]::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;
+  background:radial-gradient(300px circle at var(--x,50%) var(--y,50%),var(--mi-spot,rgba(255,255,255,.10)),transparent 70%)}
+ [data-spot]:hover::after{opacity:1}
+}
+
+/* Accessibilité : on coupe le mouvement non essentiel */
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:1ms!important;animation-iteration-count:1!important;transition-duration:1ms!important;scroll-behavior:auto!important}
+}

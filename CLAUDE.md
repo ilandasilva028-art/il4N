@@ -41,6 +41,10 @@ visuels réseaux, identités, sites vitrines. Site : il4nstudio.netlify.app. Bud
 | `../MODELES-RESEAUX/moteur/generer.cjs` | visuels réseaux : `node generer.cjs brief.json` → post + story + carré contrôlés (8 modèles, 8 thèmes) |
 Lancer node avec `NODE_PATH=$(npm root -g)`. Playwright/Chromium déjà installés dans le cloud.
 
+## Sites vitrines
+Tout nouveau site applique `studio/SITES-KIT/MICRO-INTERACTIONS.md` : brancher `micro.css` + `micro.js` (kit testé, démo `demo.html`)
+et cocher sa checklist avant livraison. Compteurs animés : uniquement des chiffres réels du client.
+
 ## Identité IL4N
 Logo « il4n. » (Inter Black + point or) : `studio/CLIENTS/IL4N-STUDIO/LOGO/`.
 Couleurs : nuit #111018 · encre #17131d · papier #f4f0e8 · blanc #fffdf8 · or #d6a96a. Accroche : « Faites bonne impression. »

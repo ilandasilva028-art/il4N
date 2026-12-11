@@ -31,7 +31,7 @@ Format : date · contexte · leçon. Ajouter une ligne après chaque retour clie
 - Story à partir d'un post 4:5 : post centré + titre factuel dans la bande du haut (« Vous êtes invités ! » + dates).
 - PDF Chromium : polices TTF statiques, pas de dégradé CSS/opacité/ombre si on veut du vectoriel (sinon rasterisé).
 - Calendrier : vérifier le jour de la semaine des dates annoncées.
-- Site vitrine : HTML une page, polices woff2 locales, JSON-LD LocalBusiness, `noindex` tant que non validé, test Playwright ordi 1440 + iPhone 13 (débordement horizontal = 0).
+- Site vitrine : HTML une page, polices woff2 locales, JSON-LD LocalBusiness, `noindex` tant que non validé, test Playwright ordi 1440 + iPhone 13 (débordement horizontal = 0). + micro-interactions du kit `studio/SITES-KIT/` (bouton qui s'enfonce, onglets qui glissent, compteurs, accordéons, burger qui pivote) : c'est le mouvement qui fait premium.
 - Rendu Playwright de plusieurs modes d'une même page : un `goto` qui ne change que le `#` ne recharge pas la page → appliquer le mode avec `page.evaluate` (sinon tous les calques sont identiques).
 - Fausses maquettes en vidéo : calques séparés (fond / objets transparents / titre) → parallaxe ; mention « Exemples · commerces imaginaires » à côté du titre (pas en bas : elle recouvre les objets).
 - Réseaux : partir des modèles `studio/MODELES-RESEAUX/` (un message, titre 2–6 mots, un élément énorme). En story, tout doit être plus gros (×1,25) et hors des 250 px du haut / 340 px du bas. Un mot en script sur une bande de la même couleur devient invisible : garder le titre sur le fond.

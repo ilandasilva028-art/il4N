@@ -1,0 +1,43 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Démo micro-interactions · IL4N</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="micro.css">
+<style>
+body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#111018;color:#fffdf8}
+main{max-width:860px;margin:auto;padding:24px 16px 80px}
+h2{margin:48px 0 12px;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:#d6a96a}
+.btn{display:inline-block;border:0;border-radius:40px;padding:14px 26px;background:#d6a96a;color:#111018;font-weight:700;font-size:16px;cursor:pointer;text-decoration:none}
+.btn.sec{background:#26212f;color:#fffdf8}
+[data-onglets]{background:#1f1b2c;border-radius:40px;padding:4px;--mi-onglet:#d6a96a}
+[data-onglets] button{border:0;background:none;color:#fffdf8;padding:10px 18px;border-radius:40px;font:600 15px system-ui;cursor:pointer;transition:color .3s}
+[data-onglets] button[aria-selected=true]{color:#111018}
+.chiffres{display:flex;gap:32px;flex-wrap:wrap}.chiffres b{display:block;font-size:44px;color:#d6a96a}
+.carte{background:#1f1b2c;border-radius:16px;padding:18px 20px;margin-bottom:10px}
+.carte button{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:center;width:100%;font-weight:700}
+.depli p{margin:10px 0 0;opacity:.8}
+.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.grille div{background:#1f1b2c;border-radius:12px;padding:16px;text-align:center}
+.etapes>div{background:#1f1b2c;border-radius:16px;padding:20px}
+.note{opacity:.6;font-size:13px}
+</style></head><body><main>
+<p class="note">Exemple · démo du kit (chiffres fictifs)</p>
+<h2>1 · Bouton qui s'enfonce + 5 · magnétique</h2>
+<a class="btn" data-magnet href="#">Réserver</a> <button class="btn sec">Voir la carte</button>
+<h2>2 · Onglets</h2>
+<div data-onglets><button aria-selected="true">Entrées</button><button>Plats</button><button>Desserts du jour</button></div>
+<h2>3 · Compteurs</h2>
+<div class="chiffres"><div><b data-compteur="25" data-suffixe=" ans">25 ans</b>d'exemple</div><div><b data-compteur="4.9" data-suffixe=" / 5">4,9 / 5</b>exemple</div></div>
+<h2>4 + 7 · Cartes qui grandissent, icônes qui pivotent</h2>
+<div class="carte" data-depliable data-spot><button data-bascule>Terrassement <span class="plus"></span></button><div class="depli"><div><p>Le contenu s'ouvre sur place, la page ne saute pas.</p></div></div></div>
+<div class="carte" data-depliable data-spot><button data-bascule>Murets en pierre <span class="fleche">⌄</span></button><div class="depli"><div><p>Flèche qui pivote, accordéon interruptible.</p></div></div></div>
+<button class="btn sec" data-menu aria-label="Menu"><span class="burger"><i></i><i></i><i></i></span></button>
+<h2>8 · Bouton qui révèle son libellé</h2>
+<button class="btn sec btn-revele"><span class="plus"></span><span class="libelle">Voir la carte</span></button>
+<h2>9 · Étapes (droite = avancer)</h2>
+<div class="etapes" id="et"><div>Étape 1 · votre projet <button class="btn" onclick="IL4N.etape(et,1)">Suivant</button></div><div hidden>Étape 2 · vos coordonnées <button class="btn sec" onclick="IL4N.etape(et,0)">Retour</button></div></div>
+<h2>10 · Tri animé</h2>
+<button class="btn sec" id="tri">Trier A → Z</button>
+<div class="grille" id="g"><div>Tartes</div><div>Brioches</div><div>Éclairs</div><div>Cookies</div><div>Macarons</div><div>Amandines</div></div>
+</main>
+<script src="micro.js" defer></script>
+<script>addEventListener('DOMContentLoaded',()=>{tri.onclick=()=>IL4N.flip(g,()=>[...g.children].sort((a,b)=>a.textContent.localeCompare(b.textContent,'fr')).forEach(x=>g.append(x)))})</script>
+</body></html>
