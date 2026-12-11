@@ -35,6 +35,8 @@ Mis à jour le 13/12/2026. Détails dans `reports/cible-client.md` et `reports/p
 - Scripts : raison + 30 secondes, **une question**, un bénéfice, un petit oui (« 3 constats gratuits » avant la maquette).
 - Meilleure source de nouveaux prospects : le registre officiel (date de création + code d'activité). L'API `recherche-entreprises.api.gouv.fr` est autorisée mais a refusé la connexion le 11/12/2026 : à retester.
 
+- Valeur : offrir un **mini-constat** (3 constats vrais + 1 gain rapide) avant de vendre. Voir `reports/valeur-et-accroches.md`.
+
 ## Fichiers
 - `reports/cible-client.md` : cible et 10 prospects.
 - `reports/playbook-vente.md` : techniques de vente, séquence, objections.
