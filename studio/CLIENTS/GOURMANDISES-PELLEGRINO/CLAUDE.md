@@ -15,6 +15,8 @@
 | Date | Version | Dossier | Statut |
 |---|---|---|---|
 | 2026-11 | Carte de visite v1 (85×55 + 3 mm) | `CARTE-VISITE/LIVRAISON/` | maquette / BAT à valider |
+| 2026-12 | Carte de fidélité v1 (recto 9 cases + ★, verso planning + QR) | `CARTE-FIDELITE/LIVRAISON/` | maquette / BAT à valider |
 
 ## À faire valider par le client
 - Orthographe des villes, téléphone, e-mail, planning.
+- Carte de fidélité : quelle récompense pour la ★ ? (à écrire seulement si le client la donne)

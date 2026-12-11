@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<!-- Les Gourmandises Pellegrino — carte de fidélité v1 (maquette) — recto 85×55 mm + 3 mm.
+     Reprend la carte actuelle du client : nom, téléphone, « Carte de fidélité », 9 cases + ★ (récompense non précisée : pas inventée).
+     Cases sur fond clair pour que tampon / stylo se voient. -->
+<link rel="stylesheet" href="print-base.css">
+<style>
+  @font-face { font-family: Script; src: url(fonts/GreatVibes-Regular.ttf); font-weight: 400; }
+  @font-face { font-family: Inter; src: url(fonts/Inter-900.ttf); font-weight: 900; }
+  @font-face { font-family: Inter; src: url(fonts/Inter-800.ttf); font-weight: 800; }
+  @font-face { font-family: Inter; src: url(fonts/Inter-700.ttf); font-weight: 700; }
+  :root { --w: 85mm; --h: 55mm; --bleed: 3mm; --safe: 4mm; --bg: #1a1412; }
+  .bleed { background: #1a1412; }
+  .trim { font-family: Inter, sans-serif; color: #f4ece2; }
+  .bande { position: absolute; left: 0; right: 0; top: 0; height: 4.2mm; }
+  .icones { position: absolute; left: 4.8mm; top: 6.6mm; width: 9mm; }
+  .icones img { width: 100%; }
+  .nom1 { position: absolute; left: 4.6mm; top: 11.4mm; font-family: Script, cursive; font-size: 13pt; line-height: 1; color: #f4ece2; }
+  .nom2 { position: absolute; left: 8.4mm; top: 15.4mm; font-family: Script, cursive; font-size: 23pt; line-height: 1; color: #d89a73; }
+  .fid { position: absolute; right: 4.6mm; top: 7.4mm; text-align: right; }
+  .fid b { display: block; font-size: 6.4pt; font-weight: 900; letter-spacing: .2em; color: #d89a73; }
+  .fid span { display: block; font-family: Script, cursive; font-size: 17pt; line-height: 1.05; color: #f4ece2; margin-top: .6mm; }
+  .filet { position: absolute; right: 4.6mm; top: 18.9mm; width: 9mm; height: .3mm; background: #c98a63; }
+  .tel { position: absolute; right: 4.6mm; top: 20.4mm; font-size: 8.6pt; font-weight: 800; letter-spacing: .03em; color: #f4ece2; }
+  .panneau { position: absolute; left: 4.2mm; right: 4.2mm; top: 27.4mm; bottom: 4.2mm; }
+</style></head>
+<body><div class="page">
+  <div class="bleed"><svg class="bande" id="bande" preserveAspectRatio="none"></svg></div>
+  <div class="trim" style="outline:none">
+    <div class="icones"><img src="icone_fouet_spatule.svg" alt=""></div>
+    <div class="nom1">Les Gourmandises</div>
+    <div class="nom2">Pellegrino</div>
+    <div class="fid"><b>CARTE DE</b><span>fidélité</span></div>
+    <div class="filet"></div>
+    <div class="tel">06 73 61 57 65</div>
+    <svg class="panneau" id="panneau"></svg>
+  </div>
+</div>
+<script>
+  // bandeau cuivre rayé en haut (rappel de la carte actuelle), jusqu'au fond perdu
+  const b = document.getElementById('bande'), bw = 91, bh = 7.2;
+  b.setAttribute('viewBox', `0 0 ${bw} ${bh}`); b.style.height = '7.2mm';
+  let s = `<rect width="${bw}" height="${bh}" fill="#c98a63"/>`;
+  for (let x = -bh; x < bw; x += 1.6) s += `<line x1="${x}" y1="${bh}" x2="${x + bh}" y2="0" stroke="#bd7d57" stroke-width=".5"/>`;
+  b.innerHTML = s;
+  // panneau clair + 10 cases rondes (9 numérotées + ★), vectoriel
+  const p = document.getElementById('panneau'), W = 76.6, H = 23.4;
+  p.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  let t = `<rect x="0" y="0" width="${W}" height="${H}" rx="2.4" fill="#f4ece2"/><rect x=".9" y=".9" width="${W-1.8}" height="${H-1.8}" rx="1.8" fill="none" stroke="#d9b597" stroke-width=".2"/>`;
+  const r = 4.55, cols = 5, x0 = 7.4, dx = (W - 2 * x0) / (cols - 1), ys = [6.45, 16.95];
+  for (let i = 0; i < 10; i++) {
+    const cx = x0 + (i % cols) * dx, cy = ys[Math.floor(i / cols)];
+    if (i < 9) {
+      t += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#fffaf3" stroke="#c98a63" stroke-width=".35"/>`;
+      t += `<text x="${cx}" y="${cy + 1.45}" text-anchor="middle" font-family="Inter" font-weight="800" font-size="4.1" fill="#e2c3aa">${i + 1}</text>`;
+    } else {
+      t += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#c98a63"/>`;
+      t += `<circle cx="${cx}" cy="${cy}" r="${r - .8}" fill="none" stroke="#f4ece2" stroke-width=".25" stroke-dasharray=".6 .5"/>`;
+      // étoile ★ (comme la 10e case de la carte actuelle)
+      let pts = ''; for (let k = 0; k < 10; k++) { const a = Math.PI * k / 5 - Math.PI / 2, rr = k % 2 ? 1.25 : 2.9; pts += `${cx + rr * Math.cos(a)},${cy + rr * Math.sin(a)} `; }
+      t += `<polygon points="${pts}" fill="#1a1412"/>`;
+    }
+  }
+  p.innerHTML = t;
+</script>
+</body></html>
