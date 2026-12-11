@@ -24,10 +24,10 @@ Qu'il comprenne que la Tranquillité = **« je m'occupe de ton site toute l'ann�
 → Laisse-le répondre. Note ses mots exacts.
 
 **2. L'idée simple**
-« Mon option, c'est ça : vous m'envoyez le changement par message ou mail, **je le mets en ligne**. Vous n'ouvrez jamais le site. »
+« Mon option, c'est ça : vous m'envoyez le changement par message ou mail, **je le mets en ligne**. Vous n'avez pas à ouvrir le site pour ça. »
 
 **3. Ce qu'il y a dedans (3 points, pas plus)**
-« Un : je m'occupe de l'hébergement et du nom de domaine, vous n'avez rien à renouveler. Deux : vos infos et vos promos sont toujours à jour. Trois : les changements de contenu de l'année, c'est moi. »
+« Un : je m'occupe de l'hébergement et du nom de domaine, je m'en occupe (qui paie le domaine : à décider, voir plus haut). Deux : vos infos et vos promos sont toujours à jour. Trois : les changements de contenu de l'année, c'est moi. »
 
 **4. L'exemple terrassier**
 « Par exemple : vous finissez un chantier à Aubignan, vous m'envoyez 3 photos, elles sont en ligne. Un client voit du vrai, pas des dessins. » (Lien avec l'audit : les réalisations sont des exemples illustrés, pas des vraies photos.)
@@ -66,3 +66,17 @@ Qu'il comprenne que la Tranquillité = **« je m'occupe de ton site toute l'ann�
 
 ## Après le RDV
 ☐ Compte rendu 5 lignes dans `reports/suivi-contacts.md` · ☐ Devis en brouillon Gmail · ☐ Rappel agenda J+2.
+
+## Contrôle des promesses (11/12/2026) — ce que tu peux dire, et ce qui n'est pas prouvé
+| Promesse | Source | Statut |
+|---|---|---|
+| 100 €/an, 90 € la 1re année (offre jusqu'au 31/12/2026) | site + `site-noel/LISEZ-MOI.md` | ✔ réel |
+| Hébergement géré, domaine .fr (sous réserve de dispo), mises à jour infos/promos, changements de contenu | site (carte Tranquillité) | ✔ réel |
+| Pages, fonctionnalités et modalités des modifs définies dans le devis | site | ✔ réel |
+| « Moins de 9 € par mois » | 100 ÷ 12 = 8,33 € | ✔ calcul exact |
+| Devis sous 48 h · maquette validée avant paiement | tes propres docs (`05-message…`) | ✔ engagement à tenir par toi |
+| 12 modifs/an · réponse sous 2 jours · remise du site si arrêt | ton post Facebook seulement | ✖ non confirmé : ne pas dire |
+| « Le client n'a rien à renouveler / n'ouvre jamais son site » | rien | ✖ retiré (trop absolu) |
+| « Il a déjà son domaine » / « hébergé sur Netlify » | audit du code, accès non vérifiés | ⚠ à vérifier avec lui |
+| Prix galerie / carte / avis | aucun | ✖ pas de prix : sur devis |
+| Vraies photos de chantiers, avis, garanties | à fournir par lui | ⚠ rien promis tant qu'il ne les a pas fournis |
