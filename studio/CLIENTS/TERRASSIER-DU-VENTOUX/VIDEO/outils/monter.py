@@ -31,10 +31,11 @@ for k,d,dev,v,sur,t,s,dur in PLANS:
         sp.run(['ffmpeg','-y','-v','error','-loop','1','-t',str(dur),'-i',f'{TMP}/{k}_fond.png','-vf',f'fps={FPS},format=yuv420p','-c:v','libx264','-crf','16','-preset','medium',out],check=True)
     else:
         x,y,w,h=(40,820,1000,625) if dev=='ordi' else (230,700,620,1056)
+        dl=sum(float(l.split()[1]) for l in open(f'{BRUT}/{d}/liste.txt') if l.startswith('duration'))/v
         f=(f"[1:v]setpts=PTS/{v},fps={FPS},scale={w}:{h}:flags=lanczos[v];"
-           f"[0:v][v]overlay={x}:{y}:shortest=1[a];[a][2:v]overlay=0:0,format=yuv420p")
+           f"[0:v][v]overlay={x}:{y}:shortest=1[a];[a][2:v]overlay=0:0:shortest=1,format=yuv420p")
         sp.run(['ffmpeg','-y','-v','error','-loop','1','-framerate',str(FPS),'-i',f'{TMP}/{k}_fond.png','-f','concat','-safe','0','-i',f'{BRUT}/{d}/liste.txt',
-                '-loop','1','-framerate',str(FPS),'-i',f'{TMP}/{k}_devant.png','-filter_complex',f,'-c:v','libx264','-crf','16','-preset','medium','-r',str(FPS),out],check=True)
+                '-loop','1','-framerate',str(FPS),'-i',f'{TMP}/{k}_devant.png','-filter_complex',f,'-c:v','libx264','-crf','16','-preset','medium','-r',str(FPS),'-t',f'{dl:.3f}',out],check=True)
     du=float(sp.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',out]))
     clips.append(out); durs.append(du); print(k,round(du,2),'s')
 # 3. enchaînement en fondu (0,35 s)
