@@ -31,7 +31,10 @@ Lu chaque matin par la tâche planifiée « Vidéo du jour il4n Studio ». Mis �
 - Voix : clone d'Ilan (`/home/user/tts-env`, `voix/ref22.wav`, `exaggeration 0.55`, `cfg_weight 0.5`), **texte entier d'une traite**, 3-4 prises, garder la seule juste mot pour mot (Whisper), chiffres écrits en lettres, ≈ 2,5 mots/s. Calage : `audio/vo_sync.py` (chaque phrase au début de son plan, débit 0,94-1,15).
 - Sous-titres : `audio/subs_make.py` (groupes de 2-4 mots, mot clé en or, y ≈ 1450, corrections manuelles si Whisper se trompe).
 - Contrôle : planches contact + téléphone, **au moins 2 tours**, aucun cadre vide au début d'un plan, rien d'important dans les 250 px du haut ni les 430 px du bas, transcription Whisper du mix = texte exact, ffprobe.
-- Fin : « Écrivez-moi en privé ↗ » tenue ≥ 1,5 s après la voix.
+- Fin : « Écrivez-moi en privé ↗ » tenue ≥ 1,5 s après la voix. Une vidéo sur deux : ajouter « Commente [MOT] » (mot-clé lié au sujet) dans la légende.
+- **Plans réels** : si `assets/plans-reels/` contient des plans d'Ilan (mains, écran, ville), en mettre au moins 1 par vidéo, de préférence dans les 2 premières secondes.
+- **Contrôle final obligatoire** : `/home/user/tts-env/bin/python docs/qa_video.py final.mp4 "texte exact de la voix"` doit afficher SCORE 10/10. Sinon corriger et relancer (3 essais max, puis livrer la meilleure version en le disant).
+- Lire aussi `docs/AMELIORATION-CONTINUE.md` (veille, séries, voix, boucle d'apprentissage).
 
 ## 4. Légendes (un fichier `legendes.md` par jour)
 - **Facebook** : 2-4 lignes, promesse + preuve + question + « 👉 Écrivez-moi en privé. » + 3-5 hashtags locaux (#Vaucluse #Sarrians #Carpentras #Avignon #commercelocal + 1 métier).
@@ -50,10 +53,10 @@ Lu chaque matin par la tâche planifiée « Vidéo du jour il4n Studio ». Mis �
 | 14/12 | lun | POV : votre client cherche vos horaires de fêtes | Offre | « POV : il cherche vos horaires. » | Site 290 € + gestion 100 €/an (ou 261 €/90 € si affiché) | `video-site-noel/assets/` |
 | 15/12 | mar | LU ou JETÉ ? | Conseil | « Votre flyer : lu ou jeté ? » | 3 règles d'un flyer gardé, flyer dès 21 € | Visuels `posts/2026-11-lu-jete/` animés |
 | 16/12 | mer | Ce que disent mes clients | Preuve | « Ce que mes clients disent de moi. » | Un graphiste qui écoute | `posts/2026-11-avis/`, `posts/2026-11-avis-x2/` |
-| 17/12 | jeu | Carte de visite artisan, avant/après | Avant/après | « Votre carte, gardée ou jetée ? » | Carte de visite 25 € | Carte bâtiment (exemple, section réalisations) |
+| 17/12 | jeu | **Série « Ce que je ferais pour… » ép. 1 : la carte d'un restaurant** | Avant/après + série | « Ép. 1 : ce que je ferais pour un restaurant. » | Menu 39 € · « Commente CARTE » | Menu exemple (`pub-menu-fetes/`), « Exemple · commerce imaginaire » |
 | 18/12 | ven | Flyers de fêtes −20 % | Offre | « Votre flyer de fêtes, pas encore fait ? » | −20 % jusqu'au 31/12, Prestige 24 h possible | Tableau flyers + bandeau offre |
 | 19/12 | sam | Fil Instagram d'une boutique, avant/après | Avant/après | « Votre Instagram donne envie ? » | Visuels réseaux 15 € (5 pour 59 €) | Carrousel boutique (exemple) |
-| 20/12 | dim | Comment se passe une commande | Preuve/coulisses | « Commander un visuel, c'est simple. » | 3 étapes, vous validez avant de payer | Typo + étapes animées |
+| 20/12 | dim | **Série « Une couleur change tout » ép. 1 : le bâtiment** | Conseil + série | « Une couleur change tout. » | Carte de visite 25 € | Carte bâtiment exemple, 3-4 palettes animées |
 | 21/12 | lun | POV : menu de réveillon sur Word | Avant/après | « POV : ta carte de réveillon… » | Menu 39 € | Menus avant/après |
 | 22/12 | mar | Vrai client : l'association | Preuve | « Mon premier vrai client. » | Cartes de visite 25 € | `video-avis/assets/cartes_asso.png` |
 | 23/12 | mer | Fermé le 25 ? Dites-le | Conseil | « Vos clients savent que vous fermez ? » | Visuel horaires 15 € | Visuel horaires dessiné en code (exemple) |
@@ -70,24 +73,24 @@ Lu chaque matin par la tâche planifiée « Vidéo du jour il4n Studio ». Mis �
 | 03/01 | dim | Comment se passe une commande (reprise) | Preuve | « 3 étapes, zéro surprise. » | Vous validez avant de payer | Vidéo du 20/12 recoupée |
 | 04/01 | lun | POV horaires périmés (R3) | Offre | « POV : il trouve vos horaires de décembre. » | Site 290 € + gestion 100 €/an | Site d'il4n |
 | 05/01 | mar | Galette des rois : affiche en 24 h (R5) | Offre | « Galette des rois : affiche prête ? » | Flyer Prestige 49 €, 24 h possible | Affiche dessinée (exemple boulangerie) |
-| 06/01 | mer | Logo avant/après, version 2 (R4) | Avant/après | « Un logo qu'on reconnaît de loin. » | Pack Artisan 129 € | Logo en code (exemple) |
+| 06/01 | mer | **Série « Je refais… » ép. 1** (carte, logo ou affiche d'un vrai commerce du coin **avec son accord écrit** ; sinon commerce imaginaire étiqueté) | Avant/après + série | « Je refais la carte d'un commerce du coin. » | Menu 39 € / Pack Artisan 129 € | Plans réels d'Ilan si disponibles |
 | 07/01 | jeu | LU ou JETÉ, version vidéo (R6) | Conseil | « Lu ou jeté ? » | Flyer dès 21 € | Visuels LU/JETÉ |
 | 08/01 | ven | Site créé et géré (R7) | Offre | « Je crée votre site. Et je le gère. » | 290 € + 100 €/an | Site d'il4n |
-| 09/01 | sam | Carte de visite avant/après | Avant/après | « Votre carte, on la garde ? » | 25 € | Carte bâtiment (exemple) |
+| 09/01 | sam | **« Ce que je ferais pour… » ép. 2 : un salon de coiffure** | Avant/après + série | « Ép. 2 : ce que je ferais pour un coiffeur. » | Flyer Pro 35 € · « Commente FLYER » | Flyer coiffure exemple (section réalisations) |
 | 10/01 | dim | Ce que disent mes clients | Preuve | « Ils l'ont dit mieux que moi. » | — | Avis Google |
 | 11/01 | lun | Vos soldes se voient de la rue ? (R8) | Offre | « Vos soldes se voient de la rue ? » | Affiche A3 39 € | Vitrine/affiche dessinée (exemple) |
 | 12/01 | mar | Menu avant/après (R9) | Avant/après | « Même menu. Pas le même effet. » | Menu 39 € | Menus avant/après |
 | 13/01 | mer | Début des soldes (2e mercredi de janvier, à vérifier) | Offre | « Les soldes, c'est aujourd'hui. » | Visuels réseaux 5 pour 59 € | Story soldes (exemple) |
 | 14/01 | jeu | Ce que disent mes clients (R10) | Preuve | « Réactif, impliqué, à l'écoute. » | — | Avis Google |
 | 15/01 | ven | Vos nouveaux tarifs 2027 (R11) | Offre | « Vos nouveaux tarifs sont affichés ? » | Flyer Pro 35 €, 48 h | Flyer tarifs (exemple) |
-| 16/01 | sam | Humour : le commerçant et son flyer Word | Conseil/humour | « Quand tu fais ton flyer sur Word… » | Flyer dès 21 € | Typo + avant/après |
+| 16/01 | sam | **« Une couleur change tout » ép. 2 : la coiffure** | Conseil + série | « Votre couleur dit quoi de vous ? » | Identité / Pack Artisan 129 € | Palettes animées sur exemple |
 | 17/01 | dim | Coulisses d'une création | Preuve | « De l'idée au fichier imprimé. » | Vous validez avant de payer | Étapes animées (sans faux logiciel) |
 | 18/01 | lun | 3 erreurs sur Google (R12) | Conseil | « 3 erreurs qui vous cachent sur Google. » | Site géré | Typo + fiche dessinée (exemple) |
 | 19/01 | mar | Comment se passe une commande (R13) | Preuve | « Comment ça se passe, concrètement ? » | 3 étapes | Étapes animées |
-| 20/01 | mer | Carte de visite avant/après (R14) | Avant/après | « Carte floue, client perdu. » | 25 € | Carte (exemple) |
+| 20/01 | mer | **« Ce que je ferais pour… » ép. 3 : un artisan du bâtiment** | Avant/après + série | « Ép. 3 : ce que je ferais pour un artisan. » | Carte de visite 25 € · « Commente CARTE » | Carte bâtiment exemple |
 | 21/01 | jeu | Pack Artisan 129 € (R15) | Offre | « Logo, cartes, plaquette : 129 €. » | Pack Artisan 129 € | Pack dessiné (exemple) |
 | 22/01 | ven | Vous lancez votre activité ? | Offre | « Vous ouvrez en 2027 ? » | Pack Lancement 360° 97 € | Pack (exemple) |
-| 23/01 | sam | Fil Instagram avant/après | Avant/après | « Votre fil donne envie d'entrer ? » | Visuels réseaux 5 pour 59 € | Carrousel boutique (exemple) |
+| 23/01 | sam | **« Je refais… » ép. 2** (même règle d'accord) | Avant/après + série | « Je refais… épisode 2. » | Selon le support | Plans réels d'Ilan si disponibles |
 | 24/01 | dim | Preuve : vrai projet du mois (si accord client), sinon avis | Preuve | « Un vrai projet de janvier. » | — | Vrai projet ou avis |
 | 25/01 | lun | Saint-Valentin : votre menu est prêt ? (R16) | Offre | « Saint-Valentin : votre menu est prêt ? » | Menu 39 € | Menu dessiné (exemple) |
 | 26/01 | mar | Flyer événement avant/après (R17) | Avant/après | « Votre soirée se voit ? » | Flyer Prestige 49 € | Flyer (exemple) |

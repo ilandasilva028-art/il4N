@@ -1,0 +1,57 @@
+# Amélioration continue — vidéos il4n Studio
+Mis à jour le 11/12/2026. Lu par la tâche « Vidéo du jour » en plus de `docs/PLAN-VIDEO-QUOTIDIEN.md`.
+
+## 1. Veille : ce qui marche ailleurs (vidIQ, vidéos qui font 10 à 380 fois la moyenne de leur auteur, 30 derniers jours)
+
+| Compte | Format | Résultat | Pourquoi ça marche | Ce qu'on reproduit (honnêtement) |
+|---|---|---|---|---|
+| @odacid.studio (IG, 2,2 k abonnés) | « Je refais la DA d'un lieu qui mérite mieux » : processus en accéléré, de l'idée au rendu, boucle | 280 k vues (383× sa moyenne) | Accroche provocante (« L'IA a remplacé les designers »), on voit le **vrai travail**, transformation complète | **Série « Je refais… »** : la carte, le logo ou l'affiche d'un commerce du coin, **avec son accord** (proposé lors de la prospection, c'est aussi une maquette gratuite pour lui). Sans accord : commerce imaginaire, étiqueté « Exemple ». |
+| @agence_richez (IG, 1,6 k) | « Juste pour le kiff — épisode 1 » : balade dans la ville, on repère un commerce, on refait son identité | 62 k (38×) | Ancrage **local**, format en **épisodes**, voix + musique | Série « Balade à Carpentras / Sarrians / Avignon », ép. 1, 2, 3… (avec accord du commerce) |
+| @lucas_skyward (IG, 6,5 k) | « La couleur d'accent change tout sur un site. La preuve en 4 palettes » (BTP, restaurant…) | 58 k (117×) | Conseil concret **par métier**, preuve visuelle immédiate | « Une couleur change tout » : 1 métier par vidéo (bâtiment, coiffure, restaurant), avant/après de palette sur un exemple |
+| @jack.marketing (IG, 16 k) | « Ép. 45 : ce que je ferais pour l'Instagram d'un architecte d'intérieur » + « Commente PAGE » | 58 k | **Série numérotée** par métier, appel à commenter un **mot-clé** | « Ép. X : ce que je ferais pour [métier] » + « Commente CARTE et je t'envoie la maquette » |
+| @callagan.morice (TikTok) | Défi lancé par un commentaire (« Imagine un nouveau logo pour… ») | 161 k | Interaction, défi, processus visible | Répondre en vidéo à une vraie question ou un vrai commentaire reçu |
+| @emmakeitmann (TikTok) | « POV : tu découvres enfin le résultat » avant/après | 1,4 M | Révélation, POV | Nos avant/après en POV : on garde |
+
+**Points communs des meilleures vidéos** : (1) on voit **une personne ou ses mains** et le **vrai processus**, (2) un format en **série/épisodes**, (3) une **accroche qui pique** dès la 1re seconde, (4) l'ancrage **local**, (5) la **boucle**, (6) un **appel à commenter** un mot-clé.
+
+**Ce qui nous manque** : il4n n'apparaît jamais (ni visage, ni mains, ni écran de travail réel) et la voix est synthétique. C'est le plus gros levier.
+
+## 2. Ce qu'on change (dès maintenant)
+1. **Banque de plans réels (à tourner une fois par Ilan, 20 min, au téléphone, vertical)** :
+   - 5 plans de **mains** : dessin sur papier, souris/tablette, impression qui sort, flyer posé sur un comptoir, carte de visite tendue.
+   - 3 plans **d'écran** réels (enregistrement d'écran pendant une vraie création, 10-20 s chacun).
+   - 3 plans **en ville** (rue de Sarrians/Carpentras, vitrine, marché) sans visages de passants reconnaissables.
+   - 2 plans **visage** (bonjour face caméra, « écrivez-moi en privé »), si Ilan le souhaite.
+   → Déposer dans `assets/plans-reels/`. La tâche quotidienne en met au moins 1 par vidéo, dans les 2 premières secondes si possible.
+2. **Nouvelles séries** (ajoutées au plan, 2 par semaine) :
+   - « Je refais… » (avec accord du commerce, sinon exemple étiqueté).
+   - « Ép. X : ce que je ferais pour [métier] » + mot-clé à commenter.
+   - « Une couleur change tout » (1 métier par épisode).
+3. **Appel à commenter un mot-clé** une fois sur deux (« Commente CARTE »), en plus de « Écrivez-moi en privé ». Ilan répond en privé avec la maquette ou les prix.
+4. **Accroches qui piquent** (sans mentir) : « Votre menu fait fuir ? », « L'erreur que je vois sur trop de vitrines », « 3 secondes pour convaincre ».
+5. **Contrôle qualité automatique** avant toute livraison : `docs/qa_video.py final.mp4 "texte de la voix"` doit afficher **SCORE 10/10** (format, 60 i/s, durée, son, −14 LUFS, crête, aucune image noire, aucune image figée hors fin, voix = texte). Sinon on corrige et on relance.
+
+## 3. La voix
+**Constat** : le clone vient d'un enregistrement improvisé de 67 s (téléphone, volume faible −32 dB, hésitations « voilà »). Le clone reproduit ce ton hésitant. Les essais du 11/12 comparent l'ancienne référence et une référence nettoyée (`voix/tests/`).
+
+**Ce qui améliore le plus, par ordre d'effet** :
+1. **Nouvel enregistrement de référence** par Ilan (5 minutes) : lire le texte ci-dessous, téléphone à 15-20 cm de la bouche, pièce calme avec rideaux/meubles (pas de salle de bain), voix souriante et énergique comme pour une pub, sans hésitation. 3 lectures, on garde la meilleure.
+2. **Réglages** : `exaggeration` 0,55-0,75 et `cfg_weight` 0,35-0,5 selon les essais retenus ; 3-4 prises ; garder la prise juste **et** la plus vivante.
+3. **Traitement** : filtre passe-haut 80 Hz, réduction de bruit légère, présence +3 dB vers 3 kHz, de-esser, compression douce, normalisation. Déjà dans `vo_sync.py`.
+4. **Alternative** : ElevenLabs (voix française naturelle) si Ilan reconnecte le connecteur dans claude.ai ; ou sa vraie voix enregistrée pour les vidéos importantes (pubs).
+
+**Texte à lire pour la nouvelle référence (≈ 45 s)** :
+> Bonjour ! Moi c'est Ilan, graphiste à Sarrians, dans le Vaucluse. Je crée les flyers, les menus, les cartes de visite et les sites internet des commerçants et des artisans du coin. Ce que j'aime ? Prendre une carte toute simple et la rendre vraiment appétissante. Chez moi, les prix sont affichés, et vous validez la création avant de payer. Pas de mauvaise surprise ! Vous ouvrez une boutique ? Vous changez vos horaires ? Vous préparez un événement ? Écrivez-moi en privé : on regarde ça ensemble, simplement. À très vite !
+
+## 4. Boucle d'apprentissage (chaque lundi)
+1. Relever dans Buffer les 7 derniers jours : portée moyenne par vidéo Facebook, temps moyen regardé Instagram, commentaires.
+2. Noter dans le tableau ci-dessous les 2 meilleures et les 2 moins bonnes vidéos, avec leur format.
+3. Règle : un format qui fait **2× la moyenne** revient la semaine suivante en variante ; un format **2 semaines de suite sous la moyenne** sort du plan.
+
+| Semaine | Meilleures (format) | Moins bonnes (format) | Décision |
+|---|---|---|---|
+| 14/12 | à remplir | à remplir | à remplir |
+
+## 5. Problèmes connus de la tâche quotidienne (11/12)
+- La 1re exécution a produit et envoyé la vidéo, mais **n'a pas pu pousser sur GitHub** : le dépôt n'est pas dans les sources de la tâche. À ajouter par Ilan dans les réglages de la tâche planifiée (claude.ai).
+- **Buffer** n'est pas rattaché à la tâche : à ajouter dans les mêmes réglages (connecteurs).
