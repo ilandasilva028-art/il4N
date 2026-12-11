@@ -43,3 +43,7 @@ Les « erreurs » viennent de ta liste (vérifiée le 08/12/2026) : pas de site 
 - Jour 8 · mercredi 23 décembre 2026 → `jour-08-2026-12-23.md` (Librairie ancienne Lis Tes Ratures, Aubineau Dominique, Coiffeur énergéticien/Headspa/Trichotérapy, Colin, L'Ilot 4, Big Boss Coiffeur et Barbier, Deloys, Antiquites Brocante, La Piazzetta, Au Pastel)
 - Jour 9 · mardi 29 décembre 2026 → `jour-09-2026-12-29.md` (Bar & Fast-Food Pizza Universelle, La Moulerie, Le Bistronome, Le temple du hobby, Café POM POM, Outremer'Blue, Alber, D&D Mariage, CaFé Félix, Boutique Colibri Le Mans)
 - Jour 10 · mercredi 30 décembre 2026 → `jour-10-2026-12-30.md` (Tendance, Ma chouette boutique, Annecy Hostel, Cesar pizzaria, Coiffeur barber shop, Croq Select St Sever Rouen, Blonde Platine, Librairie Aléatoire, La Jolie Fragrance, Atelier 34)
+
+## Version Obsidian (à utiliser)
+Chaque jour a une note Obsidian avec un tableau « Aujourd'hui en un coup d'œil » (commerce, téléphone, quand appeler, case à cocher), puis une fiche par commerce : **script replié** (cliquer sur « Script et réponses ») et « Quand appeler » en tête.
+Notes des jours : `jour-01-2026-12-10.md` … `jour-10-2026-12-30.md` (même dossier que celui-ci).
