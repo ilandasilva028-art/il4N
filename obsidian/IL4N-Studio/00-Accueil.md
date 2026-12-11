@@ -70,4 +70,4 @@
 
 - Site : il4nstudio.netlify.app. Le logo à 20 € n'y est pas encore.
 - Buffer : Facebook « Désigne flyer » et LinkedIn programmés. Instagram déconnecté.
-- Machine : prochain passage vendredi 11/12 — la prochaine exécution (lundi 14/12 ou mardi 15/12) reprend ces points.
+- Machine : passée aujourd'hui à 7h41. Prochain passage mardi 15/12 à 7h41 (pas le lundi).
