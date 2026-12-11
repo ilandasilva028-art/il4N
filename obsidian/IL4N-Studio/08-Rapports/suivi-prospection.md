@@ -50,3 +50,8 @@ Pink Rabbit Event · Amarigot Traiteur · The Square Studio · Pâtisserie Peyre
 - **Pâtisserie Coulais** (Entraigues-sur-la-Sorgue) : appeler le matin pour avoir la responsable. Numéro : 04 90 23 40 13.
 - **Boulangerie Pâtisserie Caractères de Pain** (Piolenc) : préparer une maquette, puis aller la voir.
 - **Carnet de poche, appels 1 à 6** (balade du matin) : pas de réponse. À rappeler plus tard ou à repasser.
+
+## Envois du 11/12 (constatés dans Gmail, ce matin)
+- **12 mails de prospection** partis entre 8h50 et 9h03 (heure de Paris) : CCI Vaucluse (tcornu@vaucluse.cci.fr), ffacommercants.org, et 10 commerces (comptoirducheveu, macedotiffany, actualite.coiffure, lateliercrea, laurentfernandez37, restaurantcourtbouillon, lamaisondesmezzes, laccoude, lecochonvolant, mirail53). Pas vérifiés un par un contre la liste « Ne plus jamais contacter » (liste par nom de commerce).
+- **Mme Akpa** : à 9h04, un mail est parti dans son fil, **sans le prix** (reprise du texte du 10/12, 16h36). Le brouillon avec « logo 20 € » (`r-3268686370080766731`) est **toujours en brouillon, non envoyé**. Elle a donc reçu deux fois le même message sans prix.
+- Ces envois ne viennent pas de la routine du matin (qui ne crée que des brouillons).
