@@ -30,8 +30,14 @@ Mis à jour le 13/12/2026. Détails dans `reports/cible-client.md` et `reports/p
 - Gmail : connecteur `Gmail` (pas `plugin:small-business:gmail`, qui refuse l'authentification). Il se déconnecte souvent : `/mcp`, choisir Gmail, reconnecter.
 - Facebook, Instagram, groupes : Ilan publie lui-même, je rédige.
 
+## Méthode à suivre (priorité)
+- Lire `reports/methode-prospects.md` : un prospect n'entre en liste d'appel qu'avec **7 points sur 10**, dont la **preuve vue par Ilan** (site ou fiche ouverts).
+- Scripts : raison + 30 secondes, **une question**, un bénéfice, un petit oui (« 3 constats gratuits » avant la maquette).
+- Meilleure source de nouveaux prospects : le registre officiel (date de création + code d'activité). L'API `recherche-entreprises.api.gouv.fr` est autorisée mais a refusé la connexion le 11/12/2026 : à retester.
+
 ## Fichiers
 - `reports/cible-client.md` : cible et 10 prospects.
 - `reports/playbook-vente.md` : techniques de vente, séquence, objections.
 - `reports/campagne-mails-v4.md` : mail de base et lignes personnalisées.
+- `reports/methode-prospects.md` : méthode de qualification, sources et scripts par profil.
 - `reports/appels-*.md` : listes d'appel et scripts.
