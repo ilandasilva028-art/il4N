@@ -28,7 +28,7 @@ Lu chaque matin par la tâche planifiée « Vidéo du jour il4n Studio ». Mis �
 ## 3. Production (identique pour chaque jour)
 - Pipeline motion-reel du dépôt. **Modèles à copier** : `video-premiere-annee/` (univers or/nuit, comète, cartes flottantes, sous-titres) et `video-site-noel/` (prix barré + compteur, tampon, téléphone, guirlande). `pub-menu-fetes/` pour l'avant/après menu.
 - 9:16, 1080×1920, 60 i/s, 10-18 s, −14 LUFS, voix devant (`mix.mjs --music-db -4 --sfx-db -2 --vo-db 4`).
-- Voix : clone d'Ilan (`/home/user/tts-env`, `voix/ref22.wav`, `exaggeration 0.55`, `cfg_weight 0.5`), **texte entier d'une traite**, 3-4 prises, garder la seule juste mot pour mot (Whisper), chiffres écrits en lettres, ≈ 2,5 mots/s. Calage : `audio/vo_sync.py` (chaque phrase au début de son plan, débit 0,94-1,15).
+- Voix : clone d'Ilan (`/home/user/tts-env`, `voix/ref_v2.wav` (référence nettoyée, retenue le 11/12 : débit plus naturel et voix plus vivante que ref22), `exaggeration 0.55`, `cfg_weight 0.5`), **texte entier d'une traite**, 3-4 prises, garder la seule juste mot pour mot (Whisper), chiffres écrits en lettres, ≈ 2,5 mots/s. Calage : `audio/vo_sync.py` (chaque phrase au début de son plan, débit 0,94-1,15).
 - Sous-titres : `audio/subs_make.py` (groupes de 2-4 mots, mot clé en or, y ≈ 1450, corrections manuelles si Whisper se trompe).
 - Contrôle : planches contact + téléphone, **au moins 2 tours**, aucun cadre vide au début d'un plan, rien d'important dans les 250 px du haut ni les 430 px du bas, transcription Whisper du mix = texte exact, ffprobe.
 - Fin : « Écrivez-moi en privé ↗ » tenue ≥ 1,5 s après la voix. Une vidéo sur deux : ajouter « Commente [MOT] » (mot-clé lié au sujet) dans la légende.

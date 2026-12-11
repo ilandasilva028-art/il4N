@@ -55,3 +55,15 @@ Mis à jour le 11/12/2026. Lu par la tâche « Vidéo du jour » en plus de `doc
 ## 5. Problèmes connus de la tâche quotidienne (11/12)
 - La 1re exécution a produit et envoyé la vidéo, mais **n'a pas pu pousser sur GitHub** : le dépôt n'est pas dans les sources de la tâche. À ajouter par Ilan dans les réglages de la tâche planifiée (claude.ai).
 - **Buffer** n'est pas rattaché à la tâche : à ajouter dans les mêmes réglages (connecteurs).
+
+## 6. Résultat des essais de voix (11/12/2026)
+Même phrase (27 mots), 2 prises par réglage, mesurées avec Whisper et une analyse de la hauteur de voix :
+
+| Réglage | Durée | Débit | Variation de la voix (vie) | Transcription |
+|---|---|---|---|---|
+| A : ancienne référence (ref22), 0,55 / 0,5 | 14,9 s | 1,8 mot/s (lent, hésitant) | 4,1 demi-tons | juste |
+| **B : référence nettoyée (ref_v2), 0,55 / 0,5** | **12,4 s** | **2,2 mots/s** | **4,4 demi-tons (la plus vivante)** | **juste** |
+| C : référence nettoyée, expressive 0,75 / 0,35 | 11,2 s | 2,4 mots/s | 1,9 demi-ton (plus monocorde) | juste |
+
+→ **B retenue par défaut** (`voix/ref_v2.wav`), en attendant l'avis d'Ilan à l'oreille (fichiers dans `posts/voix-essais/`) et surtout un nouvel enregistrement de référence.
+Note : Whisper écrit « fin » pour « faim » (même son en français) : ce n'est pas une erreur de la voix.
