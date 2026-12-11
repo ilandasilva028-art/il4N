@@ -3,7 +3,8 @@
 Usage : python3 modeles/generer.py identite.json sortie/ [--livraison]
 - Tout champ manquant devient un repère visible « à compléter » (jamais une valeur inventée).
 - --livraison : refuse de produire si des « à compléter » restent (porte de qualité).
-Le dossier produit est autonome : à déposer ENTIER sur Netlify (le glisser-déposer remplace tout le site)."""
+Le dossier produit est autonome : à déposer ENTIER sur Netlify (le glisser-déposer remplace tout le site).
+Identité facultative pour le design : photo_accueil, logo, badge, bandeau, couleurs{principale,accent,fond,texte}."""
 import json, sys, os, shutil, html, re
 from datetime import date
 
@@ -14,68 +15,87 @@ WARNED = set()
 def e(x): return html.escape(str(x), quote=True)
 def tbd(label):
     TBD_LIST.append(label)
-    return f'<span class="tbd" title="À compléter par Ilan avec le client">à compléter : {e(label)}</span>'
+    return f'<span class="tbd" title="À compléter avec le client">à compléter : {e(label)}</span>'
 def val(d, k, label=None):
     v = d.get(k)
     return e(v) if v not in (None, "", []) else tbd(label or k)
 def digits(p): return re.sub(r"[^\d+]", "", p or "")
 
+# ---------- icônes (traits 24x24) ----------
+ICONS = {
+ "house": '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
+ "tool": '<path d="M14 6a4 4 0 0 0 4 4l-9 9a2.1 2.1 0 0 1-3-3l9-9a4 4 0 0 0-1-1z"/><path d="M15 3l2 2"/>',
+ "truck": '<path d="M2 7h11v9H2z"/><path d="M13 10h5l3 3v3h-8z"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/>',
+ "ruler": '<path d="M3 17L17 3l4 4L7 21z"/><path d="M7 13l2 2M10 10l2 2M13 7l2 2"/>',
+ "bag": '<path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/>',
+ "tag": '<path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/>',
+ "star": '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',
+ "basket": '<path d="M3 10h18l-2 10H5z"/><path d="M8 10l4-6 4 6"/>',
+ "scissors": '<circle cx="6" cy="6.5" r="2.5"/><circle cx="6" cy="17.5" r="2.5"/><path d="M8 8l12 10M8 16L20 6"/>',
+ "razor": '<path d="M4 14l10-8 6 4-10 8z"/><path d="M14 6l-1-2M18 8l1-2"/>',
+ "comb": '<path d="M3 9h18v4H3z"/><path d="M5 13v5M8 13v5M11 13v5M14 13v5M17 13v5M20 13v5"/>',
+ "drop": '<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z"/>',
+ "pin": '<path d="M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/>',
+ "doc": '<path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/>',
+ "check": '<path d="M5 12l5 5 9-10"/>',
+ "phone": '<path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>',
+}
+def icon(n, size=26):
+    return f'<svg class="ic" width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICONS[n]}</svg>'
+
+# ---------- illustrations d'accueil (si pas de photo) ----------
+def illus(typ, c1, c2):
+    if typ == "artisan":
+        return f'''<svg viewBox="0 0 520 380" role="img" aria-label="Illustration de chantier"><rect x="20" y="300" width="480" height="60" fill="#2b3a48"/><rect x="20" y="294" width="480" height="8" fill="#3a4b5b"/>
+<path d="M90 300V170l110-70 110 70v130z" fill="#eef0f2"/><path d="M70 176L200 90l130 86" fill="none" stroke="{c2}" stroke-width="14" stroke-linejoin="round"/>
+<rect x="120" y="190" width="46" height="46" fill="#8db3d4"/><rect x="236" y="190" width="46" height="46" fill="#8db3d4"/><rect x="176" y="236" width="48" height="64" fill="#1f2a35"/>
+<rect x="330" y="190" width="100" height="110" fill="#b6bcc2"/><path d="M330 220h100M330 250h100M330 280h100" stroke="#8d949b" stroke-width="3"/>
+<path d="M440 300V70h60M440 90h-80" stroke="{c1}" stroke-width="9" fill="none"/><path d="M380 90v50" stroke="{c1}" stroke-width="4"/><rect x="362" y="140" width="36" height="24" fill="{c1}"/></svg>'''
+    if typ == "commerce":
+        stripes = "".join(f'<rect x="{60+i*50}" y="70" width="50" height="46" fill="{c1 if i%2==0 else "#f4ead8"}"/>' for i in range(8))
+        return f'''<svg viewBox="0 0 520 380" role="img" aria-label="Illustration de boutique"><rect x="40" y="110" width="440" height="230" rx="6" fill="#f4ead8"/>{stripes}<path d="M60 116q25 26 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0" fill="{c1}"/>
+<rect x="80" y="170" width="190" height="130" rx="6" fill="#cfe0d4"/><rect x="300" y="170" width="140" height="170" rx="6" fill="{c2}"/><circle cx="420" cy="260" r="7" fill="#f4ead8"/>
+<path d="M100 210h150M100 250h150" stroke="#9fb9a8" stroke-width="5"/><rect x="110" y="190" width="26" height="20" fill="{c2}"/><rect x="170" y="230" width="26" height="20" fill="{c1}"/><rect x="40" y="340" width="440" height="10" fill="#b9a98c"/></svg>'''
+    waves = "".join(f'<path d="M80 {120+i*22}q40 -22 80 0t80 0 80 0" fill="none" stroke="{c1}" stroke-opacity=".{9-i}" stroke-width="3"/>' for i in range(6))
+    return f'''<svg viewBox="0 0 520 380" role="img" aria-label="Illustration de salon"><path d="M90 360V160a170 170 0 0 1 340 0v200z" fill="#1d1d1f" stroke="{c1}" stroke-opacity=".5"/>{waves}
+<g transform="translate(300 235) rotate(-18)" stroke="{c1}" stroke-width="7" fill="none" stroke-linecap="round"><circle cx="-26" cy="44" r="14"/><circle cx="26" cy="44" r="14"/><path d="M-18 32L22 -56M18 32L-22 -56"/></g></svg>'''
+
+# ---------- thèmes ----------
 THEMES = {
- "artisan": dict(bg="#f6f3ee", ink="#1c1f23", main="#1f3a4d", accent="#b04512", head="sans",
+ "artisan": dict(
+    fonts=[("BarlowC",700,"barlow-condensed-latin-700-normal"),("BarlowC",800,"barlow-condensed-latin-800-normal"),("Barlow",400,"barlow-latin-400-normal"),("Barlow",600,"barlow-latin-600-normal"),("Barlow",700,"barlow-latin-700-normal")],
+    body="Barlow", head="BarlowC", upper=True,
+    bg="#e9ebee", ink="#1f2a35", card="#ffffff", line="#d5d9de", main="#1f2a35", accent="#e8761b", acct="#a84a0a", oncta="#111111",
+    dark_bg="#1f2a35", dark_card="#27343f", dark_line="#34424e", dacc="#e8761b", doncta="#111111", hero_dark=True,
+    icons=["house","tool","truck","ruler"], divider="hazard",
     cta="Demander mon devis", cta_link="#contact", besoin="Votre projet (travaux, adresse, délai souhaité)", photos=True,
     etapes=[("Vous nous contactez","Par téléphone ou avec le formulaire, en décrivant votre projet. Des photos aident."),("Nous établissons un devis","Nous regardons votre demande et vous envoyons un devis écrit."),("Les travaux","Une fois le devis accepté, nous convenons ensemble d'une date et du déroulé.")],
     faq=["Quelle est votre zone d'intervention ?","Le devis est-il gratuit ?","Quel est le délai pour obtenir un devis ?","Êtes-vous assuré pour vos travaux ?","Comment se passe le paiement ?"],
-    services_titre="Nos prestations", realisations_titre="Nos réalisations"),
- "commerce": dict(bg="#fbf7f0", ink="#2a2420", main="#2f5d46", accent="#8a5418", head="serif",
+    services_titre="Nos prestations", realisations_titre="Nos réalisations", real_icon="house"),
+ "commerce": dict(
+    fonts=[("Fraunces",500,"fraunces-latin-500-normal"),("Fraunces",700,"fraunces-latin-700-normal"),("Fraunces",600,"fraunces-latin-600-italic","italic"),("WorkSans",400,"work-sans-latin-400-normal"),("WorkSans",600,"work-sans-latin-600-normal"),("WorkSans",700,"work-sans-latin-700-normal")],
+    body="WorkSans", head="Fraunces", upper=False,
+    bg="#fbf6ec", ink="#2a2420", card="#ffffff", line="#e6dcc8", main="#2f5d46", accent="#2f5d46", acct="#2f5d46", oncta="#ffffff",
+    dark_bg="#24402f", dark_card="#2d4d3a", dark_line="#3b5c48", dacc="#e8c98a", doncta="#24402f", hero_dark=False,
+    icons=["bag","tag","star","basket"], divider="scallop",
     cta="Nous appeler", cta_link="#contact", besoin="Votre message (produit recherché, question…)", photos=False,
     etapes=[("Vous nous contactez","Par téléphone, par message ou en passant à la boutique."),("Nous vous conseillons","Nous répondons à vos questions et vous orientons vers le bon produit."),("Vous récupérez votre achat","En boutique, aux horaires d'ouverture. Autres modalités : à confirmer avec le commerçant.")],
     faq=["Où se trouve la boutique et comment s'y rendre ?","Quels sont vos horaires ?","Comment passer commande ou réserver un produit ?","Quels moyens de paiement acceptez-vous ?","Faites-vous des retours ou des échanges ?"],
-    services_titre="Nos produits", realisations_titre="En boutique"),
- "barbier": dict(bg="#121212", ink="#f3efe6", main="#c9a24a", accent="#c9a24a", head="sans",
+    services_titre="Nos produits", realisations_titre="En boutique", real_icon="bag"),
+ "barbier": dict(
+    fonts=[("Cormorant",500,"cormorant-garamond-latin-500-normal"),("Cormorant",600,"cormorant-garamond-latin-600-normal"),("Cormorant",500,"cormorant-garamond-latin-500-italic","italic"),("Jost",400,"jost-latin-400-normal"),("Jost",500,"jost-latin-500-normal"),("Jost",600,"jost-latin-600-normal")],
+    body="Jost", head="Cormorant", upper=False,
+    bg="#131214", ink="#f3efe6", card="#1d1b1f", line="#2e2b31", main="#c9a24a", accent="#c9a24a", acct="#c9a24a", oncta="#111111",
+    dark_bg="#0e0d0f", dark_card="#1d1b1f", dark_line="#2e2b31", dacc="#c9a24a", doncta="#111111", hero_dark=True,
+    icons=["scissors","razor","comb","drop"], divider="line",
     cta="Prendre rendez-vous", cta_link="#contact", besoin="Votre demande (prestation, jour et heure souhaités)", photos=False,
     etapes=[("Vous réservez","Par téléphone, par le lien de réservation ou avec le formulaire."),("Vous venez au salon","À l'heure du rendez-vous, nous prenons le temps de comprendre ce que vous voulez."),("Vous repartez net","Coupe, barbe ou soin : résultat validé avec vous avant de partir.")],
     faq=["Faut-il prendre rendez-vous ?","Quels sont vos tarifs ?","Combien de temps dure une prestation ?","Comment annuler ou déplacer un rendez-vous ?","Prenez-vous les cartes bancaires ?"],
-    services_titre="Prestations et tarifs", realisations_titre="Le salon"),
+    services_titre="Prestations et tarifs", realisations_titre="Le salon", real_icon="scissors"),
 }
 TYPES = {"artisan": "artisan", "commerce": "commerce", "vendeur": "commerce", "barbier": "barbier"}
 
-CSS = """
-@font-face{font-family:Inter;src:url(assets/fonts/Inter-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:Inter;src:url(assets/fonts/Inter-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:Inter;src:url(assets/fonts/Inter-ExtraBold.woff2) format("woff2");font-weight:800;font-display:swap}
-@font-face{font-family:Playfair;src:url(assets/fonts/Playfair-400.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:Playfair;src:url(assets/fonts/Playfair-600.woff2) format("woff2");font-weight:600;font-display:swap}
-:root{--bg:%(bg)s;--ink:%(ink)s;--main:%(main)s;--accent:%(accent)s;--card:%(card)s;--line:%(line)s;--oncta:%(oncta)s;--head:%(headfont)s}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif}
-img{max-width:100%%;height:auto;display:block}a{color:inherit}
-h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0 0 .5em}
-h1{font-size:clamp(2rem,6vw,3.4rem);font-weight:800}h2{font-size:clamp(1.5rem,4vw,2.2rem);font-weight:800}h3{font-size:1.15rem;font-weight:600}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}section{padding:56px 0}
-header.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
-.logo{font-family:var(--head);font-weight:800;font-size:1.15rem;text-decoration:none}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:10px;background:var(--accent);color:var(--oncta);font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
-.btn.sec{background:transparent;color:var(--ink);border:2px solid var(--ink)}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.hero{padding:64px 0 48px}.hero p.lead{font-size:1.2rem;max-width:620px}.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
-.reass{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:22px;font-size:.95rem;opacity:.9}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
-.prix{font-weight:800;color:var(--accent)}.steps{counter-reset:s}.steps .card::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%%;background:var(--accent);color:var(--oncta);font-weight:800;margin-bottom:10px}
-details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}summary{cursor:pointer;font-weight:600;min-height:44px;padding:10px 0}
-form{display:grid;gap:14px;max-width:560px}label{font-weight:600;font-size:.95rem}
-input,textarea{width:100%%;min-height:48px;padding:12px;border-radius:10px;border:1px solid var(--line);font:inherit;background:#fff;color:#111}
-.tbd{background:#fff3a8;color:#5a4a00;border-radius:6px;padding:1px 8px;font-size:.85em;font-weight:600}
-.honey{position:absolute;left:-9999px}
-footer{border-top:1px solid var(--line);padding:28px 0 90px;font-size:.9rem}footer a{margin-right:16px}
-.callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;padding:10px;background:var(--bg);border-top:1px solid var(--line)}
-.callbar a{width:100%%}
-@media(max-width:720px){.callbar{display:flex}header.top .btn{display:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-table{border-collapse:collapse}td{padding:4px 18px 4px 0;vertical-align:top}
-"""
-
+# ---------- contraste ----------
 def _lum(h):
     h = h.lstrip("#"); r, g, b = [int(h[i:i+2], 16) / 255 for i in (0, 2, 4)]
     f = lambda v: v / 12.92 if v <= .03928 else ((v + .055) / 1.055) ** 2.4
@@ -83,51 +103,149 @@ def _lum(h):
 def contrast(a, b):
     x, y = _lum(a), _lum(b); return (max(x, y) + .05) / (min(x, y) + .05)
 
+CSS = """
+%(fontfaces)s
+:root{--bg:%(bg)s;--ink:%(ink)s;--card:%(card)s;--line:%(line)s;--main:%(main)s;--accent:%(accent)s;--acct:%(acct)s;--oncta:%(oncta)s;--head:%(head)s,Georgia,serif;--body:%(body)s,system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body)}
+img,svg{max-width:100%%;height:auto}a{color:inherit}
+h1,h2,h3{font-family:var(--head);line-height:1.08;margin:0 0 .45em;%(upper)s}
+h1{font-size:clamp(2.3rem,7vw,4.2rem);font-weight:%(hw)s}h2{font-size:clamp(1.8rem,5vw,2.8rem);font-weight:%(hw)s}h3{font-size:1.25rem;font-weight:%(hw3)s}
+h1 em,h2 em{font-style:%(em)s;color:var(--acct)}
+.dark{--bg:%(dbg)s;--card:%(dcard)s;--line:%(dline)s;--ink:%(dink)s;--accent:%(dacc)s;--acct:%(dacc)s;--oncta:%(doncta)s;background:var(--bg);color:var(--ink)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}section{padding:72px 0}
+.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}.brand .mark{flex:none}
+.brand b{display:block;font-family:var(--head);font-size:1.2rem;line-height:1.1;%(upper)s}.brand small{display:block;font-size:.78rem;opacity:.75;letter-spacing:.04em;text-transform:uppercase}
+nav.main{display:flex;gap:26px}nav.main a{text-decoration:none;font-weight:600;font-size:.95rem;display:inline-flex;align-items:center;min-height:44px}nav.main a:hover{color:var(--acct)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 26px;border-radius:%(rad)s;background:var(--accent);color:var(--oncta);font-weight:700;text-decoration:none;border:2px solid var(--accent);cursor:pointer;font-size:1rem;font-family:var(--body);transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.btn.sec{background:transparent;color:var(--ink);border-color:var(--ink)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--acct);outline-offset:3px}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--acct);margin-bottom:14px}.eyebrow::after{content:"";height:1px;width:56px;background:currentColor;opacity:.6}
+.hero{padding:70px 0 80px;position:relative;overflow:hidden}.hero .wrap{display:grid;gap:40px;grid-template-columns:1.1fr .9fr;align-items:center}
+.hero p.lead{font-size:1.2rem;max-width:560px;opacity:.92}.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.reass{display:flex;gap:10px 24px;flex-wrap:wrap;margin-top:24px;font-size:.95rem}.reass span{display:inline-flex;align-items:center;gap:6px}.reass .ic{color:var(--acct)}
+.visual{position:relative}.visual svg,.visual img{width:100%%;display:block}
+.visual img{border-radius:%(frame)s;aspect-ratio:4/3;object-fit:cover}
+.badge{position:absolute;left:-10px;bottom:-14px;background:#f4e9dc;color:#2a2420;border-radius:10px;padding:10px 16px;font-size:.9rem;box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:240px}
+.band{background:var(--accent);color:var(--oncta);text-align:center;font-size:.82rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px}
+.sep{height:14px}.sep.hazard{background:repeating-linear-gradient(135deg,#e8761b 0 14px,#1f2a35 14px 28px)}
+.sep.line{height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent);margin:0 auto;max-width:1120px}
+.sep.scallop{height:16px;background:radial-gradient(circle at 12px 0,var(--bg) 11px,transparent 12px) 0 0/24px 16px repeat-x,var(--main)}
+.sec-head{margin-bottom:34px;max-width:720px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:%(rad2)s;padding:22px}
+.card .ic{color:var(--acct)}.card h3{margin-top:10px}
+.list{list-style:none;margin:12px 0 0;padding:0}.list li{display:flex;align-items:baseline;gap:8px;padding:7px 0}
+.list .dots{flex:1;border-bottom:1px dotted var(--line);transform:translateY(-4px);min-width:16px}.list b{color:var(--acct);white-space:nowrap}
+.list small{display:block;opacity:.75;font-size:.85rem;line-height:1.3}
+.prix{font-weight:700;color:var(--acct)}
+.tile{border-radius:%(rad2)s;overflow:hidden;background:var(--card);border:1px solid var(--line);margin:0}.tile img{width:100%%;aspect-ratio:3/2;object-fit:cover}.tile figcaption{padding:14px 18px}
+.ph{aspect-ratio:3/2;display:grid;place-items:center;background:repeating-linear-gradient(135deg,var(--card),var(--card) 12px,var(--line) 12px,var(--line) 13px);color:var(--acct)}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s}
+ol.steps li{position:relative;text-align:center;padding-top:8px}
+ol.steps li::before{counter-increment:s;content:"0" counter(s);display:grid;place-items:center;width:72px;height:72px;margin:0 auto 14px;border-radius:50%%;border:2px solid var(--accent);color:var(--acct);font-family:var(--head);font-size:1.5rem;font-weight:700;background:var(--bg);position:relative;z-index:1}
+ol.steps li::after{content:"";position:absolute;top:44px;left:calc(50%% + 44px);width:calc(100%% - 88px + 26px);border-top:2px dashed var(--accent);opacity:.55}
+ol.steps li:last-child::after{display:none}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px;margin-bottom:10px}summary{cursor:pointer;font-weight:600;min-height:44px;padding:10px 0;display:flex;align-items:center}
+form{display:grid;gap:14px;max-width:560px}label{font-weight:600;font-size:.95rem}
+input,textarea{width:100%%;min-height:48px;padding:12px;border-radius:10px;border:1px solid var(--line);font:inherit;background:#fff;color:#111}
+.tbd{background:#fff3a8;color:#5a4a00;border-radius:6px;padding:1px 8px;font-size:.85em;font-weight:600}
+.honey{position:absolute;left:-9999px}
+footer{padding:30px 0 96px;font-size:.9rem;border-top:1px solid var(--line)}footer a{margin-right:18px;display:inline-block;min-height:32px}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;padding:10px;background:var(--bg);border-top:1px solid var(--line)}.callbar a{width:100%%}
+table{border-collapse:collapse}td{padding:4px 18px 4px 0;vertical-align:top}
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:no-preference){.hero .wrap>*{animation:rise .7s ease both}.hero .wrap>*:nth-child(2){animation-delay:.12s}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}.btn{transition:none}}
+@media(max-width:860px){nav.main{display:none}.hero .wrap{grid-template-columns:1fr}.hero{padding:44px 0 56px}ol.steps li::after{display:none}section{padding:52px 0}}
+@media(max-width:720px){.callbar{display:flex}.top .btn{display:none}.badge{left:8px}}
+"""
+JS = """<script>(function(){var d=document.documentElement;if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.className+=' js';var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});document.querySelectorAll('.rv').forEach(function(n){io.observe(n)})})();</script>"""
+
 def build_css(t, ident):
     c = ident.get("couleurs", {})
-    dark = t["bg"].startswith("#1")
-    d = dict(bg=c.get("fond", t["bg"]), ink=c.get("texte", t["ink"]), main=c.get("principale", t["main"]),
-             accent=c.get("accent", t["accent"]), card="#1d1d1d" if dark else "#ffffff", line="#2e2e2e" if dark else "#e3ddd2",
-             oncta="#111111" if dark else "#ffffff",
-             headfont="Playfair,Georgia,serif" if t["head"] == "serif" else "Inter,system-ui,sans-serif")
-    for fg, bgc, nom in ((d["accent"], d["card"], "accent sur fond de carte"), (d["oncta"], d["accent"], "texte de bouton sur accent"), (d["ink"], d["bg"], "texte sur fond")):
+    ff = ""
+    for fam, w, fn, *st in t["fonts"]:
+        ff += f'@font-face{{font-family:{fam};font-weight:{w};font-style:{st[0] if st else "normal"};font-display:swap;src:url(assets/fonts/{fn}.woff2) format("woff2")}}\n'
+    typ = ident["_type"]
+    d = dict(fontfaces=ff, bg=c.get("fond", t["bg"]), ink=c.get("texte", t["ink"]), card=t["card"], line=t["line"],
+             main=c.get("principale", t["main"]), accent=c.get("accent", t["accent"]), acct=c.get("accent_texte", c.get("accent", t["acct"])), oncta=t["oncta"],
+             head=t["head"], body=t["body"], upper="text-transform:uppercase;letter-spacing:.01em;" if t["upper"] else "",
+             hw=800 if typ == "artisan" else 500, hw3=700 if typ == "artisan" else 600, em="italic" if typ != "artisan" else "normal",
+             dbg=t["dark_bg"], dacc=c.get("accent", t["dacc"]) if typ != "commerce" else t["dacc"], doncta=t["doncta"], dcard=t["dark_card"], dline=t["dark_line"], dink="#f3efe6" if typ != "artisan" else "#ffffff",
+             rad="10px" if typ == "artisan" else "999px", rad2="14px", frame="200px 200px 14px 14px" if typ == "barbier" else "14px")
+    checks = [(d["acct"], d["bg"], "accent texte sur fond clair"), (d["oncta"], d["accent"], "texte de bouton sur accent"), (d["ink"], d["bg"], "texte sur fond"),
+              (d["dacc"], t["dark_bg"], "accent sur fond sombre"), (d["doncta"], d["dacc"], "bouton sur fond sombre")]
+    for fg, bgc, nom in checks:
         try:
             r = contrast(fg, bgc)
             if r < 4.5 and nom not in WARNED:
                 WARNED.add(nom); print(f"ATTENTION contraste {nom} = {r:.2f} (< 4,5) : changer la couleur dans l'identité")
-        except ValueError: print(f"ATTENTION couleur invalide ({nom}) : utiliser #rrggbb")
+        except ValueError:
+            print(f"ATTENTION couleur invalide ({nom}) : utiliser #rrggbb")
     return CSS % d
+
+# ---------- logo ----------
+def logo(ident, t, size=44):
+    if ident.get("logo"):
+        return f'<img class="mark" src="{e(ident["logo"])}" alt="" width="{size}" height="{size}">'
+    typ = ident["_type"]; nom = (ident.get("nom") or "?").strip()
+    words = [w for w in re.split(r"[\s'’\-&]+", nom) if w and w[0].isalnum()]
+    ini = e("".join(w[0] for w in words[:2]).upper() or "?")
+    c = ident.get("couleurs", {}).get("accent", t["accent"]); oc = t["oncta"]
+    if typ == "artisan":
+        shape = f'<rect width="44" height="44" rx="9" fill="{c}"/><text x="22" y="30" font-size="21" text-anchor="middle" fill="{oc}" font-family="BarlowC,Impact,sans-serif" font-weight="800">{ini}</text>'
+    elif typ == "barbier":
+        shape = f'<circle cx="22" cy="22" r="20" fill="none" stroke="{c}" stroke-width="2"/><text x="22" y="29" font-size="20" text-anchor="middle" fill="{c}" font-family="Cormorant,Georgia,serif" font-weight="600">{ini}</text>'
+    else:
+        shape = f'<rect width="44" height="44" rx="22" fill="{c}"/><text x="22" y="29" font-size="20" text-anchor="middle" fill="{oc}" font-family="Fraunces,Georgia,serif" font-weight="700">{ini}</text>'
+    return f'<svg class="mark" width="{size}" height="{size}" viewBox="0 0 44 44" aria-hidden="true">{shape}</svg>'
+
+# ---------- blocs ----------
+def sec_head(n, label, titre):
+    return f'<div class="sec-head rv"><div class="eyebrow">{n:02d} · {e(label)}</div><h2>{titre}</h2></div>'
 
 def services_html(ident, t):
     items = [x for x in (ident.get("services") or []) if x.get("nom")]
     if not items:
         return f'<div class="card">{tbd("services / produits avec vrais prix ou « sur devis »")}</div>'
+    typ = ident["_type"]
+    if typ == "artisan":
+        out = ""
+        for i, s in enumerate(items):
+            prix = s.get("prix")
+            out += f'<div class="card rv">{icon(t["icons"][i % 4], 34)}<h3>{e(s["nom"])}</h3><p>{e(s.get("desc",""))}</p><p class="prix">{e(prix) if prix else "Sur devis"}</p></div>'
+        return out
+    groupes = {}
+    for s in items: groupes.setdefault(s.get("categorie") or "", []).append(s)
     out = ""
-    for s in items:
-        prix = s.get("prix")
-        out += f'<div class="card"><h3>{e(s.get("nom",""))}</h3><p>{e(s.get("desc",""))}</p><p class="prix">{e(prix) if prix else "Sur devis"}</p></div>'
+    for i, (g, lst) in enumerate(groupes.items()):
+        rows = "".join(f'<li><span>{e(s["nom"])}{"<small>" + e(s["desc"]) + "</small>" if s.get("desc") else ""}</span><i class="dots"></i><b>{e(s["prix"]) if s.get("prix") else "Nous consulter"}</b></li>' for s in lst)
+        out += f'<div class="card rv">{icon(t["icons"][i % 4], 30)}{"<h3>" + e(g) + "</h3>" if g else ""}<ul class="list">{rows}</ul></div>'
     return out
 
 def proof_html(ident, t):
-    out = ""
+    typ = ident["_type"]; c1 = ident.get("couleurs", {}).get("accent", t["accent"])
     real = ident.get("realisations") or []
     if real:
-        cards = "".join(f'<figure class="card" style="margin:0">{"<img src=\"" + e(r["photo"]) + "\" alt=\"" + e(r.get("alt", r.get("legende",""))) + "\" loading=\"lazy\" width=\"600\" height=\"400\">" if r.get("photo") else ""}<figcaption>{e(r.get("legende",""))}</figcaption></figure>' for r in real)
+        cards = "".join(f'<figure class="tile rv">{"<img src=\"" + e(r["photo"]) + "\" alt=\"" + e(r.get("alt", r.get("legende",""))) + "\" loading=\"lazy\" width=\"600\" height=\"400\">" if r.get("photo") else ""}<figcaption>{e(r.get("legende",""))}</figcaption></figure>' for r in real)
     else:
-        cards = f'<div class="card">{tbd("6 à 10 photos réelles (accord du client avant publication)")}</div>'
-    out += f'<h2>{e(t["realisations_titre"])}</h2><div class="grid">{cards}</div>'
+        cards = "".join(f'<figure class="tile rv"><div class="ph">{icon(t["real_icon"], 44)}</div><figcaption>{tbd("photo réelle " + str(k) + " (accord du client avant publication)")}</figcaption></figure>' for k in (1, 2, 3))
+    out = sec_head(2, "Preuves" if typ == "artisan" else t["realisations_titre"], e(t["realisations_titre"])) + f'<div class="grid">{cards}</div>'
     avis = ident.get("avis") or []
-    out += '<h3 style="margin-top:28px">Avis clients</h3>'
+    out += '<h3 style="margin-top:36px">Avis clients</h3>'
     if avis:
-        out += '<div class="grid">' + "".join(f'<blockquote class="card" style="margin:0">« {e(a["texte"])} »<br><small>{e(a.get("auteur",""))}</small></blockquote>' for a in avis) + '</div>'
+        out += '<div class="grid">' + "".join(f'<blockquote class="card rv" style="margin:0">« {e(a["texte"])} »<br><small>{e(a.get("auteur",""))}</small></blockquote>' for a in avis) + '</div>'
     else:
         out += f'<p>{tbd("3 à 5 vrais avis reçus (avec accord), sans incitation")}</p>'
     pid = ident.get("place_id")
-    if pid:
-        out += f'<p><a class="btn sec" href="https://search.google.com/local/writereview?placeid={e(pid)}" rel="noopener">Laisser un avis Google</a></p>'
-    else:
-        out += f'<p>{tbd("Place ID Google (bouton « Laisser un avis »)")}</p>'
-    if ident["_type"] == "artisan":
+    out += (f'<p><a class="btn sec" href="https://search.google.com/local/writereview?placeid={e(pid)}" rel="noopener">Laisser un avis Google</a></p>' if pid
+            else f'<p>{tbd("Place ID Google (bouton « Laisser un avis »)")}</p>')
+    if typ == "artisan":
         g = ident.get("garanties") or []
         out += '<h3 style="margin-top:28px">Garanties et assurances</h3>' + ("<ul>" + "".join(f"<li>{e(x)}</li>" for x in g) + "</ul>" if g else f'<p>{tbd("assurance décennale / RC pro (document fourni par le client)")}</p>')
     return out
@@ -142,46 +260,54 @@ def faq_html(ident, t):
     out = ""
     for q in t["faq"]:
         a = rep.get(q)
-        out += f'<details><summary>{e(q)}</summary><p>{e(a) if a else tbd("réponse à « " + q + " »")}</p></details>'
+        out += f'<details class="rv"><summary>{e(q)}</summary><p>{e(a) if a else tbd("réponse à « " + q + " »")}</p></details>'
     for q, a in rep.items():
-        if q not in t["faq"]:
-            out += f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>'
+        if q not in t["faq"]: out += f'<details class="rv"><summary>{e(q)}</summary><p>{e(a)}</p></details>'
     return out
 
 def page(ident, t, title, desc, body, extra_head="", canonical=""):
     url = ident.get("url_site", "")
     return f'''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)}</title><meta name="description" content="{e(desc)}">{f'<link rel="canonical" href="{e(url + canonical)}">' if url else ''}
+<title>{e(title)}</title><meta name="description" content="{e(desc)}">{f'<link rel="canonical" href="{e(url + "/" + canonical)}">' if url else ''}
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website">
-<style>{build_css(t, ident)}</style>{extra_head}</head><body>{body}</body></html>'''
+<style>{build_css(t, ident)}</style>{extra_head}</head><body>{body}{JS}</body></html>'''
 
-def header(ident, tel):
-    return f'<header class="top"><div class="wrap"><a class="logo" href="index.html">{e(ident.get("nom","[Nom]"))}</a><a class="btn" href="tel:{tel}">Appeler</a></div></header>'
+def header(ident, t, tel, nav=True):
+    n = ""
+    if nav:
+        n = f'<nav class="main" aria-label="Navigation"><a href="index.html#services">{e(t["services_titre"])}</a><a href="index.html#preuve">{e(t["realisations_titre"])}</a><a href="index.html#contact">Contact</a></nav>'
+    sous = f'<small>{e(ident["activite"])}</small>' if ident.get("activite") else ""
+    return f'<header class="top"><div class="wrap"><a class="brand" href="index.html">{logo(ident, t)}<span><b>{e(ident.get("nom","[Nom]"))}</b>{sous}</span></a>{n}<a class="btn" href="tel:{tel}">Appeler</a></div></header>'
 
 def footer(ident):
     return f'<footer><div class="wrap"><p><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a></p><p>© {date.today().year} {e(ident.get("nom_legal") or ident.get("nom",""))}</p></div></footer>'
 
 def build_index(ident, t):
-    nom = ident.get("nom"); tel = digits(ident.get("telephone"))
+    typ = ident["_type"]; nom = ident.get("nom"); tel = digits(ident.get("telephone"))
     activite = ident.get("activite"); ville = ident.get("ville")
-    h1 = f'{e(activite)} à {e(ville)}' if activite and ville else tbd("activité + ville")
+    h1 = f'{e(activite)} à <em>{e(ville)}</em>' if activite and ville else tbd("activité + ville")
     tel_aff = e(ident["telephone"]) if ident.get("telephone") else tbd("téléphone")
     telhref = f"tel:{tel}" if tel else "#contact"
     reass = []
-    if ident.get("annees"): reass.append(f'✔ {e(ident["annees"])}')
-    if ident.get("zone"): reass.append("✔ Zone : " + e(", ".join(ident["zone"])))
-    if ident.get("delai_reponse"): reass.append(f'✔ {e(ident["delai_reponse"])}')
-    if ident.get("devis_gratuit") is True: reass.append("✔ Devis gratuit")
-    reass_html = "".join(f"<span>{r}</span>" for r in reass) or f'<span>{tbd("une ligne de réassurance vraie (zone, ancienneté, garantie, délai)")}</span>'
-    cta_label = ident.get("cta_libelle") or t["cta"]
-    cta_link = ident.get("reservation_url") or t["cta_link"]
+    if ident.get("annees"): reass.append(e(ident["annees"]))
+    if ident.get("zone"): reass.append("Zone : " + e(", ".join(ident["zone"])))
+    if ident.get("delai_reponse"): reass.append(e(ident["delai_reponse"]))
+    if ident.get("devis_gratuit") is True: reass.append("Devis gratuit")
+    reass_html = "".join(f'<span>{icon("check", 18)}{r}</span>' for r in reass) or f'<span>{tbd("une ligne de réassurance vraie (zone, ancienneté, garantie, délai)")}</span>'
+    cta_label = ident.get("cta_libelle") or t["cta"]; cta_link = ident.get("reservation_url") or t["cta_link"]
     sous = e(ident["distinction"]) if ident.get("distinction") else tbd("une phrase vraie qui distingue le client")
     adresse = e(ident["adresse"]) if ident.get("adresse") else tbd("adresse")
     itin = f'<a href="https://www.openstreetmap.org/search?query={e((ident.get("adresse") or "").replace(" ","+"))}" rel="noopener">Itinéraire / voir sur la carte</a>' if ident.get("adresse") else ""
     mail = f'<a href="mailto:{e(ident["email"])}">{e(ident["email"])}</a>' if ident.get("email") else tbd("e-mail")
     photos_field = '<div><label for="photos">Photos (facultatif)</label><input id="photos" name="photos" type="file" accept="image/*" multiple></div>' if t["photos"] else ""
     reseaux = "".join(f'<a href="{e(u)}" rel="noopener">{e(k.capitalize())}</a> ' for k, u in (ident.get("reseaux") or {}).items())
-    etapes = "".join(f'<div class="card"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in t["etapes"])
+    etapes = "".join(f'<li class="rv"><h3>{e(a)}</h3><p>{e(b)}</p></li>' for a, b in t["etapes"])
+    c = ident.get("couleurs", {})
+    visual = (f'<img src="{e(ident["photo_accueil"])}" alt="{e(ident.get("photo_accueil_alt", "Photo de " + (nom or "l\'entreprise")))}" width="800" height="600" fetchpriority="high">'
+              if ident.get("photo_accueil") else illus(typ, c.get("accent", t["accent"]), c.get("principale", t["main"]) if typ != "artisan" else "#c85f0f"))
+    badge = f'<div class="badge">{e(ident["badge"])}</div>' if ident.get("badge") else ""
+    bandeau = f'<div class="band">{e(ident["bandeau"])}</div>' if ident.get("bandeau") else ""
+    hero_cls = "hero dark" if t["hero_dark"] else "hero"
     ld = {"@context": "https://schema.org", "@type": "LocalBusiness", "name": nom or "", "telephone": ident.get("telephone", ""),
           "areaServed": ident.get("zone", []), "url": ident.get("url_site", "")}
     if ident.get("adresse"): ld["address"] = {"@type": "PostalAddress", "streetAddress": ident["adresse"], "addressLocality": ville or ""}
@@ -189,17 +315,18 @@ def build_index(ident, t):
     ld = {k: v for k, v in ld.items() if v not in ("", [], None)}
     title = f"{activite} à {ville} | {nom}" if (activite and ville and nom) else "TITRE à compléter"
     desc = f"{activite} à {ville} : {ident.get('distinction','')}".strip()[:155] if (activite and ville) else "Description à compléter"
-    body = f'''{header(ident, tel)}
+    sep = f'<div class="sep {t["divider"]}" aria-hidden="true"></div>'
+    body = f'''{bandeau}{header(ident, t, tel)}
 <main>
-<section class="hero"><div class="wrap"><h1>{h1}</h1><p class="lead">{sous}</p>
-<div class="cta-row"><a class="btn" href="{e(cta_link)}">{e(cta_label)}</a><a class="btn sec" href="{telhref}">{tel_aff}</a></div>
-<div class="reass">{reass_html}</div></div></section>
-<section id="services"><div class="wrap"><h2>{e(t["services_titre"])}</h2><div class="grid">{services_html(ident, t)}</div></div></section>
-<section id="preuve"><div class="wrap">{proof_html(ident, t)}</div></section>
-<section id="etapes"><div class="wrap"><h2>Comment ça se passe</h2><div class="grid steps">{etapes}</div></div></section>
-<section id="contact"><div class="wrap"><h2>Nous contacter</h2><div class="grid"><div>
-<p><b>Adresse</b><br>{adresse}<br>{itin}</p><p><b>Téléphone</b><br><a href="{telhref}">{tel_aff}</a></p><p><b>E-mail</b><br>{mail}</p><p>{reseaux}</p><h3>Horaires</h3>{hours_html(ident)}</div>
-<div><h3>Écrivez-nous</h3>
+<section class="{hero_cls}"><div class="wrap"><div><div class="eyebrow">{e(activite) if activite else "Métier"}{" · " + e(ville) if ville else ""}</div><h1>{h1}</h1><p class="lead">{sous}</p>
+<div class="cta-row"><a class="btn" href="{e(cta_link)}">{e(cta_label)}</a><a class="btn sec" href="{telhref}">{icon("phone", 18)} {tel_aff}</a></div>
+<div class="reass">{reass_html}</div></div><div class="visual">{visual}{badge}</div></div></section>{sep}
+<section id="services"><div class="wrap">{sec_head(1, t["services_titre"], e(t["services_titre"]))}<div class="grid">{services_html(ident, t)}</div></div></section>
+<section id="preuve" class="{'dark' if typ != 'barbier' else ''}"><div class="wrap">{proof_html(ident, t)}</div></section>
+<section id="etapes"><div class="wrap">{sec_head(3, "Déroulé", "Comment ça se <em>passe</em>")}<ol class="steps">{etapes}</ol></div></section>
+<section id="contact" class="dark"><div class="wrap">{sec_head(4, "Contact", "Nous <em>contacter</em>")}<div class="grid"><div class="rv">
+<p>{icon("pin", 20)} <b>Adresse</b><br>{adresse}<br>{itin}</p><p>{icon("phone", 20)} <b>Téléphone</b><br><a href="{telhref}">{tel_aff}</a></p><p><b>E-mail</b><br>{mail}</p><p>{reseaux}</p><h3>Horaires</h3>{hours_html(ident)}</div>
+<div class="rv"><h3>Écrivez-nous</h3>
 <form name="demande" method="POST" action="merci.html" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data"><input type="hidden" name="form-name" value="demande">
 <p class="honey"><label>Ne pas remplir <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
 <div><label for="nom">Votre nom</label><input id="nom" name="nom" autocomplete="name" required></div>
@@ -207,19 +334,17 @@ def build_index(ident, t):
 <div><label for="besoin">{e(t["besoin"])}</label><textarea id="besoin" name="message" rows="4" required></textarea></div>{photos_field}
 <button class="btn" type="submit">{e(cta_label)}</button>
 <small>Vos données servent uniquement à répondre à votre demande. <a href="confidentialite.html">En savoir plus</a></small></form></div></div></div></section>
-<section id="faq"><div class="wrap"><h2>Questions fréquentes</h2>{faq_html(ident, t)}</div></section>
+<section id="faq"><div class="wrap">{sec_head(5, "FAQ", "Questions <em>fréquentes</em>")}{faq_html(ident, t)}</div></section>
 </main>{footer(ident)}
 <div class="callbar"><a class="btn" href="{telhref}">Appeler {tel_aff}</a></div>'''
-    return page(ident, t, title, desc, body, f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace('</', '<\\/')}</script>')
+    return page(ident, t, title, desc, body, f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>')
 
 def build_legal(ident, t):
     nl = val(ident, "nom_legal", "nom légal"); siret = val(ident, "siret", "SIRET"); st = val(ident, "statut", "statut juridique")
     adr = val(ident, "adresse", "adresse"); mail = val(ident, "email", "e-mail"); tel = val(ident, "telephone", "téléphone")
     heb = e(ident.get("hebergeur") or "Netlify, Inc.")
-    mediateur = ""
-    if ident["_type"] in ("commerce", "barbier", "artisan"):
-        mediateur = f'<h2>Médiateur de la consommation</h2><p>{val(ident, "mediateur", "médiateur de la consommation (à vérifier : obligatoire pour les ventes aux particuliers)")}</p>'
-    body = f'''{header(ident, digits(ident.get("telephone")))}<main><section><div class="wrap"><h1>Mentions légales</h1>
+    mediateur = f'<h2>Médiateur de la consommation</h2><p>{val(ident, "mediateur", "médiateur de la consommation (à vérifier : obligatoire pour les ventes aux particuliers)")}</p>'
+    body = f'''{header(ident, t, digits(ident.get("telephone")), nav=False)}<main><section><div class="wrap"><h1>Mentions légales</h1>
 <h2>Éditeur</h2><p>{nl}<br>{st}<br>SIRET : {siret}<br>{adr}<br>{tel} · {mail}</p>
 <h2>Directeur de la publication</h2><p>{val(ident, "directeur_publication", "directeur de la publication")}</p>
 <h2>Hébergeur</h2><p>{heb}</p>
@@ -227,7 +352,7 @@ def build_legal(ident, t):
     return page(ident, t, "Mentions légales", "Mentions légales", body, canonical="mentions-legales.html")
 
 def build_privacy(ident, t):
-    body = f'''{header(ident, digits(ident.get("telephone")))}<main><section><div class="wrap"><h1>Politique de confidentialité</h1>
+    body = f'''{header(ident, t, digits(ident.get("telephone")), nav=False)}<main><section><div class="wrap"><h1>Politique de confidentialité</h1>
 <p>Les informations saisies dans le formulaire (nom, téléphone, message, photos éventuelles) servent uniquement à répondre à votre demande. Elles ne sont ni vendues ni cédées.</p>
 <p>Durée de conservation : {val(ident, "duree_conservation", "durée de conservation des demandes")}.</p>
 <p>Vous pouvez demander l'accès, la rectification ou la suppression de vos données en écrivant à {val(ident, "email", "e-mail")}.</p>
@@ -235,7 +360,7 @@ def build_privacy(ident, t):
     return page(ident, t, "Confidentialité", "Politique de confidentialité", body, canonical="confidentialite.html")
 
 def build_merci(ident, t):
-    body = f'''{header(ident, digits(ident.get("telephone")))}<main><section><div class="wrap"><h1>Merci, votre demande est bien partie.</h1><p>{e(ident.get("delai_reponse") or "Nous vous répondons dès que possible.")}</p><p><a class="btn" href="index.html">Retour au site</a></p></div></section></main>{footer(ident)}'''
+    body = f'''{header(ident, t, digits(ident.get("telephone")), nav=False)}<main><section><div class="wrap"><h1>Merci, votre demande est bien partie.</h1><p>{e(ident.get("delai_reponse") or "Nous vous répondons dès que possible.")}</p><p><a class="btn" href="index.html">Retour au site</a></p></div></section></main>{footer(ident)}'''
     return page(ident, t, "Demande envoyée", "Demande envoyée", body)
 
 def main():
@@ -246,20 +371,25 @@ def main():
     typ = TYPES.get(str(ident.get("type", "")).lower())
     if not typ: sys.exit("type doit être : artisan, commerce (vendeur) ou barbier")
     ident["_type"] = typ; t = THEMES[typ]
-    out = args[1]; os.makedirs(out, exist_ok=True)
-    shutil.copytree(os.path.join(HERE, "assets"), os.path.join(out, "assets"), dirs_exist_ok=True)
+    out = args[1]; os.makedirs(out + "/assets/fonts", exist_ok=True)
+    for fam, w, fn, *st in t["fonts"]:
+        shutil.copy(os.path.join(HERE, "assets", "fonts", fn + ".woff2"), os.path.join(out, "assets", "fonts", fn + ".woff2"))
+    shutil.copy(os.path.join(HERE, "assets", "fonts", "LICENCES.txt"), os.path.join(out, "assets", "fonts", "LICENCES.txt"))
     files = {"index.html": build_index(ident, t), "mentions-legales.html": build_legal(ident, t),
              "confidentialite.html": build_privacy(ident, t), "merci.html": build_merci(ident, t)}
     for n, c in files.items(): open(os.path.join(out, n), "w", encoding="utf-8").write(c)
-    ini = e((ident.get("nom") or "?")[0].upper())
-    open(os.path.join(out, "favicon.svg"), "w").write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="{ident.get("couleurs",{}).get("principale", t["main"])}"/><text x="32" y="45" font-size="38" text-anchor="middle" fill="#fff" font-family="Arial" font-weight="700">{ini}</text></svg>')
+    cc = ident.get("couleurs", {})
+    ini = re.sub(r"<[^>]+>", "", logo(ident, t, 64)) if False else None
+    nom = (ident.get("nom") or "?").strip(); words = [w for w in re.split(r"[\s'’\-&]+", nom) if w and w[0].isalnum()]
+    letters = e("".join(w[0] for w in words[:2]).upper() or "?")
+    open(os.path.join(out, "favicon.svg"), "w").write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="{cc.get("accent", t["accent"])}"/><text x="32" y="43" font-size="30" text-anchor="middle" fill="{t["oncta"]}" font-family="Arial" font-weight="700">{letters}</text></svg>')
     url = ident.get("url_site", "")
     open(os.path.join(out, "robots.txt"), "w").write("User-agent: *\nAllow: /\n" + (f"Sitemap: {url}/sitemap.xml\n" if url else ""))
     if url:
         open(os.path.join(out, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{url}/{p}</loc></url>" for p in ["", "mentions-legales.html", "confidentialite.html"]) + "</urlset>")
     else: TBD_LIST.append("url_site (sitemap.xml + canonical)")
     uniq = list(dict.fromkeys(TBD_LIST))
-    open(os.path.join(out, "A_COMPLETER.md"), "w", encoding="utf-8").write("# À compléter avant livraison\n(Ce fichier ne doit PAS être déployé : le supprimer du dossier avant le glisser-déposer.)\n\n" + "".join(f"- [ ] {x}\n" for x in uniq) + "\n- [ ] og-image 1200×630 (image de partage)\n- [ ] Tests : formulaire reçu en vrai, téléphone, Lighthouse mobile ≥ 90, captures 390 px et 1280 px, grille de docs/CONVERSION-SITES.md §8\n")
+    open(os.path.join(out, "A_COMPLETER.md"), "w", encoding="utf-8").write("# À compléter avant livraison\n(Ce fichier ne doit PAS être déployé : le supprimer du dossier avant le glisser-déposer.)\n\n" + "".join(f"- [ ] {x}\n" for x in uniq) + "\n- [ ] og-image 1200×630 (image de partage)\n- [ ] Photo d'accueil réelle (`photo_accueil`) et logo du client (`logo`) si il en a\n- [ ] Tests : formulaire reçu en vrai, téléphone, Lighthouse mobile ≥ 90, captures 390 px et 1280 px, grille de docs/CONVERSION-SITES.md §8\n")
     print(f"Site généré dans {out} : {len(uniq)} point(s) à compléter (voir A_COMPLETER.md).")
     if livraison and uniq:
         sys.exit("--livraison refusé : des « à compléter » restent. Corrige l'identité puis régénère.")

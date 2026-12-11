@@ -4,6 +4,14 @@ Le plus long est fait. Il reste à donner **l'identité du client**.
 ## Ce que le modèle contient déjà (source : `docs/CONVERSION-SITES.md`)
 Accueil « métier + ville + action » · bouton principal + téléphone cliquable + barre d'appel fixe sur mobile · services/prix · preuve (réalisations, avis, bouton avis Google, garanties pour l'artisan) · 3 étapes « comment ça se passe » · adresse, horaires, lien carte · FAQ des vraies objections du métier · formulaire Netlify (anti-spam, page de remerciement, photos pour l'artisan) · mentions légales + confidentialité · SEO (title, description, JSON-LD LocalBusiness, robots, sitemap, favicon) · polices hébergées · accessibilité (focus visible, zones ≥ 44 px, reduced-motion).
 
+## Design (mis à jour 11/12/2026, repris des démos bistrot/coiffeur/maçon)
+- **3 accueils différents** : artisan (fond sombre, titre condensé en majuscules, illustration de chantier, bande de sécurité), commerce (crème et vert, titres Fraunces, illustration de boutique, bord festonné), barbier (noir et or, Cormorant italique, cadre en arche).
+- **Photo du client** : champ `photo_accueil` (sinon illustration). Autres champs facultatifs : `logo`, `badge` (une offre vraie), `bandeau`.
+- **Logo** généré depuis le nom (initiales) en attendant le vrai.
+- **Icônes** par métier, listes de prix avec points de conduite (commerce, barbier), étapes reliées, sections numérotées, sections claires/sombres en alternance.
+- **Animations légères** à l'apparition, désactivées avec `prefers-reduced-motion` ; sans JavaScript tout reste visible.
+- **Polices libres hébergées** (SIL OFL), seulement celles du métier choisi. Aperçus : `modeles/apercus/`.
+
 ## Utiliser un modèle (3 étapes)
 1. Copier `modeles/<type>/identite.json` (artisan, commerce, barbier) et le remplir **avec des informations vraies fournies par le client**. Vide = « à compléter » jaune visible sur le site. Rien n'est inventé.
 2. Générer : `python3 modeles/generer.py identite-client.json sortie/`
@@ -13,7 +21,7 @@ Avant le glisser-déposer Netlify : **supprimer `A_COMPLETER.md`** du dossier, d
 
 ## Contrôle qualité (fait, à refaire sur chaque site livré)
 `node modeles/qa.js sortie/` : erreurs console, débordement à 390 px, 1 seul h1, alt, ancres et fichiers liés, zones tactiles ≥ 44 px, contraste ≥ 4,5, formulaire Netlify (name, data-netlify, honeypot, form-name), JSON-LD valide.
-Mesuré le 11/12/2026 sur les 3 modèles remplis avec une identité d'essai, Lighthouse mobile (simulé) : **Performance 100 · Accessibilité 100 · Bonnes pratiques 100 · SEO 100** (poids réduit : polices Inter converties en WOFF2, 37 Ko au lieu de 1,5 Mo). Le générateur avertit si une couleur d'identité a un contraste < 4,5.
+Mesuré le 11/12/2026 sur les 3 modèles remplis avec une identité d'essai, Lighthouse mobile (simulé) : **Performance 98-99 · Accessibilité 100 · Bonnes pratiques 100 · SEO 100** (polices WOFF2 légères, un seul jeu par métier). Le générateur avertit si une couleur d'identité a un contraste < 4,5.
 Les scores sont ceux du modèle avec contenu d'essai : à remesurer avec les vraies photos du client (≤ 200 Ko chacune).
 
 ## À faire à la main (pas dans le générateur)

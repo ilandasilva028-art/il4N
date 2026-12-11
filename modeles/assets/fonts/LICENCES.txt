@@ -1,0 +1,1 @@
+Polices sous licence SIL Open Font License 1.1 (libres, usage commercial autorisé). Fichiers issus de Fontsource (npm @fontsource/*), d après Google Fonts.
