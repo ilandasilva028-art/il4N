@@ -42,4 +42,6 @@ Mis à jour le 13/12/2026. Détails dans `reports/cible-client.md` et `reports/p
 - `reports/playbook-vente.md` : techniques de vente, séquence, objections.
 - `reports/campagne-mails-v4.md` : mail de base et lignes personnalisées.
 - `reports/methode-prospects.md` : méthode de qualification, sources et scripts par profil.
+- `reports/speechs-percutants.md` : accroches de 10 secondes, speech de 30 secondes, objections.
+- `reports/valeur-et-accroches.md` : mini-constat et formules d'accroche.
 - `reports/appels-*.md` : listes d'appel et scripts.
