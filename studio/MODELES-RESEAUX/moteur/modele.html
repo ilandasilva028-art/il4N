@@ -1,0 +1,268 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<!-- Moteur de modèles réseaux IL4N. Ne pas ouvrir seul : piloté par generer.cjs (window.POST injecté). -->
+<style>
+@font-face{font-family:Inter;font-weight:500;src:url(../fonts/Inter-500.ttf)}
+@font-face{font-family:Inter;font-weight:700;src:url(../fonts/Inter-700.ttf)}
+@font-face{font-family:Inter;font-weight:900;src:url(../fonts/Inter-900.ttf)}
+@font-face{font-family:Gelasio;font-style:italic;src:url(../fonts/Gelasio-Italic-400.ttf)}
+@font-face{font-family:Fraunces;font-weight:400;src:url(../fonts/fraunces-latin-400-normal.woff2)}
+@font-face{font-family:Fraunces;font-weight:400;font-style:italic;src:url(../fonts/fraunces-latin-400-italic.woff2)}
+@font-face{font-family:Fraunces;font-weight:600;src:url(../fonts/fraunces-latin-600-normal.woff2)}
+@font-face{font-family:Fraunces;font-weight:800;src:url(../fonts/fraunces-latin-800-normal.woff2)}
+@font-face{font-family:DMSerif;src:url(../fonts/dm-serif-display-latin-400-normal.woff2)}
+@font-face{font-family:DMSerif;font-style:italic;src:url(../fonts/dm-serif-display-latin-400-italic.woff2)}
+@font-face{font-family:Bricolage;font-weight:400;src:url(../fonts/bricolage-grotesque-latin-400-normal.woff2)}
+@font-face{font-family:Bricolage;font-weight:600;src:url(../fonts/bricolage-grotesque-latin-600-normal.woff2)}
+@font-face{font-family:Bricolage;font-weight:800;src:url(../fonts/bricolage-grotesque-latin-800-normal.woff2)}
+@font-face{font-family:Caveat;font-weight:600;src:url(../fonts/caveat-latin-600-normal.woff2)}
+@font-face{font-family:Playfair;font-weight:500;src:url(../fonts/playfair-display-latin-500-normal.woff2)}
+@font-face{font-family:Playfair;font-weight:700;src:url(../fonts/playfair-display-latin-700-normal.woff2)}
+@font-face{font-family:Playfair;font-weight:500;font-style:italic;src:url(../fonts/playfair-display-latin-500-italic.woff2)}
+@font-face{font-family:SpaceG;font-weight:500;src:url(../fonts/space-grotesk-latin-500-normal.woff2)}
+@font-face{font-family:SpaceG;font-weight:700;src:url(../fonts/space-grotesk-latin-700-normal.woff2)}
+@font-face{font-family:Jost;font-weight:400;src:url(../fonts/jost-latin-400-normal.woff2)}
+@font-face{font-family:Jost;font-weight:500;src:url(../fonts/jost-latin-500-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:800;src:url(../fonts/barlow-condensed-latin-800-normal.woff2)}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:var(--W);height:var(--H);overflow:hidden}
+body{position:relative;background:var(--fond);color:var(--encre);font-family:var(--f-texte);-webkit-font-smoothing:antialiased}
+#toile{position:absolute;inset:0;overflow:hidden}
+.deco{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:multiply;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* zone utile : marges + zones sûres story (250 haut, 340 bas) */
+.zone{position:absolute;left:var(--marge);right:var(--marge);top:var(--haut);bottom:var(--bas);display:flex;flex-direction:column;z-index:5}
+.f-post{--marge:84px;--haut:76px;--bas:70px}
+.f-carre{--marge:76px;--haut:66px;--bas:60px}
+.f-story{--marge:84px;--haut:260px;--bas:350px}
+.flex{flex:1;min-height:0}
+.ligne{display:flex;align-items:center;justify-content:space-between;gap:20px}
+
+/* éléments communs */
+.marque{display:flex;align-items:center;gap:16px;font:700 30px var(--f-texte);letter-spacing:.01em}
+.marque img{height:92px;width:auto;max-width:300px;object-fit:contain}
+.marque .pastille-logo{background:#fff;border-radius:50%;padding:10px;width:112px;height:112px;display:grid;place-items:center}
+.marque .pastille-logo img{height:86px;max-width:86px}
+.marque small{display:block;font:500 22px var(--f-texte);opacity:.75;letter-spacing:.04em}
+.tag{display:inline-block;align-self:flex-start;background:var(--accent);color:var(--sur-accent);font:700 28px var(--f-texte);letter-spacing:.14em;text-transform:uppercase;padding:12px 24px;border-radius:8px}
+.titre{font-family:var(--f-titre);font-weight:var(--p-titre);text-transform:var(--casse);letter-spacing:var(--ls-titre);line-height:var(--lh-titre);overflow-wrap:normal;word-break:keep-all;hyphens:none}
+.titre em{padding:0 .08em 0 .02em;font-family:var(--f-script);font-style:var(--st-script);font-weight:var(--p-script);color:var(--accent);text-transform:none;letter-spacing:0}
+.texte{font:500 36px/1.32 var(--f-texte)}
+.texte em{font-style:normal;color:var(--accent);font-weight:700}
+.cta{display:inline-flex;align-self:flex-start;align-items:center;gap:14px;background:var(--encre);color:var(--fond);font:700 34px var(--f-texte);padding:22px 38px;border-radius:80px}
+.cta::after{content:"→";font-weight:700}
+.pied{display:flex;flex-wrap:wrap;gap:10px 30px;font:600 26px var(--f-texte);opacity:.92;margin-top:26px}
+.pied span{white-space:nowrap}
+.mention{position:absolute;z-index:9;right:24px;bottom:18px;font:600 19px Inter;letter-spacing:.04em;padding:6px 14px;border-radius:30px;background:rgba(0,0,0,.45);color:#fff}
+.f-story .mention{bottom:auto;top:200px;right:84px}
+.qr{background:#fff;padding:10px;border-radius:14px;width:190px;height:190px}
+.qr img{width:100%;height:100%;display:block}
+
+/* ========== 1. CHOC : gros titre sur aplat ========== */
+.m-choc .rond{position:absolute;width:150%;aspect-ratio:1;border-radius:50%;background:var(--fond2);right:-75%;top:-28%}
+.m-choc .rond2{position:absolute;width:34%;aspect-ratio:1;border-radius:50%;border:26px solid var(--accent);right:-12%;bottom:-11%;opacity:.9}
+.f-story.m-choc .rond2{bottom:-6%}
+.m-choc .titre{margin:34px 0 26px}
+/* ========== 2. PHOTO plein cadre ========== */
+.m-photo .photo{position:absolute;inset:0;background-size:cover;background-position:center}
+.m-photo .voile{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 26%,rgba(0,0,0,0) 38%,rgba(0,0,0,.78) 72%,rgba(0,0,0,.9) 100%)}
+.m-photo{color:#fff}
+.m-photo .zone{color:#fff}
+.m-photo .cta{background:var(--accent);color:var(--sur-accent)}
+.m-photo .pastille{position:absolute;z-index:6;right:70px;width:230px;height:230px;border-radius:50%;background:var(--accent);color:var(--sur-accent);display:grid;place-items:center;text-align:center;font:800 40px/1.02 var(--f-titre);transform:rotate(10deg);padding:20px;text-transform:var(--casse)}
+.m-photo.f-post .pastille{top:200px}.m-photo.f-story .pastille{top:330px}.m-photo.f-carre .pastille{top:150px;width:200px;height:200px;font-size:34px}
+/* ========== 3. ÉVÉNEMENT : la date en énorme ========== */
+.m-evenement .bande{position:absolute;left:0;right:0;top:0;height:46%;background:var(--accent)}
+.m-evenement .date{display:flex;align-items:flex-end;gap:26px;color:var(--sur-accent);margin-top:20px}
+.m-evenement .jour{font:var(--p-titre) 300px/.78 var(--f-titre);letter-spacing:-.05em}
+.m-evenement .mois{font:700 58px/1 var(--f-texte);text-transform:uppercase;letter-spacing:.04em;padding-bottom:14px}
+.m-evenement .mois small{display:block;font:500 34px var(--f-texte);text-transform:none;letter-spacing:0;opacity:.85}
+.m-evenement .titre{margin:auto 0 22px}
+.m-evenement .details{display:flex;flex-direction:column;gap:12px;font:600 36px var(--f-texte);margin-bottom:26px}
+.m-evenement .details div{display:flex;gap:16px;align-items:center}
+.m-evenement .details i{width:16px;height:16px;border-radius:50%;background:var(--accent);flex:none}
+.m-evenement .marque{color:var(--sur-accent)}
+.m-evenement .perfo{position:absolute;left:0;right:0;height:30px;background:radial-gradient(circle at 15px 15px,var(--fond) 12px,transparent 13px) repeat-x;background-size:42px 30px}
+/* ========== 4. OFFRE : le chiffre dans une étoile ========== */
+.m-offre .rayons{position:absolute;left:50%;top:44%;width:2400px;height:2400px;margin:-1200px 0 0 -1200px;background:repeating-conic-gradient(var(--fond2) 0 7deg,transparent 7deg 14deg);opacity:.7}
+.m-offre .etoile{position:relative;align-self:center;width:640px;height:640px;margin:10px 0 18px;display:grid;place-items:center;text-align:center;color:var(--sur-accent)}
+.f-carre .m-offre .etoile,.m-offre.f-carre .etoile{width:480px;height:480px}
+.m-offre .etoile svg{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 18px 30px rgba(0,0,0,.25))}
+.m-offre .etoile .val{position:relative;font:var(--p-titre) 190px/.9 var(--f-titre);letter-spacing:-.04em;white-space:nowrap}
+.m-offre .etoile .sous{position:relative;font:700 34px var(--f-texte);text-transform:uppercase;letter-spacing:.1em;margin-top:6px}
+.m-offre .titre{text-align:center}
+.m-offre .texte{text-align:center;margin-top:12px}
+.m-offre .conditions{font:500 22px/1.3 var(--f-texte);opacity:.8;text-align:center;margin-top:14px}
+.m-offre .cta{align-self:center}
+/* ========== 5. NOUVEAU : produit en vedette ========== */
+.m-nouveau .disque{position:absolute;left:50%;top:45%;width:860px;height:860px;margin:-430px 0 0 -430px;border-radius:50%;background:var(--fond2)}
+.m-nouveau .badge{position:absolute;z-index:7;width:220px;height:220px;right:70px;display:grid;place-items:center;transform:rotate(-12deg);color:var(--sur-accent);font:800 36px var(--f-titre);text-transform:uppercase;letter-spacing:.02em}
+.m-nouveau .badge{width:250px;height:250px}
+.m-nouveau .badge svg{position:absolute;inset:0}
+.m-nouveau .badge span{position:relative}
+.f-post.m-nouveau .badge{top:150px}.f-story.m-nouveau .badge{top:330px}.f-carre.m-nouveau .badge{top:120px}
+.m-nouveau .produit{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;margin:16px 0}
+.m-nouveau .produit img{max-width:88%;max-height:100%;object-fit:contain;filter:drop-shadow(0 30px 34px rgba(0,0,0,.3))}
+.m-nouveau .bas{text-align:center}
+.m-nouveau .prix{display:inline-block;margin-top:14px;background:var(--encre);color:var(--fond);font:800 44px var(--f-texte);padding:10px 28px;border-radius:12px}
+/* ========== 6. LISTE : menu du jour, services, horaires ========== */
+.m-liste .cadre{position:absolute;inset:34px;border:3px solid var(--accent);border-radius:26px;opacity:.6}
+.m-liste .items{margin-top:30px;display:flex;flex-direction:column}
+.m-liste .item{display:flex;align-items:baseline;gap:18px;padding:20px 0;border-bottom:2px dashed color-mix(in srgb,var(--encre) 30%,transparent)}
+.m-liste .item:last-child{border-bottom:none}
+.m-liste .item b{font:var(--p-titre) 46px/1.1 var(--f-titre);text-transform:var(--casse);letter-spacing:var(--ls-titre)}
+.m-liste .item small{display:block;font:500 28px/1.25 var(--f-texte);opacity:.8;margin-top:4px}
+.m-liste .item .p{margin-left:auto;font:800 44px var(--f-texte);color:var(--accent);white-space:nowrap}
+.m-liste .note{font:var(--st-script) var(--p-script) 44px var(--f-script);color:var(--accent);margin-top:18px}
+/* ========== 7. AVIS : vraie citation client ========== */
+.m-avis .guill{font:700 420px/1 Playfair;color:var(--accent);height:220px;margin-top:-20px;opacity:.95}
+.m-avis .citation{font-family:var(--f-script);font-style:var(--st-script);font-weight:var(--p-script);line-height:1.12}
+.m-avis .auteur{display:flex;align-items:center;gap:18px;font:700 34px var(--f-texte);margin-top:30px}
+.m-avis .auteur::before{content:"";width:60px;height:4px;background:var(--accent)}
+.m-avis .src{font:500 26px var(--f-texte);opacity:.7;margin-top:6px;margin-left:78px}
+.m-avis .coin{position:absolute;right:-120px;bottom:-120px;width:520px;height:520px;border-radius:50%;background:var(--fond2)}
+/* ========== 8. INFO : annonce pratique ========== */
+.m-info .icone{width:240px;height:240px;border-radius:60px;background:var(--accent);display:grid;place-items:center;margin:40px 0 40px;transform:rotate(-6deg);box-shadow:16px 16px 0 var(--encre)}
+.m-info .icone svg{width:140px;height:140px;stroke:var(--sur-accent);fill:none;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+.m-info .rayures{position:absolute;inset:0;background:repeating-linear-gradient(-45deg,var(--fond2) 0 30px,transparent 30px 60px);opacity:.5;clip-path:polygon(60% 0,100% 0,100% 40%)}
+/* ========== STORY : tout un cran plus grand (9:16 = plus de place) ========== */
+.f-story .texte{font-size:44px}
+.f-story .cta{font-size:40px;padding:28px 46px}
+.f-story .marque{font-size:36px}.f-story .marque small{font-size:26px}.f-story .marque img{height:110px}
+.f-story .pied{font-size:31px;margin-top:32px}
+.f-story .tag{font-size:31px}
+.f-story.m-evenement .jour{font-size:380px}.f-story.m-evenement .mois{font-size:68px}.f-story.m-evenement .details{font-size:42px;gap:16px}
+.f-story.m-offre .etoile{width:780px;height:780px}.f-story.m-offre .etoile .val{font-size:230px}.f-story.m-offre .etoile .sous{font-size:40px}
+.f-story.m-offre .conditions{font-size:26px}
+.f-story.m-info .icone{width:300px;height:300px;border-radius:72px}.f-story.m-info .icone svg{width:175px;height:175px}
+.f-story.m-liste .item b{font-size:54px}.f-story.m-liste .item small{font-size:32px}.f-story.m-liste .item .p{font-size:52px}.f-story.m-liste .item{padding:26px 0}.f-story.m-liste .note{font-size:52px}
+.f-story.m-avis .auteur{font-size:40px}.f-story.m-avis .src{font-size:30px}
+.f-story.m-nouveau .prix{font-size:52px}
+</style></head><body>
+<div id="toile"></div>
+<script>
+const P=window.POST||{};
+const THEMES={
+ peps:   {fond:'#FFD23F',fond2:'#FFE27A',encre:'#14110F',accent:'#E63946',surAccent:'#FFFFFF',titre:'Bricolage',pTitre:800,casse:'uppercase',lsTitre:'-.03em',lhTitre:.88,script:'Caveat',stScript:'normal',pScript:600,texte:'Jost'},
+ nuit:   {fond:'#111018',fond2:'#1F1B2C',encre:'#FFFDF8',accent:'#D6A96A',surAccent:'#111018',titre:'Inter',pTitre:900,casse:'none',lsTitre:'-.045em',lhTitre:.94,script:'Gelasio',stScript:'italic',pScript:400,texte:'Inter'},
+ nature: {fond:'#2F4A35',fond2:'#3A5A40',encre:'#F5F0E4',accent:'#E7B27F',surAccent:'#1F2A22',titre:'Fraunces',pTitre:600,casse:'none',lsTitre:'-.02em',lhTitre:.98,script:'Fraunces',stScript:'italic',pScript:400,texte:'Jost'},
+ chic:   {fond:'#F3EDE4',fond2:'#E6DCCB',encre:'#151416',accent:'#A8803F',surAccent:'#FFFFFF',titre:'Playfair',pTitre:700,casse:'none',lsTitre:'-.015em',lhTitre:1,script:'Playfair',stScript:'italic',pScript:500,texte:'Jost'},
+ bistrot:{fond:'#B5281F',fond2:'#A3221A',encre:'#FBEFDC',accent:'#F2B23A',surAccent:'#161214',titre:'Bricolage',pTitre:800,casse:'uppercase',lsTitre:'-.035em',lhTitre:.88,script:'Caveat',stScript:'normal',pScript:600,texte:'Bricolage'},
+ frais:  {fond:'#EAF3FF',fond2:'#D2E5FF',encre:'#0B1F4B',accent:'#FF5A5F',surAccent:'#FFFFFF',titre:'SpaceG',pTitre:700,casse:'none',lsTitre:'-.04em',lhTitre:.94,script:'Fraunces',stScript:'italic',pScript:400,texte:'SpaceG'},
+ pastel: {fond:'#FBE3E8',fond2:'#F6CFD9',encre:'#3B1E2B',accent:'#B0416E',surAccent:'#FFFFFF',titre:'DMSerif',pTitre:400,casse:'none',lsTitre:'-.01em',lhTitre:.98,script:'Caveat',stScript:'normal',pScript:600,texte:'Jost'},
+ chantier:{fond:'#1C1C1C',fond2:'#2A2A2A',encre:'#FFFFFF',accent:'#FFB400',surAccent:'#111111',titre:'Barlow',pTitre:800,casse:'uppercase',lsTitre:'-.01em',lhTitre:.9,script:'Barlow',stScript:'normal',pScript:800,texte:'Jost'}
+};
+const FORMATS={post:[1080,1350],story:[1080,1920],carre:[1080,1080]};
+const th=Object.assign({},THEMES[P.theme]||THEMES.nuit,P.couleurs||{});
+const [W,H]=FORMATS[P.format]||FORMATS.post;
+const r=document.documentElement.style;
+r.setProperty('--W',W+'px');r.setProperty('--H',H+'px');
+const map={fond:'--fond',fond2:'--fond2',encre:'--encre',accent:'--accent',surAccent:'--sur-accent',casse:'--casse',lsTitre:'--ls-titre',lhTitre:'--lh-titre',pTitre:'--p-titre',stScript:'--st-script',pScript:'--p-script'};
+for(const k in map) r.setProperty(map[k],th[k]);
+r.setProperty('--f-titre',th.titre+',sans-serif');r.setProperty('--f-script',th.script+',serif');r.setProperty('--f-texte',th.texte+',sans-serif');
+document.body.className=`f-${P.format} m-${P.modele}`;
+
+// --- aides : on n'affiche QUE ce qui est fourni (rien d'inventé) ---
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const riche=s=>esc(s).replace(/\*([^*]+)\*/g,'<em>$1</em>').replace(/\n/g,'<br>');
+const si=(v,h)=>v?h:'';
+const C=P.contact||{};
+const marque=(cls='')=>{const nom=P.marque||P.client||'';
+ if(P.logo) return `<div class="marque ${cls}">${P.logo_pastille?`<div class="pastille-logo"><img src="${P.logo}"></div>`:`<img src="${P.logo}">`}${P.logo_avec_nom?`<div>${esc(nom)}${si(P.activite,`<small>${esc(P.activite)}</small>`)}</div>`:''}</div>`;
+ return `<div class="marque ${cls}"><div>${esc(nom)}${si(P.activite,`<small>${esc(P.activite)}</small>`)}</div></div>`};
+const pied=()=>{const it=[C.tel,C.web,C.insta,C.adresse].filter(Boolean);return it.length?`<div class="pied">${it.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:''};
+const cta=()=>si(P.cta,`<div class="cta">${esc(P.cta)}</div>`);
+const qr=()=>si(P.qr_img,`<div class="qr"><img src="${P.qr_img}"></div>`);
+const ICONES={
+ horloge:'<circle cx="50" cy="50" r="38"/><path d="M50 26v26l16 10"/>',
+ calendrier:'<rect x="14" y="20" width="72" height="66" rx="10"/><path d="M14 40h72M32 12v16M68 12v16"/>',
+ cadeau:'<rect x="14" y="40" width="72" height="46" rx="6"/><path d="M10 40h80M50 40v46M50 40c-6-20-30-24-30-10s30 10 30 10c6-20 30-24 30-10s-30 10-30 10"/>',
+ info:'<circle cx="50" cy="50" r="38"/><path d="M50 46v24M50 32v1"/>',
+ megaphone:'<path d="M18 42v18h14l34 18V24L32 42z"/><path d="M78 40c6 6 6 14 0 20M26 60l6 20"/>',
+ soleil:'<circle cx="50" cy="50" r="18"/><path d="M50 10v10M50 80v10M10 50h10M80 50h10M22 22l7 7M71 71l7 7M78 22l-7 7M29 71l-7 7"/>',
+ coeur:'<path d="M50 82S14 60 14 36a18 18 0 0 1 36-6 18 18 0 0 1 36 6c0 24-36 46-36 46z"/>',
+ travaux:'<path d="M14 84h72M24 84l18-56h16l18 56M30 64h40M36 46h28"/>'
+};
+const etoile=(n=18,ri=.78)=>{let p='';for(let i=0;i<n*2;i++){const a=Math.PI*i/n-Math.PI/2,rr=i%2?ri:1;p+=`${50+50*rr*Math.cos(a)},${50+50*rr*Math.sin(a)} `}return `<svg viewBox="0 0 100 100"><polygon points="${p}" fill="var(--accent)"/></svg>`};
+
+const M={
+ choc:()=>`<div class="deco"><div class="rond"></div><div class="rond2"></div></div>
+  <div class="zone"><div class="ligne">${marque()}${qr()}</div><div class="flex"></div>
+  ${si(P.sur_titre,`<div class="tag">${esc(P.sur_titre)}</div>`)}
+  <div class="titre" data-fit data-max="230" data-lignes="4">${riche(P.titre)}</div>
+  ${si(P.texte,`<div class="texte">${riche(P.texte)}</div>`)}
+  <div class="flex" style="max-height:60px"></div>${cta()}${pied()}</div>`,
+ photo:()=>`<div class="photo" style="background-image:url('${P.photo}')"></div><div class="voile"></div>
+  ${si(P.pastille,`<div class="pastille">${riche(P.pastille)}</div>`)}
+  <div class="zone"><div class="ligne">${marque()}</div><div class="flex"></div>
+  ${si(P.sur_titre,`<div class="tag">${esc(P.sur_titre)}</div>`)}
+  <div class="titre" data-fit data-max="170" data-lignes="3" style="margin:24px 0 18px">${riche(P.titre)}</div>
+  ${si(P.texte,`<div class="texte">${riche(P.texte)}</div>`)}
+  <div style="height:30px"></div>${cta()}${pied()}</div>`,
+ evenement:()=>{const d=P.date||{};return `<div class="deco"><div class="bande"></div></div>
+  <div class="zone"><div class="ligne">${marque()}${qr()}</div>
+  <div class="date"><div class="jour">${esc(d.jour||'')}</div><div class="mois">${esc(d.mois||'')}${si(d.semaine,`<small>${esc(d.semaine)}</small>`)}</div></div>
+  <div class="espace" style="height:110px;flex:none"></div>
+  ${si(P.sur_titre,`<div class="tag">${esc(P.sur_titre)}</div>`)}
+  <div class="titre" data-fit data-max="150" data-lignes="3" style="margin:22px 0 22px">${riche(P.titre)}</div>
+  <div class="details">${si(P.heure,`<div><i></i>${esc(P.heure)}</div>`)}${si(P.lieu,`<div><i></i>${esc(P.lieu)}</div>`)}${si(P.texte,`<div><i></i>${riche(P.texte)}</div>`)}</div>
+  <div class="flex"></div>${cta()}${pied()}</div>`},
+ offre:()=>`<div class="deco"><div class="rayons"></div></div>
+  <div class="zone"><div class="ligne">${marque()}${qr()}</div>
+  <div class="etoile">${etoile()}<div><div class="val" data-fitw>${esc(P.offre)}</div>${si(P.offre_sous,`<div class="sous">${esc(P.offre_sous)}</div>`)}</div></div>
+  <div class="titre" data-fit data-max="120" data-lignes="2">${riche(P.titre)}</div>
+  ${si(P.texte,`<div class="texte">${riche(P.texte)}</div>`)}
+  <div class="conditions">${esc(P.conditions||'')}</div><div class="flex"></div>${cta()}${pied()}</div>`,
+ nouveau:()=>`<div class="deco"><div class="disque"></div></div>
+  <div class="badge">${etoile(14,.82)}<span>${esc(P.badge||'Nouveau')}</span></div>
+  <div class="zone"><div class="ligne">${marque()}</div>
+  <div class="produit"><img src="${P.produit}"></div>
+  <div class="bas"><div class="titre" data-fit data-max="130" data-lignes="2">${riche(P.titre)}</div>
+  ${si(P.texte,`<div class="texte" style="margin-top:10px">${riche(P.texte)}</div>`)}
+  ${si(P.prix,`<div class="prix">${esc(P.prix)}</div>`)}</div>${pied()}</div>`,
+ liste:()=>`<div class="deco"><div class="cadre"></div></div>
+  <div class="zone"><div class="ligne">${marque()}${qr()}</div><div style="height:40px"></div>
+  ${si(P.sur_titre,`<div class="tag">${esc(P.sur_titre)}</div>`)}
+  <div class="titre" data-fit data-max="130" data-lignes="2" style="margin-top:20px">${riche(P.titre)}</div>
+  <div class="items">${(P.items||[]).map(i=>`<div class="item"><div><b>${esc(i.nom)}</b>${si(i.detail,`<small>${esc(i.detail)}</small>`)}</div>${si(i.prix,`<div class="p">${esc(i.prix)}</div>`)}</div>`).join('')}</div>
+  ${si(P.note,`<div class="note">${esc(P.note)}</div>`)}<div class="flex"></div>${cta()}${pied()}</div>`,
+ avis:()=>`<div class="deco"><div class="coin"></div></div>
+  <div class="zone"><div class="ligne">${marque()}</div><div class="flex"></div>
+  ${si(P.sur_titre,`<div class="tag">${esc(P.sur_titre)}</div>`)}
+  <div class="guill">“</div>
+  <div class="citation" data-fit data-max="92" data-lignes="6">${riche(P.citation)}</div>
+  <div class="auteur">${esc(P.auteur||'')}</div><div class="src">${esc(P.source_avis||'')}</div>
+  <div class="flex"></div>${cta()}${pied()}</div>`,
+ info:()=>`<div class="deco"><div class="rayures"></div></div>
+  <div class="zone"><div class="ligne">${marque()}${qr()}</div><div class="flex"></div>
+  <div class="icone"><svg viewBox="0 0 100 100">${ICONES[P.icone]||ICONES.info}</svg></div>
+  ${si(P.sur_titre,`<div class="tag">${esc(P.sur_titre)}</div>`)}
+  <div class="titre" data-fit data-max="170" data-lignes="3" style="margin:24px 0 20px">${riche(P.titre)}</div>
+  ${si(P.texte,`<div class="texte">${riche(P.texte)}</div>`)}
+  <div class="flex"></div>${cta()}${pied()}</div>`
+};
+document.getElementById('toile').innerHTML=(M[P.modele]||M.choc)()+'<div class="grain"></div>'+(P.fictif?'<div class="mention">Exemple · commerce imaginaire</div>':'');
+
+// --- ajustement automatique des titres ---
+window.ajuster=function(){
+ const zone=document.querySelector('.zone');
+ const story=document.body.classList.contains('f-story');
+ // badge « Nouveau » : le mot doit tenir dans l'étoile
+ document.querySelectorAll('.m-nouveau .badge span, .badge span').forEach(e=>{let s=parseFloat(getComputedStyle(e).fontSize);const max=e.parentElement.clientWidth*.6;while(e.scrollWidth>max&&s>18){s-=2;e.style.fontSize=s+'px'}});
+ const deborde=()=>zone.scrollHeight>zone.clientHeight+1;
+ document.querySelectorAll('[data-fitw]').forEach(e=>{let s=parseFloat(getComputedStyle(e).fontSize);const max=e.parentElement.parentElement.clientWidth*.72;while(e.scrollWidth>max&&s>40){s-=4;e.style.fontSize=s+'px'}});
+ document.querySelectorAll('[data-fit]').forEach(e=>{
+  let s=Math.round(+e.dataset.max*(story?1.25:1));const L=+e.dataset.lignes,min=+(e.dataset.min||44);
+  const ok=()=>{const lh=parseFloat(getComputedStyle(e).lineHeight)||s;const lignes=Math.round(e.offsetHeight/lh);
+   const motTropLong=[...e.querySelectorAll('*'),e].some(x=>x.scrollWidth>e.clientWidth+2);
+   return lignes<=L&&!motTropLong&&e.scrollWidth<=e.clientWidth+2&&!deborde()};
+  e.style.fontSize=s+'px';
+  while(!ok()&&s>min){s-=3;e.style.fontSize=s+'px'}
+  e.dataset.taille=s;
+ });
+ // événement : la bande de couleur s'arrête juste sous la date (le titre reste sur le fond)
+ const bande=document.querySelector('.m-evenement .bande'),date=document.querySelector('.m-evenement .date');
+ if(bande&&date){const b=date.getBoundingClientRect().bottom,n=document.querySelector('.m-evenement .espace').nextElementSibling.getBoundingClientRect().top;bande.style.height=Math.round((b+n)/2)+'px'}
+};
+</script></body></html>

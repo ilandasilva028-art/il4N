@@ -26,6 +26,7 @@ visuels réseaux, identités, sites vitrines. Site : il4nstudio.netlify.app. Bud
 ## Commandes (skills)
 - `/flyer-il4n` : brief → maquette → contrôle → dossier final (flyer, invitation, affiche, post).
 - `/dossier-imprimeur` : contrôle d'un PDF et dossier final imprimeur + réseaux.
+- `/post-reseaux` : posts, stories, promos réseaux depuis les modèles (`studio/MODELES-RESEAUX/GUIDE.md`).
 - `/retour-client` : enregistrer un retour client ou une leçon dans `docs/LECONS.md` et la fiche client.
 
 ## Outils communs : `studio/OUTILS/`
@@ -37,6 +38,7 @@ visuels réseaux, identités, sites vitrines. Site : il4nstudio.netlify.app. Bud
 | `verif_print.py` | contrôle imprimeur : format, fond perdu, TrimBox, polices, images, QR (`--qr URL`, `--fixer sortie.pdf`) |
 | `filigrane.py` | aperçu anti-copie : un seul filigrane « IL4N STUDIO » rouge transparent, basse déf. |
 | `detourage.py` | détourer une photo produit sur fond blanc (`--seul`) |
+| `../MODELES-RESEAUX/moteur/generer.cjs` | visuels réseaux : `node generer.cjs brief.json` → post + story + carré contrôlés (8 modèles, 8 thèmes) |
 Lancer node avec `NODE_PATH=$(npm root -g)`. Playwright/Chromium déjà installés dans le cloud.
 
 ## Identité IL4N

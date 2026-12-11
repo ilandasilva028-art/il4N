@@ -34,3 +34,4 @@ Format : date · contexte · leçon. Ajouter une ligne après chaque retour clie
 - Site vitrine : HTML une page, polices woff2 locales, JSON-LD LocalBusiness, `noindex` tant que non validé, test Playwright ordi 1440 + iPhone 13 (débordement horizontal = 0).
 - Rendu Playwright de plusieurs modes d'une même page : un `goto` qui ne change que le `#` ne recharge pas la page → appliquer le mode avec `page.evaluate` (sinon tous les calques sont identiques).
 - Fausses maquettes en vidéo : calques séparés (fond / objets transparents / titre) → parallaxe ; mention « Exemples · commerces imaginaires » à côté du titre (pas en bas : elle recouvre les objets).
+- Réseaux : partir des modèles `studio/MODELES-RESEAUX/` (un message, titre 2–6 mots, un élément énorme). En story, tout doit être plus gros (×1,25) et hors des 250 px du haut / 340 px du bas. Un mot en script sur une bande de la même couleur devient invisible : garder le titre sur le fond.

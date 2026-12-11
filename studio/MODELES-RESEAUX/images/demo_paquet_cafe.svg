@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 700" width="500" height="700">
+ <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#2b1a12"/><stop offset=".55" stop-color="#4a2c1d"/><stop offset="1" stop-color="#24150e"/></linearGradient>
+ <linearGradient id="h" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".3" stop-color="#fff" stop-opacity=".16"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+ <path d="M70 120 L430 120 L450 660 Q250 690 50 660 Z" fill="url(#g)"/>
+ <path d="M70 120 L430 120 L425 60 Q250 40 75 60Z" fill="#3a2317"/>
+ <g fill="#6b4630">
+  <rect x="75" y="64" width="350" height="8" rx="4"/><rect x="75" y="84" width="350" height="5" rx="2.5" opacity=".6"/></g>
+ <rect x="120" y="250" width="260" height="290" rx="14" fill="#f4e9d8"/>
+ <text x="250" y="320" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="58" fill="#2b1a12">Ocre</text>
+ <text x="250" y="352" text-anchor="middle" font-family="Arial" font-weight="700" font-size="15" letter-spacing="5" fill="#c8642c">BRÛLERIE</text>
+ <line x1="160" y1="380" x2="340" y2="380" stroke="#c8642c" stroke-width="2"/>
+ <text x="250" y="425" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#2b1a12">Mélange</text>
+ <text x="250" y="462" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#2b1a12">de Noël</text>
+ <text x="250" y="510" text-anchor="middle" font-family="Arial" font-size="15" letter-spacing="3" fill="#6d5443">GRAINS · 250 G</text>
+ <path d="M70 120 L430 120 L450 660 Q250 690 50 660 Z" fill="url(#h)"/>
+</svg>

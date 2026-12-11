@@ -1,0 +1,81 @@
+{
+ "client": "Thème",
+ "fictif": true,
+ "formats": [
+  "carre"
+ ],
+ "posts": [
+  {
+   "modele": "choc",
+   "theme": "peps",
+   "client": "Thème « peps »",
+   "activite": "Boulangerie",
+   "sur_titre": "peps",
+   "titre": "Le pain *chaud* dès 7 h",
+   "cta": "Exemple"
+  },
+  {
+   "modele": "choc",
+   "theme": "nuit",
+   "client": "Thème « nuit »",
+   "activite": "Studio graphique",
+   "sur_titre": "nuit",
+   "titre": "Faites *bonne* impression",
+   "cta": "Exemple"
+  },
+  {
+   "modele": "choc",
+   "theme": "nature",
+   "client": "Thème « nature »",
+   "activite": "Paysagiste",
+   "sur_titre": "nature",
+   "titre": "Votre jardin *au naturel*",
+   "cta": "Exemple"
+  },
+  {
+   "modele": "choc",
+   "theme": "chic",
+   "client": "Thème « chic »",
+   "activite": "Coiffure",
+   "sur_titre": "chic",
+   "titre": "L'élégance *au quotidien*",
+   "cta": "Exemple"
+  },
+  {
+   "modele": "choc",
+   "theme": "bistrot",
+   "client": "Thème « bistrot »",
+   "activite": "Bar à vin",
+   "sur_titre": "bistrot",
+   "titre": "Ce soir, *apéro* !",
+   "cta": "Exemple"
+  },
+  {
+   "modele": "choc",
+   "theme": "frais",
+   "client": "Thème « frais »",
+   "activite": "Glacier",
+   "sur_titre": "frais",
+   "titre": "L'été *en cornet*",
+   "cta": "Exemple"
+  },
+  {
+   "modele": "choc",
+   "theme": "pastel",
+   "client": "Thème « pastel »",
+   "activite": "Fleuriste",
+   "sur_titre": "pastel",
+   "titre": "Des fleurs *pour elle*",
+   "cta": "Exemple"
+  },
+  {
+   "modele": "choc",
+   "theme": "chantier",
+   "client": "Thème « chantier »",
+   "activite": "Maçonnerie",
+   "sur_titre": "chantier",
+   "titre": "Du solide, *du vrai*",
+   "cta": "Exemple"
+  }
+ ]
+}

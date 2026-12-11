@@ -1,0 +1,12 @@
+{
+  "client": "Le Fournil d'Alice",
+  "fictif": true,
+  "activite": "Boulangerie",
+  "theme": "peps",
+  "contact": { "insta": "@fournil.alice" },
+  "formats": ["post", "story"],
+  "posts": [
+    { "modele": "offre", "offre": "3 + 1", "offre_sous": "croissants", "titre": "Le *dimanche* matin", "conditions": "Offre fictive · exemple de mise en page", "cta": "Dès 7 h" },
+    { "modele": "evenement", "date": { "jour": "06", "mois": "Janv.", "semaine": "Mardi" }, "titre": "Les *galettes* arrivent", "texte": "Frangipane, briochée et pomme.", "lieu": "En boutique et sur commande", "cta": "Commandez la vôtre" }
+  ]
+}

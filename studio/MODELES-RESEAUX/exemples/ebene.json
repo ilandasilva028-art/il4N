@@ -1,0 +1,12 @@
+{
+  "client": "Ébène",
+  "fictif": true,
+  "activite": "Coiffure & barbier",
+  "theme": "chic",
+  "contact": { "insta": "@studio.ebene" },
+  "formats": ["post", "story"],
+  "posts": [
+    { "modele": "choc", "sur_titre": "Sur rendez-vous", "titre": "Votre coupe, *en mieux*", "texte": "Coupe, couleur, barbe : on prend le temps.", "cta": "Réserver" },
+    { "modele": "info", "icone": "horloge", "sur_titre": "Pendant les fêtes", "titre": "Ouvert le *lundi*", "texte": "Exemple d'annonce d'horaires exceptionnels.", "cta": "Prendre rendez-vous" }
+  ]
+}

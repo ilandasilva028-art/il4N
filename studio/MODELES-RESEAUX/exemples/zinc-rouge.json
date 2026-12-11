@@ -1,0 +1,18 @@
+{
+  "client": "Le Zinc Rouge",
+  "fictif": true,
+  "activite": "Bar à vin",
+  "theme": "bistrot",
+  "logo": "../images/demo_logo_zinc.svg",
+  "contact": { "insta": "@lezincrouge", "adresse": "Place du marché" },
+  "formats": ["post", "story"],
+  "posts": [
+    { "modele": "choc", "sur_titre": "Chaque vendredi", "titre": "Tapas & *vinyles*", "texte": "Planches à partager, vins du coin et sélection vinyles en direct.", "cta": "Dès 19 h" },
+    { "modele": "evenement", "date": { "jour": "19", "mois": "Déc.", "semaine": "Vendredi" }, "sur_titre": "Soirée spéciale", "titre": "Le *grand* quiz de Noël", "heure": "À partir de 20 h", "lieu": "Au Zinc, en terrasse chauffée", "cta": "Réservez votre table" },
+    { "modele": "liste", "sur_titre": "À partager", "titre": "Nos *planches*", "items": [
+        { "nom": "La Mixte", "detail": "Charcuterie & fromages affinés", "prix": "18 €" },
+        { "nom": "La Végé", "detail": "Tapenade, houmous, légumes grillés", "prix": "14 €" },
+        { "nom": "La Mer", "detail": "Rillettes de thon, anchoïade", "prix": "16 €" } ],
+      "note": "Pain de la boulangerie d'en face !" }
+  ]
+}

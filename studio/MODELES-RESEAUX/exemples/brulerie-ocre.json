@@ -1,0 +1,14 @@
+{
+  "client": "Brûlerie Ocre",
+  "fictif": true,
+  "activite": "Torréfacteur",
+  "theme": "nuit",
+  "couleurs": { "accent": "#E39A5E", "fond": "#2B1A12", "fond2": "#3A2418", "surAccent": "#2B1A12" },
+  "contact": { "insta": "@brulerie.ocre" },
+  "formats": ["post", "story"],
+  "posts": [
+    { "modele": "nouveau", "badge": "Nouveau", "produit": "../images/demo_paquet_cafe.svg", "titre": "Mélange *de Noël*", "texte": "Notes de cacao et d'épices douces.", "prix": "9,50 € les 250 g" },
+    { "modele": "avis", "sur_titre": "Ils en parlent", "citation": "Le meilleur café du coin, et toujours *un conseil* pour trouver le bon grain.", "auteur": "Camille", "source_avis": "Avis Google (exemple)" },
+    { "modele": "offre", "offre": "-15 %", "offre_sous": "sur les cafés", "titre": "Spécial *fêtes*", "texte": "Pour vos cadeaux gourmands.", "conditions": "Offre fictive · exemple de mise en page", "cta": "En boutique" }
+  ]
+}

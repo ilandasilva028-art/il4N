@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+ <circle cx="110" cy="110" r="104" fill="#161214"/><circle cx="110" cy="110" r="92" fill="none" stroke="#f2b23a" stroke-width="3"/>
+ <text x="110" y="100" text-anchor="middle" font-family="Arial Black,Arial" font-weight="900" font-size="34" fill="#fbefdc">LE ZINC</text>
+ <text x="110" y="138" text-anchor="middle" font-family="Arial Black,Arial" font-weight="900" font-size="34" fill="#f2b23a">ROUGE</text>
+ <text x="110" y="166" text-anchor="middle" font-family="Arial" font-size="12" letter-spacing="4" fill="#fbefdc">BAR À VIN</text>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "client": "Atelier Calade",
+  "fictif": true,
+  "activite": "Maçonnerie & pierre sèche",
+  "theme": "chantier",
+  "contact": { "web": "atelier-calade.fr (exemple)" },
+  "formats": ["post", "story"],
+  "posts": [
+    { "modele": "choc", "sur_titre": "Murets · terrasses · restauration", "titre": "La pierre, *notre métier*", "texte": "Du muret en pierre sèche à la terrasse complète.", "cta": "Demander un devis" },
+    { "modele": "info", "icone": "travaux", "sur_titre": "En ce moment", "titre": "Chantier *en cours*", "texte": "Restauration d'un mur de restanque.", "cta": "Suivez le chantier" }
+  ]
+}

@@ -1,0 +1,3 @@
+sortie/**/*.jpg
+!sortie/**/_planche.jpg
+sortie/**/qr_*.png

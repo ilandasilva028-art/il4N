@@ -1,0 +1,12 @@
+{
+  "client": "Les Jardins de Clémence",
+  "fictif": true,
+  "activite": "Paysagiste",
+  "theme": "nature",
+  "contact": { "web": "jardins-clemence.fr (exemple)" },
+  "formats": ["post", "story"],
+  "posts": [
+    { "modele": "photo", "photo": "../images/demo_photo_jardin.svg", "sur_titre": "Réalisation", "titre": "Un jardin *qui vit* toute l'année", "texte": "Lavandes, cyprès et allée en stabilisé.", "pastille": "Avant / après en story", "cta": "Votre projet" },
+    { "modele": "info", "icone": "calendrier", "sur_titre": "Bon à savoir", "titre": "C'est le moment de *planter*", "texte": "L'automne et l'hiver sont parfaits pour les arbres et les haies.", "cta": "On en parle ?" }
+  ]
+}
