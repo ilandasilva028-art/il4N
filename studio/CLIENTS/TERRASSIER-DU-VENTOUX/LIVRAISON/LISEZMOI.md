@@ -32,3 +32,9 @@ Nom, activité, description, 4 services de la bannière, téléphone, e-mail, ad
 7. Mentions légales : raison sociale, SIRET, gérant, hébergeur (obligatoires).
 8. Formulaire : à brancher (ex. Netlify Forms, gratuit) — pour l'instant il n'envoie rien.
 9. Avant publication : enlever le bandeau jaune « Maquette » et la ligne `noindex` dans `index.html`, ajouter le vrai lien Facebook.
+
+## Vidéo de présentation (v1.1)
+- `TERRASSIER_site_en_mouvement.mp4` : 46 s, vertical 1080×1920 (story / reel / WhatsApp), musique.
+- 6 plans : bouton qui réagit, halo sur les services, menu qui suit la lecture, devis en 2 étapes (ordi) ; menu tactile, bouton « Appeler » (téléphone).
+- Mention « Maquette proposée par IL4N STUDIO · non publiée » sur chaque plan. À n'envoyer au prospect qu'avec l'accord d'Ilan.
+- Refaire : `VIDEO/outils/` → `node enregistrer.cjs` puis `python3 monter.py`.
