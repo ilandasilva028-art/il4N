@@ -1,0 +1,64 @@
+{
+  "type": "beaute",
+  "nom": "",
+  "activite": "Salon de coiffure",
+  "ville": "",
+  "zone": [],
+  "telephone": "",
+  "email": "",
+  "adresse": "",
+  "horaires": {
+    "Lundi": "",
+    "Mardi": "",
+    "Mercredi": "",
+    "Jeudi": "",
+    "Vendredi": "",
+    "Samedi": "",
+    "Dimanche": ""
+  },
+  "distinction": "",
+  "annees": "",
+  "delai_reponse": "",
+  "services": [
+    {
+      "categorie": "Coupes",
+      "nom": "Coupe femme",
+      "desc": "",
+      "prix": ""
+    },
+    {
+      "categorie": "Coupes",
+      "nom": "Coupe homme",
+      "desc": "",
+      "prix": ""
+    },
+    {
+      "categorie": "Couleur",
+      "nom": "Couleur",
+      "desc": "",
+      "prix": ""
+    },
+    {
+      "categorie": "Soins",
+      "nom": "Soin",
+      "desc": "",
+      "prix": ""
+    }
+  ],
+  "realisations": [],
+  "avis": [],
+  "faq": {},
+  "place_id": "",
+  "reseaux": {},
+  "reservation_url": "",
+  "url_site": "",
+  "couleurs": {},
+  "nom_legal": "",
+  "statut": "",
+  "siret": "",
+  "directeur_publication": "",
+  "hebergeur": "Netlify, Inc.",
+  "mediateur": "",
+  "duree_conservation": "",
+  "_aide": "Remplir UNIQUEMENT avec des informations vraies fournies par le client. Laisser vide = « à compléter » visible sur le site. couleurs : {principale, accent, fond, texte} en #hex (facultatif). faq : {\"question\":\"réponse\"} avec les questions listées dans A_COMPLETER. Supprimer les clés null. services[].categorie regroupe la carte (facultatif). Noms d'exemple à remplacer par les vrais produits/prix du client."
+}

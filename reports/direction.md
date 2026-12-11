@@ -103,3 +103,5 @@ Le constat du 14/11 « aucune prospection sortante » était **faux** : il repos
 - RDV terrassier préparé : speech, script option Tranquillité, schémas (outils/prix), checklist reprise sur Netlify, contrôle des promesses → `dossiers/rdv-site-prospect/` + PDF `documents/dossier-rdv-terrassier.pdf`. À compléter : prénom, date, qui paie le domaine, modifs incluses/délai. Plan Netlify payant décidé (prix à vérifier à l'écran).
 - Agent sites : `docs/CONVERSION-SITES.md` + grille de livraison ; modèles artisan/commerce/barbier + générateur `modeles/` (identité → site). QA locale OK, Lighthouse 100×4 sur les modèles d'essai. **Reste : tester le formulaire en ligne au premier déploiement (accord d'Ilan).**
 
+
+- 11/12 nuit : modèles de sites passés à 6 métiers (+ restaurant, boulangerie, beauté), image de partage auto, 404, en-têtes sécurité, JSON-LD par métier. QA + Lighthouse 98-99/100/100/100 sur les 6. Formulaire toujours pas testé en ligne.

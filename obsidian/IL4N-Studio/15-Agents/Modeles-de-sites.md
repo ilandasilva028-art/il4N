@@ -1,19 +1,20 @@
-# Modèles de sites prêts : artisan · commerce (vendeur) · barbier
+# Modèles de sites prêts : artisan · commerce · barbier · restaurant · boulangerie · beauté
 Le plus long est fait. Il reste à donner **l'identité du client**.
 
 ## Ce que le modèle contient déjà (source : `docs/CONVERSION-SITES.md`)
-Accueil « métier + ville + action » · bouton principal + téléphone cliquable + barre d'appel fixe sur mobile · services/prix · preuve (réalisations, avis, bouton avis Google, garanties pour l'artisan) · 3 étapes « comment ça se passe » · adresse, horaires, lien carte · FAQ des vraies objections du métier · formulaire Netlify (anti-spam, page de remerciement, photos pour l'artisan) · mentions légales + confidentialité · SEO (title, description, JSON-LD LocalBusiness, robots, sitemap, favicon) · polices hébergées · accessibilité (focus visible, zones ≥ 44 px, reduced-motion).
+Accueil « métier + ville + action » · bouton principal + téléphone cliquable + barre d'appel fixe sur mobile · services/prix · preuve (réalisations, avis, bouton avis Google, garanties pour l'artisan) · 3 étapes « comment ça se passe » · adresse, horaires, lien carte · FAQ des vraies objections du métier · formulaire Netlify (anti-spam, page de remerciement, photos pour l'artisan) · mentions légales + confidentialité · SEO (title, description, JSON-LD LocalBusiness, robots, sitemap, favicon, image de partage auto 1200×630, balises Open Graph/Twitter, JSON-LD au bon type par métier + horaires) · page 404 · en-têtes de sécurité Netlify (`_headers`) · lien « Aller au contenu » · polices hébergées · accessibilité (focus visible, zones ≥ 44 px, reduced-motion).
 
 ## Design (mis à jour 11/12/2026, repris des démos bistrot/coiffeur/maçon)
-- **3 accueils différents** : artisan (fond sombre, titre condensé en majuscules, illustration de chantier, bande de sécurité), commerce (crème et vert, titres Fraunces, illustration de boutique, bord festonné), barbier (noir et or, Cormorant italique, cadre en arche).
-- **Photo du client** : champ `photo_accueil` (sinon illustration). Autres champs facultatifs : `logo`, `badge` (une offre vraie), `bandeau`.
+- **3 accueils différents** : artisan (fond sombre, titre condensé en majuscules, illustration de chantier, bande de sécurité), commerce (crème et vert, titres Fraunces, illustration de boutique, bord festonné), barbier (noir et or, Cormorant italique, cadre en arche), restaurant (crème et bordeaux, « Réserver une table », FAQ allergènes), boulangerie (crème et brun, « Commander », bord festonné), beauté/coiffure (rose poudré et prune, cadre en arche, « Prendre rendez-vous »).
+- **Alias acceptés** : vendeur/boutique → commerce ; bistrot/pizzeria/snack → restaurant ; pâtisserie → boulangerie ; coiffeur/coiffure/esthétique/salon → beauté.
+- **Photo du client** : champ `photo_accueil` (sinon illustration). Autres champs facultatifs : `logo`, `badge` (une offre vraie), `bandeau`, `cta_libelle`, `reservation_url`, `og_image` (sinon générée), `ld_type`, `services[].categorie` (regroupe la carte).
 - **Logo** généré depuis le nom (initiales) en attendant le vrai.
 - **Icônes** par métier, listes de prix avec points de conduite (commerce, barbier), étapes reliées, sections numérotées, sections claires/sombres en alternance.
 - **Animations légères** à l'apparition, désactivées avec `prefers-reduced-motion` ; sans JavaScript tout reste visible.
 - **Polices libres hébergées** (SIL OFL), seulement celles du métier choisi. Aperçus : `modeles/apercus/`.
 
 ## Utiliser un modèle (3 étapes)
-1. Copier `modeles/<type>/identite.json` (artisan, commerce, barbier) et le remplir **avec des informations vraies fournies par le client**. Vide = « à compléter » jaune visible sur le site. Rien n'est inventé.
+1. Copier `modeles/<type>/identite.json` (artisan, commerce, barbier, restaurant, boulangerie, beaute) et le remplir **avec des informations vraies fournies par le client**. Vide = « à compléter » jaune visible sur le site. Rien n'est inventé.
 2. Générer : `python3 modeles/generer.py identite-client.json sortie/`
 3. Lire `sortie/A_COMPLETER.md`, compléter, régénérer. Livraison : `python3 modeles/generer.py identite-client.json sortie/ --livraison` (refuse tant qu'il reste un « à compléter »).
 
@@ -21,11 +22,11 @@ Avant le glisser-déposer Netlify : **supprimer `A_COMPLETER.md`** du dossier, d
 
 ## Contrôle qualité (fait, à refaire sur chaque site livré)
 `node modeles/qa.js sortie/` : erreurs console, débordement à 390 px, 1 seul h1, alt, ancres et fichiers liés, zones tactiles ≥ 44 px, contraste ≥ 4,5, formulaire Netlify (name, data-netlify, honeypot, form-name), JSON-LD valide.
-Mesuré le 11/12/2026 sur les 3 modèles remplis avec une identité d'essai, Lighthouse mobile (simulé) : **Performance 98-99 · Accessibilité 100 · Bonnes pratiques 100 · SEO 100** (polices WOFF2 légères, un seul jeu par métier). Le générateur avertit si une couleur d'identité a un contraste < 4,5.
+Mesuré le 11/12/2026 sur les 6 modèles remplis avec une identité d'essai, Lighthouse mobile (simulé) : **Performance 98-99 · Accessibilité 100 · Bonnes pratiques 100 · SEO 100** (polices WOFF2 légères, un seul jeu par métier). Le générateur avertit si une couleur d'identité a un contraste < 4,5.
 Les scores sont ceux du modèle avec contenu d'essai : à remesurer avec les vraies photos du client (≤ 200 Ko chacune).
 
 ## À faire à la main (pas dans le générateur)
-Photos réelles (6 à 10, accord du client), vrais avis, Place ID Google, assurance (artisan), image de partage 1200×630, logo du client si il en a un. Couleurs : champ `couleurs` de l'identité (sinon palette du modèle).
+Photos réelles (6 à 10, accord du client), vrais avis, Place ID Google, assurance (artisan), logo du client si il en a un. Couleurs : champ `couleurs` de l'identité (sinon palette du modèle).
 
 ## Limites connues
 Une seule page + mentions/confidentialité/merci. Pas de panier ni de réservation en ligne intégrée (lien externe possible via `reservation_url`). Le médiateur de la consommation et l'adresse de l'hébergeur sont à vérifier. Modèle testé : génération sans erreur console, pas de débordement à 390 px ; **le formulaire n'a pas été testé en ligne** : aucun déploiement possible depuis cette session (Netlify non connecté). Test à faire au premier déploiement : demande avec photo, réception de l'e-mail de notification.

@@ -37,6 +37,11 @@ ICONS = {
  "drop": '<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z"/>',
  "pin": '<path d="M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/>',
  "doc": '<path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/>',
+ "fork": '<path d="M7 3v8a2 2 0 0 0 2 2v8M5 3v5M9 3v5"/><path d="M17 21V3c-2 1-3 4-3 8h3"/>',
+ "cup": '<path d="M4 8h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.500 2.500 0 0 1 0 5H17M7 3v2M11 3v2"/>',
+ "leaf": '<path d="M5 19C5 10 11 5 20 4c0 9-5 15-14 15z"/><path d="M5 19l8-8"/>',
+ "bread": '<path d="M4 15c0-5 4-9 8-9s8 4 8 9v2H4z"/><path d="M9 9l1 4M13 8l1 5M17 10l-1 3"/>',
+ "mirror": '<ellipse cx="12" cy="9" rx="6" ry="7"/><path d="M12 16v5M9 21h6"/>',
  "check": '<path d="M5 12l5 5 9-10"/>',
  "phone": '<path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>',
 }
@@ -56,6 +61,20 @@ def illus(typ, c1, c2):
         return f'''<svg viewBox="0 0 520 380" role="img" aria-label="Illustration de boutique"><rect x="40" y="110" width="440" height="230" rx="6" fill="#f4ead8"/>{stripes}<path d="M60 116q25 26 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0" fill="{c1}"/>
 <rect x="80" y="170" width="190" height="130" rx="6" fill="#cfe0d4"/><rect x="300" y="170" width="140" height="170" rx="6" fill="{c2}"/><circle cx="420" cy="260" r="7" fill="#f4ead8"/>
 <path d="M100 210h150M100 250h150" stroke="#9fb9a8" stroke-width="5"/><rect x="110" y="190" width="26" height="20" fill="{c2}"/><rect x="170" y="230" width="26" height="20" fill="{c1}"/><rect x="40" y="340" width="440" height="10" fill="#b9a98c"/></svg>'''
+    if typ == "restaurant":
+        return f'''<svg viewBox="0 0 520 380" role="img" aria-label="Illustration de table"><rect x="40" y="250" width="440" height="22" rx="4" fill="{c2}"/><path d="M80 272v90M440 272v90" stroke="{c2}" stroke-width="10"/>
+<ellipse cx="260" cy="236" rx="110" ry="22" fill="#fff"/><ellipse cx="260" cy="230" rx="78" ry="14" fill="#f3e6d3"/><path d="M215 222q45 -40 90 0" fill="{c1}" opacity=".85"/>
+<path d="M120 170v66M112 170v24M128 170v24M112 194h16" stroke="#6d5a4b" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M400 236v-66c-12 6-16 20-16 40h16" stroke="#6d5a4b" stroke-width="5" fill="none"/>
+<path d="M350 150h36l-6 40a12 12 0 0 1-24 0z" fill="none" stroke="{c1}" stroke-width="4"/><path d="M368 202v34M356 236h24" stroke="{c1}" stroke-width="4"/><circle cx="430" cy="90" r="26" fill="{c1}" opacity=".18"/></svg>'''
+    if typ == "boulangerie":
+        return f'''<svg viewBox="0 0 520 380" role="img" aria-label="Illustration de pains"><rect x="40" y="300" width="440" height="40" rx="8" fill="{c2}" opacity=".35"/>
+<g transform="rotate(-14 200 200)"><rect x="70" y="200" width="300" height="56" rx="28" fill="#d39a55"/><path d="M110 212l30 30M170 212l30 30M230 212l30 30M290 212l30 30" stroke="#a86b2d" stroke-width="7" stroke-linecap="round"/></g>
+<g transform="rotate(-6 300 240)"><rect x="150" y="236" width="300" height="50" rx="25" fill="#c78a45"/><path d="M190 246l26 26M250 246l26 26M310 246l26 26M370 246l26 26" stroke="#9a5f24" stroke-width="6" stroke-linecap="round"/></g>
+<path d="M330 150q60-70 120 0q-20 30-60 30t-60-30z" fill="#e0ac62"/><path d="M360 135q30-30 60 0M350 150q40-50 80 0" stroke="#b27a35" stroke-width="5" fill="none"/><circle cx="110" cy="110" r="30" fill="{c1}" opacity=".15"/></svg>'''
+    if typ == "beaute":
+        return f'''<svg viewBox="0 0 520 380" role="img" aria-label="Illustration de salon de beauté"><path d="M110 360V170a150 150 0 0 1 300 0v190z" fill="#f1dfe3" stroke="{c1}" stroke-opacity=".4"/>
+<ellipse cx="260" cy="190" rx="70" ry="86" fill="#fff" stroke="{c1}" stroke-width="5"/><path d="M260 276v40M230 316h60" stroke="{c1}" stroke-width="5" stroke-linecap="round"/>
+<rect x="340" y="250" width="34" height="66" rx="8" fill="{c1}" opacity=".8"/><rect x="348" y="234" width="18" height="18" rx="3" fill="{c1}"/><path d="M150 300h70M155 300v16M167 300v16M179 300v16M191 300v16M203 300v16M215 300v16" stroke="{c2}" stroke-width="4"/></svg>'''
     waves = "".join(f'<path d="M80 {120+i*22}q40 -22 80 0t80 0 80 0" fill="none" stroke="{c1}" stroke-opacity=".{9-i}" stroke-width="3"/>' for i in range(6))
     return f'''<svg viewBox="0 0 520 380" role="img" aria-label="Illustration de salon"><path d="M90 360V160a170 170 0 0 1 340 0v200z" fill="#1d1d1f" stroke="{c1}" stroke-opacity=".5"/>{waves}
 <g transform="translate(300 235) rotate(-18)" stroke="{c1}" stroke-width="7" fill="none" stroke-linecap="round"><circle cx="-26" cy="44" r="14"/><circle cx="26" cy="44" r="14"/><path d="M-18 32L22 -56M18 32L-22 -56"/></g></svg>'''
@@ -67,7 +86,7 @@ THEMES = {
     body="Barlow", head="BarlowC", upper=True,
     bg="#e9ebee", ink="#1f2a35", card="#ffffff", line="#d5d9de", main="#1f2a35", accent="#e8761b", acct="#a84a0a", oncta="#111111",
     dark_bg="#1f2a35", dark_card="#27343f", dark_line="#34424e", dacc="#e8761b", doncta="#111111", hero_dark=True,
-    icons=["house","tool","truck","ruler"], divider="hazard",
+    icons=["house","tool","truck","ruler"], divider="hazard", style="bold", logo="square", price_mode="cards", proof_dark=True, garanties=True, ld="HomeAndConstructionBusiness", illus="artisan", illus_c2="#c85f0f", proof_label="Preuves",
     cta="Demander mon devis", cta_link="#contact", besoin="Votre projet (travaux, adresse, délai souhaité)", photos=True,
     etapes=[("Vous nous contactez","Par téléphone ou avec le formulaire, en décrivant votre projet. Des photos aident."),("Nous établissons un devis","Nous regardons votre demande et vous envoyons un devis écrit."),("Les travaux","Une fois le devis accepté, nous convenons ensemble d'une date et du déroulé.")],
     faq=["Quelle est votre zone d'intervention ?","Le devis est-il gratuit ?","Quel est le délai pour obtenir un devis ?","Êtes-vous assuré pour vos travaux ?","Comment se passe le paiement ?"],
@@ -77,7 +96,7 @@ THEMES = {
     body="WorkSans", head="Fraunces", upper=False,
     bg="#fbf6ec", ink="#2a2420", card="#ffffff", line="#e6dcc8", main="#2f5d46", accent="#2f5d46", acct="#2f5d46", oncta="#ffffff",
     dark_bg="#24402f", dark_card="#2d4d3a", dark_line="#3b5c48", dacc="#e8c98a", doncta="#24402f", hero_dark=False,
-    icons=["bag","tag","star","basket"], divider="scallop",
+    icons=["bag","tag","star","basket"], divider="scallop", style="soft", logo="round", price_mode="list", proof_dark=True, dacc_fixed=True, ld="Store", illus="commerce",
     cta="Nous appeler", cta_link="#contact", besoin="Votre message (produit recherché, question…)", photos=False,
     etapes=[("Vous nous contactez","Par téléphone, par message ou en passant à la boutique."),("Nous vous conseillons","Nous répondons à vos questions et vous orientons vers le bon produit."),("Vous récupérez votre achat","En boutique, aux horaires d'ouverture. Autres modalités : à confirmer avec le commerçant.")],
     faq=["Où se trouve la boutique et comment s'y rendre ?","Quels sont vos horaires ?","Comment passer commande ou réserver un produit ?","Quels moyens de paiement acceptez-vous ?","Faites-vous des retours ou des échanges ?"],
@@ -87,13 +106,47 @@ THEMES = {
     body="Jost", head="Cormorant", upper=False,
     bg="#131214", ink="#f3efe6", card="#1d1b1f", line="#2e2b31", main="#c9a24a", accent="#c9a24a", acct="#c9a24a", oncta="#111111",
     dark_bg="#0e0d0f", dark_card="#1d1b1f", dark_line="#2e2b31", dacc="#c9a24a", doncta="#111111", hero_dark=True,
-    icons=["scissors","razor","comb","drop"], divider="line",
+    icons=["scissors","razor","comb","drop"], divider="line", style="soft", logo="ring", price_mode="list", proof_dark=False, arch=True, ld="HairSalon", illus="barbier",
     cta="Prendre rendez-vous", cta_link="#contact", besoin="Votre demande (prestation, jour et heure souhaités)", photos=False,
     etapes=[("Vous réservez","Par téléphone, par le lien de réservation ou avec le formulaire."),("Vous venez au salon","À l'heure du rendez-vous, nous prenons le temps de comprendre ce que vous voulez."),("Vous repartez net","Coupe, barbe ou soin : résultat validé avec vous avant de partir.")],
     faq=["Faut-il prendre rendez-vous ?","Quels sont vos tarifs ?","Combien de temps dure une prestation ?","Comment annuler ou déplacer un rendez-vous ?","Prenez-vous les cartes bancaires ?"],
     services_titre="Prestations et tarifs", realisations_titre="Le salon", real_icon="scissors"),
+
+ "restaurant": dict(
+    fonts=[("Fraunces",500,"fraunces-latin-500-normal"),("Fraunces",700,"fraunces-latin-700-normal"),("Fraunces",600,"fraunces-latin-600-italic","italic"),("WorkSans",400,"work-sans-latin-400-normal"),("WorkSans",600,"work-sans-latin-600-normal"),("WorkSans",700,"work-sans-latin-700-normal")],
+    body="WorkSans", head="Fraunces", upper=False,
+    bg="#f7f1e8", ink="#2b1d17", card="#ffffff", line="#e7dccd", main="#6b1f2a", accent="#6b1f2a", acct="#6b1f2a", oncta="#ffffff",
+    dark_bg="#2b1d17", dark_card="#372720", dark_line="#4a362c", dacc="#e2b979", doncta="#2b1d17", hero_dark=False,
+    icons=["fork","cup","leaf","star"], divider="line", style="soft", logo="round", price_mode="list", proof_dark=True, dacc_fixed=True, ld="Restaurant", illus="restaurant",
+    cta="Réserver une table", cta_link="#contact", besoin="Votre demande (date, heure, nombre de personnes)", photos=False,
+    etapes=[("Vous réservez","Par téléphone, par le lien de réservation ou avec le formulaire."),("Nous confirmons","Nous vous confirmons la table, ou vous proposons un autre créneau."),("Vous passez à table","Il ne reste qu'à profiter du repas.")],
+    faq=["Quels sont vos horaires de service ?","Faut-il réserver ?","Accueillez-vous les groupes ?","Pouvez-vous m'indiquer les allergènes des plats ?","Quels moyens de paiement acceptez-vous ?"],
+    services_titre="La carte", realisations_titre="La salle et l'assiette", real_icon="fork"),
+ "boulangerie": dict(
+    fonts=[("Cormorant",500,"cormorant-garamond-latin-500-normal"),("Cormorant",600,"cormorant-garamond-latin-600-normal"),("Cormorant",500,"cormorant-garamond-latin-500-italic","italic"),("Jost",400,"jost-latin-400-normal"),("Jost",500,"jost-latin-500-normal"),("Jost",600,"jost-latin-600-normal")],
+    body="Jost", head="Cormorant", upper=False,
+    bg="#fbf4e9", ink="#3a2414", card="#ffffff", line="#ecdcc4", main="#8a4b1c", accent="#8a4b1c", acct="#7a3f14", oncta="#ffffff",
+    dark_bg="#3a2414", dark_card="#47301f", dark_line="#5a3f2b", dacc="#e9c48a", doncta="#3a2414", hero_dark=False,
+    icons=["bread","cup","star","leaf"], divider="scallop", style="soft", logo="round", price_mode="list", proof_dark=True, dacc_fixed=True, ld="Bakery", illus="boulangerie",
+    cta="Commander", cta_link="#contact", besoin="Votre commande (produits, quantités, jour de retrait)", photos=False,
+    etapes=[("Vous commandez","Par téléphone, avec le formulaire ou directement en boutique."),("Nous préparons","Nous préparons votre commande pour le jour convenu."),("Vous retirez en boutique","Aux horaires d'ouverture. Autres modalités : à confirmer avec la boutique.")],
+    faq=["Quels sont vos horaires ?","Peut-on commander à l'avance (fêtes, événements) ?","Pouvez-vous m'indiquer les allergènes ?","Proposez-vous des produits adaptés (sans gluten, etc.) ?","Quels moyens de paiement acceptez-vous ?"],
+    services_titre="Nos produits", realisations_titre="La boutique", real_icon="bread"),
+ "beaute": dict(
+    fonts=[("Cormorant",500,"cormorant-garamond-latin-500-normal"),("Cormorant",600,"cormorant-garamond-latin-600-normal"),("Cormorant",500,"cormorant-garamond-latin-500-italic","italic"),("Jost",400,"jost-latin-400-normal"),("Jost",500,"jost-latin-500-normal"),("Jost",600,"jost-latin-600-normal")],
+    body="Jost", head="Cormorant", upper=False,
+    bg="#f8f1f0", ink="#2f2027", card="#ffffff", line="#ecdde0", main="#7b3f5a", accent="#7b3f5a", acct="#7b3f5a", oncta="#ffffff",
+    dark_bg="#2f2027", dark_card="#3b2a32", dark_line="#4d3842", dacc="#e7b8c8", doncta="#2f2027", hero_dark=False,
+    icons=["scissors","drop","star","mirror"], divider="line", style="soft", logo="ring", price_mode="list", proof_dark=True, dacc_fixed=True, arch=True, ld="BeautySalon", illus="beaute",
+    cta="Prendre rendez-vous", cta_link="#contact", besoin="Votre demande (prestation, jour et heure souhaités)", photos=False,
+    etapes=[("Vous réservez","Par téléphone, par le lien de réservation ou avec le formulaire."),("Nous échangeons","Au salon, nous prenons le temps de comprendre ce que vous souhaitez."),("Vous repartez ravie ou ravi","Le résultat est validé avec vous avant de partir.")],
+    faq=["Faut-il prendre rendez-vous ?","Quels sont vos tarifs ?","Combien de temps dure une prestation ?","Comment annuler ou déplacer un rendez-vous ?","Quels moyens de paiement acceptez-vous ?"],
+    services_titre="Prestations et tarifs", realisations_titre="Le salon", real_icon="mirror"),
 }
-TYPES = {"artisan": "artisan", "commerce": "commerce", "vendeur": "commerce", "barbier": "barbier"}
+TYPES = {"artisan": "artisan", "commerce": "commerce", "vendeur": "commerce", "boutique": "commerce", "barbier": "barbier",
+         "restaurant": "restaurant", "bistrot": "restaurant", "pizzeria": "restaurant", "snack": "restaurant",
+         "boulangerie": "boulangerie", "patisserie": "boulangerie", "pâtisserie": "boulangerie",
+         "beaute": "beaute", "beauté": "beaute", "coiffeur": "beaute", "coiffure": "beaute", "esthetique": "beaute", "esthétique": "beaute", "salon": "beaute"}
 
 # ---------- contraste ----------
 def _lum(h):
@@ -154,6 +207,7 @@ form{display:grid;gap:14px;max-width:560px}label{font-weight:600;font-size:.95re
 input,textarea{width:100%%;min-height:48px;padding:12px;border-radius:10px;border:1px solid var(--line);font:inherit;background:#fff;color:#111}
 .tbd{background:#fff3a8;color:#5a4a00;border-radius:6px;padding:1px 8px;font-size:.85em;font-weight:600}
 .honey{position:absolute;left:-9999px}
+.skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--accent);color:var(--oncta);padding:12px 16px;border-radius:8px;font-weight:700}.skip:focus{top:12px}
 footer{padding:30px 0 96px;font-size:.9rem;border-top:1px solid var(--line)}footer a{margin-right:18px;display:inline-block;min-height:32px}
 .callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;padding:10px;background:var(--bg);border-top:1px solid var(--line)}.callbar a{width:100%%}
 table{border-collapse:collapse}td{padding:4px 18px 4px 0;vertical-align:top}
@@ -171,13 +225,13 @@ def build_css(t, ident):
     ff = ""
     for fam, w, fn, *st in t["fonts"]:
         ff += f'@font-face{{font-family:{fam};font-weight:{w};font-style:{st[0] if st else "normal"};font-display:swap;src:url(assets/fonts/{fn}.woff2) format("woff2")}}\n'
-    typ = ident["_type"]
+    bold = t["style"] == "bold"
     d = dict(fontfaces=ff, bg=c.get("fond", t["bg"]), ink=c.get("texte", t["ink"]), card=t["card"], line=t["line"],
              main=c.get("principale", t["main"]), accent=c.get("accent", t["accent"]), acct=c.get("accent_texte", c.get("accent", t["acct"])), oncta=t["oncta"],
              head=t["head"], body=t["body"], upper="text-transform:uppercase;letter-spacing:.01em;" if t["upper"] else "",
-             hw=800 if typ == "artisan" else 500, hw3=700 if typ == "artisan" else 600, em="italic" if typ != "artisan" else "normal",
-             dbg=t["dark_bg"], dacc=c.get("accent", t["dacc"]) if typ != "commerce" else t["dacc"], doncta=t["doncta"], dcard=t["dark_card"], dline=t["dark_line"], dink="#f3efe6" if typ != "artisan" else "#ffffff",
-             rad="10px" if typ == "artisan" else "999px", rad2="14px", frame="200px 200px 14px 14px" if typ == "barbier" else "14px")
+             hw=800 if bold else 500, hw3=700 if bold else 600, em="normal" if bold else "italic",
+             dbg=t["dark_bg"], dacc=t["dacc"] if t.get("dacc_fixed") else c.get("accent", t["dacc"]), doncta=t["doncta"], dcard=t["dark_card"], dline=t["dark_line"], dink="#ffffff" if bold else "#f3efe6",
+             rad="10px" if bold else "999px", rad2="14px", frame="200px 200px 14px 14px" if t.get("arch") else "14px")
     checks = [(d["acct"], d["bg"], "accent texte sur fond clair"), (d["oncta"], d["accent"], "texte de bouton sur accent"), (d["ink"], d["bg"], "texte sur fond"),
               (d["dacc"], t["dark_bg"], "accent sur fond sombre"), (d["doncta"], d["dacc"], "bouton sur fond sombre")]
     for fg, bgc, nom in checks:
@@ -197,12 +251,12 @@ def logo(ident, t, size=44):
     words = [w for w in re.split(r"[\s'’\-&]+", nom) if w and w[0].isalnum()]
     ini = e("".join(w[0] for w in words[:2]).upper() or "?")
     c = ident.get("couleurs", {}).get("accent", t["accent"]); oc = t["oncta"]
-    if typ == "artisan":
+    if t["logo"] == "square":
         shape = f'<rect width="44" height="44" rx="9" fill="{c}"/><text x="22" y="30" font-size="21" text-anchor="middle" fill="{oc}" font-family="BarlowC,Impact,sans-serif" font-weight="800">{ini}</text>'
-    elif typ == "barbier":
-        shape = f'<circle cx="22" cy="22" r="20" fill="none" stroke="{c}" stroke-width="2"/><text x="22" y="29" font-size="20" text-anchor="middle" fill="{c}" font-family="Cormorant,Georgia,serif" font-weight="600">{ini}</text>'
+    elif t["logo"] == "ring":
+        shape = f'<circle cx="22" cy="22" r="20" fill="none" stroke="{c}" stroke-width="2"/><text x="22" y="29" font-size="20" text-anchor="middle" fill="{c}" font-family="{t["head"]},Georgia,serif" font-weight="600">{ini}</text>'
     else:
-        shape = f'<rect width="44" height="44" rx="22" fill="{c}"/><text x="22" y="29" font-size="20" text-anchor="middle" fill="{oc}" font-family="Fraunces,Georgia,serif" font-weight="700">{ini}</text>'
+        shape = f'<rect width="44" height="44" rx="22" fill="{c}"/><text x="22" y="29" font-size="20" text-anchor="middle" fill="{oc}" font-family="{t["head"]},Georgia,serif" font-weight="700">{ini}</text>'
     return f'<svg class="mark" width="{size}" height="{size}" viewBox="0 0 44 44" aria-hidden="true">{shape}</svg>'
 
 # ---------- blocs ----------
@@ -214,7 +268,7 @@ def services_html(ident, t):
     if not items:
         return f'<div class="card">{tbd("services / produits avec vrais prix ou « sur devis »")}</div>'
     typ = ident["_type"]
-    if typ == "artisan":
+    if t["price_mode"] == "cards":
         out = ""
         for i, s in enumerate(items):
             prix = s.get("prix")
@@ -235,7 +289,7 @@ def proof_html(ident, t):
         cards = "".join(f'<figure class="tile rv">{"<img src=\"" + e(r["photo"]) + "\" alt=\"" + e(r.get("alt", r.get("legende",""))) + "\" loading=\"lazy\" width=\"600\" height=\"400\">" if r.get("photo") else ""}<figcaption>{e(r.get("legende",""))}</figcaption></figure>' for r in real)
     else:
         cards = "".join(f'<figure class="tile rv"><div class="ph">{icon(t["real_icon"], 44)}</div><figcaption>{tbd("photo réelle " + str(k) + " (accord du client avant publication)")}</figcaption></figure>' for k in (1, 2, 3))
-    out = sec_head(2, "Preuves" if typ == "artisan" else t["realisations_titre"], e(t["realisations_titre"])) + f'<div class="grid">{cards}</div>'
+    out = sec_head(2, t.get("proof_label", t["realisations_titre"]), e(t["realisations_titre"])) + f'<div class="grid">{cards}</div>'
     avis = ident.get("avis") or []
     out += '<h3 style="margin-top:36px">Avis clients</h3>'
     if avis:
@@ -245,7 +299,7 @@ def proof_html(ident, t):
     pid = ident.get("place_id")
     out += (f'<p><a class="btn sec" href="https://search.google.com/local/writereview?placeid={e(pid)}" rel="noopener">Laisser un avis Google</a></p>' if pid
             else f'<p>{tbd("Place ID Google (bouton « Laisser un avis »)")}</p>')
-    if typ == "artisan":
+    if t.get("garanties"):
         g = ident.get("garanties") or []
         out += '<h3 style="margin-top:28px">Garanties et assurances</h3>' + ("<ul>" + "".join(f"<li>{e(x)}</li>" for x in g) + "</ul>" if g else f'<p>{tbd("assurance décennale / RC pro (document fourni par le client)")}</p>')
     return out
@@ -267,9 +321,13 @@ def faq_html(ident, t):
 
 def page(ident, t, title, desc, body, extra_head="", canonical=""):
     url = ident.get("url_site", "")
+    og = ""
+    if url:
+        og = f'<meta property="og:url" content="{e(url + "/" + canonical)}">'
+        if ident.get("_og"): og += f'<meta property="og:image" content="{e(url)}/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">'
     return f'''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">{f'<link rel="canonical" href="{e(url + "/" + canonical)}">' if url else ''}
-<link rel="icon" href="favicon.svg" type="image/svg+xml"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website"><meta property="og:locale" content="fr_FR">{og}<meta name="theme-color" content="{t["dark_bg"]}">
 <style>{build_css(t, ident)}</style>{extra_head}</head><body>{body}{JS}</body></html>'''
 
 def header(ident, t, tel, nav=True):
@@ -277,7 +335,7 @@ def header(ident, t, tel, nav=True):
     if nav:
         n = f'<nav class="main" aria-label="Navigation"><a href="index.html#services">{e(t["services_titre"])}</a><a href="index.html#preuve">{e(t["realisations_titre"])}</a><a href="index.html#contact">Contact</a></nav>'
     sous = f'<small>{e(ident["activite"])}</small>' if ident.get("activite") else ""
-    return f'<header class="top"><div class="wrap"><a class="brand" href="index.html">{logo(ident, t)}<span><b>{e(ident.get("nom","[Nom]"))}</b>{sous}</span></a>{n}<a class="btn" href="tel:{tel}">Appeler</a></div></header>'
+    return f'<a class="skip" href="#main">Aller au contenu</a><header class="top"><div class="wrap"><a class="brand" href="index.html">{logo(ident, t)}<span><b>{e(ident.get("nom","[Nom]"))}</b>{sous}</span></a>{n}<a class="btn" href="tel:{tel}">Appeler</a></div></header>'
 
 def footer(ident):
     return f'<footer><div class="wrap"><p><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a></p><p>© {date.today().year} {e(ident.get("nom_legal") or ident.get("nom",""))}</p></div></footer>'
@@ -304,25 +362,28 @@ def build_index(ident, t):
     etapes = "".join(f'<li class="rv"><h3>{e(a)}</h3><p>{e(b)}</p></li>' for a, b in t["etapes"])
     c = ident.get("couleurs", {})
     visual = (f'<img src="{e(ident["photo_accueil"])}" alt="{e(ident.get("photo_accueil_alt", "Photo de " + (nom or "l\'entreprise")))}" width="800" height="600" fetchpriority="high">'
-              if ident.get("photo_accueil") else illus(typ, c.get("accent", t["accent"]), c.get("principale", t["main"]) if typ != "artisan" else "#c85f0f"))
+              if ident.get("photo_accueil") else illus(t["illus"], c.get("accent", t["accent"]), t.get("illus_c2") or c.get("principale", t["main"])))
     badge = f'<div class="badge">{e(ident["badge"])}</div>' if ident.get("badge") else ""
     bandeau = f'<div class="band">{e(ident["bandeau"])}</div>' if ident.get("bandeau") else ""
     hero_cls = "hero dark" if t["hero_dark"] else "hero"
-    ld = {"@context": "https://schema.org", "@type": "LocalBusiness", "name": nom or "", "telephone": ident.get("telephone", ""),
+    ld = {"@context": "https://schema.org", "@type": ident.get("ld_type") or t["ld"], "name": nom or "", "telephone": ident.get("telephone", ""),
           "areaServed": ident.get("zone", []), "url": ident.get("url_site", "")}
     if ident.get("adresse"): ld["address"] = {"@type": "PostalAddress", "streetAddress": ident["adresse"], "addressLocality": ville or ""}
     if ident.get("reseaux"): ld["sameAs"] = list(ident["reseaux"].values())
+    if ident.get("url_site") and ident.get("_og"): ld["image"] = ident["url_site"] + "/og-image.png"
+    hz = {j: v for j, v in (ident.get("horaires") or {}).items() if v}
+    if hz: ld["openingHours"] = [f"{j} {v}" for j, v in hz.items()]
     ld = {k: v for k, v in ld.items() if v not in ("", [], None)}
     title = f"{activite} à {ville} | {nom}" if (activite and ville and nom) else "TITRE à compléter"
     desc = f"{activite} à {ville} : {ident.get('distinction','')}".strip()[:155] if (activite and ville) else "Description à compléter"
     sep = f'<div class="sep {t["divider"]}" aria-hidden="true"></div>'
     body = f'''{bandeau}{header(ident, t, tel)}
-<main>
+<main id="main">
 <section class="{hero_cls}"><div class="wrap"><div><div class="eyebrow">{e(activite) if activite else "Métier"}{" · " + e(ville) if ville else ""}</div><h1>{h1}</h1><p class="lead">{sous}</p>
 <div class="cta-row"><a class="btn" href="{e(cta_link)}">{e(cta_label)}</a><a class="btn sec" href="{telhref}">{icon("phone", 18)} {tel_aff}</a></div>
 <div class="reass">{reass_html}</div></div><div class="visual">{visual}{badge}</div></div></section>{sep}
 <section id="services"><div class="wrap">{sec_head(1, t["services_titre"], e(t["services_titre"]))}<div class="grid">{services_html(ident, t)}</div></div></section>
-<section id="preuve" class="{'dark' if typ != 'barbier' else ''}"><div class="wrap">{proof_html(ident, t)}</div></section>
+<section id="preuve" class="{'dark' if t['proof_dark'] else ''}"><div class="wrap">{proof_html(ident, t)}</div></section>
 <section id="etapes"><div class="wrap">{sec_head(3, "Déroulé", "Comment ça se <em>passe</em>")}<ol class="steps">{etapes}</ol></div></section>
 <section id="contact" class="dark"><div class="wrap">{sec_head(4, "Contact", "Nous <em>contacter</em>")}<div class="grid"><div class="rv">
 <p>{icon("pin", 20)} <b>Adresse</b><br>{adresse}<br>{itin}</p><p>{icon("phone", 20)} <b>Téléphone</b><br><a href="{telhref}">{tel_aff}</a></p><p><b>E-mail</b><br>{mail}</p><p>{reseaux}</p><h3>Horaires</h3>{hours_html(ident)}</div>
@@ -344,7 +405,7 @@ def build_legal(ident, t):
     adr = val(ident, "adresse", "adresse"); mail = val(ident, "email", "e-mail"); tel = val(ident, "telephone", "téléphone")
     heb = e(ident.get("hebergeur") or "Netlify, Inc.")
     mediateur = f'<h2>Médiateur de la consommation</h2><p>{val(ident, "mediateur", "médiateur de la consommation (à vérifier : obligatoire pour les ventes aux particuliers)")}</p>'
-    body = f'''{header(ident, t, digits(ident.get("telephone")), nav=False)}<main><section><div class="wrap"><h1>Mentions légales</h1>
+    body = f'''{header(ident, t, digits(ident.get("telephone")), nav=False)}<main id="main"><section><div class="wrap"><h1>Mentions légales</h1>
 <h2>Éditeur</h2><p>{nl}<br>{st}<br>SIRET : {siret}<br>{adr}<br>{tel} · {mail}</p>
 <h2>Directeur de la publication</h2><p>{val(ident, "directeur_publication", "directeur de la publication")}</p>
 <h2>Hébergeur</h2><p>{heb}</p>
@@ -352,16 +413,48 @@ def build_legal(ident, t):
     return page(ident, t, "Mentions légales", "Mentions légales", body, canonical="mentions-legales.html")
 
 def build_privacy(ident, t):
-    body = f'''{header(ident, t, digits(ident.get("telephone")), nav=False)}<main><section><div class="wrap"><h1>Politique de confidentialité</h1>
+    body = f'''{header(ident, t, digits(ident.get("telephone")), nav=False)}<main id="main"><section><div class="wrap"><h1>Politique de confidentialité</h1>
 <p>Les informations saisies dans le formulaire (nom, téléphone, message, photos éventuelles) servent uniquement à répondre à votre demande. Elles ne sont ni vendues ni cédées.</p>
 <p>Durée de conservation : {val(ident, "duree_conservation", "durée de conservation des demandes")}.</p>
 <p>Vous pouvez demander l'accès, la rectification ou la suppression de vos données en écrivant à {val(ident, "email", "e-mail")}.</p>
 <p>Ce site n'utilise pas de cookie de suivi.</p></div></section></main>{footer(ident)}'''
     return page(ident, t, "Confidentialité", "Politique de confidentialité", body, canonical="confidentialite.html")
 
+def build_404(ident, t):
+    body = f'''{header(ident, t, digits(ident.get("telephone")), nav=False)}<main id="main"><section><div class="wrap"><h1>Page introuvable</h1><p>Cette page n'existe pas ou a été déplacée.</p><p><a class="btn" href="/">Retour à l'accueil</a></p></div></section></main>{footer(ident)}'''
+    return page(ident, t, "Page introuvable", "Page introuvable", body)
+
 def build_merci(ident, t):
-    body = f'''{header(ident, t, digits(ident.get("telephone")), nav=False)}<main><section><div class="wrap"><h1>Merci, votre demande est bien partie.</h1><p>{e(ident.get("delai_reponse") or "Nous vous répondons dès que possible.")}</p><p><a class="btn" href="index.html">Retour au site</a></p></div></section></main>{footer(ident)}'''
+    body = f'''{header(ident, t, digits(ident.get("telephone")), nav=False)}<main id="main"><section><div class="wrap"><h1>Merci, votre demande est bien partie.</h1><p>{e(ident.get("delai_reponse") or "Nous vous répondons dès que possible.")}</p><p><a class="btn" href="index.html">Retour au site</a></p></div></section></main>{footer(ident)}'''
     return page(ident, t, "Demande envoyée", "Demande envoyée", body)
+
+def make_og(ident, t, out):
+    """Image de partage 1200x630 (Facebook, WhatsApp…). Nécessite Pillow + fontTools ; sinon reste « à compléter »."""
+    if ident.get("og_image"):
+        shutil.copy(ident["og_image"], os.path.join(out, "og-image.png")); return True
+    try:
+        from PIL import Image, ImageDraw, ImageFont
+        from fontTools.ttLib import TTFont
+        import tempfile
+    except ImportError:
+        return False
+    def font(fn, size):
+        tt = TTFont(os.path.join(HERE, "assets", "fonts", fn + ".woff2")); tt.flavor = None
+        p = os.path.join(tempfile.gettempdir(), fn + ".ttf"); tt.save(p)
+        return ImageFont.truetype(p, size)
+    head = [x for x in t["fonts"] if x[0] == t["head"] and not x[3:]][-1][2]
+    body = [x for x in t["fonts"] if x[0] == t["body"]][0][2]
+    cc = ident.get("couleurs", {}); acc = t["dacc"] if t.get("dacc_fixed") else cc.get("accent", t["dacc"])
+    img = Image.new("RGB", (1200, 630), t["dark_bg"]); d = ImageDraw.Draw(img)
+    d.rectangle([0, 600, 1200, 630], fill=acc); d.rectangle([80, 150, 200, 156], fill=acc)
+    nom = ident.get("nom") or ""; sub = " · ".join(x for x in (ident.get("activite"), ident.get("ville")) if x)
+    size = 96
+    while size > 40 and d.textlength(nom.upper() if t["upper"] else nom, font=font(head, size)) > 1040: size -= 6
+    d.text((80, 190), nom.upper() if t["upper"] else nom, font=font(head, size), fill="#ffffff")
+    d.text((80, 190 + size + 30), sub, font=font(body, 40), fill=acc)
+    if ident.get("telephone"): d.text((80, 500), ident["telephone"], font=font(body, 36), fill="#ffffff")
+    img.save(os.path.join(out, "og-image.png"), optimize=True)
+    return True
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
@@ -369,27 +462,29 @@ def main():
     if len(args) != 2: sys.exit(__doc__)
     ident = json.load(open(args[0], encoding="utf-8"))
     typ = TYPES.get(str(ident.get("type", "")).lower())
-    if not typ: sys.exit("type doit être : artisan, commerce (vendeur) ou barbier")
+    if not typ: sys.exit("type doit être l'un de : " + ", ".join(sorted(set(TYPES))))
     ident["_type"] = typ; t = THEMES[typ]
     out = args[1]; os.makedirs(out + "/assets/fonts", exist_ok=True)
     for fam, w, fn, *st in t["fonts"]:
         shutil.copy(os.path.join(HERE, "assets", "fonts", fn + ".woff2"), os.path.join(out, "assets", "fonts", fn + ".woff2"))
     shutil.copy(os.path.join(HERE, "assets", "fonts", "LICENCES.txt"), os.path.join(out, "assets", "fonts", "LICENCES.txt"))
+    ident["_og"] = bool(ident.get("nom")) and make_og(ident, t, out)
+    if not ident["_og"]: TBD_LIST.append("image de partage og-image 1200×630 (nom manquant ou Pillow absent)")
     files = {"index.html": build_index(ident, t), "mentions-legales.html": build_legal(ident, t),
-             "confidentialite.html": build_privacy(ident, t), "merci.html": build_merci(ident, t)}
+             "confidentialite.html": build_privacy(ident, t), "merci.html": build_merci(ident, t), "404.html": build_404(ident, t)}
     for n, c in files.items(): open(os.path.join(out, n), "w", encoding="utf-8").write(c)
     cc = ident.get("couleurs", {})
-    ini = re.sub(r"<[^>]+>", "", logo(ident, t, 64)) if False else None
     nom = (ident.get("nom") or "?").strip(); words = [w for w in re.split(r"[\s'’\-&]+", nom) if w and w[0].isalnum()]
     letters = e("".join(w[0] for w in words[:2]).upper() or "?")
     open(os.path.join(out, "favicon.svg"), "w").write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="{cc.get("accent", t["accent"])}"/><text x="32" y="43" font-size="30" text-anchor="middle" fill="{t["oncta"]}" font-family="Arial" font-weight="700">{letters}</text></svg>')
+    open(os.path.join(out, "_headers"), "w").write("/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n/assets/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n")
     url = ident.get("url_site", "")
     open(os.path.join(out, "robots.txt"), "w").write("User-agent: *\nAllow: /\n" + (f"Sitemap: {url}/sitemap.xml\n" if url else ""))
     if url:
         open(os.path.join(out, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{url}/{p}</loc></url>" for p in ["", "mentions-legales.html", "confidentialite.html"]) + "</urlset>")
     else: TBD_LIST.append("url_site (sitemap.xml + canonical)")
     uniq = list(dict.fromkeys(TBD_LIST))
-    open(os.path.join(out, "A_COMPLETER.md"), "w", encoding="utf-8").write("# À compléter avant livraison\n(Ce fichier ne doit PAS être déployé : le supprimer du dossier avant le glisser-déposer.)\n\n" + "".join(f"- [ ] {x}\n" for x in uniq) + "\n- [ ] og-image 1200×630 (image de partage)\n- [ ] Photo d'accueil réelle (`photo_accueil`) et logo du client (`logo`) si il en a\n- [ ] Tests : formulaire reçu en vrai, téléphone, Lighthouse mobile ≥ 90, captures 390 px et 1280 px, grille de docs/CONVERSION-SITES.md §8\n")
+    open(os.path.join(out, "A_COMPLETER.md"), "w", encoding="utf-8").write("# À compléter avant livraison\n(Ce fichier ne doit PAS être déployé : le supprimer du dossier avant le glisser-déposer.)\n\n" + "".join(f"- [ ] {x}\n" for x in uniq) + "\n- [ ] Photo d'accueil réelle (`photo_accueil`) et logo du client (`logo`) si il en a\n- [ ] Tests : formulaire reçu en vrai, téléphone, Lighthouse mobile ≥ 90, captures 390 px et 1280 px, grille de docs/CONVERSION-SITES.md §8\n")
     print(f"Site généré dans {out} : {len(uniq)} point(s) à compléter (voir A_COMPLETER.md).")
     if livraison and uniq:
         sys.exit("--livraison refusé : des « à compléter » restent. Corrige l'identité puis régénère.")
