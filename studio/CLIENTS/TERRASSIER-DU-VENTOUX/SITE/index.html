@@ -173,15 +173,49 @@ footer b{color:#fff;font-family:Barlow;font-size:20px;text-transform:uppercase}
  .appel-mobile.visible{transform:none}
  footer{padding-bottom:100px}
 }
+/* ---- micro-interactions (kit IL4N studio/SITES-KIT) ---- */
+.btn[data-magnet]:hover{transform:translate(var(--mx,0),var(--my,0)) translateY(-2px)}
+.btn:active,.btn[data-magnet]:active{transform:translate(var(--mx,0),var(--my,0)) scale(.96)}
+.carte[data-spot]{--mi-spot:rgba(194,102,47,.13)}.carte.appel[data-spot]{--mi-spot:rgba(217,119,58,.22)}
+.carte>*:not(.num){position:relative;z-index:1}
+/* trait sous le lien du menu : glisse vers la section visible */
+nav ul{position:relative}
+.nav-trait{position:absolute;left:0;bottom:-8px;height:3px;width:0;background:var(--orange);border-radius:3px;opacity:0;
+ transition:transform .4s cubic-bezier(.22,1,.36,1),width .4s cubic-bezier(.22,1,.36,1),opacity .3s}
+nav a{transition:color .25s}nav a.actif{color:var(--orange)}
+/* burger mobile */
+.btn-menu{display:none;border:0;background:var(--noir);color:#fff;width:48px;height:48px;border-radius:50%;place-items:center;cursor:pointer}
+.btn-menu .burger{width:22px;height:16px}.btn-menu .burger i:nth-child(2){top:7px}.btn-menu .burger i:nth-child(3){top:14px}
+.btn-menu.ouvert .burger i:nth-child(1){transform:translateY(7px) rotate(45deg)}.btn-menu.ouvert .burger i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* formulaire en 2 étapes */
+form .etapes-f{grid-column:1/-1}
+form .etape-f{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form .etape-f[hidden]{display:none}
+.progres{grid-column:1/-1;display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;color:var(--gris)}
+.progres i{flex:1;height:4px;border-radius:4px;background:var(--sable-2);overflow:hidden;position:relative}
+.progres i::after{content:"";position:absolute;inset:0;background:var(--orange);transform-origin:left;transform:scaleX(var(--p,.5));transition:transform .4s cubic-bezier(.22,1,.36,1)}
+.retour{background:none;border:0;font:inherit;font-weight:600;color:var(--gris);cursor:pointer;justify-self:start;padding:10px 0}
+.retour:hover{color:var(--orange)}
+@media (max-width:960px){
+ .btn-menu{display:grid}
+ nav{display:block;position:absolute;left:0;right:0;top:100%;background:var(--blanc);border-bottom:1px solid var(--sable-2);
+  opacity:0;transform:translateY(-12px);pointer-events:none;transition:opacity .25s,transform .35s cubic-bezier(.22,1,.36,1)}
+ nav.ouvert{opacity:1;transform:none;pointer-events:auto}
+ nav ul{flex-direction:column;gap:0;padding:8px 20px 18px}nav li a{display:block;padding:14px 0;border-bottom:1px solid var(--sable-2);font-size:22px}
+ .nav-trait{display:none}
+}
+@media (max-width:620px){form .etape-f{grid-template-columns:1fr}}
 </style>
+<link rel="stylesheet" href="micro.css">
 </head>
 <body>
 <div class="maquette">Maquette de proposition réalisée par IL4N STUDIO · non publiée · textes et photos à valider avec l'entreprise</div>
 <div class="top"><div class="wrap"><span class="zone-t">Entreprise de démolition et terrassement · Sarrians (84)</span><span>Appelez-nous : <a href="tel:+33615885298">06 15 88 52 98</a></span></div></div>
 <header><div class="wrap">
   <a class="marque" href="#"><img src="img/logo.png" alt="Logo Le Terrassier du Ventoux"><span>Le Terrassier<i>du Ventoux</i></span></a>
-  <nav><ul><li><a href="#services">Services</a></li><li><a href="#methode">Méthode</a></li><li><a href="#realisations">Réalisations</a></li><li><a href="#contact">Contact</a></li></ul></nav>
-  <a class="btn btn-o" href="tel:+33615885298"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Appeler</a>
+  <nav id="nav"><ul><li><a href="#services">Services</a></li><li><a href="#methode">Méthode</a></li><li><a href="#realisations">Réalisations</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+  <button class="btn-menu" data-menu aria-controls="nav" aria-expanded="false" aria-label="Menu"><span class="burger"><i></i><i></i><i></i></span></button>
+  <a class="btn btn-o" data-magnet href="tel:+33615885298"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Appeler</a>
 </div></header>
 
 <section class="hero" style="padding:0">
@@ -191,7 +225,7 @@ footer b{color:#fff;font-family:Barlow;font-size:20px;text-transform:uppercase}
       <h1>Terrassement,<br>aménagement,<br><em>assainissement</em><br>&amp; démolition</h1>
       <p class="chapo">Entreprise de terrassement, création, aménagement, réseaux et assainissement. Parlez-nous de votre projet.</p>
       <div class="ctas">
-        <a class="btn btn-o" href="#contact">Demander un devis</a>
+        <a class="btn btn-o" data-magnet href="#contact">Demander un devis</a>
         <a class="btn btn-l" href="tel:+33615885298">06 15 88 52 98</a>
       </div>
       <p class="lieu"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>321 route de crève cœur, 84260 Sarrians</p>
@@ -213,12 +247,12 @@ footer b{color:#fff;font-family:Barlow;font-size:20px;text-transform:uppercase}
 <section class="services" id="services"><div class="wrap">
   <div class="entete rev"><p class="sur">Nos services</p><h2>Du premier coup de pelle à la finition</h2><p>Un seul interlocuteur pour vos travaux extérieurs, de la préparation du terrain jusqu'aux réseaux.</p></div>
   <div class="grille">
-    <article class="carte rev"><span class="num">01</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18M5 18l3-6h8l3 6"/><path d="M9 12V7l5-3 4 3"/></svg></div><h3>Terrassement</h3><p>Préparation et mise à niveau de votre terrain avant construction ou aménagement.</p></article>
-    <article class="carte rev"><span class="num">02</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M7 20v-6l5-4 5 4v6"/><path d="M12 4v3"/><circle cx="12" cy="4" r="1"/></svg></div><h3>Aménagement</h3><p>Création et aménagement de vos espaces extérieurs.</p></article>
-    <article class="carte rev"><span class="num">03</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h8v8h10"/><circle cx="11" cy="8" r="2"/><circle cx="21" cy="16" r="0.5"/><path d="M3 12h4"/></svg></div><h3>Réseaux</h3><p>Pose de réseaux pour vos raccordements.</p></article>
-    <article class="carte rev"><span class="num">04</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9 15a3 3 0 0 0 3 3"/></svg></div><h3>Assainissement</h3><p>Travaux d'assainissement pour votre habitation.</p></article>
-    <article class="carte rev"><span class="num">05</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V10h5v10"/><path d="M14 20v-5h4v5"/><path d="M15 4l3 3-6 6"/></svg></div><h3>Démolition</h3><p>Démolition et évacuation pour faire place nette avant vos travaux.</p></article>
-    <article class="carte appel rev"><div><h3>Un projet&nbsp;?<br>Parlons-en.</h3><p>Décrivez vos travaux, on vous rappelle pour en discuter.</p></div><a class="btn btn-o" href="tel:+33615885298">06 15 88 52 98</a></article>
+    <article data-spot class="carte rev"><span class="num">01</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18M5 18l3-6h8l3 6"/><path d="M9 12V7l5-3 4 3"/></svg></div><h3>Terrassement</h3><p>Préparation et mise à niveau de votre terrain avant construction ou aménagement.</p></article>
+    <article data-spot class="carte rev"><span class="num">02</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M7 20v-6l5-4 5 4v6"/><path d="M12 4v3"/><circle cx="12" cy="4" r="1"/></svg></div><h3>Aménagement</h3><p>Création et aménagement de vos espaces extérieurs.</p></article>
+    <article data-spot class="carte rev"><span class="num">03</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h8v8h10"/><circle cx="11" cy="8" r="2"/><circle cx="21" cy="16" r="0.5"/><path d="M3 12h4"/></svg></div><h3>Réseaux</h3><p>Pose de réseaux pour vos raccordements.</p></article>
+    <article data-spot class="carte rev"><span class="num">04</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9 15a3 3 0 0 0 3 3"/></svg></div><h3>Assainissement</h3><p>Travaux d'assainissement pour votre habitation.</p></article>
+    <article data-spot class="carte rev"><span class="num">05</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V10h5v10"/><path d="M14 20v-5h4v5"/><path d="M15 4l3 3-6 6"/></svg></div><h3>Démolition</h3><p>Démolition et évacuation pour faire place nette avant vos travaux.</p></article>
+    <article data-spot class="carte appel rev"><div><h3>Un projet&nbsp;?<br>Parlons-en.</h3><p>Décrivez vos travaux, on vous rappelle pour en discuter.</p></div><a class="btn btn-o" href="tel:+33615885298">06 15 88 52 98</a></article>
   </div>
 </div></section>
 
@@ -268,12 +302,21 @@ footer b{color:#fff;font-family:Barlow;font-size:20px;text-transform:uppercase}
     </ul>
   </div>
   <form class="rev" onsubmit="event.preventDefault();this.querySelector('small').textContent='Maquette : le formulaire sera relié à votre e-mail à la mise en ligne.'">
-    <label>Nom<input name="nom" autocomplete="name" required></label>
-    <label>Téléphone<input name="tel" type="tel" autocomplete="tel" required></label>
-    <label>Commune du chantier<input name="commune"></label>
-    <label>Type de travaux<select name="type"><option>Terrassement</option><option>Aménagement</option><option>Réseaux</option><option>Assainissement</option><option>Démolition</option><option>Autre</option></select></label>
-    <label class="plein">Votre projet<textarea name="message" placeholder="Décrivez vos travaux : surface, accès, délai souhaité…"></textarea></label>
-    <button class="btn btn-o plein" type="submit">Envoyer ma demande</button>
+    <div class="progres"><span id="pas">Étape 1 sur 2 · votre projet</span><i id="barre"></i></div>
+    <div class="etapes-f" id="etf">
+     <div class="etape-f">
+      <label>Type de travaux<select name="type"><option>Terrassement</option><option>Aménagement</option><option>Réseaux</option><option>Assainissement</option><option>Démolition</option><option>Autre</option></select></label>
+      <label>Commune du chantier<input name="commune"></label>
+      <label class="plein" style="grid-column:1/-1">Votre projet<textarea name="message" placeholder="Décrivez vos travaux : surface, accès, délai souhaité…"></textarea></label>
+      <button class="btn btn-o" type="button" style="grid-column:1/-1" onclick="etapeForm(1)">Continuer</button>
+     </div>
+     <div class="etape-f" hidden>
+      <label>Nom<input name="nom" autocomplete="name" required></label>
+      <label>Téléphone<input name="tel" type="tel" autocomplete="tel" required></label>
+      <button class="btn btn-o" type="submit" style="grid-column:1/-1">Envoyer ma demande</button>
+      <button class="retour" type="button" onclick="etapeForm(0)">← Retour</button>
+     </div>
+    </div>
     <small class="plein">Vos informations servent uniquement à vous recontacter.</small>
   </form>
 </div></section>
@@ -287,7 +330,20 @@ footer b{color:#fff;font-family:Barlow;font-size:20px;text-transform:uppercase}
 <script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vu');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+// formulaire en 2 étapes : on avance par la droite, on revient par la gauche
+function etapeForm(i){IL4N.etape(document.getElementById('etf'),i);
+ document.getElementById('pas').textContent=i?'Étape 2 sur 2 · vos coordonnées':'Étape 1 sur 2 · votre projet';
+ document.getElementById('barre').style.setProperty('--p',i?1:.5);
+ const c=document.querySelector('#etf .etape-f:not([hidden]) input,#etf .etape-f:not([hidden]) select');if(c)c.focus({preventScroll:true})}
+// menu : trait qui glisse vers la section visible ; le menu mobile se referme au clic
+const nav=document.getElementById('nav'),liens=[...nav.querySelectorAll('a')],trait=document.createElement('span');trait.className='nav-trait';nav.querySelector('ul').append(trait);
+const placer=a=>{if(!a){trait.style.opacity=0;liens.forEach(x=>x.classList.remove('actif'));return}liens.forEach(x=>x.classList.toggle('actif',x===a));
+ trait.style.width=a.offsetWidth+'px';trait.style.transform=`translateX(${a.parentElement.offsetLeft}px)`;trait.style.opacity=1};
+const secs=liens.map(a=>document.querySelector(a.getAttribute('href')));
+addEventListener('scroll',()=>{const y=innerHeight*.35;let act=null;secs.forEach((sc,i)=>{const r=sc.getBoundingClientRect();if(r.top<y&&r.bottom>y)act=liens[i]});placer(act)},{passive:true});
+liens.forEach(a=>a.addEventListener('click',()=>{const b=document.querySelector('[data-menu]');if(b.classList.contains('ouvert'))b.click()}));
 const am=document.querySelector('.appel-mobile');
 if(am){const majAppel=()=>am.classList.toggle('visible',window.scrollY>window.innerHeight*.6);addEventListener('scroll',majAppel,{passive:true});majAppel();}
 </script>
+<script src="micro.js"></script>
 </body></html>

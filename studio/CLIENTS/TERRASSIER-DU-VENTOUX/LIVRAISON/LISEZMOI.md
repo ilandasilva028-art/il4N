@@ -13,6 +13,12 @@ Bandeau maquette · en-tête fixe avec bouton Appeler · accueil (titre, descrip
 · emplacement avis · contact (téléphone, e-mail, adresse, formulaire) · pied de page « Site réalisé par il4n. »
 Sur téléphone : bouton « Appeler » qui apparaît après le premier écran.
 
+**v1.1 (11/12/2026) · micro-interactions premium** (kit IL4N `studio/SITES-KIT/`) :
+boutons qui s'enfoncent, bouton « Demander un devis » magnétique (ordinateur), halo orange sous la souris sur les cartes services,
+trait du menu qui glisse vers la section visible, menu burger sur mobile (devient une croix), formulaire en 2 étapes
+(projet → coordonnées, glisse vers la droite / la gauche, barre de progression). Pas de compteur animé : aucun chiffre réel connu.
+Testé ordinateur 1440 + iPhone 13 : 0 erreur, 0 débordement, animations coupées si « réduire les animations » est activé.
+
 ## Infos réelles utilisées (copiées de la page Facebook)
 Nom, activité, description, 4 services de la bannière, téléphone, e-mail, adresse.
 

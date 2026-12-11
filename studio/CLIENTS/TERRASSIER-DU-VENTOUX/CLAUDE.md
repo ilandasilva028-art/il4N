@@ -24,6 +24,7 @@ Horaires, zone d'intervention, années d'expérience, prix, avis, nom du gérant
 | Date | Version | Dossier | Statut |
 |---|---|---|---|
 | 08/12/2026 | Maquette site v1 | `SITE/`, `LIVRAISON/` | Montrée à Ilan, rien envoyé au prospect |
+| 11/12/2026 | Site v1.1 : micro-interactions (menu mobile, formulaire 2 étapes…) | `SITE/`, `LIVRAISON/` | rien envoyé au prospect |
 
 ## Demande en cours
 - Ilan veut proposer un site vitrine. Attendre son retour avant tout contact avec l'entreprise.
