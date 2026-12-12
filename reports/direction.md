@@ -116,3 +116,4 @@ Le constat du 14/11 « aucune prospection sortante » était **faux** : il repos
 - 12/12 : docs/BRIEF-DESIGN.md (règles de goût Emil/Taste, direction visuelle par client) lu par agents sites+visuel ; ease-out + appui bouton dans le générateur. outclass/uizze bloqués (non lus).
 - 12/12 : PHASE DE TEST des 4 agents (agents/tests/2026-12-12/). Prospection : 10 prospects à vérifier sur Maps. Visuel : flyer/carte/réseaux OK. Sites : type association + bug mobile corrigé. Marketing : reel 13 s muet. Consignes des 4 agents corrigées. Rien envoyé/publié.
 - 12/12 : docs/CHECKLIST-MISE-EN-LIGNE.md (20 points) ; HSTS + CSP frame-ancestors ajoutés aux _headers générés.
+- 12/12 : mesure d'audience SANS cookie ajoutée au générateur (champ analytics, aucun traceur par défaut). Compte à créer par Ilan.

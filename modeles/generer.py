@@ -431,6 +431,17 @@ def faq_html(ident, t):
         if q not in t["faq"]: out += f'<details class="rv"><summary>{e(q)}</summary><p>{e(a)}</p></details>'
     return out
 
+def analytics_tag(ident):
+    """Mesure d'audience SANS cookie (pas de bannière). Fiche : analytics {fournisseur: cloudflare|plausible|umami, ...}. Vide = aucun traceur."""
+    a = ident.get("analytics") or {}
+    f = (a.get("fournisseur") or "").lower()
+    if not f: return ""
+    if f == "cloudflare" and a.get("token"): return f'<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{{"token": "{e(a["token"])}"}}\'></script>'
+    if f == "plausible" and a.get("domaine"): return f'<script defer data-domain="{e(a["domaine"])}" src="https://plausible.io/js/script.js"></script>'
+    if f == "umami" and a.get("script") and a.get("id"): return f'<script defer src="{e(a["script"])}" data-website-id="{e(a["id"])}"></script>'
+    TBD_LIST.append("analytics : identifiant du compte de mesure d'audience (cloudflare: token · plausible: domaine · umami: script + id)")
+    return ""
+
 def page(ident, t, title, desc, body, extra_head="", canonical=""):
     url = ident.get("url_site", "")
     og = ""
@@ -440,7 +451,7 @@ def page(ident, t, title, desc, body, extra_head="", canonical=""):
     return f'''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">{f'<link rel="canonical" href="{e(url + "/" + canonical)}">' if url else ''}
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website"><meta property="og:locale" content="fr_FR">{og}<meta name="theme-color" content="{t["dark_bg"]}">
-<style>{build_css(t, ident)}</style>{extra_head}</head><body>{body}{JS}</body></html>'''
+<style>{build_css(t, ident)}</style>{extra_head}{analytics_tag(ident)}</head><body>{body}{JS}</body></html>'''
 
 def header(ident, t, tel, nav=True):
     n = ""
@@ -552,7 +563,7 @@ def build_privacy(ident, t):
 <p>Les informations saisies dans le formulaire (nom, téléphone, message, photos éventuelles) servent uniquement à répondre à votre demande. Elles ne sont ni vendues ni cédées.</p>
 <p>Durée de conservation : {val(ident, "duree_conservation", "durée de conservation des demandes")}.</p>
 <p>Vous pouvez demander l'accès, la rectification ou la suppression de vos données en écrivant à {val(ident, "email", "e-mail")}.</p>
-<p>Ce site n'utilise pas de cookie de suivi.</p></div></section></main>{footer(ident)}'''
+<p>Ce site n'utilise pas de cookie de suivi.{" Une mesure d'audience anonyme, sans cookie et sans donnée personnelle, est utilisée pour connaître la fréquentation du site." if (ident.get("analytics") or {}).get("fournisseur") else ""}</p></div></section></main>{footer(ident)}'''
     return page(ident, t, "Confidentialité", "Politique de confidentialité", body, canonical="confidentialite.html")
 
 def build_404(ident, t):
