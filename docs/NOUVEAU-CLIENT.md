@@ -38,6 +38,8 @@ Par défaut : le style du métier. Je change si l'ambiance du client le demande 
 
 ## Champs de fiche ajoutés le 12/12 (facultatifs)
 - `chiffres` : `[{"valeur":"15","suffixe":" ans","libelle":"d'expérience"}, ...]`. Bande de chiffres qui comptent, **seulement avec de vrais chiffres donnés par le client**, 2 minimum (sinon rien). Jamais déduits ni inventés.
+- `accroche` : entoure le ou les mots à mettre en valeur avec `*` (ex. `"Un toit solide, *notre métier*"`) ; sans `*`, le dernier mot.
+- `decoupe` : `"oblique"` = bas de l'accueil en biais + cadre de photo oblique (style chantier/braise). Vide = accueil classique.
 - Restaurant : `services` avec `categorie` (Entrées / Plats / Desserts, 2 catégories nommées minimum) = carte feuilletable ; sinon liste simple.
 
 ## 3. Je livre

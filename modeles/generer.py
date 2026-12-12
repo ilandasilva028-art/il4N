@@ -280,6 +280,8 @@ footer{padding:30px 0 96px;font-size:.9rem;border-top:1px solid var(--line)}foot
 .ch-n{display:block;font:700 clamp(2.4rem,7vw,3.6rem)/1 var(--head);color:var(--acct);font-variant-numeric:tabular-nums}.ch-l{display:block;margin-top:8px;font-size:.95rem;opacity:.9}
 @media(prefers-reduced-motion:no-preference) and (pointer:fine){.sp{animation:etin 2.8s ease-out infinite;opacity:0}.fl{animation:flam 2.2s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50%% 100%%}.st{animation:vap 3.4s ease-out infinite;opacity:0}.pole{animation:pole 2.4s linear infinite}.sa{animation:cisa 1.8s ease-in-out infinite alternate}.sb{animation:cisb 1.8s ease-in-out infinite alternate}.hr{animation:chute 3s ease-in infinite;opacity:0}}
 @keyframes etin{0%%{opacity:0;transform:translateY(0)}20%%{opacity:1}100%%{opacity:0;transform:translateY(-70px)}}@keyframes flam{to{transform:scale(1.06,1.14)}}@keyframes vap{0%%{opacity:0;transform:translateY(10px)}30%%{opacity:.7}100%%{opacity:0;transform:translateY(-26px)}}@keyframes pole{to{transform:translate(100px,196px)}}@keyframes cisa{to{transform:rotate(14deg)}}@keyframes cisb{to{transform:rotate(-14deg)}}@keyframes chute{0%%{opacity:0;transform:translateY(0)}15%%{opacity:.9}100%%{opacity:0;transform:translateY(110px)}}
+.dec-ob{clip-path:polygon(0 0,100%% 0,100%% 100%%,0 calc(100%% - 44px));padding-bottom:110px}.dec-ob.v-split .visual img{clip-path:polygon(9%% 0,100%% 0,91%% 100%%,0 100%%);border-radius:0}.dec-ob .badge{display:none}
+@media(max-width:860px){.dec-ob{clip-path:polygon(0 0,100%% 0,100%% 100%%,0 calc(100%% - 24px));padding-bottom:76px}.dec-ob.v-split .visual img{clip-path:polygon(5%% 0,100%% 0,95%% 100%%,0 100%%)}}
 table{border-collapse:collapse}td{padding:4px 18px 4px 0;vertical-align:top}
 .js .rv{opacity:0;transform:translateY(16px);transition:opacity .6s var(--ease-out),transform .6s var(--ease-out)}.js .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:no-preference){.hero .wrap>*{animation:rise .7s var(--ease-out) both}.hero .wrap>*:nth-child(2){animation-delay:.12s}h1 .m>span{transform:translateY(105%%);animation:monte .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*80ms + 120ms)}.lum{animation:respire 9s ease-in-out infinite alternate}.piste{animation:file 32s linear infinite}}
@@ -520,9 +522,16 @@ def build_index(ident, t):
     typ = ident["_type"]; nom = ident.get("nom"); tel = digits(ident.get("telephone"))
     activite = ident.get("activite"); ville = ident.get("ville")
     def mots(txt, em_last=True):
-        w = txt.split(); out = []
+        # *mot* ou *plusieurs mots* = mis en valeur (italique/couleur) ; sans astérisque : le dernier mot
+        w = txt.split(); out = []; marque = "*" in txt; on = False
         for i, x in enumerate(w):
-            inner = f"<em>{e(x)}</em>" if (em_last and i == len(w) - 1) else e(x)
+            if x.startswith("*"): on = True
+            fin = x.endswith("*") and len(x) > 1 or (x == "*" and on)
+            mot = x.strip("*")
+            em = on if marque else (em_last and i == len(w) - 1)
+            if fin: on = False
+            if not mot: continue
+            inner = f"<em>{e(mot)}</em>" if em else e(mot)
             out.append(f'<span class="m"><span style="--i:{i}">{inner}</span></span>')
         return " ".join(out)
     if ident.get("accroche"):
@@ -564,7 +573,9 @@ def build_index(ident, t):
               if ident.get("photo_accueil") else illus(t["illus"], c.get("accent", t["accent"]), t.get("illus_c2") or c.get("principale", t["main"])))
     badge = f'<div class="badge">{e(ident["badge"])}</div>' if ident.get("badge") else ""
     bandeau = f'<div class="band">{e(ident["bandeau"])}</div>' if ident.get("bandeau") else ""
-    hero_cls = ("hero dark" if (t["hero_dark"] or variante == "plein") else "hero") + " v-" + variante
+    decoupe = str(ident.get("decoupe") or "").lower()
+    if decoupe not in ("", "oblique"): sys.exit("decoupe doit être vide ou « oblique »")
+    hero_cls = ("hero dark" if (t["hero_dark"] or variante == "plein") else "hero") + " v-" + variante + (" dec-ob" if decoupe else "")
     ld = {"@context": "https://schema.org", "@type": ident.get("ld_type") or t["ld"], "name": nom or "", "telephone": ident.get("telephone", ""),
           "areaServed": ident.get("zone", []), "url": ident.get("url_site", "")}
     if ident.get("adresse"): ld["address"] = {"@type": "PostalAddress", "streetAddress": ident["adresse"], "addressLocality": ville or ""}
