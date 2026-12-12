@@ -115,3 +115,4 @@ Le constat du 14/11 « aucune prospection sortante » était **faux** : il repos
 - 12/12 : 5 agents (direction + prospection/visuel/sites/marketing) dans .claude/agents + agents/ (mémoire apprise). Pas encore lancés sur une vraie tâche.
 - 12/12 : docs/BRIEF-DESIGN.md (règles de goût Emil/Taste, direction visuelle par client) lu par agents sites+visuel ; ease-out + appui bouton dans le générateur. outclass/uizze bloqués (non lus).
 - 12/12 : PHASE DE TEST des 4 agents (agents/tests/2026-12-12/). Prospection : 10 prospects à vérifier sur Maps. Visuel : flyer/carte/réseaux OK. Sites : type association + bug mobile corrigé. Marketing : reel 13 s muet. Consignes des 4 agents corrigées. Rien envoyé/publié.
+- 12/12 : docs/CHECKLIST-MISE-EN-LIGNE.md (20 points) ; HSTS + CSP frame-ancestors ajoutés aux _headers générés.

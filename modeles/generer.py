@@ -654,7 +654,7 @@ def main():
     letters = e("".join(w[0] for w in words[:2]).upper() or "?")
     open(os.path.join(out, "favicon.svg"), "w").write(marque.monogramme(ident, t, size=64) if not ident.get("logo") else f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="{cc.get("accent", t["accent"])}"/><text x="32" y="43" font-size="30" text-anchor="middle" fill="{t["oncta"]}" font-family="Arial" font-weight="700">{letters}</text></svg>')
     if str(ident.get("_logo_file", "")).endswith(".svg"): shutil.copy(ident["_logo_file"], os.path.join(out, "favicon.svg"))
-    open(os.path.join(out, "_headers"), "w").write("/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n/assets/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n")
+    open(os.path.join(out, "_headers"), "w").write("/*\n  Strict-Transport-Security: max-age=31536000; includeSubDomains\n  X-Content-Type-Options: nosniff\n  Content-Security-Policy: frame-ancestors 'self'\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n/assets/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n")
     url = ident.get("url_site", "")
     open(os.path.join(out, "robots.txt"), "w").write("User-agent: *\nAllow: /\n" + (f"Sitemap: {url}/sitemap.xml\n" if url else ""))
     if url:

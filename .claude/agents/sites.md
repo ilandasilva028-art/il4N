@@ -18,3 +18,5 @@ Corrections issues du test du 12/12 :
 - Captures plein écran Playwright : `reducedMotion:'reduce'`, sinon les sections `.rv` apparaissent vides. `node modeles/qa.js` veut un chemin ABSOLU.
 - Lighthouse : `npx -y lighthouse@12` avec `CHROME_PATH` = Chromium de Playwright, sur `python3 -m http.server`.
 - Limites connues : pour une association, SIRET, médiateur de la consommation et Place ID Google dans `A_COMPLETER` n'ont pas de sens (à rendre conditionnels par type) ; le libellé « Ils en parlent » est à adapter.
+
+- Avant de livrer un site : parcours `docs/CHECKLIST-MISE-EN-LIGNE.md` (20 points) et dis à Ilan ce qui reste à faire.
