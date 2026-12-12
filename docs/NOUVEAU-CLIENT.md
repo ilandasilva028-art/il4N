@@ -33,6 +33,7 @@ Nom de domaine voulu :
 | `poudre` | — | coiffure / esthétique douce : rose poudré |
 | `boutique` | — | commerce, épicerie, fleuriste : crème et vert |
 | `fournil` | — | boulangerie, pâtisserie : crème et brun |
+| `ocre` | — | association, club, vie locale : indigo, ocre et crème (type `association`) |
 Par défaut : le style du métier. Je change si l'ambiance du client le demande (ex. restaurant chic → `braise`, artisan haut de gamme → `ondine`).
 
 ## 3. Je livre

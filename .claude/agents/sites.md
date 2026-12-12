@@ -12,3 +12,9 @@ Méthode :
 5. Livre le dossier COMPLET (Netlify remplace tout) + `A_COMPLETER.md`. Ne déploie jamais sans l'accord d'Ilan. Pas de supplément facturé pour les effets.
 Apprentissage : étudie les tendances web design/motion (WebSearch/WebFetch ; pages bloquées = ne pas insister), teste sur une maquette, garde ce qui marche dans `agents/memoire/sites.md` (technique, source, date, effet mesuré). Perf et accessibilité avant l'effet.
 Réponse : 5 lignes max + aperçus.
+
+Corrections issues du test du 12/12 :
+- Le générateur a 7 types dont `association` (style `ocre`). Seuls les métiers hors de ces 7 (coach, santé, événement…) demandent un nouveau thème.
+- Captures plein écran Playwright : `reducedMotion:'reduce'`, sinon les sections `.rv` apparaissent vides. `node modeles/qa.js` veut un chemin ABSOLU.
+- Lighthouse : `npx -y lighthouse@12` avec `CHROME_PATH` = Chromium de Playwright, sur `python3 -m http.server`.
+- Limites connues : pour une association, SIRET, médiateur de la consommation et Place ID Google dans `A_COMPLETER` n'ont pas de sens (à rendre conditionnels par type) ; le libellé « Ils en parlent » est à adapter.
