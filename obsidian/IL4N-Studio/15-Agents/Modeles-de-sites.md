@@ -48,3 +48,11 @@ Photos réelles (6 à 10, accord du client), vrais avis, Place ID Google, assura
 
 ## Limites connues
 Une seule page + mentions/confidentialité/merci. Pas de panier ni de réservation en ligne intégrée (lien externe possible via `reservation_url`). Le médiateur de la consommation et l'adresse de l'hébergeur sont à vérifier. Modèle testé : génération sans erreur console, pas de débordement à 390 px ; **le formulaire n'a pas été testé en ligne** : aucun déploiement possible depuis cette session (Netlify non connecté). Test à faire au premier déploiement : demande avec photo, réception de l'e-mail de notification.
+
+## Fonctionnalités par métier (automatiques, sans supplément)
+- **Ouvert maintenant** : badge calculé sur les horaires de la fiche (heure de Paris). Jour non renseigné = pas de badge.
+- **WhatsApp** : champ `whatsapp` (seulement si le client l'utilise) → bouton accueil, contact et barre mobile.
+- **Formulaire adapté** : artisan = prestation + commune + photos ; restaurant = date, heure, personnes ; boulangerie = jour de retrait ; coiffeur/beauté = prestation + date ; commerce = prestation.
+- **Avant / après** : réalisation avec `avant` + `photo` → curseur de comparaison.
+- **Menu du jour** (restaurant) : `menu_du_jour` {titre, date, plats, prix} → carte en tête de « La carte ».
+- **Lien de réservation** (Planity, TheFork…) : `reservation_url` → bouton principal + barre mobile.

@@ -6,6 +6,8 @@ Nom :
 Métier :                (maçon, restaurant, coiffeur, boutique, boulangerie, barbier…)
 Ville + communes servies :
 Téléphone :            E-mail :
+WhatsApp pro ? (oui/non) :
+Lien de réservation (Planity, TheFork…) s'il en a un :
 Adresse :
 Horaires :
 Ce qui le rend différent (ses mots) :
@@ -14,6 +16,8 @@ Services / carte + prix (s'il les donne) :
 Avis réels (copiés de Google, avec prénom) :
 Logo ? couleurs ? (photo de l'enseigne/devanture si pas de logo)
 Photos : accueil + 3 à 10 réalisations
+Photos avant/après d'un même chantier (si artisan) :
+Menu du jour (si restaurant) :
 Ambiance voulue (si dite) : chic, chaleureux, brut, moderne…
 Statut + SIRET + nom légal (mentions légales) :
 Nom de domaine voulu :

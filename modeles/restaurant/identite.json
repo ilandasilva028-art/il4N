@@ -8,6 +8,7 @@
   "ville": "",
   "zone": [],
   "telephone": "",
+  "whatsapp": "",
   "email": "",
   "adresse": "",
   "horaires": {
@@ -42,6 +43,12 @@
       "prix": ""
     }
   ],
+  "menu_du_jour": {
+    "titre": "",
+    "date": "",
+    "plats": [],
+    "prix": ""
+  },
   "realisations": [],
   "avis": [],
   "faq": {},
@@ -57,5 +64,5 @@
   "hebergeur": "Netlify, Inc.",
   "mediateur": "",
   "duree_conservation": "",
-  "_aide": "Remplir UNIQUEMENT avec des informations vraies fournies par le client. Laisser vide = « à compléter » visible sur le site. couleurs : {principale, accent, fond, texte} en #hex (facultatif). faq : {\"question\":\"réponse\"} avec les questions listées dans A_COMPLETER. Supprimer les clés null. services[].categorie regroupe la carte (facultatif). Noms d'exemple à remplacer par les vrais produits/prix du client. accroche : phrase du client pour le grand titre (sinon « Métier à Ville »). variante_accueil : split, plein ou centre (vide = choisie d'après le nom, différente d'un client à l'autre). photo_accueil et photos de réalisations : chemin vers le fichier (relatif à cette fiche), compressées automatiquement. style : marin, bistrot, braise, ondine, poudre, boutique ou fournil (vide = style du métier, voir docs/NOUVEAU-CLIENT.md)."
+  "_aide": "Remplir UNIQUEMENT avec des informations vraies fournies par le client. Laisser vide = « à compléter » visible sur le site. couleurs : {principale, accent, fond, texte} en #hex (facultatif). faq : {\"question\":\"réponse\"} avec les questions listées dans A_COMPLETER. Supprimer les clés null. services[].categorie regroupe la carte (facultatif). Noms d'exemple à remplacer par les vrais produits/prix du client. accroche : phrase du client pour le grand titre (sinon « Métier à Ville »). variante_accueil : split, plein ou centre (vide = choisie d'après le nom, différente d'un client à l'autre). photo_accueil et photos de réalisations : chemin vers le fichier (relatif à cette fiche), compressées automatiquement. style : marin, bistrot, braise, ondine, poudre, boutique ou fournil (vide = style du métier, voir docs/NOUVEAU-CLIENT.md). whatsapp : numéro seulement si le client utilise WhatsApp pro (sinon vide). horaires : « 8h–12h / 14h–19h », « Fermé » ou « sur rendez-vous » → badge « Ouvert maintenant » automatique (jour vide = pas de badge ce jour-là). realisations : {\"avant\":\"photo\",\"photo\":\"photo après\",\"legende\":\"\"} → curseur avant/après. menu_du_jour : plats et prix donnés par le restaurant (vide = section absente)."
 }

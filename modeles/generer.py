@@ -44,6 +44,8 @@ ICONS = {
  "leaf": '<path d="M5 19C5 10 11 5 20 4c0 9-5 15-14 15z"/><path d="M5 19l8-8"/>',
  "bread": '<path d="M4 15c0-5 4-9 8-9s8 4 8 9v2H4z"/><path d="M9 9l1 4M13 8l1 5M17 10l-1 3"/>',
  "mirror": '<ellipse cx="12" cy="9" rx="6" ry="7"/><path d="M12 16v5M9 21h6"/>',
+ "chat": '<path d="M4 20l1.400-4A8 8 0 1 1 8.500 19z"/><path d="M9.500 9.500c0 2.500 2.500 5 5 5l1-1.500-2-1-1 .800c-.900-.400-1.600-1.100-2-2l.800-1-1-2z"/>',
+ "clock": '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
  "check": '<path d="M5 12l5 5 9-10"/>',
  "phone": '<path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>',
 }
@@ -89,7 +91,7 @@ THEMES = {
     bg="#e9ebee", ink="#1f2a35", card="#ffffff", line="#d5d9de", main="#1f2a35", accent="#e8761b", acct="#a84a0a", oncta="#111111",
     dark_bg="#1f2a35", dark_card="#27343f", dark_line="#34424e", dacc="#e8761b", doncta="#111111", hero_dark=True,
     icons=["house","tool","truck","ruler"], divider="hazard", style="bold", logo="square", price_mode="cards", proof_dark=True, garanties=True, ld="HomeAndConstructionBusiness", illus="artisan", illus_c2="#c85f0f", proof_label="Preuves",
-    cta="Demander mon devis", cta_link="#contact", besoin="Votre projet (travaux, adresse, délai souhaité)", photos=True,
+    champs=["prestation","commune"], cta="Demander mon devis", cta_link="#contact", besoin="Votre projet (travaux, adresse, délai souhaité)", photos=True,
     etapes=[("Vous nous contactez","Par téléphone ou avec le formulaire, en décrivant votre projet. Des photos aident."),("Nous établissons un devis","Nous regardons votre demande et vous envoyons un devis écrit."),("Les travaux","Une fois le devis accepté, nous convenons ensemble d'une date et du déroulé.")],
     faq=["Quelle est votre zone d'intervention ?","Le devis est-il gratuit ?","Quel est le délai pour obtenir un devis ?","Êtes-vous assuré pour vos travaux ?","Comment se passe le paiement ?"],
     services_titre="Nos prestations", realisations_titre="Nos réalisations", real_icon="house"),
@@ -99,7 +101,7 @@ THEMES = {
     bg="#fbf6ec", ink="#2a2420", card="#ffffff", line="#e6dcc8", main="#2f5d46", accent="#2f5d46", acct="#2f5d46", oncta="#ffffff",
     dark_bg="#24402f", dark_card="#2d4d3a", dark_line="#3b5c48", dacc="#e8c98a", doncta="#24402f", hero_dark=False,
     icons=["bag","tag","star","basket"], divider="scallop", style="soft", logo="round", price_mode="list", proof_dark=True, dacc_fixed=True, ld="Store", illus="commerce",
-    cta="Nous appeler", cta_link="#contact", besoin="Votre message (produit recherché, question…)", photos=False,
+    champs=["prestation"], cta="Nous appeler", cta_link="#contact", besoin="Votre message (produit recherché, question…)", photos=False,
     etapes=[("Vous nous contactez","Par téléphone, par message ou en passant à la boutique."),("Nous vous conseillons","Nous répondons à vos questions et vous orientons vers le bon produit."),("Vous récupérez votre achat","En boutique, aux horaires d'ouverture. Autres modalités : à confirmer avec le commerçant.")],
     faq=["Où se trouve la boutique et comment s'y rendre ?","Quels sont vos horaires ?","Comment passer commande ou réserver un produit ?","Quels moyens de paiement acceptez-vous ?","Faites-vous des retours ou des échanges ?"],
     services_titre="Nos produits", realisations_titre="En boutique", real_icon="bag"),
@@ -109,7 +111,7 @@ THEMES = {
     bg="#131214", ink="#f3efe6", card="#1d1b1f", line="#2e2b31", main="#c9a24a", accent="#c9a24a", acct="#c9a24a", oncta="#111111",
     dark_bg="#0e0d0f", dark_card="#1d1b1f", dark_line="#2e2b31", dacc="#c9a24a", doncta="#111111", hero_dark=True,
     icons=["scissors","razor","comb","drop"], divider="line", style="soft", logo="ring", price_mode="list", proof_dark=False, arch=True, ld="HairSalon", illus="barbier",
-    cta="Prendre rendez-vous", cta_link="#contact", besoin="Votre demande (prestation, jour et heure souhaités)", photos=False,
+    champs=["prestation","date"], cta="Prendre rendez-vous", cta_link="#contact", besoin="Votre demande (prestation, jour et heure souhaités)", photos=False,
     etapes=[("Vous réservez","Par téléphone, par le lien de réservation ou avec le formulaire."),("Vous venez au salon","À l'heure du rendez-vous, nous prenons le temps de comprendre ce que vous voulez."),("Vous repartez net","Coupe, barbe ou soin : résultat validé avec vous avant de partir.")],
     faq=["Faut-il prendre rendez-vous ?","Quels sont vos tarifs ?","Combien de temps dure une prestation ?","Comment annuler ou déplacer un rendez-vous ?","Prenez-vous les cartes bancaires ?"],
     services_titre="Prestations et tarifs", realisations_titre="Le salon", real_icon="scissors"),
@@ -120,7 +122,7 @@ THEMES = {
     bg="#f7f1e8", ink="#2b1d17", card="#ffffff", line="#e7dccd", main="#6b1f2a", accent="#6b1f2a", acct="#6b1f2a", oncta="#ffffff",
     dark_bg="#2b1d17", dark_card="#372720", dark_line="#4a362c", dacc="#e2b979", doncta="#2b1d17", hero_dark=False,
     icons=["fork","cup","leaf","star"], divider="line", style="soft", logo="round", price_mode="list", proof_dark=True, dacc_fixed=True, ld="Restaurant", illus="restaurant",
-    cta="Réserver une table", cta_link="#contact", besoin="Votre demande (date, heure, nombre de personnes)", photos=False,
+    champs=["date","heure","couverts"], cta="Réserver une table", cta_link="#contact", besoin="Votre demande (date, heure, nombre de personnes)", photos=False,
     etapes=[("Vous réservez","Par téléphone, par le lien de réservation ou avec le formulaire."),("Nous confirmons","Nous vous confirmons la table, ou vous proposons un autre créneau."),("Vous passez à table","Il ne reste qu'à profiter du repas.")],
     faq=["Quels sont vos horaires de service ?","Faut-il réserver ?","Accueillez-vous les groupes ?","Pouvez-vous m'indiquer les allergènes des plats ?","Quels moyens de paiement acceptez-vous ?"],
     services_titre="La carte", realisations_titre="La salle et l'assiette", real_icon="fork"),
@@ -130,7 +132,7 @@ THEMES = {
     bg="#fbf4e9", ink="#3a2414", card="#ffffff", line="#ecdcc4", main="#8a4b1c", accent="#8a4b1c", acct="#7a3f14", oncta="#ffffff",
     dark_bg="#3a2414", dark_card="#47301f", dark_line="#5a3f2b", dacc="#e9c48a", doncta="#3a2414", hero_dark=False,
     icons=["bread","cup","star","leaf"], divider="scallop", style="soft", logo="round", price_mode="list", proof_dark=True, dacc_fixed=True, ld="Bakery", illus="boulangerie",
-    cta="Commander", cta_link="#contact", besoin="Votre commande (produits, quantités, jour de retrait)", photos=False,
+    champs=["retrait"], cta="Commander", cta_link="#contact", besoin="Votre commande (produits, quantités, jour de retrait)", photos=False,
     etapes=[("Vous commandez","Par téléphone, avec le formulaire ou directement en boutique."),("Nous préparons","Nous préparons votre commande pour le jour convenu."),("Vous retirez en boutique","Aux horaires d'ouverture. Autres modalités : à confirmer avec la boutique.")],
     faq=["Quels sont vos horaires ?","Peut-on commander à l'avance (fêtes, événements) ?","Pouvez-vous m'indiquer les allergènes ?","Proposez-vous des produits adaptés (sans gluten, etc.) ?","Quels moyens de paiement acceptez-vous ?"],
     services_titre="Nos produits", realisations_titre="La boutique", real_icon="bread"),
@@ -140,7 +142,7 @@ THEMES = {
     bg="#f8f1f0", ink="#2f2027", card="#ffffff", line="#ecdde0", main="#7b3f5a", accent="#7b3f5a", acct="#7b3f5a", oncta="#ffffff",
     dark_bg="#2f2027", dark_card="#3b2a32", dark_line="#4d3842", dacc="#e7b8c8", doncta="#2f2027", hero_dark=False,
     icons=["scissors","drop","star","mirror"], divider="line", style="soft", logo="ring", price_mode="list", proof_dark=True, dacc_fixed=True, arch=True, ld="BeautySalon", illus="beaute",
-    cta="Prendre rendez-vous", cta_link="#contact", besoin="Votre demande (prestation, jour et heure souhaités)", photos=False,
+    champs=["prestation","date"], cta="Prendre rendez-vous", cta_link="#contact", besoin="Votre demande (prestation, jour et heure souhaités)", photos=False,
     etapes=[("Vous réservez","Par téléphone, par le lien de réservation ou avec le formulaire."),("Nous échangeons","Au salon, nous prenons le temps de comprendre ce que vous souhaitez."),("Vous repartez ravie ou ravi","Le résultat est validé avec vous avant de partir.")],
     faq=["Faut-il prendre rendez-vous ?","Quels sont vos tarifs ?","Combien de temps dure une prestation ?","Comment annuler ou déplacer un rendez-vous ?","Quels moyens de paiement acceptez-vous ?"],
     services_titre="Prestations et tarifs", realisations_titre="Le salon", real_icon="mirror"),
@@ -189,7 +191,7 @@ nav.main{display:flex;gap:26px}nav.main a{text-decoration:none;font-weight:600;f
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 26px;border-radius:%(rad)s;background:var(--accent);color:var(--oncta);font-weight:700;text-decoration:none;border:2px solid var(--accent);cursor:pointer;font-size:1rem;font-family:var(--body);transition:transform .15s ease,box-shadow .15s ease}
 .btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.18)}
 .btn.sec{background:transparent;color:var(--ink);border-color:var(--ink)}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--acct);outline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--acct);outline-offset:3px}
 .eyebrow{display:flex;align-items:center;gap:12px;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--acct);margin-bottom:14px}.eyebrow::after{content:"";height:1px;width:56px;background:currentColor;opacity:.6}
 .hero{padding:70px 0 80px;position:relative;overflow:hidden}.hero .wrap{display:grid;gap:40px;grid-template-columns:1.1fr .9fr;align-items:center}
 .hero>.wrap{position:relative;z-index:1}
@@ -233,12 +235,15 @@ ol.steps li::after{content:"";position:absolute;top:44px;left:calc(50%% + 44px);
 ol.steps li:last-child::after{display:none}
 details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px;margin-bottom:10px}summary{cursor:pointer;font-weight:600;min-height:44px;padding:10px 0;display:flex;align-items:center}
 form{display:grid;gap:14px;max-width:560px}label{font-weight:600;font-size:.95rem}
-input,textarea{width:100%%;min-height:48px;padding:12px;border-radius:10px;border:1px solid var(--line);font:inherit;background:#fff;color:#111}
+input,textarea,select{width:100%%;min-height:48px;padding:12px;border-radius:10px;border:1px solid var(--line);font:inherit;background:#fff;color:#111}
 .tbd{background:#fff3a8;color:#5a4a00;border-radius:6px;padding:1px 8px;font-size:.85em;font-weight:600}
 .honey{position:absolute;left:-9999px}
 .skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--accent);color:var(--oncta);padding:12px 16px;border-radius:8px;font-weight:700}.skip:focus{top:12px}
 footer{padding:30px 0 96px;font-size:.9rem;border-top:1px solid var(--line)}footer a{margin-right:18px;display:inline-block;min-height:32px}
-.callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;padding:10px;background:var(--bg);border-top:1px solid var(--line)}.callbar a{width:100%%}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:8px;padding:10px;background:var(--bg);border-top:1px solid var(--line)}.callbar a{flex:1;padding:0 12px}
+.ouvert{display:inline-flex;align-items:center;gap:8px;font-weight:600;margin:18px 0 0;font-size:.95rem}.ouvert[hidden]{display:none}.ouvert::before{content:"";width:9px;height:9px;border-radius:50%%;background:#9aa0a6}.ouvert.on::before{background:#2fb35a;box-shadow:0 0 0 4px color-mix(in srgb,#2fb35a 25%%,transparent)}
+.ba{position:relative}.ba .duo{position:relative;aspect-ratio:3/2;overflow:hidden}.ba .duo img{position:absolute;inset:0;width:100%%;height:100%%;object-fit:cover;aspect-ratio:auto}.ba .apres{clip-path:inset(0 0 0 var(--p,50%%))}.ba .duo::after{content:"";position:absolute;top:0;bottom:0;left:var(--p,50%%);width:3px;margin-left:-1px;background:#fff;box-shadow:0 0 8px rgba(0,0,0,.4);pointer-events:none}.ba .lbl{position:absolute;top:10px;z-index:2;background:rgba(0,0,0,.6);color:#fff;font-size:.8rem;font-weight:700;padding:3px 10px;border-radius:99px}.ba .lbl.a{left:10px}.ba .lbl.b{right:10px}.ba input{position:absolute;inset:0;z-index:3;width:100%%;height:100%%;margin:0;opacity:0;cursor:ew-resize}.ba input:focus-visible+.lbl{outline:3px solid var(--accent)}
+.menu-jour{border:2px solid var(--accent)}.menu-jour ul{list-style:none;padding:0;margin:10px 0}.menu-jour li{padding:6px 0;border-bottom:1px dashed var(--line)}.menu-jour .prix{font-size:1.4rem;font-weight:800;color:var(--acct)}
 table{border-collapse:collapse}td{padding:4px 18px 4px 0;vertical-align:top}
 .js .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}.js .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:no-preference){.hero .wrap>*{animation:rise .7s ease both}.hero .wrap>*:nth-child(2){animation-delay:.12s}h1 .m>span{transform:translateY(105%%);animation:monte .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*80ms + 120ms)}.lum{animation:respire 9s ease-in-out infinite alternate}.piste{animation:file 32s linear infinite}}
@@ -248,7 +253,8 @@ table{border-collapse:collapse}td{padding:4px 18px 4px 0;vertical-align:top}
 @media(max-width:860px){.grain{display:none}.v-plein{min-height:auto}.v-plein .visual:has(img){position:relative;inset:auto;margin-top:28px}.v-plein .visual:has(img)::after{display:none}.v-plein .visual img{height:auto;aspect-ratio:4/3;border-radius:14px}.v-plein .visual svg{opacity:.1;width:80%%;right:-25%%}nav.main{display:none}.hero .wrap{grid-template-columns:1fr}.hero{padding:44px 0 56px}ol.steps li::after{display:none}section{padding:52px 0}}
 @media(max-width:720px){.callbar{display:flex}.top .btn{display:none}.badge{left:8px}}
 """
-JS = """<script>(function(){var d=document.documentElement;if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.className+=' js';var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});document.querySelectorAll('.rv').forEach(function(n){io.observe(n)});if(!matchMedia('(pointer:fine)').matches)return;var h=document.querySelector('.hero'),l=document.querySelector('.lum');if(h&&l)h.addEventListener('pointermove',function(ev){var r=h.getBoundingClientRect();l.style.setProperty('--lx',(35+(ev.clientX-r.left)/r.width*55)+'%');l.style.setProperty('--ly',(20+(ev.clientY-r.top)/r.height*55)+'%')});document.querySelectorAll('.card').forEach(function(c){c.addEventListener('pointermove',function(ev){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(ev.clientX-r.left)+'px');c.style.setProperty('--my',(ev.clientY-r.top)+'px')})})})();</script>"""
+JS = """<script>(function(){var J=["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"];function f(m){var h=Math.floor(m/60),n=m%60;return h+"h"+(n?("0"+n).slice(-2):"")}document.querySelectorAll(".ouvert").forEach(function(el){var H=JSON.parse(el.getAttribute("data-h")),t;try{t=new Date(new Date().toLocaleString("en-US",{timeZone:"Europe/Paris"}))}catch(x){t=new Date()}var j=(t.getDay()+6)%7,m=t.getHours()*60+t.getMinutes(),a=H[j];if(a===undefined)return;var txt="",on=false;if(a==="rdv")txt="Aujourd’hui : sur rendez-vous";else{for(var i=0;i<a.length;i++)if(m>=a[i][0]&&m<a[i][1]){on=true;txt="Ouvert maintenant · jusqu’à "+f(a[i][1])}if(!on){for(var k=0;k<8&&!txt;k++){var dd=(j+k)%7,b=H[dd];if(b===undefined)break;if(b==="rdv"||!b.length)continue;for(var i2=0;i2<b.length;i2++)if(k>0||b[i2][0]>m){txt="Fermé · ouvre "+(k==0?"à ":k==1?"demain à ":J[(dd+1)%7]+" à ")+f(b[i2][0]);break}}if(!txt)txt="Fermé actuellement"}}el.textContent=txt;el.classList.toggle("on",on);el.hidden=false});document.querySelectorAll(".ba input").forEach(function(r){r.addEventListener("input",function(){r.parentNode.style.setProperty("--p",r.value+"%")})})})();
+(function(){var d=document.documentElement;if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.className+=' js';var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});document.querySelectorAll('.rv').forEach(function(n){io.observe(n)});if(!matchMedia('(pointer:fine)').matches)return;var h=document.querySelector('.hero'),l=document.querySelector('.lum');if(h&&l)h.addEventListener('pointermove',function(ev){var r=h.getBoundingClientRect();l.style.setProperty('--lx',(35+(ev.clientX-r.left)/r.width*55)+'%');l.style.setProperty('--ly',(20+(ev.clientY-r.top)/r.height*55)+'%')});document.querySelectorAll('.card').forEach(function(c){c.addEventListener('pointermove',function(ev){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(ev.clientX-r.left)+'px');c.style.setProperty('--my',(ev.clientY-r.top)+'px')})})})();</script>"""
 
 def build_css(t, ident):
     c = ident.get("couleurs", {})
@@ -310,7 +316,15 @@ def proof_html(ident, t):
     typ = ident["_type"]; c1 = ident.get("couleurs", {}).get("accent", t["accent"])
     real = ident.get("realisations") or []
     if real:
-        cards = "".join(f'<figure class="tile rv">{"<img src=\"" + e(r["photo"]) + "\" alt=\"" + e(r.get("alt", r.get("legende",""))) + "\" loading=\"lazy\" width=\"600\" height=\"400\">" if r.get("photo") else ""}<figcaption>{e(r.get("legende",""))}</figcaption></figure>' for r in real)
+        def tuile(r):
+            if r.get("avant") and r.get("photo"):
+                alt = e(r.get("alt", r.get("legende", "")))
+                return (f'<figure class="tile ba rv"><div class="duo"><img src="{e(r["avant"])}" alt="Avant : {alt}" loading="lazy" width="600" height="400">'
+                        f'<img class="apres" src="{e(r["photo"])}" alt="Après : {alt}" loading="lazy" width="600" height="400">'
+                        f'<input type="range" min="0" max="100" value="50" aria-label="Comparer avant et après"><span class="lbl a">Avant</span><span class="lbl b">Après</span></div>'
+                        f'<figcaption>{e(r.get("legende",""))}</figcaption></figure>')
+            return None
+        cards = "".join(tuile(r) or f'<figure class="tile rv">{"<img src=\"" + e(r["photo"]) + "\" alt=\"" + e(r.get("alt", r.get("legende",""))) + "\" loading=\"lazy\" width=\"600\" height=\"400\">" if r.get("photo") else ""}<figcaption>{e(r.get("legende",""))}</figcaption></figure>' for r in real)
     else:
         cards = "".join(f'<figure class="tile rv"><div class="ph">{icon(t["real_icon"], 44)}</div><figcaption>{tbd("photo réelle " + str(k) + " (accord du client avant publication)")}</figcaption></figure>' for k in (1, 2, 3))
     out = sec_head(2, t.get("proof_label", t["realisations_titre"]), e(t["realisations_titre"])) + f'<div class="grid">{cards}</div>'
@@ -327,6 +341,58 @@ def proof_html(ident, t):
         g = ident.get("garanties") or []
         out += '<h3 style="margin-top:28px">Garanties et assurances</h3>' + ("<ul>" + "".join(f"<li>{e(x)}</li>" for x in g) + "</ul>" if g else f'<p>{tbd("assurance décennale / RC pro (document fourni par le client)")}</p>')
     return out
+
+JOURS = ["lun", "mar", "mer", "jeu", "ven", "sam", "dim"]
+def horaires_data(ident):
+    """Horaires -> {jour 0-6: [[début, fin] en minutes] | "rdv"}. Un jour non renseigné ou illisible reste inconnu (pas de badge ce jour-là)."""
+    out = {}
+    for k, v in (ident.get("horaires") or {}).items():
+        if not v: continue
+        ks = [JOURS.index(x[:3]) for x in re.findall(r"[a-zé]+", k.lower()) if x[:3] in JOURS]
+        if not ks: continue
+        if len(ks) == 2 and re.search(r"[-–—]|\bau\b|\bà\b", k.lower()): ks = list(range(ks[0], ks[1] + 1))
+        t = v.lower().replace(" ", "").replace(":", "h")
+        if "ferm" in t: val = []
+        elif "rendez" in t or "rdv" in t: val = "rdv"
+        else:
+            val = [[int(a) * 60 + int(b or 0), int(c) * 60 + int(d or 0)] for a, b, c, d in re.findall(r"(\d{1,2})h(\d{2})?(?:-|–|—|à|a)(\d{1,2})h?(\d{2})?", t)]
+            if not val: continue
+        for j in ks: out[j] = val
+    return out
+
+def ouvert_html(ident):
+    h = horaires_data(ident)
+    return f"<p class=\"ouvert\" data-h='{json.dumps(h)}' hidden></p>" if h else ""
+
+def wa_link(ident):
+    w = digits(ident.get("whatsapp"))
+    if not w: return ""
+    if w.startswith("0"): w = "33" + w[1:]
+    return "https://wa.me/" + w.lstrip("+")
+
+def champs_html(ident, t):
+    out = ""
+    srv = [s_["nom"] for s_ in (ident.get("services") or []) if s_.get("nom")]
+    for c in t.get("champs", []):
+        if c == "prestation" and srv:
+            out += '<div><label for="prestation">Prestation</label><select id="prestation" name="prestation"><option value="">Choisir…</option>' + "".join(f"<option>{e(x)}</option>" for x in srv) + "<option>Autre</option></select></div>"
+        elif c == "commune" and ident.get("zone"):
+            out += '<div><label for="commune">Commune du chantier</label><select id="commune" name="commune"><option value="">Choisir…</option>' + "".join(f"<option>{e(x)}</option>" for x in ident["zone"]) + "<option>Autre</option></select></div>"
+        elif c in ("date", "retrait"):
+            out += f'<div><label for="date">{"Jour de retrait" if c == "retrait" else "Date souhaitée"}</label><input id="date" name="date" type="date"></div>'
+        elif c == "heure":
+            out += '<div><label for="heure">Heure souhaitée</label><input id="heure" name="heure" type="time"></div>'
+        elif c == "couverts":
+            out += '<div><label for="couverts">Nombre de personnes</label><input id="couverts" name="couverts" type="number" min="1" max="99" inputmode="numeric"></div>'
+    return out
+
+def menu_html(ident):
+    m = ident.get("menu_du_jour") or {}
+    plats = [p for p in (m.get("plats") or []) if p]
+    if not plats: return ""
+    return (f'<div class="card menu-jour rv" style="margin-bottom:22px">{icon("fork", 30)}<h3>{e(m.get("titre") or "Menu du jour")}</h3>'
+            + (f'<small>{e(m["date"])}</small>' if m.get("date") else "") + "<ul>" + "".join(f"<li>{e(p)}</li>" for p in plats) + "</ul>"
+            + (f'<div class="prix">{e(m["prix"])}</div>' if m.get("prix") else "") + "</div>")
 
 def hours_html(ident):
     h = {j: v for j, v in (ident.get("horaires") or {}).items() if v}
@@ -396,6 +462,10 @@ def build_index(ident, t):
     if ident.get("devis_gratuit") is True: reass.append("Devis gratuit")
     reass_html = "".join(f'<span>{icon("check", 18)}{r}</span>' for r in reass) or f'<span>{tbd("une ligne de réassurance vraie (zone, ancienneté, garantie, délai)")}</span>'
     cta_label = ident.get("cta_libelle") or t["cta"]; cta_link = ident.get("reservation_url") or t["cta_link"]
+    wa = wa_link(ident); ouv = ouvert_html(ident)
+    wa_btn = f'<a class="btn sec" href="{e(wa)}" rel="noopener">{icon("chat", 18)} WhatsApp</a>' if wa else ""
+    bar2 = (f'<a class="btn sec" href="{e(wa)}" rel="noopener">WhatsApp</a>' if wa else
+            f'<a class="btn sec" href="{e(ident["reservation_url"])}" rel="noopener">{e(cta_label)}</a>' if ident.get("reservation_url") else "")
     sous = e(ident["distinction"]) if ident.get("distinction") else tbd("une phrase vraie qui distingue le client")
     adresse = e(ident["adresse"]) if ident.get("adresse") else tbd("adresse")
     itin = f'<a href="https://www.openstreetmap.org/search?query={e((ident.get("adresse") or "").replace(" ","+"))}" rel="noopener">Itinéraire / voir sur la carte</a>' if ident.get("adresse") else ""
@@ -423,24 +493,24 @@ def build_index(ident, t):
     body = f'''{bandeau}{header(ident, t, tel)}
 <main id="main">
 <section class="{hero_cls}"><div class="lum" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div><div class="wrap"><div class="txt"><div class="eyebrow">{e(activite) if activite else "Métier"}{" · " + e(ville) if ville else ""}</div><h1>{h1}</h1><p class="lead">{sous}</p>
-<div class="cta-row"><a class="btn" href="{e(cta_link)}">{e(cta_label)}</a><a class="btn sec" href="{telhref}">{icon("phone", 18)} {tel_aff}</a></div>
-<div class="reass">{reass_html}</div></div><div class="visual">{visual}{badge}</div></div></section>{marquee or sep}
-<section id="services"><div class="wrap">{sec_head(1, t["services_titre"], e(t["services_titre"]))}<div class="grid">{services_html(ident, t)}</div></div></section>
+<div class="cta-row"><a class="btn" href="{e(cta_link)}">{e(cta_label)}</a><a class="btn sec" href="{telhref}">{icon("phone", 18)} {tel_aff}</a>{wa_btn}</div>
+<div class="reass">{reass_html}</div>{ouv}</div><div class="visual">{visual}{badge}</div></div></section>{marquee or sep}
+<section id="services"><div class="wrap">{sec_head(1, t["services_titre"], e(t["services_titre"]))}{menu_html(ident)}<div class="grid">{services_html(ident, t)}</div></div></section>
 <section id="preuve" class="{'dark' if t['proof_dark'] else ''}"><div class="wrap">{proof_html(ident, t)}</div></section>
 <section id="etapes"><div class="wrap">{sec_head(3, "Déroulé", "Comment ça se <em>passe</em>")}<ol class="steps">{etapes}</ol></div></section>
 <section id="contact" class="dark"><div class="wrap">{sec_head(4, "Contact", "Nous <em>contacter</em>")}<div class="grid"><div class="rv">
-<p>{icon("pin", 20)} <b>Adresse</b><br>{adresse}<br>{itin}</p><p>{icon("phone", 20)} <b>Téléphone</b><br><a href="{telhref}">{tel_aff}</a></p><p><b>E-mail</b><br>{mail}</p><p>{reseaux}</p><h3>Horaires</h3>{hours_html(ident)}</div>
+<p>{icon("pin", 20)} <b>Adresse</b><br>{adresse}<br>{itin}</p><p>{icon("phone", 20)} <b>Téléphone</b><br><a href="{telhref}">{tel_aff}</a>{f'<br><a href="{e(wa)}" rel="noopener">Écrire sur WhatsApp</a>' if wa else ""}</p><p><b>E-mail</b><br>{mail}</p><p>{reseaux}</p><h3>Horaires</h3>{ouv.replace('class="ouvert"', 'class="ouvert" style="margin:0 0 12px"')}{hours_html(ident)}</div>
 <div class="rv"><h3>Écrivez-nous</h3>
 <form name="demande" method="POST" action="merci.html" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data"><input type="hidden" name="form-name" value="demande">
 <p class="honey"><label>Ne pas remplir <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
 <div><label for="nom">Votre nom</label><input id="nom" name="nom" autocomplete="name" required></div>
 <div><label for="tel">Votre téléphone</label><input id="tel" name="telephone" type="tel" autocomplete="tel" required></div>
-<div><label for="besoin">{e(t["besoin"])}</label><textarea id="besoin" name="message" rows="4" required></textarea></div>{photos_field}
+<div><label for="besoin">{e(t["besoin"])}</label><textarea id="besoin" name="message" rows="4" required></textarea></div>{champs_html(ident, t)}{photos_field}
 <button class="btn" type="submit">{e(cta_label)}</button>
 <small>Vos données servent uniquement à répondre à votre demande. <a href="confidentialite.html">En savoir plus</a></small></form></div></div></div></section>
 <section id="faq"><div class="wrap">{sec_head(5, "FAQ", "Questions <em>fréquentes</em>")}{faq_html(ident, t)}</div></section>
 </main>{footer(ident)}
-<div class="callbar"><a class="btn" href="{telhref}">Appeler {tel_aff}</a></div>'''
+<div class="callbar"><a class="btn" href="{telhref}">{"Appeler" if bar2 else "Appeler " + tel_aff}</a>{bar2}</div>'''
     return page(ident, t, title, desc, body, f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>')
 
 def build_legal(ident, t):
@@ -531,6 +601,7 @@ def prepare_photo(ident, ident_path, out):
         ident["photo_accueil"] = _compress(ident["photo_accueil"], ident_path, out, "accueil.jpg", 1600)
     for i, r in enumerate(ident.get("realisations") or []):
         if r.get("photo"): r["photo"] = _compress(r["photo"], ident_path, out, f"realisation-{i+1}.jpg", 1200)
+        if r.get("avant"): r["avant"] = _compress(r["avant"], ident_path, out, f"realisation-{i+1}-avant.jpg", 1200)
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
