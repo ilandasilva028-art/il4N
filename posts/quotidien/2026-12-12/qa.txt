@@ -4,8 +4,8 @@
 ✅ Durée 10-18 s — 15.00 s
 ✅ Son présent — 
 ✅ Loudness -14 LUFS (±1) — -14.0 LUFS
-✅ Crête ≤ -1 dBTP — -1.9 dBTP
+✅ Crête ≤ -1 dBTP — -1.7 dBTP
 ✅ Aucune image noire > 0,15 s — aucune
 ✅ Pas d'image figée > 2,5 s (hors fin) — aucune
-✅ Voix = texte (erreur ≤ 5 %) — 0 % · entendu : Votre menu, il donne vraiment faim ou il ressemble à ça, même menu, pas le même effet.  39 euros, prêt à imprimer.  Et vous validez avant de payer. Écrivez-moi 
+✅ Voix = texte (erreur ≤ 5 %) — 3 % · entendu : Votre menu, il donne vraiment faim ou il ressemble à ça.  Même menu, pas le même effet.  39 euros prêt à imprimer et vous valider avant de payer.  Écrivez-moi e
 SCORE 10/10

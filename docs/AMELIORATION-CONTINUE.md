@@ -67,3 +67,26 @@ Même phrase (27 mots), 2 prises par réglage, mesurées avec Whisper et une ana
 
 → **B retenue par défaut** (`voix/ref_v2.wav`), en attendant l'avis d'Ilan à l'oreille (fichiers dans `posts/voix-essais/`) et surtout un nouvel enregistrement de référence.
 Note : Whisper écrit « fin » pour « faim » (même son en français) : ce n'est pas une erreur de la voix.
+
+## 7. Voix dynamique (12/12/2026) — nouvelle méthode par défaut
+Demande d'Ilan : « une voix plus dynamique ». Ce qui rendait la voix plate :
+1. **une seule prise entière** à réglage calme (0,55 / 0,5) ;
+2. le calage **ralentissait** les phrases courtes (jusqu'à 0,94×) pour remplir chaque plan.
+
+Nouvelle méthode (testée sur la vidéo du 12/12, QA 10/10) :
+- **une prise par phrase**, réglage énergique `exaggeration 0.85-0.9`, `cfg_weight 0.3`, `temperature 0.65-0.8`, 4 graines par phrase ;
+- les phrases très courtes (« Ou il ressemble à ça ? », « Écrivez-moi en privé ! ») dérapent plus souvent à haute énergie : en générer plus, à 0,75 / 0,4 si besoin ;
+- choix automatique : mots exacts (Whisper) d'abord, puis la plus grande variation de hauteur et le débit le plus rapide ;
+- calage `audio/vo_sync_dyn.py` : **jamais ralenti**, accéléré seulement si la phrase déborde (max 1,15) ;
+- traitement : coupe-bas 90 Hz, −2,5 dB à 230 Hz, +3,5 dB à 3,2 kHz, compression 4:1.
+
+À ne pas faire (testé) : accélérer tout à 1,06× (le « il » disparaît) ; EQ très brillante + de-esser (« effet » devient « essai »).
+
+| | Ancienne voix (calme) | Nouvelle voix (dynamique) |
+|---|---|---|
+| Plage de hauteur (10-90 %) | 5,8 demi-tons | **7,6 demi-tons (+31 %)** |
+| Débit | 2,4 mots/s | **2,9 mots/s (+20 %)** |
+| Temps de voix pour le même texte | 13,5 s | **11,2 s** |
+| Transcription | juste | juste |
+
+Écoute comparée : `posts/quotidien/2026-12-12/voix_avant_apres.m4a` (ancienne, puis nouvelle).
