@@ -1,6 +1,8 @@
 # Contrôle qualité automatique d'une vidéo il4n Studio (avant livraison).
 # Usage : /home/user/tts-env/bin/python docs/qa_video.py final.mp4 "texte exact de la voix" [--no-voice]
 # Vérifie : format, durée, son, loudness, images noires/figées, voix = texte (Whisper), et affiche un score.
+# Rythme (ajouté le 12/12, demande « plus dynamique ») : pas de passage quasi immobile > 1,5 s (hors fin),
+# voix qui démarre avant 0,6 s, aucun blanc > 0,9 s entre deux mots, débit ≥ 2,5 mots/s.
 import sys, json, re, subprocess, unicodedata
 
 def run(cmd):
@@ -10,7 +12,14 @@ def norm(s):
     s = unicodedata.normalize("NFD", s.lower())
     s = "".join(c for c in s if unicodedata.category(c) != "Mn")
     s = re.sub(r"[^a-z0-9 ]", " ", s)
-    return s.split()
+    # homophones français : Whisper ne peut pas les distinguer à l'oreille (validez/valider/validé, faim/fin)
+    HOMO = {"fin": "faim", "prets": "pret", "imprime": "imprimer", "imprimes": "imprimer"}
+    out = []
+    for w in s.split():
+        w = HOMO.get(w, w)
+        if len(w) > 4 and re.search(r"(ez|er|ee|es)$", w): w = w[:-2] + "e"
+        out.append(w)
+    return out
 
 def wer(ref, hyp):
     r, h = norm(ref), norm(hyp)
@@ -52,14 +61,25 @@ fr = run(["ffmpeg", "-hide_banner", "-i", f, "-vf", "freezedetect=n=0.002:d=2.5"
 frz = re.findall(r"freeze_start: ([\d.]+)", fr)
 frz_mid = [x for x in frz if float(x) < dur - 3.5]           # la carte de fin peut tenir
 checks.append(("Pas d'image figée > 2,5 s (hors fin)", not frz_mid, ", ".join(frz_mid[:5]) or "aucune"))
+sl = run(["ffmpeg", "-hide_banner", "-i", f, "-vf", "freezedetect=n=0.01:d=1.5", "-an", "-f", "null", "-"])
+slow = [x for x in re.findall(r"freeze_start: ([\d.]+)", sl) if float(x) < dur - 3.0]
+checks.append(("Rythme : rien de quasi immobile > 1,5 s (hors fin)", not slow, ", ".join(slow[:5]) or "aucun"))
 if not novoice and script:
     from faster_whisper import WhisperModel
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f, "-vn", "-ac", "1", "-ar", "16000", "/tmp/qa_audio.wav"])
     m = WhisperModel("small", device="cpu", compute_type="int8")
-    segs, _ = m.transcribe("/tmp/qa_audio.wav", language="fr", beam_size=5)
-    hyp = " ".join(s.text for s in segs)
+    segs, _ = m.transcribe("/tmp/qa_audio.wav", language="fr", beam_size=5, word_timestamps=True)
+    segs = list(segs); hyp = " ".join(s.text for s in segs)
+    W = [w for s in segs for w in s.words]
     e = wer(spell(script), spell(hyp))
     checks.append(("Voix = texte (erreur ≤ 5 %)", e <= 0.05, f"{e*100:.0f} % · entendu : {hyp.strip()[:160]}"))
+    if W:
+        t0 = W[0].start; gaps = [(W[i + 1].start - W[i].end, W[i].end) for i in range(len(W) - 1)]; gmax = max(gaps or [(0, 0)])
+        speak = sum(w.end - w.start for w in W) + sum(g for g, _ in gaps if g < 0.35)
+        rate = len(norm(script)) / max(0.1, speak)
+        checks.append(("Accroche : voix avant 0,6 s", t0 <= 0.6, f"{t0:.2f} s"))
+        checks.append(("Aucun blanc > 0,9 s dans la voix", gmax[0] <= 0.9, f"plus long {gmax[0]:.2f} s à {gmax[1]:.1f} s"))
+        checks.append(("Débit ≥ 2,5 mots/s", rate >= 2.5, f"{rate:.2f} mots/s"))
 ok = sum(1 for _, b, _ in checks if b)
 for name, b, info in checks: print(("✅" if b else "❌"), name, "—", info)
 print(f"SCORE {ok}/{len(checks)}")

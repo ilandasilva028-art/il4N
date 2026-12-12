@@ -29,7 +29,7 @@ Mis à jour le 11/12/2026. Lu par la tâche « Vidéo du jour » en plus de `doc
    - « Une couleur change tout » (1 métier par épisode).
 3. **Appel à commenter un mot-clé** une fois sur deux (« Commente CARTE »), en plus de « Écrivez-moi en privé ». Ilan répond en privé avec la maquette ou les prix.
 4. **Accroches qui piquent** (sans mentir) : « Votre menu fait fuir ? », « L'erreur que je vois sur trop de vitrines », « 3 secondes pour convaincre ».
-5. **Contrôle qualité automatique** avant toute livraison : `docs/qa_video.py final.mp4 "texte de la voix"` doit afficher **SCORE 10/10** (format, 60 i/s, durée, son, −14 LUFS, crête, aucune image noire, aucune image figée hors fin, voix = texte). Sinon on corrige et on relance.
+5. **Contrôle qualité automatique** avant toute livraison : `docs/qa_video.py final.mp4 "texte de la voix"` doit afficher **SCORE 14/14** (format, 60 i/s, durée, son, −14 LUFS, crête, aucune image noire, aucune image figée hors fin, voix = texte, et depuis le 12/12 le rythme : rien d immobile > 1,5 s, voix avant 0,6 s, aucun blanc > 0,9 s, débit ≥ 2,5 mots/s). Sinon on corrige et on relance.
 
 ## 3. La voix
 **Constat** : le clone vient d'un enregistrement improvisé de 67 s (téléphone, volume faible −32 dB, hésitations « voilà »). Le clone reproduit ce ton hésitant. Les essais du 11/12 comparent l'ancienne référence et une référence nettoyée (`voix/tests/`).

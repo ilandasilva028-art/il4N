@@ -28,12 +28,23 @@ Lu chaque matin par la tâche planifiée « Vidéo du jour il4n Studio ». Mis �
 ## 3. Production (identique pour chaque jour)
 - Pipeline motion-reel du dépôt. **Modèles à copier** : `video-premiere-annee/` (univers or/nuit, comète, cartes flottantes, sous-titres) et `video-site-noel/` (prix barré + compteur, tampon, téléphone, guirlande). `pub-menu-fetes/` pour l'avant/après menu.
 - 9:16, 1080×1920, 60 i/s, 10-18 s, −14 LUFS, voix devant (`mix.mjs --music-db -4 --sfx-db -2 --vo-db 4`).
-- Voix : clone d'Ilan (`/home/user/tts-env`, référence `voix/ref_v2.wav`). **Méthode dynamique (depuis le 12/12)** : une prise par phrase à `exaggeration 0.85-0.9`, `cfg_weight 0.3`, 4 graines, garder la prise juste mot pour mot (Whisper) la plus vivante ; chiffres écrits en lettres. Calage : `audio/vo_sync_dyn.py <6 prises>` (jamais ralenti, max 1,15). Détails et pièges : `docs/AMELIORATION-CONTINUE.md` §7.
+- Voix, **dans cet ordre de priorité** :
+  1. **La vraie voix d'Ilan** : si `posts/quotidien/<date>/voix_ilan.*` existe (mémo vocal du téléphone), l'utiliser : nettoyage (`highpass=90, afftdn, compression 4:1, loudnorm`), découpe par phrase avec Whisper, calage `vo_sync_dyn.py`.
+  2. **Bibliothèque** `voix/bibliotheque/` pour les phrases qui reviennent (« Écrivez-moi en privé ! »…) : ne jamais les régénérer.
+  3. **Clone dynamique** pour le reste : `/home/user/tts-env/bin/python docs/voix_auto.py phrases.txt <film>/voix/dyn` (une phrase par ligne, chiffres en lettres). Le script réécoute chaque prise et recommence jusqu'à ce qu'elle soit exacte, puis garde la plus vivante. Phrase en échec après 9 essais → la reformuler (plus longue, mots simples). Calage : `audio/vo_sync_dyn.py <prises>` (jamais ralenti, max 1,15). Détails : `docs/AMELIORATION-CONTINUE.md` §7.
+- **Script de la veille** : chaque jour, écrire le texte du LENDEMAIN dans `posts/quotidien/<demain>/script.txt` (une phrase par ligne, ≤ 30 mots, à lire à voix haute en 12 s) pour qu'Ilan puisse l'enregistrer s'il le souhaite.
 - Sous-titres : `audio/subs_make.py` (groupes de 2-4 mots, mot clé en or, y ≈ 1450, corrections manuelles si Whisper se trompe).
 - Contrôle : planches contact + téléphone, **au moins 2 tours**, aucun cadre vide au début d'un plan, rien d'important dans les 250 px du haut ni les 430 px du bas, transcription Whisper du mix = texte exact, ffprobe.
 - Fin : « Écrivez-moi en privé ↗ » tenue ≥ 1,5 s après la voix. Une vidéo sur deux : ajouter « Commente [MOT] » (mot-clé lié au sujet) dans la légende.
 - **Plans réels** : si `assets/plans-reels/` contient des plans d'Ilan (mains, écran, ville), en mettre au moins 1 par vidéo, de préférence dans les 2 premières secondes.
-- **Contrôle final obligatoire** : `/home/user/tts-env/bin/python docs/qa_video.py final.mp4 "texte exact de la voix"` doit afficher SCORE 10/10. Sinon corriger et relancer (3 essais max, puis livrer la meilleure version en le disant).
+- **Dynamique (règles fixes depuis le 12/12)** :
+  - accroche **visuelle ET vocale dans la première demi-seconde** (pas d'intro, pas de logo au début) ;
+  - **un changement visible toutes les 1,5 s maximum** (nouveau plan, zoom, carte qui entre, mot qui frappe) ;
+  - **aucun blanc de plus de 0,9 s** dans la voix : la phrase suivante peut démarrer un peu avant son plan (J-cut) ;
+  - débit ≥ 2,5 mots/s, phrases de 3 à 7 mots, une idée par phrase ;
+  - un son (whoosh, pop, tick) sur chaque entrée importante, pas plus de 1 par demi-seconde.
+- **Humain / réel** : au moins un élément vrai par vidéo dès qu'il existe (plan filmé par Ilan, capture d'écran réelle du site, vrai avis client autorisé, photo d'un vrai travail livré). Jamais de faux client ni de faux visage généré.
+- **Contrôle final obligatoire** : `/home/user/tts-env/bin/python docs/qa_video.py final.mp4 "texte exact de la voix"` doit afficher **SCORE 14/14** (le contrôle vérifie aussi le rythme : rien d'immobile > 1,5 s, voix avant 0,6 s, aucun blanc > 0,9 s, débit ≥ 2,5 mots/s). Sinon corriger et relancer (3 essais max, puis livrer la meilleure version en le disant).
 - Lire aussi `docs/AMELIORATION-CONTINUE.md` (veille, séries, voix, boucle d'apprentissage).
 
 ## 4. Légendes (un fichier `legendes.md` par jour)
