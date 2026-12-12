@@ -65,6 +65,12 @@ def illus(typ, c1, c2):
         return f'''<svg viewBox="0 0 520 380" role="img" aria-label="Illustration de boutique"><rect x="40" y="110" width="440" height="230" rx="6" fill="#f4ead8"/>{stripes}<path d="M60 116q25 26 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0" fill="{c1}"/>
 <rect x="80" y="170" width="190" height="130" rx="6" fill="#cfe0d4"/><rect x="300" y="170" width="140" height="170" rx="6" fill="{c2}"/><circle cx="420" cy="260" r="7" fill="#f4ead8"/>
 <path d="M100 210h150M100 250h150" stroke="#9fb9a8" stroke-width="5"/><rect x="110" y="190" width="26" height="20" fill="{c2}"/><rect x="170" y="230" width="26" height="20" fill="{c1}"/><rect x="40" y="340" width="440" height="10" fill="#b9a98c"/></svg>'''
+    if typ == "association":
+        rows = "".join(f'<path d="M{20+i*30} 372 L{120+i*14} 300" stroke="{c1}" stroke-width="5" stroke-opacity=".{4+i%4}" fill="none" stroke-linecap="round"/>' for i in range(16))
+        return f'''<svg viewBox="0 0 520 380" role="img" aria-label="Illustration d'un village et de son clocher"><circle cx="400" cy="92" r="46" fill="{c2}" opacity=".9"/><path d="M0 300q130-70 260-30t260-40v150H0z" fill="#e6dccb"/>{rows}
+<rect x="96" y="178" width="92" height="124" fill="#f5ede0"/><path d="M84 182l58-46 58 46z" fill="{c1}"/><rect x="122" y="236" width="40" height="66" rx="20" fill="{c1}"/>
+<rect x="228" y="120" width="56" height="182" fill="#efe4d2"/><path d="M220 124l36-62 36 62z" fill="{c2}"/><circle cx="256" cy="162" r="14" fill="#fff" stroke="{c1}" stroke-width="4"/><path d="M256 154v8l6 4" stroke="{c1}" stroke-width="3" fill="none"/><rect x="244" y="206" width="24" height="34" rx="12" fill="{c1}" opacity=".85"/>
+<rect x="320" y="206" width="104" height="96" fill="#f5ede0"/><path d="M310 210l62-44 62 44z" fill="{c1}" opacity=".9"/><rect x="346" y="244" width="30" height="58" rx="15" fill="{c2}"/><rect x="0" y="302" width="520" height="12" fill="{c1}" opacity=".25"/></svg>'''
     if typ == "restaurant":
         return f'''<svg viewBox="0 0 520 380" role="img" aria-label="Illustration de table"><rect x="40" y="250" width="440" height="22" rx="4" fill="{c2}"/><path d="M80 272v90M440 272v90" stroke="{c2}" stroke-width="10"/>
 <ellipse cx="260" cy="236" rx="110" ry="22" fill="#fff"/><ellipse cx="260" cy="230" rx="78" ry="14" fill="#f3e6d3"/><path d="M215 222q45 -40 90 0" fill="{c1}" opacity=".85"/>
@@ -146,11 +152,21 @@ THEMES = {
     etapes=[("Vous réservez","Par téléphone, par le lien de réservation ou avec le formulaire."),("Nous échangeons","Au salon, nous prenons le temps de comprendre ce que vous souhaitez."),("Vous repartez ravie ou ravi","Le résultat est validé avec vous avant de partir.")],
     faq=["Faut-il prendre rendez-vous ?","Quels sont vos tarifs ?","Combien de temps dure une prestation ?","Comment annuler ou déplacer un rendez-vous ?","Quels moyens de paiement acceptez-vous ?"],
     services_titre="Prestations et tarifs", realisations_titre="Le salon", real_icon="mirror"),
+ "association": dict(
+    fonts=[("Fraunces",500,"fraunces-latin-500-normal"),("Fraunces",700,"fraunces-latin-700-normal"),("Fraunces",600,"fraunces-latin-600-italic","italic"),("Jost",400,"jost-latin-400-normal"),("Jost",500,"jost-latin-500-normal"),("Jost",600,"jost-latin-600-normal")],
+    body="Jost", head="Fraunces", upper=False,
+    bg="#f6efe3", ink="#25223f", card="#fffaf2", line="#e3d6bf", main="#3d3a78", accent="#b9501f", acct="#a4461a", oncta="#ffffff",
+    dark_bg="#2a2857", dark_card="#34316a", dark_line="#46438a", dacc="#f0b27a", doncta="#25223f", hero_dark=False,
+    icons=["star","chat","leaf","pin"], divider="line", style="soft", logo="round", price_mode="list", proof_dark=True, dacc_fixed=True, ld="Organization", illus="association", illus_c2="#e9a23b", proof_label="Ils en parlent",
+    champs=["activite","motif"], cta="Nous rejoindre", cta_link="#contact", besoin="Votre message (activité qui vous intéresse, questions…)", photos=False,
+    etapes=[("Vous nous écrivez","Par téléphone, par message ou avec le formulaire : dites-nous ce qui vous intéresse."),("Vous venez essayer","Une séance ou une rencontre pour découvrir l'association, sans engagement. Modalités : à confirmer avec le bureau."),("Vous adhérez","Si cela vous plaît : cotisation annuelle et bulletin d'adhésion. Montants et pièces : à confirmer avec le bureau.")],
+    faq=["Comment adhérer et à quel prix ?","Peut-on essayer avant de s'inscrire ?","Où et quand ont lieu les activités ?","Comment devenir bénévole ?","L'association est-elle assurée ?"],
+    services_titre="Nos activités", realisations_titre="La vie de l'association", real_icon="star"),
 }
 TYPES = {"artisan": "artisan", "commerce": "commerce", "vendeur": "commerce", "boutique": "commerce", "barbier": "barbier",
          "restaurant": "restaurant", "bistrot": "restaurant", "pizzeria": "restaurant", "snack": "restaurant",
          "boulangerie": "boulangerie", "patisserie": "boulangerie", "pâtisserie": "boulangerie",
-         "beaute": "beaute", "beauté": "beaute", "coiffeur": "beaute", "coiffure": "beaute", "esthetique": "beaute", "esthétique": "beaute", "salon": "beaute"}
+         "association": "association", "club": "association", "asso": "association", "beaute": "beaute", "beauté": "beaute", "coiffeur": "beaute", "coiffure": "beaute", "esthetique": "beaute", "esthétique": "beaute", "salon": "beaute"}
 
 # ---------- styles de maquette (repris des démos demos/) ----------
 VISUEL = ["fonts", "body", "head", "upper", "bg", "ink", "card", "line", "main", "accent", "acct", "oncta", "dark_bg", "dark_card", "dark_line",
@@ -160,8 +176,8 @@ BRAISE = dict(fonts=THEMES["restaurant"]["fonts"], body="WorkSans", head="Fraunc
     dark_bg="#120c0a", dark_card="#1d1411", dark_line="#33241e", dacc="#ffc27a", doncta="#1a0d05", hero_dark=True, style="soft", logo="round",
     divider="line", dacc_fixed=True, arch=False, illus_c2="#c4561f")
 STYLES = {"marin": THEMES["artisan"], "bistrot": THEMES["restaurant"], "boutique": THEMES["commerce"], "ondine": THEMES["barbier"],
-          "poudre": THEMES["beaute"], "fournil": THEMES["boulangerie"], "braise": BRAISE}
-STYLE_DEFAUT = {"artisan": "marin", "commerce": "boutique", "barbier": "ondine", "restaurant": "bistrot", "boulangerie": "fournil", "beaute": "poudre"}
+          "ocre": THEMES["association"], "poudre": THEMES["beaute"], "fournil": THEMES["boulangerie"], "braise": BRAISE}
+STYLE_DEFAUT = {"artisan": "marin", "commerce": "boutique", "barbier": "ondine", "restaurant": "bistrot", "boulangerie": "fournil", "beaute": "poudre", "association": "ocre"}
 
 # ---------- contraste ----------
 def _lum(h):
@@ -226,6 +242,7 @@ h1 .m{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:
 .list{list-style:none;margin:12px 0 0;padding:0}.list li{display:flex;align-items:baseline;gap:8px;padding:7px 0}
 .list .dots{flex:1;border-bottom:1px dotted var(--line);transform:translateY(-4px);min-width:16px}.list b{color:var(--acct);white-space:nowrap}
 .list small{display:block;opacity:.75;font-size:.85rem;line-height:1.3}
+@media(max-width:600px){.list li{flex-wrap:wrap}.list li>span{flex:1 1 100%%}.list .dots{display:none}.list b{white-space:normal}}
 .prix{font-weight:700;color:var(--acct)}
 .tile{border-radius:%(rad2)s;overflow:hidden;background:var(--card);border:1px solid var(--line);margin:0}.tile img{width:100%%;aspect-ratio:3/2;object-fit:cover}.tile figcaption{padding:14px 18px}
 .ph{aspect-ratio:3/2;display:grid;place-items:center;background:repeating-linear-gradient(135deg,var(--card),var(--card) 12px,var(--line) 12px,var(--line) 13px);color:var(--acct)}
@@ -381,6 +398,10 @@ def champs_html(ident, t):
             out += '<div><label for="commune">Commune du chantier</label><select id="commune" name="commune"><option value="">Choisir…</option>' + "".join(f"<option>{e(x)}</option>" for x in ident["zone"]) + "<option>Autre</option></select></div>"
         elif c in ("date", "retrait"):
             out += f'<div><label for="date">{"Jour de retrait" if c == "retrait" else "Date souhaitée"}</label><input id="date" name="date" type="date"></div>'
+        elif c == "activite" and srv:
+            out += '<div><label for="activite">Activité qui vous intéresse</label><select id="activite" name="activite"><option value="">Choisir…</option>' + "".join(f"<option>{e(x)}</option>" for x in srv) + "<option>Je ne sais pas encore</option></select></div>"
+        elif c == "motif":
+            out += '<div><label for="motif">Vous souhaitez</label><select id="motif" name="motif"><option>Avoir des informations</option><option>Essayer une séance</option><option>Adhérer</option><option>Devenir bénévole</option></select></div>'
         elif c == "heure":
             out += '<div><label for="heure">Heure souhaitée</label><input id="heure" name="heure" type="time"></div>'
         elif c == "couverts":

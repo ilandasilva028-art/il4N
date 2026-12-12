@@ -1,0 +1,68 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:I;src:url(assets/Inter-ExtraBold.otf);font-weight:800}
+@font-face{font-family:I;src:url(assets/Inter-Black.otf);font-weight:900}
+@font-face{font-family:I;src:url(assets/Inter-Medium.otf);font-weight:500}
+:root{--n:#17131d;--p:#fffdf8;--g:#d6a96a;--r:#b0482f}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:var(--n);font-family:I,sans-serif;color:var(--p)}
+.sc{position:absolute;inset:0;display:none;overflow:hidden}
+.grain{position:absolute;inset:0;opacity:.07;background-image:repeating-radial-gradient(circle at 17% 23%,#fff 0 1px,transparent 1px 3px);mix-blend-mode:overlay;pointer-events:none;z-index:50}
+.w{position:absolute;left:0;right:0;text-align:center;font-weight:900;line-height:1;will-change:transform}
+.g{color:var(--g)}
+.tag{position:absolute;left:0;right:0;text-align:center;font-weight:800;font-size:44px;color:var(--g);letter-spacing:.04em}
+.snow{position:absolute;width:10px;height:10px;border-radius:50%;background:#fff;opacity:.6}
+</style></head><body>
+<!-- S1 hook -->
+<div class="sc" id="s1"><div class="w" id="h1" style="top:620px;font-size:190px">Votre</div><div class="w" id="h2" style="top:820px;font-size:190px">flyer</div><div class="w g" id="h3" style="top:1020px;font-size:150px">passe<br>inaperçu&nbsp;?</div></div>
+<!-- S2 réalisation -->
+<div class="sc" id="s2" style="background:#241c2e"><div class="tag" style="top:290px">UNE VRAIE RÉALISATION</div>
+<img id="fly" src="assets/flyer-bien-etre.jpg" style="position:absolute;left:190px;top:400px;width:700px;border-radius:14px;box-shadow:0 40px 90px #000a">
+<div class="w" id="c2" style="top:1330px;font-size:84px">Un flyer qui <span class="g">se remarque.</span></div></div>
+<!-- S3 prix -->
+<div class="sc" id="s3" style="background:var(--p);color:var(--n)"><div class="tag" style="top:290px;color:var(--r)">LES 3 FORMULES FLYER</div><div id="tiles"></div>
+<div id="badge" style="position:absolute;left:150px;right:150px;top:1290px;height:150px;border-radius:75px;background:var(--r);color:#fff;font-weight:900;font-size:72px;display:flex;align-items:center;justify-content:center">−20&nbsp;% jusqu’au 31/12</div></div>
+<!-- S4 capture réelle -->
+<div class="sc" id="s4" style="background:#241c2e"><div class="tag" style="top:270px">TARIFS AFFICHÉS SUR LE SITE</div>
+<div style="position:absolute;left:90px;top:380px;width:900px;height:900px;border-radius:28px;overflow:hidden;background:#fff;box-shadow:0 40px 90px #000a"><img id="cap" src="assets/site-offres.png" style="position:absolute;left:0;top:0;width:900px"></div>
+<div class="w" id="c4" style="top:1330px;font-size:72px">Pas de surprise.<br><span class="g">Vous validez avant de payer.</span></div></div>
+<!-- S5 CTA -->
+<div class="sc" id="s5"><div class="w" id="k1" style="top:560px;font-size:130px">Écrivez-moi<br><span class="g">en privé ↗</span></div>
+<div class="w" id="k2" style="top:1000px;font-size:62px;font-weight:800">@il4n_studio</div>
+<div class="w" id="k3" style="top:1100px;font-size:46px;font-weight:500;color:#cfc8d6">il4nstudio.netlify.app</div>
+<div class="w" id="k4" style="top:1230px;font-size:40px;font-weight:500;color:var(--g)">Graphiste à Sarrians · IL4N STUDIO</div></div>
+<div class="grain"></div>
+<script>
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const eo=x=>1-Math.pow(1-clamp(x),3);
+const spring=x=>{x=clamp(x);return x>=1?1:1-Math.exp(-7*x)*Math.cos(14*x)};
+const $=id=>document.getElementById(id);
+// tiles
+const T=[['START','21','16'],['PRO','35','28'],['PRESTIGE','49','39']];
+$('tiles').innerHTML=T.map((r,i)=>`<div class="t" style="position:absolute;left:90px;right:90px;top:${400+i*290}px;height:250px;border-radius:30px;background:#fff;border:3px solid #e8dfd0;box-shadow:0 12px 30px #0001;display:flex;align-items:center;padding:0 50px;justify-content:space-between">
+<div style="font-size:64px;font-weight:900">${r[0]}</div>
+<div style="position:relative;font-size:56px;font-weight:800;color:#8a8294;width:150px">${r[1]}&nbsp;€<svg class="x" width="150" height="60" style="position:absolute;left:-8px;top:-4px" viewBox="0 0 150 60"><path d="M4 38 C40 20,100 44,146 16" stroke="#b0482f" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="160" stroke-dashoffset="160"/></svg></div>
+<div class="n" style="font-size:104px;font-weight:900;color:#b0482f">${r[2]}&nbsp;€</div></div>`).join('');
+const snow=[];for(let i=0;i<30;i++){const d=document.createElement('div');d.className='snow';d.style.left=(i*37%1080)+'px';d.style.width=d.style.height=(5+i%4*3)+'px';document.body.appendChild(d);snow.push([d,i])}
+const SC=[['s1',0,2],['s2',2,4.5],['s3',4.5,8.5],['s4',8.5,10.5],['s5',10.5,13]];
+function render(t){
+ for(const [id,a,b] of SC)$(id).style.display=(t>=a&&t<b)?'block':'none';
+ snow.forEach(([d,i])=>{d.style.top=((t*(80+i%5*25)+i*97)%1920)+'px';d.style.transform=`translateX(${Math.sin(t*2+i)*20}px)`});
+ // S1 : mots qui claquent à t=0, .33, .75
+ const w=(id,t0,fromY)=>{const k=spring((t-t0)/.35);const e=$(id);e.style.transform=`translateY(${(1-k)*fromY}px) scale(${.7+.3*k})`;e.style.opacity=t>=t0?1:0};
+ w('h1',0,-200);w('h2',.3,200);w('h3',.75,200);
+ // S2
+ const u=t-2;$('fly').style.transform=`translateY(${(1-eo(u/.4))*900}px) rotate(${-4+4*eo(u/.8)+Math.sin(u*1.2)*.6}deg) scale(${1+u*.03})`;
+ w2('c2',2.9);
+ // S3
+ const v=t-4.5;document.querySelectorAll('.t').forEach((el,i)=>{const k=spring((v-i*.35)/.4);el.style.transform=`translateX(${(1-k)*1200}px)`;
+  const x=el.querySelector('.x path');x.style.strokeDashoffset=160*(1-eo((v-.9-i*.35)/.3));
+  const n=el.querySelector('.n');const kk=spring((v-1.2-i*.35)/.35);n.style.transform=`scale(${.6+.4*kk})`;n.style.opacity=v>1.2+i*.35?1:0});
+ $('badge').style.transform=`scale(${spring((v-2.6)/.4)})`;
+ // S4 slow pan
+ const q=t-8.5;$('cap').style.top=(-120-q*60)+'px';w2('c4',8.9);
+ // S5
+ const z=t-10.5;w('k1',10.5,150);w('k2',10.9,80);w('k3',11.1,60);w('k4',11.3,60);
+ function w2(id,t0){const k=spring((t-t0)/.4);$(id).style.transform=`translateY(${(1-k)*120}px)`;$(id).style.opacity=t>=t0?1:0}
+}
+window.render=render;render(0);
+</script></body></html>
