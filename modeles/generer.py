@@ -260,7 +260,7 @@ def build_css(t, ident):
              main=c.get("principale", t["main"]), accent=c.get("accent", t["accent"]), acct=c.get("accent_texte", c.get("accent", t["acct"])), oncta=t["oncta"],
              head=t["head"], body=t["body"], upper="text-transform:uppercase;letter-spacing:.01em;" if t["upper"] else "",
              hw=800 if bold else 500, hw3=700 if bold else 600, em="normal" if bold else "italic",
-             dbg=t["dark_bg"], dacc=t["dacc"] if t.get("dacc_fixed") else c.get("accent", t["dacc"]), doncta=t["doncta"], dcard=t["dark_card"], dline=t["dark_line"], dink="#ffffff" if bold else "#f3efe6",
+             dbg=t["dark_bg"], dacc=t["dacc"], doncta=t["doncta"], dcard=t["dark_card"], dline=t["dark_line"], dink="#ffffff" if bold else "#f3efe6",
              rad="10px" if bold else "999px", rad2="14px", frame="200px 200px 14px 14px" if t.get("arch") else "14px")
     checks = [(d["acct"], d["bg"], "accent texte sur fond clair"), (d["oncta"], d["accent"], "texte de bouton sur accent"), (d["ink"], d["bg"], "texte sur fond"),
               (d["dacc"], t["dark_bg"], "accent sur fond sombre"), (d["doncta"], d["dacc"], "bouton sur fond sombre")]
@@ -276,7 +276,7 @@ def build_css(t, ident):
 # ---------- logo ----------
 def logo(ident, t, size=44):
     if ident.get("logo"):
-        return f'<img class="mark" src="{e(ident["logo"])}" alt="" width="{size}" height="{size}">'
+        return f'<img class="mark" src="{e(ident["logo"])}" alt="" height="{size}" style="height:{size}px;width:auto;max-width:{size*2}px">'
     try:
         return marque.monogramme(ident, t, size=size).replace("<svg ", '<svg class="mark" aria-hidden="true" ', 1)
     except Exception as x:
@@ -519,6 +519,14 @@ def _compress(src, ident_path, out, dest_name, maxpx):
 
 def prepare_photo(ident, ident_path, out):
     """Photos d'accueil et de réalisations : compressées automatiquement (une photo lourde fait chuter la vitesse mobile)."""
+    lg = ident.get("logo")
+    if lg and not lg.startswith(("http://", "https://")):
+        for c in (os.path.join(os.path.dirname(os.path.abspath(ident_path)), lg), lg):
+            if os.path.isfile(c):
+                dest = "assets/logo" + os.path.splitext(c)[1]; shutil.copy(c, os.path.join(out, dest))
+                ident["logo"] = dest; ident["_logo_file"] = c; break
+        else:
+            TBD_LIST.append(f"logo introuvable : {lg}"); ident.pop("logo")
     if ident.get("photo_accueil"):
         ident["photo_accueil"] = _compress(ident["photo_accueil"], ident_path, out, "accueil.jpg", 1600)
     for i, r in enumerate(ident.get("realisations") or []):
@@ -552,6 +560,7 @@ def main():
     nom = (ident.get("nom") or "?").strip(); words = [w for w in re.split(r"[\s'’\-&]+", nom) if w and w[0].isalnum()]
     letters = e("".join(w[0] for w in words[:2]).upper() or "?")
     open(os.path.join(out, "favicon.svg"), "w").write(marque.monogramme(ident, t, size=64) if not ident.get("logo") else f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="{cc.get("accent", t["accent"])}"/><text x="32" y="43" font-size="30" text-anchor="middle" fill="{t["oncta"]}" font-family="Arial" font-weight="700">{letters}</text></svg>')
+    if str(ident.get("_logo_file", "")).endswith(".svg"): shutil.copy(ident["_logo_file"], os.path.join(out, "favicon.svg"))
     open(os.path.join(out, "_headers"), "w").write("/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n/assets/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n")
     url = ident.get("url_site", "")
     open(os.path.join(out, "robots.txt"), "w").write("User-agent: *\nAllow: /\n" + (f"Sitemap: {url}/sitemap.xml\n" if url else ""))

@@ -161,6 +161,10 @@ def charte(ident, t, icons_svg, out_dir):
         "monogramme.svg": monogramme(ident, t, size=512),
         "monogramme-negatif.svg": monogramme(ident, t, fill=t["dacc"], ink=t["doncta"], size=512),
     }
+    client = ident.get("_logo_file")   # logo fourni par le client : on le garde tel quel
+    if client:
+        import shutil
+        lf = "logo-client" + os.path.splitext(client)[1]; shutil.copy(client, os.path.join(out_dir, lf)); files = {}
     for n, svg in files.items():
         open(os.path.join(out_dir, n), "w", encoding="utf-8").write(svg)
     cols = [("Principale", t["accent"], "Boutons, liens, éléments forts. Jamais en grand fond derrière du texte long."),
@@ -232,5 +236,12 @@ ul.no li::marker{{content:"✕  ";color:#c0392b}}ul.yes li::marker{{content:"✓
 <ul class="no"><li>Déformer, étirer ou incliner le logo.</li><li>Changer les couleurs ou ajouter des effets (ombre, contour).</li><li>Poser le logo couleur sur une photo chargée.</li><li>Écrire le nom dans une autre police que celle des titres.</li></ul>
 <h3 style="margin-top:12mm">Fichiers livrés</h3><p>logo-principal.svg · logo-negatif.svg · logo-noir.svg · logo-empile.svg · monogramme.svg · monogramme-negatif.svg · versions PNG · charte.pdf</p></section>
 </body></html>'''
+    if client:
+        for n in ("logo-principal.svg", "logo-negatif.svg", "logo-noir.svg", "logo-empile.svg", "monogramme-negatif.svg", "monogramme.svg"):
+            page = page.replace(f'src="{n}"', f'src="{lf}"')
+        page = page.replace("Le logo associe un monogramme (les initiales dans la forme du métier) et le nom. Les fichiers sont vectorisés : ils s'ouvrent et s'impriment sans installer de police.",
+                            "Logo fourni par le client : il est utilisé tel quel, sans modification. Sur fond sombre, il est posé sur un cartouche clair.")
+        page = page.replace("</style>", ".box.n img,.cover img,.cdv.r img,.post img,.av img{background:#fff;border-radius:10px;padding:6px}</style>", 1)
+        page = page.replace("logo-principal.svg · logo-negatif.svg · logo-noir.svg · logo-empile.svg · monogramme.svg · monogramme-negatif.svg · versions PNG · charte.pdf", f"{lf} (logo du client) · charte.pdf")
     open(os.path.join(out_dir, "charte.html"), "w", encoding="utf-8").write(page)
     return list(files) + ["charte.html"]

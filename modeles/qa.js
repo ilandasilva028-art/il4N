@@ -8,7 +8,7 @@ for(const dir of dirs){const t=dir.split('/').filter(Boolean).pop();const issues
   for(const pg of ['index','mentions-legales','confidentialite','merci']){await p.goto(`file://${dir}/${pg}.html`);await p.waitForTimeout(150);
    if(errs.length)issues.push(`${w} ${pg} erreurs: ${errs.join('|')}`);
    const o=await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth);if(o)issues.push(`${w} ${pg} débordement horizontal`);
-   const r=await p.evaluate(()=>{const o={};o.h1=document.querySelectorAll('h1').length;o.noalt=[...document.images].filter(i=>!i.alt).length;
+   const r=await p.evaluate(()=>{const o={};o.h1=document.querySelectorAll('h1').length;o.noalt=[...document.images].filter(i=>!i.hasAttribute('alt')).length;
     o.small=[...document.querySelectorAll('a.btn,button,input:not(.honey input),textarea,summary')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&r.height>0&&r.height<44}).map(e=>e.tagName+':'+(e.textContent||e.name).slice(0,20));
     o.badlinks=[...document.querySelectorAll('a[href^="#"]')].filter(a=>a.getAttribute('href').length>1&&!document.querySelector(a.getAttribute('href'))).map(a=>a.href);
     const bg=getComputedStyle(document.body).backgroundColor;o.low=[];
