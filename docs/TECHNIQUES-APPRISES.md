@@ -32,6 +32,7 @@ Source : `tous-les-sites-il4n.zip` (9 fichiers HTML autonomes, 15 Mo). Captures 
 |---|---|---|---|
 | 12/12 | Menu mobile (burger qui se transforme, `aria-expanded`, Échap, fermeture au clic) | 04 | testé : ouvre/ferme, absent sur ordinateur, QA des 6 types OK |
 | 12/12 | Bouton principal magnétique (pointeur fin seulement, désactivé sans mouvement) | 01, 08 | actif sur le bouton plein de l'accueil |
+| 12/12 | Carte feuilletable du restaurant (1 page par catégorie de `services`, onglets + flèches + glisser au doigt, flèches du clavier, repli : toutes les pages l'une sous l'autre sans JS ; restaurant seulement, ≥ 2 catégories nommées) | 07 | QA OK sur les 7 types ; testé clic, clavier, sans JS, 390 et 1280 px ; Lighthouse restaurant 98 / 100 / 100 / 100 (avant : identique) ; +1,9 Ko |
 
 ## À apprendre ensuite (ordre de valeur pour un client)
 1. Menu feuilletable (07) pour restaurants : prérequis, la carte fournie par le restaurant.

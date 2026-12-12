@@ -263,6 +263,14 @@ footer{padding:30px 0 96px;font-size:.9rem;border-top:1px solid var(--line)}foot
 .ouvert{display:inline-flex;align-items:center;gap:8px;font-weight:600;margin:18px 0 0;font-size:.95rem}.ouvert[hidden]{display:none}.ouvert::before{content:"";width:9px;height:9px;border-radius:50%%;background:#9aa0a6}.ouvert.on::before{background:#2fb35a;box-shadow:0 0 0 4px color-mix(in srgb,#2fb35a 25%%,transparent)}
 .ba{position:relative}.ba .duo{position:relative;aspect-ratio:3/2;overflow:hidden}.ba .duo img{position:absolute;inset:0;width:100%%;height:100%%;object-fit:cover;aspect-ratio:auto}.ba .apres{clip-path:inset(0 0 0 var(--p,50%%))}.ba .duo::after{content:"";position:absolute;top:0;bottom:0;left:var(--p,50%%);width:3px;margin-left:-1px;background:#fff;box-shadow:0 0 8px rgba(0,0,0,.4);pointer-events:none}.ba .lbl{position:absolute;top:10px;z-index:2;background:rgba(0,0,0,.6);color:#fff;font-size:.8rem;font-weight:700;padding:3px 10px;border-radius:99px}.ba .lbl.a{left:10px}.ba .lbl.b{right:10px}.ba input{position:absolute;inset:0;z-index:3;width:100%%;height:100%%;margin:0;opacity:0;cursor:ew-resize}.ba input:focus-visible+.lbl{outline:3px solid var(--accent)}
 .menu-jour{border:2px solid var(--accent)}.menu-jour ul{list-style:none;padding:0;margin:10px 0}.menu-jour li{padding:6px 0;border-bottom:1px dashed var(--line)}.menu-jour .prix{font-size:1.4rem;font-weight:800;color:var(--acct)}
+.carte{grid-column:1/-1;max-width:760px;margin:0 auto;width:100%%}.cpages{display:grid;gap:18px}
+.cp-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.cp-tabs[hidden],.cp-pager[hidden]{display:none}
+.cp-tabs button{min-height:48px;padding:0 20px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:600 .95rem var(--body);cursor:pointer;transition:background-color 160ms var(--ease-out),transform 160ms var(--ease-out)}
+.cp-tabs button[aria-current=true]{background:var(--accent);border-color:var(--accent);color:var(--oncta)}.cp-tabs button:active,.cp-pager button:active{transform:scale(.97)}
+.cp-pager{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:16px}.cp-pager button{width:52px;height:52px;border-radius:50%%;border:1.5px solid var(--line);background:transparent;color:var(--ink);font-size:1.25rem;cursor:pointer;transition:transform 160ms var(--ease-out)}.cp-count{font-family:var(--head);font-size:1.2rem;min-width:56px;text-align:center}
+.js-carte .cpage{grid-area:1/1;transform-origin:left center;touch-action:pan-y}.js-carte .cpage:not(.on){visibility:hidden}
+@media(prefers-reduced-motion:no-preference){.carte.fl .cpage.on{animation:tourne .45s var(--ease-out)}}
+@keyframes tourne{from{opacity:0;transform:perspective(900px) rotateY(-12deg) translateX(-8px)}to{opacity:1;transform:none}}
 table{border-collapse:collapse}td{padding:4px 18px 4px 0;vertical-align:top}
 .js .rv{opacity:0;transform:translateY(16px);transition:opacity .6s var(--ease-out),transform .6s var(--ease-out)}.js .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:no-preference){.hero .wrap>*{animation:rise .7s var(--ease-out) both}.hero .wrap>*:nth-child(2){animation-delay:.12s}h1 .m>span{transform:translateY(105%%);animation:monte .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*80ms + 120ms)}.lum{animation:respire 9s ease-in-out infinite alternate}.piste{animation:file 32s linear infinite}}
@@ -275,6 +283,8 @@ table{border-collapse:collapse}td{padding:4px 18px 4px 0;vertical-align:top}
 JS = """<script>(function(){var bu=document.querySelector('.burger'),mn=document.getElementById('menu-mobile');if(bu&&mn){function fm(){bu.setAttribute('aria-expanded','false');bu.setAttribute('aria-label','Ouvrir le menu');mn.hidden=true}bu.addEventListener('click',function(){var o=bu.getAttribute('aria-expanded')!=='true';bu.setAttribute('aria-expanded',o);bu.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');mn.hidden=!o});mn.addEventListener('click',function(ev){if(ev.target.closest('a'))fm()});document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&!mn.hidden){fm();bu.focus()}})}})();
 (function(){var J=["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"];function f(m){var h=Math.floor(m/60),n=m%60;return h+"h"+(n?("0"+n).slice(-2):"")}document.querySelectorAll(".ouvert").forEach(function(el){var H=JSON.parse(el.getAttribute("data-h")),t;try{t=new Date(new Date().toLocaleString("en-US",{timeZone:"Europe/Paris"}))}catch(x){t=new Date()}var j=(t.getDay()+6)%7,m=t.getHours()*60+t.getMinutes(),a=H[j];if(a===undefined)return;var txt="",on=false;if(a==="rdv")txt="Aujourd’hui : sur rendez-vous";else{for(var i=0;i<a.length;i++)if(m>=a[i][0]&&m<a[i][1]){on=true;txt="Ouvert maintenant · jusqu’à "+f(a[i][1])}if(!on){for(var k=0;k<8&&!txt;k++){var dd=(j+k)%7,b=H[dd];if(b===undefined)break;if(b==="rdv"||!b.length)continue;for(var i2=0;i2<b.length;i2++)if(k>0||b[i2][0]>m){txt="Fermé · ouvre "+(k==0?"à ":k==1?"demain à ":J[(dd+1)%7]+" à ")+f(b[i2][0]);break}}if(!txt)txt="Fermé actuellement"}}el.textContent=txt;el.classList.toggle("on",on);el.hidden=false});document.querySelectorAll(".ba input").forEach(function(r){r.addEventListener("input",function(){r.parentNode.style.setProperty("--p",r.value+"%")})})})();
 (function(){var d=document.documentElement;if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.className+=' js';var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});document.querySelectorAll('.rv').forEach(function(n){io.observe(n)});if(!matchMedia('(pointer:fine)').matches)return;var h=document.querySelector('.hero'),l=document.querySelector('.lum');if(h&&l)h.addEventListener('pointermove',function(ev){var r=h.getBoundingClientRect();l.style.setProperty('--lx',(35+(ev.clientX-r.left)/r.width*55)+'%');l.style.setProperty('--ly',(20+(ev.clientY-r.top)/r.height*55)+'%')});document.querySelectorAll('.hero .cta-row .btn:not(.sec)').forEach(function(b){b.classList.add('magn');b.addEventListener('pointermove',function(ev){var r=b.getBoundingClientRect(),x=(ev.clientX-r.left-r.width/2)*.18,y=(ev.clientY-r.top-r.height/2)*.28;b.style.transform='translate('+x+'px,'+y+'px)'});b.addEventListener('pointerleave',function(){b.style.transform=''})});document.querySelectorAll('.card').forEach(function(c){c.addEventListener('pointermove',function(ev){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(ev.clientX-r.left)+'px');c.style.setProperty('--my',(ev.clientY-r.top)+'px')})})})();</script>"""
+
+JS_CARTE = """<script>(function(){document.querySelectorAll('[data-carte]').forEach(function(c){var P=[].slice.call(c.querySelectorAll('.cpage')),T=[].slice.call(c.querySelectorAll('.cp-tabs button')),n=P.length,i=0,ct=c.querySelector('.cp-count'),x0,y0;if(n<2)return;c.classList.add('js-carte');c.querySelector('.cp-tabs').hidden=c.querySelector('.cp-pager').hidden=false;function go(k,fl){i=(k+n)%n;if(fl)c.classList.add('fl');P.forEach(function(p,j){p.classList.toggle('on',j==i)});T.forEach(function(b,j){if(j==i)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')});ct.textContent=(i+1)+' / '+n}T.forEach(function(b,j){b.addEventListener('click',function(){go(j,1)})});c.querySelector('.cp-prev').addEventListener('click',function(){go(i-1,1)});c.querySelector('.cp-next').addEventListener('click',function(){go(i+1,1)});c.addEventListener('keydown',function(ev){if(ev.target.tagName!=='BUTTON')return;if(ev.key==='ArrowRight')go(i+1,1);else if(ev.key==='ArrowLeft')go(i-1,1)});var z=c.querySelector('.cpages');z.addEventListener('pointerdown',function(ev){x0=ev.clientX;y0=ev.clientY});z.addEventListener('pointerup',function(ev){if(x0==null)return;var dx=ev.clientX-x0,dy=ev.clientY-y0;x0=null;if(Math.abs(dx)>50&&Math.abs(dy)<40)go(i+(dx<0?1:-1),1)})})})();</script>"""
 
 def build_css(t, ident):
     c = ident.get("couleurs", {})
@@ -326,11 +336,24 @@ def services_html(ident, t):
         return out
     groupes = {}
     for s in items: groupes.setdefault(s.get("categorie") or "", []).append(s)
+    if typ == "restaurant" and len(groupes) >= 2 and all(groupes): return carte_html(groupes, t)
     out = ""
     for i, (g, lst) in enumerate(groupes.items()):
         rows = "".join(f'<li><span>{e(s["nom"])}{"<small>" + e(s["desc"]) + "</small>" if s.get("desc") else ""}</span><i class="dots"></i><b>{e(s["prix"]) if s.get("prix") else "Nous consulter"}</b></li>' for s in lst)
         out += f'<div class="card rv">{icon(t["icons"][i % 4], 30)}{"<h3>" + e(g) + "</h3>" if g else ""}<ul class="list">{rows}</ul></div>'
     return out
+
+def carte_html(groupes, t):
+    """Carte à pages (une par catégorie). Sans JavaScript : toutes les pages se lisent l'une sous l'autre."""
+    def lignes(lst):
+        return "".join(f'<li><span>{e(s["nom"])}{"<small>" + e(s["desc"]) + "</small>" if s.get("desc") else ""}</span><i class="dots"></i><b>{e(s["prix"]) if s.get("prix") else "Nous consulter"}</b></li>' for s in lst)
+    n = len(groupes); pages = ""; onglets = ""
+    for i, (g, lst) in enumerate(groupes.items()):
+        pages += f'<article class="card cpage{" on" if i == 0 else ""}" aria-labelledby="cp-t{i}">{icon(t["icons"][i % 4], 30)}<h3 id="cp-t{i}">{e(g)}</h3><ul class="list">{lignes(lst)}</ul></article>'
+        cur = ' aria-current="true"' if i == 0 else ""
+        onglets += f'<button type="button"{cur}>{e(g)}</button>'
+    return (f'<div class="carte rv" data-carte role="group" aria-label="La carte, {n} pages"><div class="cp-tabs" hidden>{onglets}</div><div class="cpages">{pages}</div>'
+            f'<div class="cp-pager" hidden><button type="button" class="cp-prev" aria-label="Page précédente">←</button><span class="cp-count" aria-live="polite">1 / {n}</span><button type="button" class="cp-next" aria-label="Page suivante">→</button></div></div>')
 
 def proof_html(ident, t):
     typ = ident["_type"]; c1 = ident.get("couleurs", {}).get("accent", t["accent"])
@@ -453,7 +476,7 @@ def page(ident, t, title, desc, body, extra_head="", canonical=""):
     return f'''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">{f'<link rel="canonical" href="{e(url + "/" + canonical)}">' if url else ''}
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website"><meta property="og:locale" content="fr_FR">{og}<meta name="theme-color" content="{t["dark_bg"]}">
-<style>{build_css(t, ident)}</style>{extra_head}{analytics_tag(ident)}</head><body>{body}{JS}</body></html>'''
+<style>{build_css(t, ident)}</style>{extra_head}{analytics_tag(ident)}</head><body>{body}{JS}{JS_CARTE if 'data-carte' in body else ''}</body></html>'''
 
 def header(ident, t, tel, nav=True):
     n = ""
