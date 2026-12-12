@@ -173,7 +173,7 @@ def contrast(a, b):
 
 CSS = """
 %(fontfaces)s
-:root{--bg:%(bg)s;--ink:%(ink)s;--card:%(card)s;--line:%(line)s;--main:%(main)s;--accent:%(accent)s;--acct:%(acct)s;--oncta:%(oncta)s;--head:%(head)s,Georgia,serif;--body:%(body)s,system-ui,sans-serif}
+:root{--ease-out:cubic-bezier(.23,1,.32,1);--bg:%(bg)s;--ink:%(ink)s;--card:%(card)s;--line:%(line)s;--main:%(main)s;--accent:%(accent)s;--acct:%(acct)s;--oncta:%(oncta)s;--head:%(head)s,Georgia,serif;--body:%(body)s,system-ui,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body)}
 img,svg{max-width:100%%;height:auto}a{color:inherit}
@@ -188,7 +188,8 @@ h1 em,h2 em{font-style:%(em)s;color:var(--acct)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}.brand .mark{flex:none}
 .brand b{display:block;font-family:var(--head);font-size:1.2rem;line-height:1.1;%(upper)s}.brand small{display:block;font-size:.78rem;opacity:.75;letter-spacing:.04em;text-transform:uppercase}
 nav.main{display:flex;gap:26px}nav.main a{text-decoration:none;font-weight:600;font-size:.95rem;display:inline-flex;align-items:center;min-height:44px}nav.main a:hover{color:var(--acct)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 26px;border-radius:%(rad)s;background:var(--accent);color:var(--oncta);font-weight:700;text-decoration:none;border:2px solid var(--accent);cursor:pointer;font-size:1rem;font-family:var(--body);transition:transform .15s ease,box-shadow .15s ease}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 26px;border-radius:%(rad)s;background:var(--accent);color:var(--oncta);font-weight:700;text-decoration:none;border:2px solid var(--accent);cursor:pointer;font-size:1rem;font-family:var(--body);transition:transform 160ms var(--ease-out),box-shadow 160ms var(--ease-out)}
+.btn:active{transform:scale(.97)}
 .btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.18)}
 .btn.sec{background:transparent;color:var(--ink);border-color:var(--ink)}
 a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--acct);outline-offset:3px}
@@ -245,8 +246,8 @@ footer{padding:30px 0 96px;font-size:.9rem;border-top:1px solid var(--line)}foot
 .ba{position:relative}.ba .duo{position:relative;aspect-ratio:3/2;overflow:hidden}.ba .duo img{position:absolute;inset:0;width:100%%;height:100%%;object-fit:cover;aspect-ratio:auto}.ba .apres{clip-path:inset(0 0 0 var(--p,50%%))}.ba .duo::after{content:"";position:absolute;top:0;bottom:0;left:var(--p,50%%);width:3px;margin-left:-1px;background:#fff;box-shadow:0 0 8px rgba(0,0,0,.4);pointer-events:none}.ba .lbl{position:absolute;top:10px;z-index:2;background:rgba(0,0,0,.6);color:#fff;font-size:.8rem;font-weight:700;padding:3px 10px;border-radius:99px}.ba .lbl.a{left:10px}.ba .lbl.b{right:10px}.ba input{position:absolute;inset:0;z-index:3;width:100%%;height:100%%;margin:0;opacity:0;cursor:ew-resize}.ba input:focus-visible+.lbl{outline:3px solid var(--accent)}
 .menu-jour{border:2px solid var(--accent)}.menu-jour ul{list-style:none;padding:0;margin:10px 0}.menu-jour li{padding:6px 0;border-bottom:1px dashed var(--line)}.menu-jour .prix{font-size:1.4rem;font-weight:800;color:var(--acct)}
 table{border-collapse:collapse}td{padding:4px 18px 4px 0;vertical-align:top}
-.js .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}.js .rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:no-preference){.hero .wrap>*{animation:rise .7s ease both}.hero .wrap>*:nth-child(2){animation-delay:.12s}h1 .m>span{transform:translateY(105%%);animation:monte .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*80ms + 120ms)}.lum{animation:respire 9s ease-in-out infinite alternate}.piste{animation:file 32s linear infinite}}
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .6s var(--ease-out),transform .6s var(--ease-out)}.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:no-preference){.hero .wrap>*{animation:rise .7s var(--ease-out) both}.hero .wrap>*:nth-child(2){animation-delay:.12s}h1 .m>span{transform:translateY(105%%);animation:monte .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*80ms + 120ms)}.lum{animation:respire 9s ease-in-out infinite alternate}.piste{animation:file 32s linear infinite}}
 @keyframes monte{to{transform:none}}@keyframes respire{to{transform:scale(1.08) translate(-2%%,1%%)}}@keyframes file{to{transform:translateX(-50%%)}}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}.btn{transition:none}}
