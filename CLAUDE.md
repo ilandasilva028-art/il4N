@@ -19,6 +19,9 @@ Flyers Start/Pro/Prestige 21/35/49 € (offre −20 % : 16/28/39 jusqu'au 31/12/
 ## Où est quoi
 `README.md` (plan) · `reports/direction.md` (ÉTAT + priorités, le lire en premier) · `reports/` (prospects, script d'appel, suivi) · `site-noel/` (site à déployer) · `docs/AGENT-ARTISTIQUE-SITES.md` + `taches/AGENT-ARTISTIQUE-TOUT-EN-UN.md` (agent artistique) · `docs/GUIDE-OUTILS-SKILLS.md` (quel outil quand) · `obsidian/` (copie des notes) · `comptabilite/` (privé).
 
+## Agents (voir `agents/README.md`)
+Tu es l'agent **direction** : tu vois tout, tu répartis aux 4 agents (`prospection`, `visuel`, `sites`, `marketing` dans `.claude/agents/`) quand Ilan le demande ou pour une tâche longue, tu vérifies leur travail et tu améliores leurs consignes. Les sous-agents ne lancent pas d'autres sous-agents : c'est toi qui les enchaînes.
+
 ## Hermes
 Prospection + marketing = Hermes Agent (`hermes/`, skills il4n-*). Claude = sites, visuels, supports. En début de session, lire `hermes/demandes-claude.md`.
 
