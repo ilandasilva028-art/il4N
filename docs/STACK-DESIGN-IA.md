@@ -25,7 +25,7 @@ Restaurant imaginaire « Maison Braise » (noindex, marqué exemple). Sans bibli
 - Garde-fous : `prefers-reduced-motion` coupe tout, sans JavaScript tout reste visible, barre d'appel mobile, zones tactiles ≥ 44 px.
 - Mesuré (Lighthouse mobile simulé) : **Performance 99 · Accessibilité 100**. SEO bas uniquement parce que la démo est en `noindex` (voulu). Rendu vérifié à l'œil en 1280 et 390 px.
 
-À vendre comme **option « effet waouh »** sur un site existant, pas comme modèle par défaut : un artisan veut surtout qu'on l'appelle. Prix : **aucun prix créé** (seuls les prix du site font foi). À décider par Ilan.
+**Décision d'Ilan (12/12/2026) : pas de supplément.** Les effets sont intégrés à tous les sites générés (`modeles/generer.py`, voir `modeles/README.md` § Sites uniques).
 
 ## Modèle de prompt « héros cinématique » (à coller dans Claude Code)
 ```

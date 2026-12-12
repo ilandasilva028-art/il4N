@@ -57,3 +57,12 @@ Après chaque projet, ajouter dans `docs/ENSEIGNEMENTS-SITES.md` : ce qui a plu 
 
 ## 10. Mises à jour à lire
 `docs/CONVERSION-SITES.md` (conversion) · `docs/ENSEIGNEMENTS-SITES.md` (preuve réelle, carte, avis, garanties) · `docs/PROCEDURE-CLIENT.md` · `docs/CHECKLIST-GOOGLE-BUSINESS-SEO.md` · `docs/blocs/README.md` · `taches/AGENT-ARTISTIQUE-MISE-A-JOUR-2026-12-09.md`.
+
+## Unicité (chaque client = un site à lui) — 12/12/2026
+Avant livraison, les 5 points suivants sont vrais, sinon le site n'est pas livré :
+1. **Photos réelles du client** (accueil + 3 réalisations minimum), jamais une image IA présentée comme son travail.
+2. **Accroche** tirée de ses mots (appel, fiche Google, avis réels), pas une phrase générique.
+3. **Couleurs** prises de son logo, enseigne ou devanture (`couleurs`), contraste vérifié par le générateur.
+4. **Variante d'accueil** différente des autres sites livrés dans la même ville (voir `reports/suivi-contacts.md`).
+5. **Fonctionnel** : `node modeles/qa.js` sans problème, Lighthouse mobile ≥ 90, formulaire testé en vrai après dépôt, téléphone cliquable testé.
+Les effets visuels sont inclus dans tous les sites, **sans supplément** (décision d'Ilan, 12/12/2026).

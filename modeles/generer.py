@@ -5,7 +5,7 @@ Usage : python3 modeles/generer.py identite.json sortie/ [--livraison]
 - --livraison : refuse de produire si des « à compléter » restent (porte de qualité).
 Le dossier produit est autonome : à déposer ENTIER sur Netlify (le glisser-déposer remplace tout le site).
 Identité facultative pour le design : photo_accueil, logo, badge, bandeau, couleurs{principale,accent,fond,texte}."""
-import json, sys, os, shutil, html, re
+import hashlib, json, sys, os, shutil, html, re
 from datetime import date
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -168,6 +168,7 @@ h1 em,h2 em{font-style:%(em)s;color:var(--acct)}
 .dark{--bg:%(dbg)s;--card:%(dcard)s;--line:%(dline)s;--ink:%(dink)s;--accent:%(dacc)s;--acct:%(dacc)s;--oncta:%(doncta)s;background:var(--bg);color:var(--ink)}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}section{padding:72px 0}
 .top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+@supports(backdrop-filter:blur(4px)){.top{background:color-mix(in srgb,var(--bg) 80%%,transparent);backdrop-filter:blur(14px) saturate(140%%);-webkit-backdrop-filter:blur(14px) saturate(140%%)}}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}.brand .mark{flex:none}
 .brand b{display:block;font-family:var(--head);font-size:1.2rem;line-height:1.1;%(upper)s}.brand small{display:block;font-size:.78rem;opacity:.75;letter-spacing:.04em;text-transform:uppercase}
@@ -178,6 +179,21 @@ nav.main{display:flex;gap:26px}nav.main a{text-decoration:none;font-weight:600;f
 a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--acct);outline-offset:3px}
 .eyebrow{display:flex;align-items:center;gap:12px;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--acct);margin-bottom:14px}.eyebrow::after{content:"";height:1px;width:56px;background:currentColor;opacity:.6}
 .hero{padding:70px 0 80px;position:relative;overflow:hidden}.hero .wrap{display:grid;gap:40px;grid-template-columns:1.1fr .9fr;align-items:center}
+.hero>.wrap{position:relative;z-index:1}
+.lum{position:absolute;inset:-20%%;z-index:0;pointer-events:none;background:radial-gradient(38%% 34%% at var(--lx,72%%) var(--ly,40%%),color-mix(in srgb,var(--accent) 38%%,transparent),transparent 70%%)}
+.grain{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%%3E%%3Cfilter id='n'%%3E%%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%%3E%%3C/filter%%3E%%3Crect width='100%%25' height='100%%25' filter='url(%%23n)'/%%3E%%3C/svg%%3E")}
+h1 .m{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em}h1 .m>span{display:inline-block}
+.v-plein{min-height:min(88svh,820px);display:grid;align-items:center}.v-plein .wrap{grid-template-columns:1fr}.v-plein .txt{max-width:680px}
+.v-plein>.wrap{position:static;width:100%%}.v-plein .txt{position:relative;z-index:2;max-width:640px}.v-plein .visual{position:absolute;inset:0;z-index:0;margin:0}.v-plein .visual img{width:100%%;height:100%%;aspect-ratio:auto;border-radius:0;object-fit:cover}
+.v-plein .visual::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 30%%,color-mix(in srgb,var(--bg) 72%%,transparent) 62%%,color-mix(in srgb,var(--bg) 25%%,transparent))}
+.v-plein .visual svg{position:absolute;right:-6%%;bottom:-4%%;width:min(44%%,560px);opacity:.22}
+.v-plein .badge{display:none}
+.v-centre .wrap{grid-template-columns:1fr;text-align:center;justify-items:center}.v-centre .eyebrow::before{content:"";height:1px;width:56px;background:currentColor;opacity:.6}
+.v-centre .cta-row,.v-centre .reass{justify-content:center}.v-centre p.lead{margin-inline:auto}.v-centre .visual{width:min(100%%,420px)}
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:16px 0;background:var(--card)}
+.piste{display:flex;gap:44px;width:max-content;font:italic 500 1.45rem var(--head);opacity:.85}
+.piste span::before{content:"✦";font-style:normal;color:var(--acct);margin-right:44px;font-size:.8rem;vertical-align:middle}
+.card{position:relative;overflow:hidden}.card::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--mx,50%%) var(--my,0),color-mix(in srgb,var(--accent) 16%%,transparent),transparent 60%%)}.card:hover::before{opacity:1}
 .hero p.lead{font-size:1.2rem;max-width:560px;opacity:.92}.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 .reass{display:flex;gap:10px 24px;flex-wrap:wrap;margin-top:24px;font-size:.95rem}.reass span{display:inline-flex;align-items:center;gap:6px}.reass .ic{color:var(--acct)}
 .visual{position:relative}.visual svg,.visual img{width:100%%;display:block}
@@ -212,13 +228,14 @@ footer{padding:30px 0 96px;font-size:.9rem;border-top:1px solid var(--line)}foot
 .callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;padding:10px;background:var(--bg);border-top:1px solid var(--line)}.callbar a{width:100%%}
 table{border-collapse:collapse}td{padding:4px 18px 4px 0;vertical-align:top}
 .js .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}.js .rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:no-preference){.hero .wrap>*{animation:rise .7s ease both}.hero .wrap>*:nth-child(2){animation-delay:.12s}}
+@media(prefers-reduced-motion:no-preference){.hero .wrap>*{animation:rise .7s ease both}.hero .wrap>*:nth-child(2){animation-delay:.12s}h1 .m>span{transform:translateY(105%%);animation:monte .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*80ms + 120ms)}.lum{animation:respire 9s ease-in-out infinite alternate}.piste{animation:file 32s linear infinite}}
+@keyframes monte{to{transform:none}}@keyframes respire{to{transform:scale(1.08) translate(-2%%,1%%)}}@keyframes file{to{transform:translateX(-50%%)}}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}.btn{transition:none}}
-@media(max-width:860px){nav.main{display:none}.hero .wrap{grid-template-columns:1fr}.hero{padding:44px 0 56px}ol.steps li::after{display:none}section{padding:52px 0}}
+@media(max-width:860px){.grain{display:none}.v-plein{min-height:auto}.v-plein .visual:has(img){position:relative;inset:auto;margin-top:28px}.v-plein .visual:has(img)::after{display:none}.v-plein .visual img{height:auto;aspect-ratio:4/3;border-radius:14px}.v-plein .visual svg{opacity:.1;width:80%%;right:-25%%}nav.main{display:none}.hero .wrap{grid-template-columns:1fr}.hero{padding:44px 0 56px}ol.steps li::after{display:none}section{padding:52px 0}}
 @media(max-width:720px){.callbar{display:flex}.top .btn{display:none}.badge{left:8px}}
 """
-JS = """<script>(function(){var d=document.documentElement;if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.className+=' js';var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});document.querySelectorAll('.rv').forEach(function(n){io.observe(n)})})();</script>"""
+JS = """<script>(function(){var d=document.documentElement;if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.className+=' js';var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});document.querySelectorAll('.rv').forEach(function(n){io.observe(n)});if(!matchMedia('(pointer:fine)').matches)return;var h=document.querySelector('.hero'),l=document.querySelector('.lum');if(h&&l)h.addEventListener('pointermove',function(ev){var r=h.getBoundingClientRect();l.style.setProperty('--lx',(35+(ev.clientX-r.left)/r.width*55)+'%');l.style.setProperty('--ly',(20+(ev.clientY-r.top)/r.height*55)+'%')});document.querySelectorAll('.card').forEach(function(c){c.addEventListener('pointermove',function(ev){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(ev.clientX-r.left)+'px');c.style.setProperty('--my',(ev.clientY-r.top)+'px')})})})();</script>"""
 
 def build_css(t, ident):
     c = ident.get("couleurs", {})
@@ -343,7 +360,26 @@ def footer(ident):
 def build_index(ident, t):
     typ = ident["_type"]; nom = ident.get("nom"); tel = digits(ident.get("telephone"))
     activite = ident.get("activite"); ville = ident.get("ville")
-    h1 = f'{e(activite)} à <em>{e(ville)}</em>' if activite and ville else tbd("activité + ville")
+    def mots(txt, em_last=True):
+        w = txt.split(); out = []
+        for i, x in enumerate(w):
+            inner = f"<em>{e(x)}</em>" if (em_last and i == len(w) - 1) else e(x)
+            out.append(f'<span class="m"><span style="--i:{i}">{inner}</span></span>')
+        return " ".join(out)
+    if ident.get("accroche"):
+        h1 = mots(ident["accroche"])
+    elif activite and ville:
+        h1 = mots(f"{activite} à {ville}")
+    else:
+        h1 = tbd("activité + ville")
+    graine = int(hashlib.md5((nom or "").encode()).hexdigest(), 16)
+    variante = ident.get("variante_accueil") or ["split", "plein", "centre"][graine % 3]
+    if variante not in ("split", "plein", "centre"): sys.exit("variante_accueil doit être split, plein ou centre")
+    ident["_variante"] = variante
+    items = [s_["nom"] for s_ in (ident.get("services") or []) if s_.get("nom")] + list(ident.get("zone") or [])
+    items = list(dict.fromkeys(items))[:8]
+    marquee = (f'<div class="marquee" aria-hidden="true"><div class="piste">' + "".join(f"<span>{e(x)}</span>" for x in items * 2) + "</div></div>") if len(items) >= 3 else ""
+
     tel_aff = e(ident["telephone"]) if ident.get("telephone") else tbd("téléphone")
     telhref = f"tel:{tel}" if tel else "#contact"
     reass = []
@@ -365,7 +401,7 @@ def build_index(ident, t):
               if ident.get("photo_accueil") else illus(t["illus"], c.get("accent", t["accent"]), t.get("illus_c2") or c.get("principale", t["main"])))
     badge = f'<div class="badge">{e(ident["badge"])}</div>' if ident.get("badge") else ""
     bandeau = f'<div class="band">{e(ident["bandeau"])}</div>' if ident.get("bandeau") else ""
-    hero_cls = "hero dark" if t["hero_dark"] else "hero"
+    hero_cls = ("hero dark" if (t["hero_dark"] or variante == "plein") else "hero") + " v-" + variante
     ld = {"@context": "https://schema.org", "@type": ident.get("ld_type") or t["ld"], "name": nom or "", "telephone": ident.get("telephone", ""),
           "areaServed": ident.get("zone", []), "url": ident.get("url_site", "")}
     if ident.get("adresse"): ld["address"] = {"@type": "PostalAddress", "streetAddress": ident["adresse"], "addressLocality": ville or ""}
@@ -379,9 +415,9 @@ def build_index(ident, t):
     sep = f'<div class="sep {t["divider"]}" aria-hidden="true"></div>'
     body = f'''{bandeau}{header(ident, t, tel)}
 <main id="main">
-<section class="{hero_cls}"><div class="wrap"><div><div class="eyebrow">{e(activite) if activite else "Métier"}{" · " + e(ville) if ville else ""}</div><h1>{h1}</h1><p class="lead">{sous}</p>
+<section class="{hero_cls}"><div class="lum" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div><div class="wrap"><div class="txt"><div class="eyebrow">{e(activite) if activite else "Métier"}{" · " + e(ville) if ville else ""}</div><h1>{h1}</h1><p class="lead">{sous}</p>
 <div class="cta-row"><a class="btn" href="{e(cta_link)}">{e(cta_label)}</a><a class="btn sec" href="{telhref}">{icon("phone", 18)} {tel_aff}</a></div>
-<div class="reass">{reass_html}</div></div><div class="visual">{visual}{badge}</div></div></section>{sep}
+<div class="reass">{reass_html}</div></div><div class="visual">{visual}{badge}</div></div></section>{marquee or sep}
 <section id="services"><div class="wrap">{sec_head(1, t["services_titre"], e(t["services_titre"]))}<div class="grid">{services_html(ident, t)}</div></div></section>
 <section id="preuve" class="{'dark' if t['proof_dark'] else ''}"><div class="wrap">{proof_html(ident, t)}</div></section>
 <section id="etapes"><div class="wrap">{sec_head(3, "Déroulé", "Comment ça se <em>passe</em>")}<ol class="steps">{etapes}</ol></div></section>
@@ -456,6 +492,31 @@ def make_og(ident, t, out):
     img.save(os.path.join(out, "og-image.png"), optimize=True)
     return True
 
+def _compress(src, ident_path, out, dest_name, maxpx):
+    """Copie une photo locale dans assets/ en la compressant (JPEG ~78). Renvoie le nouveau chemin ou None."""
+    if not src or src.startswith(("http://", "https://")): return src
+    for c in (os.path.join(os.path.dirname(os.path.abspath(ident_path)), src), os.path.join(out, src), src):
+        if os.path.isfile(c): break
+    else:
+        TBD_LIST.append(f"photo introuvable : {src}"); return None
+    try:
+        from PIL import Image, ImageOps
+    except ImportError:
+        print("ATTENTION Pillow absent : photo copiée sans compression"); shutil.copy(c, os.path.join(out, "assets", os.path.basename(c)))
+        return "assets/" + os.path.basename(c)
+    im = ImageOps.exif_transpose(Image.open(c)).convert("RGB"); im.thumbnail((maxpx, maxpx))
+    dest = os.path.join(out, "assets", dest_name); before = os.path.getsize(c)
+    im.save(dest, "JPEG", quality=78, optimize=True, progressive=True)
+    print(f"Photo {dest_name} : {before//1024} Ko → {os.path.getsize(dest)//1024} Ko")
+    return "assets/" + dest_name
+
+def prepare_photo(ident, ident_path, out):
+    """Photos d'accueil et de réalisations : compressées automatiquement (une photo lourde fait chuter la vitesse mobile)."""
+    if ident.get("photo_accueil"):
+        ident["photo_accueil"] = _compress(ident["photo_accueil"], ident_path, out, "accueil.jpg", 1600)
+    for i, r in enumerate(ident.get("realisations") or []):
+        if r.get("photo"): r["photo"] = _compress(r["photo"], ident_path, out, f"realisation-{i+1}.jpg", 1200)
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     livraison = "--livraison" in sys.argv
@@ -468,6 +529,7 @@ def main():
     for fam, w, fn, *st in t["fonts"]:
         shutil.copy(os.path.join(HERE, "assets", "fonts", fn + ".woff2"), os.path.join(out, "assets", "fonts", fn + ".woff2"))
     shutil.copy(os.path.join(HERE, "assets", "fonts", "LICENCES.txt"), os.path.join(out, "assets", "fonts", "LICENCES.txt"))
+    prepare_photo(ident, args[0], out)
     ident["_og"] = bool(ident.get("nom")) and make_og(ident, t, out)
     if not ident["_og"]: TBD_LIST.append("image de partage og-image 1200×630 (nom manquant ou Pillow absent)")
     files = {"index.html": build_index(ident, t), "mentions-legales.html": build_legal(ident, t),

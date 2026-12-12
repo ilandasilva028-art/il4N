@@ -1,7 +1,7 @@
 // Contrôle qualité d'un site généré : node modeles/qa.js dossier1 [dossier2 ...]
 // Vérifie : erreurs console, débordement mobile, 1 seul h1, alt, ancres, fichiers liés, zones ≥ 44 px, contraste ≥ 4,5, attributs du formulaire Netlify, JSON-LD.
 const {chromium}=require('playwright');const fs=require('fs');const dirs=process.argv.slice(2);
-function lum(c){const m=c.match(/\d+(\.\d+)?/g).map(Number);const [r,g,b]=m.slice(0,3).map(v=>{v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)});return .2126*r+.7152*g+.0722*b}
+function lum(c){let m=c.match(/\d+(\.\d+)?/g).map(Number);if(c.startsWith('color(srgb'))m=m.map(v=>v*255);const [r,g,b]=m.slice(0,3).map(v=>{v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)});return .2126*r+.7152*g+.0722*b}
 (async()=>{const b=await chromium.launch();let bad=0;
 for(const dir of dirs){const t=dir.split('/').filter(Boolean).pop();const issues=[];
  for(const [w,h] of [[390,844],[1280,800]]){const p=await b.newPage({viewport:{width:w,height:h}});const errs=[];p.on('pageerror',x=>errs.push(x.message));p.on('console',m=>m.type()==='error'&&errs.push(m.text()));p.on('requestfailed',r=>errs.push('FAIL '+r.url()));

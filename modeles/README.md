@@ -13,6 +13,13 @@ Accueil « métier + ville + action » · bouton principal + téléphone cliquab
 - **Animations légères** à l'apparition, désactivées avec `prefers-reduced-motion` ; sans JavaScript tout reste visible.
 - **Polices libres hébergées** (SIL OFL), seulement celles du métier choisi. Aperçus : `modeles/apercus/`.
 
+## Sites uniques (12/12/2026)
+- **3 mises en page d'accueil** : `split` (texte + visuel côte à côte), `plein` (photo ou illustration en grand fond, texte par-dessus ; sur mobile la photo passe sous le texte), `centre` (titre centré, visuel dessous). Champ `variante_accueil` ; vide = choisie automatiquement d'après le nom du client, donc deux clients du même métier n'ont pas le même accueil.
+- **Accroche du client** (`accroche`) en grand titre ; « Métier à Ville » reste dans le surtitre, le titre de page et Google.
+- **Effets repris de la maquette cinématique** (`demos/cinematique/`) : titre qui apparaît mot par mot, lumière qui suit la souris, grain (ordinateur seulement), en-tête en verre dépoli, reflet sur les cartes, bandeau défilant avec les **vrais** services et communes du client (rien d'inventé ; absent s'il y a moins de 3 éléments). Tout est coupé si le visiteur a réduit les animations.
+- **Photos compressées automatiquement** (`photo_accueil`, `realisations[].photo`) : copiées dans `assets/`, ≤ 1600 px, JPEG. Mesuré : photo de 372 Ko → vitesse mobile 88 ; compressée → 97.
+- Ce qui rend un site vraiment unique reste **le contenu du client** : ses photos, son accroche, ses couleurs/logo (`couleurs`, `logo`), ses services. Voir `docs/AGENT-ARTISTIQUE-SITES.md` § Unicité.
+
 ## Utiliser un modèle (3 étapes)
 1. Copier `modeles/<type>/identite.json` (artisan, commerce, barbier, restaurant, boulangerie, beaute) et le remplir **avec des informations vraies fournies par le client**. Vide = « à compléter » jaune visible sur le site. Rien n'est inventé.
 2. Générer : `python3 modeles/generer.py identite-client.json sortie/`
