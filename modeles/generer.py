@@ -271,6 +271,9 @@ footer{padding:30px 0 96px;font-size:.9rem;border-top:1px solid var(--line)}foot
 .js-carte .cpage{grid-area:1/1;transform-origin:left center;touch-action:pan-y}.js-carte .cpage:not(.on){visibility:hidden}
 @media(prefers-reduced-motion:no-preference){.carte.fl .cpage.on{animation:tourne .45s var(--ease-out)}}
 @keyframes tourne{from{opacity:0;transform:perspective(900px) rotateY(-12deg) translateX(-8px)}to{opacity:1;transform:none}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.chiffres{padding:44px 0}.ch-liste{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:26px 40px;text-align:center}.ch-liste li{flex:1 1 140px;max-width:260px}
+.ch-n{display:block;font:700 clamp(2.4rem,7vw,3.6rem)/1 var(--head);color:var(--acct);font-variant-numeric:tabular-nums}.ch-l{display:block;margin-top:8px;font-size:.95rem;opacity:.9}
 table{border-collapse:collapse}td{padding:4px 18px 4px 0;vertical-align:top}
 .js .rv{opacity:0;transform:translateY(16px);transition:opacity .6s var(--ease-out),transform .6s var(--ease-out)}.js .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:no-preference){.hero .wrap>*{animation:rise .7s var(--ease-out) both}.hero .wrap>*:nth-child(2){animation-delay:.12s}h1 .m>span{transform:translateY(105%%);animation:monte .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*80ms + 120ms)}.lum{animation:respire 9s ease-in-out infinite alternate}.piste{animation:file 32s linear infinite}}
@@ -285,6 +288,8 @@ JS = """<script>(function(){var bu=document.querySelector('.burger'),mn=document
 (function(){var d=document.documentElement;if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.className+=' js';var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});document.querySelectorAll('.rv').forEach(function(n){io.observe(n)});if(!matchMedia('(pointer:fine)').matches)return;var h=document.querySelector('.hero'),l=document.querySelector('.lum');if(h&&l)h.addEventListener('pointermove',function(ev){var r=h.getBoundingClientRect();l.style.setProperty('--lx',(35+(ev.clientX-r.left)/r.width*55)+'%');l.style.setProperty('--ly',(20+(ev.clientY-r.top)/r.height*55)+'%')});document.querySelectorAll('.hero .cta-row .btn:not(.sec)').forEach(function(b){b.classList.add('magn');b.addEventListener('pointermove',function(ev){var r=b.getBoundingClientRect(),x=(ev.clientX-r.left-r.width/2)*.18,y=(ev.clientY-r.top-r.height/2)*.28;b.style.transform='translate('+x+'px,'+y+'px)'});b.addEventListener('pointerleave',function(){b.style.transform=''})});document.querySelectorAll('.card').forEach(function(c){c.addEventListener('pointermove',function(ev){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(ev.clientX-r.left)+'px');c.style.setProperty('--my',(ev.clientY-r.top)+'px')})})})();</script>"""
 
 JS_CARTE = """<script>(function(){document.querySelectorAll('[data-carte]').forEach(function(c){var P=[].slice.call(c.querySelectorAll('.cpage')),T=[].slice.call(c.querySelectorAll('.cp-tabs button')),n=P.length,i=0,ct=c.querySelector('.cp-count'),x0,y0;if(n<2)return;c.classList.add('js-carte');c.querySelector('.cp-tabs').hidden=c.querySelector('.cp-pager').hidden=false;function go(k,fl){i=(k+n)%n;if(fl)c.classList.add('fl');P.forEach(function(p,j){p.classList.toggle('on',j==i)});T.forEach(function(b,j){if(j==i)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')});ct.textContent=(i+1)+' / '+n}T.forEach(function(b,j){b.addEventListener('click',function(){go(j,1)})});c.querySelector('.cp-prev').addEventListener('click',function(){go(i-1,1)});c.querySelector('.cp-next').addEventListener('click',function(){go(i+1,1)});c.addEventListener('keydown',function(ev){if(ev.target.tagName!=='BUTTON')return;if(ev.key==='ArrowRight')go(i+1,1);else if(ev.key==='ArrowLeft')go(i-1,1)});var z=c.querySelector('.cpages');z.addEventListener('pointerdown',function(ev){x0=ev.clientX;y0=ev.clientY});z.addEventListener('pointerup',function(ev){if(x0==null)return;var dx=ev.clientX-x0,dy=ev.clientY-y0;x0=null;if(Math.abs(dx)>50&&Math.abs(dy)<40)go(i+(dx<0?1:-1),1)})})})();</script>"""
+
+JS_CHIFFRES = """<script>(function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var io=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;io.unobserve(x.target);var el=x.target,to=+el.getAttribute('data-to'),t0=null;function s(t){if(t0===null)t0=t;var k=Math.min((t-t0)/1100,1),v=Math.round(to*(1-Math.pow(1-k,3)));el.textContent=v.toLocaleString('fr-FR');if(k<1)requestAnimationFrame(s)}requestAnimationFrame(s)})},{threshold:.6});document.querySelectorAll('[data-to]').forEach(function(n){io.observe(n)})})();</script>"""
 
 def build_css(t, ident):
     c = ident.get("couleurs", {})
@@ -354,6 +359,18 @@ def carte_html(groupes, t):
         onglets += f'<button type="button"{cur}>{e(g)}</button>'
     return (f'<div class="carte rv" data-carte role="group" aria-label="La carte, {n} pages"><div class="cp-tabs" hidden>{onglets}</div><div class="cpages">{pages}</div>'
             f'<div class="cp-pager" hidden><button type="button" class="cp-prev" aria-label="Page précédente">←</button><span class="cp-count" aria-live="polite">1 / {n}</span><button type="button" class="cp-next" aria-label="Page suivante">→</button></div></div>')
+
+def chiffres_html(ident):
+    """Chiffres clés : uniquement ceux fournis par le client (`chiffres`), jamais déduits ni inventés. Moins de 2 = rien."""
+    out = ""
+    for c in (ident.get("chiffres") or []):
+        v = str(c.get("valeur", "")).strip(); lib = c.get("libelle")
+        if not v or not lib: continue
+        suf = c.get("suffixe") or ""
+        final = (f"{int(v):,}".replace(",", "\u202f") if v.isdigit() else v)
+        nb = (f'<span aria-hidden="true" data-to="{int(v)}">{e(final)}</span>' if v.isdigit() else f'<span aria-hidden="true">{e(final)}</span>')
+        out += f'<li><b class="ch-n">{nb}<span class="ch-s" aria-hidden="true">{e(suf)}</span><span class="sr">{e(final + suf)}</span></b><span class="ch-l">{e(lib)}</span></li>'
+    return f'<section class="chiffres dark" aria-label="En chiffres"><div class="wrap"><ul class="ch-liste rv">{out}</ul></div></section>' if out.count("<li>") >= 2 else ""
 
 def proof_html(ident, t):
     typ = ident["_type"]; c1 = ident.get("couleurs", {}).get("accent", t["accent"])
@@ -476,7 +493,7 @@ def page(ident, t, title, desc, body, extra_head="", canonical=""):
     return f'''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">{f'<link rel="canonical" href="{e(url + "/" + canonical)}">' if url else ''}
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website"><meta property="og:locale" content="fr_FR">{og}<meta name="theme-color" content="{t["dark_bg"]}">
-<style>{build_css(t, ident)}</style>{extra_head}{analytics_tag(ident)}</head><body>{body}{JS}{JS_CARTE if 'data-carte' in body else ''}</body></html>'''
+<style>{build_css(t, ident)}</style>{extra_head}{analytics_tag(ident)}</head><body>{body}{JS}{JS_CARTE if 'data-carte' in body else ''}{JS_CHIFFRES if 'data-to=' in body else ''}</body></html>'''
 
 def header(ident, t, tel, nav=True):
     n = ""
@@ -556,7 +573,7 @@ def build_index(ident, t):
 <main id="main">
 <section class="{hero_cls}"><div class="lum" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div><div class="wrap"><div class="txt"><div class="eyebrow">{e(activite) if activite else "Métier"}{" · " + e(ville) if ville else ""}</div><h1>{h1}</h1><p class="lead">{sous}</p>
 <div class="cta-row"><a class="btn" href="{e(cta_link)}">{e(cta_label)}</a><a class="btn sec" href="{telhref}">{icon("phone", 18)} {tel_aff}</a>{wa_btn}</div>
-<div class="reass">{reass_html}</div>{ouv}</div><div class="visual">{visual}{badge}</div></div></section>{marquee or sep}
+<div class="reass">{reass_html}</div>{ouv}</div><div class="visual">{visual}{badge}</div></div></section>{marquee or sep}{chiffres_html(ident)}
 <section id="services"><div class="wrap">{sec_head(1, t["services_titre"], e(t["services_titre"]))}{menu_html(ident)}<div class="grid">{services_html(ident, t)}</div></div></section>
 <section id="preuve" class="{'dark' if t['proof_dark'] else ''}"><div class="wrap">{proof_html(ident, t)}</div></section>
 <section id="etapes"><div class="wrap">{sec_head(3, "Déroulé", "Comment ça se <em>passe</em>")}<ol class="steps">{etapes}</ol></div></section>

@@ -56,3 +56,5 @@ Une seule page + mentions/confidentialité/merci. Pas de panier ni de réservati
 - **Avant / après** : réalisation avec `avant` + `photo` → curseur de comparaison.
 - **Menu du jour** (restaurant) : `menu_du_jour` {titre, date, plats, prix} → carte en tête de « La carte ».
 - **Lien de réservation** (Planity, TheFork…) : `reservation_url` → bouton principal + barre mobile.
+- **Carte feuilletable** (restaurant, ≥ 2 catégories dans `services[].categorie`) : une page par catégorie, onglets, flèches, glisser au doigt, clavier ; sans JavaScript toutes les pages s'affichent l'une sous l'autre.
+- **Chiffres qui comptent** : champ `chiffres` (vrais chiffres du client, 2 minimum) ; décompte au défilement, chiffre final direct sans animation.
