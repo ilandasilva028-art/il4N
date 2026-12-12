@@ -92,6 +92,7 @@ function halo(ctx, x, y, r, a) {
 
 // la carte-menu (photo issue de la vidéo IL4N), wipe = part « après » révélée de gauche à droite
 const SRC = [124, 70, 500, 770];                       // le papier dans l'image 768×960
+const SRC_APRES = [0, 0, 1240, 1910];                  // menu « après » redessiné (même proportion)
 function menuCard(ctx, IMG, cx, cy, w, rot, wipe = 0, scale = 1) {
   const h = w * SRC[3] / SRC[2];
   ctx.save(); ctx.translate(cx, cy); ctx.rotate(rot); ctx.scale(scale, scale);
@@ -101,7 +102,7 @@ function menuCard(ctx, IMG, cx, cy, w, rot, wipe = 0, scale = 1) {
   if (wipe > 0 && IMG.apres) {
     const xw = -w / 2 + w * wipe;
     ctx.save(); ctx.beginPath(); ctx.rect(-w / 2, -h / 2, w * wipe, h); ctx.clip();
-    crop(ctx, IMG.apres, SRC, -w / 2, -h / 2, w, h); ctx.restore();
+    crop(ctx, IMG.apres, SRC_APRES, -w / 2, -h / 2, w, h); ctx.restore();
     if (wipe < 1) { ctx.fillStyle = C.gold; ctx.fillRect(xw - 6, -h / 2, 12, h); }
   }
   ctx.restore(); ctx.restore();
@@ -138,7 +139,7 @@ function sProblem(ctx, u, IMG, wipe = 0) {
   menuCard(ctx, IMG, CARD.cx, CARD.cy + (1 - k) * 260, CARD.w, 0.02 + sh, wipe, lerp(0.92, 1, k));
   const h = CARD.w * SRC[3] / SRC[2];
   if (wipe < 0.5) tag(ctx, 'AVANT', CARD.cx - CARD.w / 2 + 24, CARD.cy - h / 2 + 30, C.night, C.white);
-  else tag(ctx, 'APRÈS', CARD.cx - CARD.w / 2 + 24, CARD.cy - h / 2 + 30, C.gold, C.night);
+  else tag(ctx, 'APRÈS', CARD.cx + CARD.w / 2 - 24 - 175, CARD.cy - h / 2 - 24, C.gold, C.night);
   kicker(ctx, 'EXEMPLE · COMMERCE IMAGINAIRE', 285, C.muted, 1);
 }
 function sProblemText(ctx, u) {
@@ -269,7 +270,7 @@ function subtitles(ctx, t) {
 // ---------------------------------------------------------------- montage
 M.film({
   fonts: [font(100, 900, D), font(100, 800, D), font(100, 700, D), font(100, 600, D), font(100, 500, D), font(100, 400, A)],
-  images: { avant: 'assets/menu_avant_raw.png', apres: 'assets/menu_apres_raw.png', autres: 'assets/shots/live_autres.png' },
+  images: { avant: 'assets/menu_avant_raw.png', apres: 'assets/menu_apres_v2.png', autres: 'assets/shots/live_autres.png' },
   hits: HITS,
   draw(ctx, u, t, IMG) {
     drawScene(ctx, u, t, IMG); subtitles(ctx, t);
