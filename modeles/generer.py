@@ -150,6 +150,17 @@ TYPES = {"artisan": "artisan", "commerce": "commerce", "vendeur": "commerce", "b
          "boulangerie": "boulangerie", "patisserie": "boulangerie", "pâtisserie": "boulangerie",
          "beaute": "beaute", "beauté": "beaute", "coiffeur": "beaute", "coiffure": "beaute", "esthetique": "beaute", "esthétique": "beaute", "salon": "beaute"}
 
+# ---------- styles de maquette (repris des démos demos/) ----------
+VISUEL = ["fonts", "body", "head", "upper", "bg", "ink", "card", "line", "main", "accent", "acct", "oncta", "dark_bg", "dark_card", "dark_line",
+          "dacc", "doncta", "hero_dark", "style", "logo", "divider", "dacc_fixed", "arch", "illus_c2"]
+BRAISE = dict(fonts=THEMES["restaurant"]["fonts"], body="WorkSans", head="Fraunces", upper=False,
+    bg="#1d1411", ink="#f7ecdd", card="#271b17", line="#3a2a23", main="#ff8a3d", accent="#ff9a52", acct="#ffc27a", oncta="#1a0d05",
+    dark_bg="#120c0a", dark_card="#1d1411", dark_line="#33241e", dacc="#ffc27a", doncta="#1a0d05", hero_dark=True, style="soft", logo="round",
+    divider="line", dacc_fixed=True, arch=False, illus_c2="#c4561f")
+STYLES = {"marin": THEMES["artisan"], "bistrot": THEMES["restaurant"], "boutique": THEMES["commerce"], "ondine": THEMES["barbier"],
+          "poudre": THEMES["beaute"], "fournil": THEMES["boulangerie"], "braise": BRAISE}
+STYLE_DEFAUT = {"artisan": "marin", "commerce": "boutique", "barbier": "ondine", "restaurant": "bistrot", "boulangerie": "fournil", "beaute": "poudre"}
+
 # ---------- contraste ----------
 def _lum(h):
     h = h.lstrip("#"); r, g, b = [int(h[i:i+2], 16) / 255 for i in (0, 2, 4)]
@@ -522,6 +533,10 @@ def main():
     if not typ: sys.exit("type doit être l'un de : " + ", ".join(sorted(set(TYPES))))
     ident["_type"] = typ; t = THEMES[typ]
     graine = int(hashlib.md5((ident.get("nom") or "").encode()).hexdigest(), 16)
+    style = str(ident.get("style") or STYLE_DEFAUT[typ]).lower()
+    if style not in STYLES: sys.exit("style doit être l'un de : " + ", ".join(STYLES))
+    t = dict(t, **{k: STYLES[style][k] for k in VISUEL if k in STYLES[style]}); ident["_style"] = style
+    print(f"Style de maquette : {style}")
     t = marque.palette(ident, t, graine)
     out = args[1]; os.makedirs(out + "/assets/fonts", exist_ok=True)
     for fam, w, fn, *st in t["fonts"]:

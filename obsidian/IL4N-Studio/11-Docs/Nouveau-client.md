@@ -1,0 +1,37 @@
+# Nouveau client site : ce que tu m'envoies, ce que je fais
+
+## 1. Copie-colle et remplis (seulement le vrai, sinon laisse vide)
+```
+Nom :
+Métier :                (maçon, restaurant, coiffeur, boutique, boulangerie, barbier…)
+Ville + communes servies :
+Téléphone :            E-mail :
+Adresse :
+Horaires :
+Ce qui le rend différent (ses mots) :
+Phrase d'accroche (s'il en a une) :
+Services / carte + prix (s'il les donne) :
+Avis réels (copiés de Google, avec prénom) :
+Logo ? couleurs ? (photo de l'enseigne/devanture si pas de logo)
+Photos : accueil + 3 à 10 réalisations
+Ambiance voulue (si dite) : chic, chaleureux, brut, moderne…
+Statut + SIRET + nom légal (mentions légales) :
+Nom de domaine voulu :
+```
+
+## 2. Je choisis le style de maquette
+| Style | Démo d'origine | Pour qui |
+|---|---|---|
+| `marin` | Maçonnerie Marin | artisans du bâtiment, garages, dépannage : solide, sombre + orange |
+| `bistrot` | Le Petit Bistrot | restaurant de quartier, bistrot, traiteur : crème, chaleureux |
+| `braise` | Maison Braise | restaurant soirée, grill, bar à vins, haut de gamme : sombre, cinématique |
+| `ondine` | Atelier Ondine | barbier, salon chic, tatoueur : noir et or, élégant |
+| `poudre` | — | coiffure / esthétique douce : rose poudré |
+| `boutique` | — | commerce, épicerie, fleuriste : crème et vert |
+| `fournil` | — | boulangerie, pâtisserie : crème et brun |
+Par défaut : le style du métier. Je change si l'ambiance du client le demande (ex. restaurant chic → `braise`, artisan haut de gamme → `ondine`).
+
+## 3. Je livre
+Site complet + identité de marque (logo 6 versions, palette, charte PDF) + liste « à compléter ».
+Commande : `python3 modeles/generer.py fiche.json sortie/` (champ `style` dans la fiche). Contrôle : `node modeles/qa.js sortie/`.
+Rien n'est mis en ligne sans ton accord. Prix : ceux du site uniquement.

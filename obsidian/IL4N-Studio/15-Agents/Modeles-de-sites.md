@@ -28,6 +28,9 @@ Chaque génération crée aussi un dossier **`<sortie>-marque/`** (à remettre a
 - Rien n'est inventé : nom, métier, ville, coordonnées viennent de la fiche ; le reste est « à compléter ». Logo et couleurs à **faire valider par le client** (ligne ajoutée dans `A_COMPLETER.md`). Si le client a déjà un logo (`logo`), on garde le sien.
 - Code : `modeles/marque.py` (palette, logo, charte) et `modeles/marque-export.js` (PNG + PDF, nécessite node + Playwright). Exemple : `modeles/apercus/marque-exemple/`.
 
+## Style de maquette
+Champ `style` : marin, bistrot, braise, ondine, poudre, boutique, fournil (vide = style du métier). Tableau de choix : `docs/NOUVEAU-CLIENT.md`.
+
 ## Utiliser un modèle (3 étapes)
 1. Copier `modeles/<type>/identite.json` (artisan, commerce, barbier, restaurant, boulangerie, beaute) et le remplir **avec des informations vraies fournies par le client**. Vide = « à compléter » jaune visible sur le site. Rien n'est inventé.
 2. Générer : `python3 modeles/generer.py identite-client.json sortie/`
