@@ -19,6 +19,9 @@ Flyers Start/Pro/Prestige 21/35/49 € (offre −20 % : 16/28/39 jusqu'au 31/12/
 ## Où est quoi
 `README.md` (plan) · `reports/direction.md` (ÉTAT + priorités, le lire en premier) · `reports/` (prospects, script d'appel, suivi) · `site-noel/` (site à déployer) · `docs/AGENT-ARTISTIQUE-SITES.md` + `taches/AGENT-ARTISTIQUE-TOUT-EN-UN.md` (agent artistique) · `docs/GUIDE-OUTILS-SKILLS.md` (quel outil quand) · `obsidian/` (copie des notes) · `comptabilite/` (privé).
 
+## Hermes
+Prospection + marketing = Hermes Agent (`hermes/`, skills il4n-*). Claude = sites, visuels, supports. En début de session, lire `hermes/demandes-claude.md`.
+
 ## Économie de tokens
 Lire seulement le nécessaire (offset/limit), regrouper les appels, ne pas relire un fichier qu'on vient d'écrire, réponses courtes, pas de sous-agents sauf demande. En fin de session : mettre à jour `reports/direction.md` (3-5 lignes) et le journal Obsidian.
 
