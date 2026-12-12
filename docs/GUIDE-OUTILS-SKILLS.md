@@ -36,3 +36,6 @@ Principe : **moins d'outils actifs = moins de tokens**. Utilise surtout ceux de 
 
 ## Ce que je ne peux pas faire d'ici
 Installer ou désactiver des plugins sur ton PC, ni modifier tes réglages. Je te donne la liste ; tu l'appliques en 5 minutes dans `/plugin`.
+
+## Design IA (12/12/2026)
+Voir `docs/STACK-DESIGN-IA.md` : MotionSites/AI Studio écartés (payant ou inadapté), Nano Banana pour fonds/textures, maquette cinématique `demos/cinematique/`.
