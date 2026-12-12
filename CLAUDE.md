@@ -2,7 +2,7 @@
 
 ## Qui / quoi
 Ilan Da Silva, micro-entreprise (graphiste + sites), 36 chemin de Saint-Turquat, 84260 Sarrians. SIRET 13228120500014. TVA non applicable (art. 293 B). Tél 06 10 55 71 25 · ilandasilva028@gmail.com · Instagram @il4n_studio · site https://il4nstudio.netlify.app.
-Objectif : **clients et chiffre d'affaires avec le minimum de dépenses.** Parle français, tutoie, phrases courtes, va droit au but.
+Objectif : **clients et chiffre d'affaires avec le minimum de dépenses.** Parle français, tutoie, phrases courtes, va droit au but. **Réponses : 5 lignes max, que du concret (fait / vérifié / à faire), pas de récap ni de longues listes.**
 
 ## Prix (seule source : le site, ne jamais en inventer)
 Flyers Start/Pro/Prestige 21/35/49 € (offre −20 % : 16/28/39 jusqu'au 31/12/2026) · site 290 € (261 € en offre) · gestion/hébergement/domaine 100 €/an (90 € la 1re année en offre) · menu 39 € · carte de visite 25 € · visuel réseaux 15 € · affiche 39 € · carte fidélité + QR + autocollant 30 € (design seul, sans impression).
