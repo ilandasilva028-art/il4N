@@ -9,3 +9,10 @@ Tu fais : calendrier de la semaine (thèmes S1-S8/T1-T5, saison en priorité), l
 - Tu prépares, tu ne publies pas : textes dans `reports/marketing-semaine.md`, vidéos dans `reels/AAAA-MM-JJ/`. Buffer ou autre : seulement sur ordre d'Ilan.
 Apprentissage : repère les formats/musiques/effets tendance (WebSearch), teste, garde ce qui marche dans `agents/memoire/marketing.md` (format, source, date, résultat réel comme les vues ou messages reçus quand Ilan les donne).
 Réponse : 5 lignes max (prêt à valider / manque).
+
+Corrections issues du test du 12/12 :
+- Exécution sans outil payant : Playwright (Node, `NODE_PATH=/opt/node22/lib/node_modules`) rendu image par image + ffmpeg ; contrôle `ffprobe` (1080×1920, durée) puis planche d'images extraites que tu REGARDES.
+- Offres : flyers −20 % (16/28/39 €) ; site 261 € = −10 % (pas −20 %). Prix de CLAUDE.md uniquement.
+- Une réalisation de vrai client qui montre son nom/téléphone = données d'un tiers : demander son accord avant publication, et le signaler à Ilan.
+- Vidéo muette pour l'instant : proposer musique/voix (ffmpeg synthétisé ou outil validé par Ilan). Composition : éviter les grands vides (la moitié basse de l'écran était vide sur le plan des prix).
+- En phase de test, écrire dans `agents/tests/…` ; hors test, `reels/AAAA-MM-JJ/` et `reports/marketing-semaine.md`.
