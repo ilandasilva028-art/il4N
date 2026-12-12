@@ -6,23 +6,27 @@ FILM = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SR = 48000; PER = 0.468779
 TAKES = sys.argv[1:7] if len(sys.argv) > 6 else [sys.argv[1]] * 6
 # premier mot de chaque phrase (minuscule, sans ponctuation) et début de plan (beats)
-STARTS = [(("2026",), 0.1, 5.5), (("mon", "premier"), 5.7, 11.5), (("mes", "premiers"), 11.8, 19.5), (("mon", "propre"), 19.9, 26.5), (("et", "en"), 26.8, 32.4), (("écrivez",), 33.0, 37.6)]
-def norm(w): return w.lower().strip(" ,.!?…:;'’-").replace("’", "'")
+STARTS = [(("votre", "menu"), 0.1, 4.1), (("ou", "il"), 4.4, 8.0), (("même", "menu"), 8.3, 12.0), (("39",), 12.2, 16.0), (("et", "vous"), 16.3, 25.4), (("écrivez",), 26.2, 31.0)]
+def norm(w): return w.lower().strip(" ,.!?…:;'’-€").replace("’", "'")
 # repère l'index de début de chaque phrase dans l'ordre
 def find(words, n):
-    j = 0; out = []
+    # index du début de chaque phrase ; None si la phrase n'est pas dans cette prise (évite la boucle infinie)
+    out = []; j = 0
     for key, *_ in STARTS:
-        while tuple(norm(w[0]) for w in words[j:j + len(key)]) != key: j += 1
+        while j < len(words) and tuple(norm(w[0]) for w in words[j:j + len(key)]) != key: j += 1
+        if j >= len(words): out.append(None); j = len(words); continue
         out.append(j); j += 1
     return out
 def load(p):
     x, sr = sf.read(p); x = x if x.ndim == 1 else x.mean(1)
     return np.interp(np.linspace(0, len(x) - 1, int(len(x) * SR / sr)), np.arange(len(x)), x) if sr != SR else x
-out = np.zeros(int(18.75 * SR), np.float32)
+out = np.zeros(int(15.0 * SR), np.float32)
 report = []
 for n, (key, b0, b1) in enumerate(STARTS):
     words = json.load(open(TAKES[n] + ".words.json")); idx = find(words, n); x = load(TAKES[n])
-    w0 = words[idx[n]]; wl = words[(idx[n + 1] - 1) if n + 1 < len(idx) else len(words) - 1]
+    assert idx[n] is not None, f'phrase {n} absente de {TAKES[n]}'
+    nxt = next((i for i in idx[n + 1:] if i is not None), len(words))
+    w0 = words[idx[n]]; wl = words[nxt - 1]
     s = max(0, w0[1] - 0.04); e = wl[2] + 0.12
     seg = x[int(s * SR):int(e * SR)].astype(np.float32)
     f = int(0.012 * SR); seg[:f] *= np.linspace(0, 1, f); seg[-f:] *= np.linspace(1, 0, f)
