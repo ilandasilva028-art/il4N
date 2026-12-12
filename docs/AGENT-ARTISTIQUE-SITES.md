@@ -66,3 +66,4 @@ Avant livraison, les 5 points suivants sont vrais, sinon le site n'est pas livr�
 4. **Variante d'accueil** différente des autres sites livrés dans la même ville (voir `reports/suivi-contacts.md`).
 5. **Fonctionnel** : `node modeles/qa.js` sans problème, Lighthouse mobile ≥ 90, formulaire testé en vrai après dépôt, téléphone cliquable testé.
 Les effets visuels sont inclus dans tous les sites, **sans supplément** (décision d'Ilan, 12/12/2026).
+6. **Identité de marque** : le dossier `<sortie>-marque/` (logo en 6 versions, palette, charte PDF) est relu à l'œil, validé par le client, puis remis avec le site. Inclus, sans supplément.

@@ -107,3 +107,4 @@ Le constat du 14/11 « aucune prospection sortante » était **faux** : il repos
 - 11/12 nuit : modèles de sites passés à 6 métiers (+ restaurant, boulangerie, beauté), image de partage auto, 404, en-têtes sécurité, JSON-LD par métier. QA + Lighthouse 98-99/100/100/100 sur les 6. Formulaire toujours pas testé en ligne.
 - 12/12 : pile design IA étudiée (docs/STACK-DESIGN-IA.md). Maquette cinématique demos/cinematique/ (Lighthouse perf 99, accès 100). Option « effet waouh » : prix à décider par Ilan.
 - 12/12 : générateur → sites uniques : 3 variantes d'accueil (auto selon le nom), accroche client, effets cinématiques inclus sans supplément (décision Ilan), photos compressées auto. QA OK sur 10 sites d'essai, Lighthouse 97-99.
+- 12/12 : chaque site généré a maintenant son identité de marque (dossier <sortie>-marque : logo vectorisé 6 versions SVG+PNG, palette unique, charte PDF 5 pages). QA OK 6 métiers, Lighthouse 98-99.

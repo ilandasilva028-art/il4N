@@ -20,6 +20,14 @@ Accueil « métier + ville + action » · bouton principal + téléphone cliquab
 - **Photos compressées automatiquement** (`photo_accueil`, `realisations[].photo`) : copiées dans `assets/`, ≤ 1600 px, JPEG. Mesuré : photo de 372 Ko → vitesse mobile 88 ; compressée → 97.
 - Ce qui rend un site vraiment unique reste **le contenu du client** : ses photos, son accroche, ses couleurs/logo (`couleurs`, `logo`), ses services. Voir `docs/AGENT-ARTISTIQUE-SITES.md` § Unicité.
 
+## Identité de marque pour chaque client (12/12/2026)
+Chaque génération crée aussi un dossier **`<sortie>-marque/`** (à remettre au client, **pas à déployer**) :
+- **Palette propre au client** : ses couleurs s'il en donne (`couleurs`, les sections sombres sont dérivées de sa couleur principale), sinon la palette du métier décalée de 0/±10/±20° selon son nom. Contraste ≥ 4,5 corrigé automatiquement. Le site utilise la même palette.
+- **Logo vectorisé** (texte converti en tracés, s'ouvre sans la police) : `logo-principal`, `logo-negatif`, `logo-noir` (une couleur), `logo-empile`, `monogramme`, `monogramme-negatif`, en **SVG + PNG** transparents. Le monogramme sert aussi de logo du site et de favicon.
+- **Charte graphique** `charte.html` + `charte.pdf` (A4, 5 pages) : couverture, logo et zone de protection, couleurs (HEX, RVB, CMJN approx., contrastes), typographie, icônes, exemples (carte de visite, post, avatar), à faire / à éviter.
+- Rien n'est inventé : nom, métier, ville, coordonnées viennent de la fiche ; le reste est « à compléter ». Logo et couleurs à **faire valider par le client** (ligne ajoutée dans `A_COMPLETER.md`). Si le client a déjà un logo (`logo`), on garde le sien.
+- Code : `modeles/marque.py` (palette, logo, charte) et `modeles/marque-export.js` (PNG + PDF, nécessite node + Playwright). Exemple : `modeles/apercus/marque-exemple/`.
+
 ## Utiliser un modèle (3 étapes)
 1. Copier `modeles/<type>/identite.json` (artisan, commerce, barbier, restaurant, boulangerie, beaute) et le remplir **avec des informations vraies fournies par le client**. Vide = « à compléter » jaune visible sur le site. Rien n'est inventé.
 2. Générer : `python3 modeles/generer.py identite-client.json sortie/`

@@ -7,6 +7,8 @@ Le dossier produit est autonome : à déposer ENTIER sur Netlify (le glisser-dé
 Identité facultative pour le design : photo_accueil, logo, badge, bandeau, couleurs{principale,accent,fond,texte}."""
 import hashlib, json, sys, os, shutil, html, re
 from datetime import date
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import marque
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TBD_LIST = []
@@ -264,17 +266,11 @@ def build_css(t, ident):
 def logo(ident, t, size=44):
     if ident.get("logo"):
         return f'<img class="mark" src="{e(ident["logo"])}" alt="" width="{size}" height="{size}">'
-    typ = ident["_type"]; nom = (ident.get("nom") or "?").strip()
-    words = [w for w in re.split(r"[\s'’\-&]+", nom) if w and w[0].isalnum()]
-    ini = e("".join(w[0] for w in words[:2]).upper() or "?")
-    c = ident.get("couleurs", {}).get("accent", t["accent"]); oc = t["oncta"]
-    if t["logo"] == "square":
-        shape = f'<rect width="44" height="44" rx="9" fill="{c}"/><text x="22" y="30" font-size="21" text-anchor="middle" fill="{oc}" font-family="BarlowC,Impact,sans-serif" font-weight="800">{ini}</text>'
-    elif t["logo"] == "ring":
-        shape = f'<circle cx="22" cy="22" r="20" fill="none" stroke="{c}" stroke-width="2"/><text x="22" y="29" font-size="20" text-anchor="middle" fill="{c}" font-family="{t["head"]},Georgia,serif" font-weight="600">{ini}</text>'
-    else:
-        shape = f'<rect width="44" height="44" rx="22" fill="{c}"/><text x="22" y="29" font-size="20" text-anchor="middle" fill="{oc}" font-family="{t["head"]},Georgia,serif" font-weight="700">{ini}</text>'
-    return f'<svg class="mark" width="{size}" height="{size}" viewBox="0 0 44 44" aria-hidden="true">{shape}</svg>'
+    try:
+        return marque.monogramme(ident, t, size=size).replace("<svg ", '<svg class="mark" aria-hidden="true" ', 1)
+    except Exception as x:
+        print("ATTENTION monogramme non vectorisé :", x)
+        return f'<svg class="mark" width="{size}" height="{size}" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="10" fill="{t["accent"]}"/></svg>'
 
 # ---------- blocs ----------
 def sec_head(n, label, titre):
@@ -525,6 +521,8 @@ def main():
     typ = TYPES.get(str(ident.get("type", "")).lower())
     if not typ: sys.exit("type doit être l'un de : " + ", ".join(sorted(set(TYPES))))
     ident["_type"] = typ; t = THEMES[typ]
+    graine = int(hashlib.md5((ident.get("nom") or "").encode()).hexdigest(), 16)
+    t = marque.palette(ident, t, graine)
     out = args[1]; os.makedirs(out + "/assets/fonts", exist_ok=True)
     for fam, w, fn, *st in t["fonts"]:
         shutil.copy(os.path.join(HERE, "assets", "fonts", fn + ".woff2"), os.path.join(out, "assets", "fonts", fn + ".woff2"))
@@ -538,15 +536,27 @@ def main():
     cc = ident.get("couleurs", {})
     nom = (ident.get("nom") or "?").strip(); words = [w for w in re.split(r"[\s'’\-&]+", nom) if w and w[0].isalnum()]
     letters = e("".join(w[0] for w in words[:2]).upper() or "?")
-    open(os.path.join(out, "favicon.svg"), "w").write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="{cc.get("accent", t["accent"])}"/><text x="32" y="43" font-size="30" text-anchor="middle" fill="{t["oncta"]}" font-family="Arial" font-weight="700">{letters}</text></svg>')
+    open(os.path.join(out, "favicon.svg"), "w").write(marque.monogramme(ident, t, size=64) if not ident.get("logo") else f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="{cc.get("accent", t["accent"])}"/><text x="32" y="43" font-size="30" text-anchor="middle" fill="{t["oncta"]}" font-family="Arial" font-weight="700">{letters}</text></svg>')
     open(os.path.join(out, "_headers"), "w").write("/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n/assets/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n")
     url = ident.get("url_site", "")
     open(os.path.join(out, "robots.txt"), "w").write("User-agent: *\nAllow: /\n" + (f"Sitemap: {url}/sitemap.xml\n" if url else ""))
     if url:
         open(os.path.join(out, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{url}/{p}</loc></url>" for p in ["", "mentions-legales.html", "confidentialite.html"]) + "</urlset>")
     else: TBD_LIST.append("url_site (sitemap.xml + canonical)")
+    # identité de marque : dossier à côté du site (ne pas déployer)
+    mdir = out.rstrip("/\\") + "-marque"; os.makedirs(os.path.join(mdir, "fonts"), exist_ok=True)
+    for fam, w, fn, *st in t["fonts"]:
+        shutil.copy(os.path.join(HERE, "assets", "fonts", fn + ".woff2"), os.path.join(mdir, "fonts", fn + ".woff2"))
+    shutil.copy(os.path.join(HERE, "assets", "fonts", "LICENCES.txt"), os.path.join(mdir, "fonts", "LICENCES.txt"))
+    marque.charte(ident, t, [icon(n, 64) for n in t["icons"]], mdir)
+    exp = os.path.join(HERE, "marque-export.js")
+    if shutil.which("node") and os.path.exists(exp):
+        import subprocess
+        r = subprocess.run(["node", exp, os.path.abspath(mdir)], capture_output=True, text=True)
+        print(r.stdout.strip() or ("ATTENTION export PNG/PDF : " + r.stderr.strip()[-300:]))
+    print(f"Identité de marque dans {mdir} ({ident.get('_palette_source')})")
     uniq = list(dict.fromkeys(TBD_LIST))
-    open(os.path.join(out, "A_COMPLETER.md"), "w", encoding="utf-8").write("# À compléter avant livraison\n(Ce fichier ne doit PAS être déployé : le supprimer du dossier avant le glisser-déposer.)\n\n" + "".join(f"- [ ] {x}\n" for x in uniq) + "\n- [ ] Photo d'accueil réelle (`photo_accueil`) et logo du client (`logo`) si il en a\n- [ ] Tests : formulaire reçu en vrai, téléphone, Lighthouse mobile ≥ 90, captures 390 px et 1280 px, grille de docs/CONVERSION-SITES.md §8\n")
+    open(os.path.join(out, "A_COMPLETER.md"), "w", encoding="utf-8").write("# À compléter avant livraison\n(Ce fichier ne doit PAS être déployé : le supprimer du dossier avant le glisser-déposer.)\n\n" + "".join(f"- [ ] {x}\n" for x in uniq) + "\n- [ ] Photo d'accueil réelle (`photo_accueil`) et logo du client (`logo`) si il en a\n- [ ] Identité de marque (dossier `<sortie>-marque/`) : faire valider logo et couleurs par le client avant livraison ; ce dossier ne se déploie pas, il se remet au client\n- [ ] Tests : formulaire reçu en vrai, téléphone, Lighthouse mobile ≥ 90, captures 390 px et 1280 px, grille de docs/CONVERSION-SITES.md §8\n")
     print(f"Site généré dans {out} : {len(uniq)} point(s) à compléter (voir A_COMPLETER.md).")
     if livraison and uniq:
         sys.exit("--livraison refusé : des « à compléter » restent. Corrige l'identité puis régénère.")
