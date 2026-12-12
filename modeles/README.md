@@ -58,3 +58,4 @@ Une seule page + mentions/confidentialité/merci. Pas de panier ni de réservati
 - **Lien de réservation** (Planity, TheFork…) : `reservation_url` → bouton principal + barre mobile.
 - **Carte feuilletable** (restaurant, ≥ 2 catégories dans `services[].categorie`) : une page par catégorie, onglets, flèches, glisser au doigt, clavier ; sans JavaScript toutes les pages s'affichent l'une sous l'autre.
 - **Chiffres qui comptent** : champ `chiffres` (vrais chiffres du client, 2 minimum) ; décompte au défilement, chiffre final direct sans animation.
+- **Scène animée par métier** (boulangerie : four, flamme, vapeur ; barbier : enseigne, ciseaux) à la place de l'illustration générique quand il n'y a pas de photo ; animée seulement ordinateur + mouvement autorisé. Autres types : illustration fixe pour l'instant.
