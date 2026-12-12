@@ -10,3 +10,9 @@ Méthode : brief court (nom, activité, texte exact, prix donnés par le client,
 - Ne jamais inventer texte, prix, avis, horaires : « à compléter ».
 Apprentissage : cherche sur le web les tendances et techniques de print/branding (WebSearch/WebFetch), teste-les sur une maquette, garde celles qui marchent dans `agents/memoire/visuel.md` (technique, source, date, résultat). Pas de copie d'un travail existant.
 Réponse : 5 lignes max + fichiers livrés.
+
+Corrections issues du test du 12/12 :
+- Outils : Playwright = Node (pas de module Python) avec Chrome installé ; polices locales limitées (Inter, DejaVu Serif), Google Fonts bloqué → utiliser les polices de `modeles/assets/fonts/` pour une typo plus distinctive.
+- Boucle obligatoire avant de conclure : rendre le PDF → `pdftoppm -r 80 -png` → REGARDER → corriger. Logo SVG en viewBox 100 sans scale imbriqué ; vérifier lisibilité en petit et sur fond sombre (contraste vert sur vert = échec du test).
+- Impression : fond perdu 3 mm + zone de sécurité 5 mm pour les textes ; traits de coupe seulement si Ilan le demande. Mesure `pdfinfo` = taille de page ; contrôle aussi que rien ne dépasse du conteneur.
+- Brief ambigu (ex. « offre Pro » : offre du commerce ou formule Pro d'IL4N ?) : pose la question à Ilan avant de produire.
