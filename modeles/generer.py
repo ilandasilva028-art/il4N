@@ -217,12 +217,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .eyebrow{display:flex;align-items:center;gap:12px;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--acct);margin-bottom:14px}.eyebrow::after{content:"";height:1px;width:56px;background:currentColor;opacity:.6}
 .hero{padding:70px 0 80px;position:relative;overflow:hidden}.hero .wrap{display:grid;gap:40px;grid-template-columns:1.1fr .9fr;align-items:center}
 .hero>.wrap{position:relative;z-index:1}
-.lum{position:absolute;inset:-20%%;z-index:0;pointer-events:none;background:radial-gradient(38%% 34%% at var(--lx,72%%) var(--ly,40%%),color-mix(in srgb,var(--accent) 38%%,transparent),transparent 70%%)}
+.lum{position:absolute;inset:-20%%;z-index:0;pointer-events:none;background:radial-gradient(38%% 34%% at var(--lx,72%%) var(--ly,40%%),color-mix(in srgb,var(--accent) 18%%,transparent),transparent 70%%)}
 .grain{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%%3E%%3Cfilter id='n'%%3E%%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%%3E%%3C/filter%%3E%%3Crect width='100%%25' height='100%%25' filter='url(%%23n)'/%%3E%%3C/svg%%3E")}
 h1 .m{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em}h1 .m>span{display:inline-block}
 .v-plein{min-height:min(88svh,820px);display:grid;align-items:center}.v-plein .wrap{grid-template-columns:1fr}.v-plein .txt{max-width:680px}
 .v-plein>.wrap{position:static;width:100%%}.v-plein .txt{position:relative;z-index:2;max-width:640px}.v-plein .visual{position:absolute;inset:0;z-index:0;margin:0}.v-plein .visual img{width:100%%;height:100%%;aspect-ratio:auto;border-radius:0;object-fit:cover}
-.v-plein .visual::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 30%%,color-mix(in srgb,var(--bg) 72%%,transparent) 62%%,color-mix(in srgb,var(--bg) 25%%,transparent))}
+.v-plein .visual::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 66%%,color-mix(in srgb,var(--bg) 30%%,transparent))}
 .v-plein .visual svg{position:absolute;right:-6%%;bottom:-4%%;width:min(44%%,560px);opacity:.22}
 .v-plein .badge{display:none}
 .v-centre .wrap{grid-template-columns:1fr;text-align:center;justify-items:center}.v-centre .eyebrow::before{content:"";height:1px;width:56px;background:currentColor;opacity:.6}
@@ -289,6 +289,7 @@ table{border-collapse:collapse}td{padding:4px 18px 4px 0;vertical-align:top}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @media print{.js .rv{opacity:1;transform:none;transition:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}.btn{transition:none}}
+@media(max-width:1100px){.v-plein{min-height:auto}.v-plein .visual:has(img){position:relative;inset:auto;margin-top:28px}.v-plein .visual:has(img)::after{display:none}.v-plein .visual img{height:auto;aspect-ratio:4/3;border-radius:14px}}
 @media(max-width:860px){.burger{display:inline-flex}.grain{display:none}.v-plein{min-height:auto}.v-plein .visual:has(img){position:relative;inset:auto;margin-top:28px}.v-plein .visual:has(img)::after{display:none}.v-plein .visual img{height:auto;aspect-ratio:4/3;border-radius:14px}.v-plein .visual svg{opacity:.1;width:80%%;right:-25%%}nav.main{display:none}.hero .wrap{grid-template-columns:1fr}.hero{padding:44px 0 56px}ol.steps li::after{display:none}section{padding:52px 0}}
 @media(max-width:720px){.callbar{display:flex}.top .btn{display:none}.badge{left:8px}}
 """
