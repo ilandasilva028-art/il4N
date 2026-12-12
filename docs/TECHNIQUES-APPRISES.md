@@ -39,11 +39,8 @@ Source : `tous-les-sites-il4n.zip` (9 fichiers HTML autonomes, 15 Mo). Captures 
 | 12/12 | Titre à mot(s) en valeur : `accroche` accepte `*mots*` (sinon dernier mot) ; option `decoupe: "oblique"` (bas de l'accueil en biais, cadre de photo oblique en mise en page `split`, adouci sous 860 px) | 08, 03 | rendu vérifié ordi + mobile (artisan split + photo, beauté plein, restaurant centre) ; QA 7 types OK ; Lighthouse artisan avec photo 96 / 100 / 100 / 100 (le 96 vient de la photo d'essai, pas du biseau) ; option, désactivée par défaut |
 | 12/12 | Lisibilité de l'accueil sur photo : voile uni jusqu'à 66 % de la largeur puis dégradé ; mise en page `plein` empilée (photo sous le texte) jusqu'à 1100 px au lieu de 860 ; lueur décorative réduite (38 → 18 %). Nouvel outil `modeles/qa-contraste-hero.js` (contraste réel mesuré sur les pixels, 7 largeurs) | constat sur 02, 03, 05 | photo d'essai très claire, artisan `plein` : pire contraste 1,47 (900 px) / 2,0 (1024) / 2,4 (1280) avant → 4,19 / 4,20 / 4,68 après ; beauté 2,69 → 7,94. Reste 4,2 à 900-1024 px pour l'orange d'accent de l'artisan sur fond sombre (thème, pas la photo : à surveiller). Lighthouse artisan 99 / 100 / 100 / 100, QA 7 types OK |
 
-## À apprendre ensuite (ordre de valeur pour un client)
-1. Menu feuilletable (07) pour restaurants : prérequis, la carte fournie par le restaurant.
-2. Chiffres qui comptent (03, 08) : seulement pour de vrais chiffres du client (années, chantiers).
-3. Révélations avec filet de sécurité (08) : rend tout visible même sans défilement ; à comparer avec notre `.rv`.
-4. Mise en scène par métier (05, 06, 03) : un objet SVG animé propre à chaque métier à la place de l'illustration générique.
-5. Titre à mot en italique + découpes obliques `clip-path` (08, 03) : style « braise »/« chantier » du générateur.
-6. `animation-timeline` (07) : effet piloté par le scroll, avec repli quand le navigateur ne le gère pas.
-7. Composeur / panier / click & collect (02, 06) : seulement avec un vrai besoin client (nécessite un back-end ou un formulaire).
+## À apprendre ensuite (mis à jour 12/12 soir)
+1. Mise en scène : 5 types restent en illustration fixe (artisan : grue/plan qui se dessine ; restaurant : vapeur d'assiette ; beauté ; commerce ; association).
+2. `animation-timeline` (07) : effet piloté par le scroll, avec repli quand le navigateur ne le gère pas.
+3. Composeur / panier / click & collect (02, 06) : seulement avec un vrai besoin client (back-end ou formulaire).
+4. Orange d'accent de l'artisan sur fond sombre : 4,2 à 4,7 de contraste, à éclaircir d'un cran.

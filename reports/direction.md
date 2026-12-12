@@ -8,6 +8,9 @@
 **Site il4nstudio.netlify.app** : décors de Noël, dépliant LuZo en réalisations, avis Google corrigés. SEO préparé dans `site-noel/` (mentions légales, llms.txt, sitemap) : **pas encore déployé**, déposer le dossier COMPLET (Netlify remplace tout).
 **Contenus prêts** : 3 vidéos « sites exemples » + bonus (`reels/2026-12-demos/`), posts de démos, maquettes de sites (`demos/`), agent artistique documenté (`docs/AGENT-ARTISTIQUE-SITES.md`, fichier tout-en-un `taches/AGENT-ARTISTIQUE-TOUT-EN-UN.md`).
 
+**Machine à sites (12/12, 6 techniques tirées des 9 sites d'Ilan)** : carte feuilletable (restaurant), chiffres qui comptent (champ `chiffres`, vrais chiffres seulement), filet de sécurité des révélations, scènes SVG animées boulangerie + barbier, titre `*mot*` + `decoupe: oblique`, lisibilité sur photo (+ `modeles/qa-contraste-hero.js`).
+QA 7 types OK à chaque étape ; Lighthouse 96-100 / 100 / 100 / 100. Détail et mesures : `docs/TECHNIQUES-APPRISES.md` (tableau « Déjà intégré »). Reste : scènes des 5 autres métiers, orange artisan à éclaircir.
+
 **Appels (08/12)** : liste de 100 commerces sans site (`documents/liste-100-commerces.xlsx`) + `documents/Portfolio.html` ajoutés ; planning de 5 appels/jour du 09/12 au 19/01 dans `reports/planning-appels.md`, appels du jour dans `reports/appels-du-jour.md`. Aucun appel fait pour l'instant.
 
 **ACRE (09/12)** : début d'activité 02/11/2026 → demande possible jusqu'au 01/01/2027 (à confirmer URSSAF). À déposer cette semaine.
