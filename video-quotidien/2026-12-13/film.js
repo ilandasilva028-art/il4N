@@ -160,7 +160,7 @@ function sHook(ctx, u) {
   const k = springU(u, 1.55, SPRING.snappy);
   if (k > 0) {
     const q = 0.03 * wobble(u - 2.4, 2.2, 5);
-    card(ctx, 540, 1140 + (1 - k) * 1100, 820, -0.05 + q, 1);
+    card(ctx, 540, 1115 + (1 - k) * 1100, 820, -0.05 + q, 1);
     honest(ctx, W - X0 + 10, 846, clamp(k * 1.4));
   }
 }
@@ -250,9 +250,9 @@ function sPrice(ctx, u, IMG) {
   springLine(ctx, '129 €', X0 - 10, 1060, font(300, 900, D), C.ink, u, 16.6, { stagger: 0.07, drop: 200, track: -12, cfg: SPRING.wobbly });
   const k2 = springU(u, 17.8, SPRING.gentle);
   ctx.save(); ctx.globalAlpha = clamp(k2 * 1.4);
-  text(ctx, 'Logo + cartes de visite', X0, 1210 - (1 - k2) * 40, font(84, 400, A), C.gold2);
-  text(ctx, '+ plaquette.', X0, 1300 - (1 - k2) * 40, font(84, 400, A), C.gold2);
-  text(ctx, 'Vous validez avant de payer.', X0, 1380 - (1 - k2) * 30, font(40, 500, D), C.ink2);
+  text(ctx, 'Logo + cartes de visite', X0, 1180 - (1 - k2) * 40, font(84, 400, A), C.gold2);
+  text(ctx, '+ plaquette.', X0, 1262 - (1 - k2) * 40, font(84, 400, A), C.gold2);
+  text(ctx, 'Vous validez avant de payer.', X0, 1325 - (1 - k2) * 30, font(40, 500, D), C.ink2);
   ctx.restore();
 }
 
@@ -279,15 +279,31 @@ function sEnd(ctx, u) {
 }
 
 // ---------------------------------------------------------------- sous-titres (mots Whisper)
+// Zone de sécurité (interface TikTok / Reels / Shorts) : rien d'important dans les 8 % du haut, les 25 % du bas, les 16 % de droite.
+// Le cadre des sous-titres reste donc au-dessus de 75 % de la hauteur (1440 px) : SUB_Y est la ligne de base, le cadre va de SUB_Y-62 à SUB_Y+26.
+const SUB_Y = 1420;
 function subtitles(ctx, t) {
   const g = SUBS.find((s) => t >= s.t0 && t < s.t1); if (!g) return;
-  const k = clamp((t - g.t0) / 0.18), s = E.outBack(k, 2), f = font(60, 800, D);
+  const k = clamp((t - g.t0) / 0.12), f = font(60, 800, D);
   ctx.font = f; let total = 0; const ws = g.words.map((w) => { const m = ctx.measureText(w.w + ' ').width; total += m; return m; });
-  const y = 1470;
-  ctx.save(); ctx.globalAlpha = 0.62 * clamp(k * 2); box(ctx, W / 2 - total / 2 - 30, y - 62, total + 40, 88, 26, '#0a0910'); ctx.restore();
-  ctx.save(); ctx.translate(W / 2, y - 18); ctx.scale(s, s); ctx.translate(-W / 2, -(y - 18));
-  let x = W / 2 - total / 2 + 4; g.words.forEach((w, i) => { text(ctx, w.w, x, y, f, w.key ? C.gold : C.white); x += ws[i]; });
-  ctx.restore();
+  const y = SUB_Y;
+  // le texte est placé comme si le groupe était complet (rien ne saute) ; le cadre, lui, grandit avec les mots dits
+  let shown = 0; g.words.forEach((w, i) => { shown += ws[i] * E.outCubic(clamp((t - (w.a ?? g.t0) + 0.07) / 0.12)); });
+  ctx.save(); ctx.globalAlpha = 0.62 * clamp(k * 2); box(ctx, W / 2 - total / 2 - 30, y - 62, Math.max(60, shown + 40), 88, 26, '#0a0910'); ctx.restore();
+  let x = W / 2 - total / 2 + 4;
+  g.words.forEach((w, i) => {
+    const next = g.words[i + 1], a = w.a ?? g.t0;
+    const kw = clamp((t - a) / 0.14);
+    if (kw > 0) {
+      const active = t < (next ? next.a : g.t1 - 0.15);                // le mot en train d'être dit
+      const pop = (0.86 + 0.14 * E.outBack(kw, 1.3)) * (active ? 1.04 : 1);              // il claque, puis reste un peu plus grand tant qu'il est dit
+      const cx = x + ws[i] / 2 - 15;
+      ctx.save(); ctx.globalAlpha = clamp(kw * 2.5); ctx.translate(cx, y - 18 + (1 - kw) * 14); ctx.scale(pop, pop); ctx.translate(-cx, -(y - 18));
+      text(ctx, w.w, x, y, f, w.key ? C.gold : (active ? C.white : 'rgba(255,253,248,0.82)'));
+      ctx.restore();
+    }
+    x += ws[i];
+  });
 }
 
 // ---------------------------------------------------------------- montage

@@ -7,7 +7,7 @@ Si tu le fais, la vidéo sera faite avec TA vraie voix (plus humaine, zéro faut
 4. Dépose le fichier ici sous le nom `voix_ilan.m4a` (ou envoie-le dans la conversation).
 
 Texte :
-> Il cherche vos horaires de fêtes.
+> Vos horaires de fêtes, il les trouve ?
 > Et il ne trouve rien.
 > Alors il va chez le voisin.
 > Votre site, deux cent quatre-vingt-dix euros.

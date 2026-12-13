@@ -98,3 +98,21 @@ Nouvelle méthode (testée sur la vidéo du 12/12, QA 10/10) :
 - **Jamais un whoosh / thud de transition sur un mot clé** : il le masque (« enfin net » devenait « en fin de nez »). Placer la transition juste après le mot.
 - `voix_auto.py` corrigé : les nombres en lettres sont comparés aux chiffres de Whisper, et le choix récompense aussi le débit (une prise traînante n'est pas dynamique).
 - Sous-titres : `SIZES` de `subs_make.py` à refaire chaque jour (une phrase jamais coupée sur deux sous-titres).
+
+## 9. Veille outils du 13/12 : ce qu'on a repris (et pourquoi pas le reste)
+Dépôts examinés (lus, aucun exécuté, aucun copié dans ce dépôt) : `fahniazz/claude-shorts-skills` (MIT), `soyenriquerocha/editor-pro-max` (MIT), `Chamanrajragu/purffle-shorts` (MIT), `ali-abassi/remotion-templates` (sans licence).
+
+**Repris, réécrit à notre façon :**
+| Idée | D'où | Chez nous |
+|---|---|---|
+| Contrôle du script avant production (accroche courte, pas de salutation, une idée par phrase, chiffre, appel à agir) | « Script Doctor » de purffle-shorts | `docs/script_lint.py` (français, avec les mots pièges du clone). Exemple : il a corrigé l'accroche du 14/12. |
+| Sous-titres découpés automatiquement : 2-4 mots, jamais finir sur « le / de / est / pas / même », coupure aux virgules et aux pauses | `caption_chunks` de purffle-shorts, règles de claude-shorts-skills | `audio/subs_make.py` (programmation dynamique). Plus de réglage manuel par vidéo. |
+| Mot qui s'allume au moment où il est dit, mot actuel légèrement agrandi | `WordByWordCaption` d'editor-pro-max | `subtitles()` du `film.js` du 13/12 (cadre qui grandit avec les mots) |
+| Zone de sécurité : rien dans les 8 % du haut, 25 % du bas, 16 % de droite | claude-shorts-skills (captions) | sous-titres à `SUB_Y = 1420` (cadre fini à 75 %), cartes remontées |
+
+**Pas installé :**
+- **Remotion et ses 1 000 gabarits** (editor-pro-max, remotion-templates) : un second moteur de rendu (Chromium, 710 Mo) pour des effets que `motion-reel` fait déjà. Plus d'outils = plus de bugs, ce que le client veut éviter. `remotion-templates` n'a **aucune licence** : on ne reprend pas son code.
+- **purffle-shorts en entier** : génère des vidéos avec stock footage / voix génériques, à l'opposé de « réel et humain ». Utile seulement pour ses idées.
+- **claude-shorts-skills (3D cartoon, Minecraft)** : hors sujet pour il4n Studio. Sa skill « captions » livre des sous-titres sur fond vert pour After Effects : pas notre flux.
+
+**À tester ensuite (idées notées, pas faites) :** barre de progression fine en bas (editor-pro-max) ; compteur de rétention par segment avec les chiffres Buffer/Metricool ; découpe automatique des silences si on utilise la vraie voix d'Ilan (`detect-silence.ts`, même principe que `ffmpeg silencedetect`).

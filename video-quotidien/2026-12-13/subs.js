@@ -5,19 +5,23 @@ export const SUBS = [
 "words": [
 {
 "w": "Votre",
-"key": false
+"key": false,
+"a": -0.04
 },
 {
 "w": "logo",
-"key": false
+"key": false,
+"a": 0.36
 },
 {
 "w": "est",
-"key": false
+"key": false,
+"a": 0.58
 },
 {
 "w": "flou",
-"key": true
+"key": true,
+"a": 0.78
 }
 ]
 },
@@ -27,15 +31,18 @@ export const SUBS = [
 "words": [
 {
 "w": "Sur",
-"key": false
+"key": false,
+"a": 1.76
 },
 {
 "w": "vos",
-"key": false
+"key": false,
+"a": 2.2
 },
 {
 "w": "cartes",
-"key": false
+"key": false,
+"a": 2.36
 }
 ]
 },
@@ -45,19 +52,23 @@ export const SUBS = [
 "words": [
 {
 "w": "ça",
-"key": false
+"key": false,
+"a": 3.28
 },
 {
 "w": "fait",
-"key": false
+"key": false,
+"a": 3.44
 },
 {
 "w": "pas",
-"key": false
+"key": false,
+"a": 3.58
 },
 {
 "w": "pro",
-"key": true
+"key": true,
+"a": 3.72
 }
 ]
 },
@@ -67,15 +78,18 @@ export const SUBS = [
 "words": [
 {
 "w": "Le",
-"key": false
+"key": false,
+"a": 4.2
 },
 {
 "w": "même",
-"key": false
+"key": false,
+"a": 4.26
 },
 {
 "w": "logo",
-"key": false
+"key": false,
+"a": 4.4
 }
 ]
 },
@@ -85,11 +99,13 @@ export const SUBS = [
 "words": [
 {
 "w": "enfin",
-"key": false
+"key": false,
+"a": 5.18
 },
 {
 "w": "net",
-"key": true
+"key": true,
+"a": 5.4
 }
 ]
 },
@@ -99,7 +115,8 @@ export const SUBS = [
 "words": [
 {
 "w": "Parfait",
-"key": false
+"key": false,
+"a": 5.88
 }
 ]
 },
@@ -109,19 +126,23 @@ export const SUBS = [
 "words": [
 {
 "w": "même",
-"key": false
+"key": false,
+"a": 6.46
 },
 {
 "w": "en",
-"key": false
+"key": false,
+"a": 6.56
 },
 {
 "w": "très",
-"key": false
+"key": false,
+"a": 6.72
 },
 {
 "w": "grand",
-"key": true
+"key": true,
+"a": 6.9
 }
 ]
 },
@@ -131,11 +152,13 @@ export const SUBS = [
 "words": [
 {
 "w": "Logo",
-"key": false
+"key": false,
+"a": 7.54
 },
 {
 "w": "cartes",
-"key": false
+"key": false,
+"a": 8.08
 }
 ]
 },
@@ -145,11 +168,13 @@ export const SUBS = [
 "words": [
 {
 "w": "et",
-"key": false
+"key": false,
+"a": 8.28
 },
 {
 "w": "plaquette",
-"key": true
+"key": true,
+"a": 8.42
 }
 ]
 },
@@ -159,11 +184,13 @@ export const SUBS = [
 "words": [
 {
 "w": "129",
-"key": true
+"key": true,
+"a": 9.04
 },
 {
 "w": "euros",
-"key": true
+"key": true,
+"a": 9.66
 }
 ]
 },
@@ -173,15 +200,18 @@ export const SUBS = [
 "words": [
 {
 "w": "Écrivez-moi",
-"key": false
+"key": false,
+"a": 10.22
 },
 {
 "w": "en",
-"key": false
+"key": false,
+"a": 10.78
 },
 {
 "w": "privé",
-"key": true
+"key": true,
+"a": 10.88
 }
 ]
 }
