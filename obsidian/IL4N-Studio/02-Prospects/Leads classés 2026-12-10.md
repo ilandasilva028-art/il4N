@@ -1,3 +1,9 @@
+---
+type: prospect
+auteur: claude
+date: 2026-12-13
+statut: à vérifier
+---
 # Leads classés du 10/12/2026 (22 commerces du Vaucluse)
 Fichier complet : `documents/leads-classes-2026-12-10.xlsx` (dépôt).
 

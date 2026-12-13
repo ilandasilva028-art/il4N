@@ -1,3 +1,9 @@
+---
+type: client
+auteur: claude
+date: 2026-12-13
+statut: à vérifier
+---
 # Alex Pellegrino — cartes de fidélité : questions à lui poser (appel ou message)
 Client venu par le bouche-à-oreille. Aucune trace en ligne trouvée : son identité visuelle est à créer. Les 3 pistes (`planche-3-pistes.png`) sont des maquettes de départ, nom et couleurs à valider.
 

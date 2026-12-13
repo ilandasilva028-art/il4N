@@ -1,5 +1,7 @@
 ---
 statut: client
+type: client
+auteur: à vérifier
 ---
 # LuZo Head Spa
 - Contact : Marie

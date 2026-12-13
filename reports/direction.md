@@ -122,3 +122,4 @@ Le constat du 14/11 « aucune prospection sortante » était **faux** : il repos
 - 12/12 : mesure d'audience SANS cookie ajoutée au générateur (champ analytics, aucun traceur par défaut). Compte à créer par Ilan.
 - 12/12 : analyse des 9 sites d'Ilan -> docs/TECHNIQUES-APPRISES.md ; menu mobile + bouton magnétique ajoutés au générateur.
 - 13/12 : second cerveau — 3 repos lus, GUIDE-VAULT + 2 modèles Obsidian + docs/SECOND-CERVEAU.md. Anciennes notes pas migrées.
+- 13/12 : propriétés type/auteur/statut ajoutées aux notes 01-Clients et 02-Prospects (statut « à vérifier » si absent).

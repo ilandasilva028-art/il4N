@@ -1,3 +1,9 @@
+---
+type: client
+auteur: claude
+date: 2026-12-13
+statut: à vérifier
+---
 # Cliente « Aloe Vera » (conseillère LR Health & Beauty)
 ## Déjà réalisé
 - Flyer événement « Save the date : Découverte bien-être au naturel » (dimanche 1er novembre, 14h, Saint-Gély-du-Fesc). Visible sur le site dans les réalisations (`flyer-bien-etre.jpg`). **30 €, payé.**

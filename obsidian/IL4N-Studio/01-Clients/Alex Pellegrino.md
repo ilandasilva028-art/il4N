@@ -1,5 +1,7 @@
 ---
 statut: client en cours (carte de fidélité + QR + autocollant ; site de commande en devis)
+type: client
+auteur: à vérifier
 ---
 # Alex Pellegrino (Les Gourmandises Pellegrino)
 - Vend des gâteaux sur les marchés du Vaucluse. Contact : lesgourmandisespellegrino@gmail.com · 06 73 61 57 65.

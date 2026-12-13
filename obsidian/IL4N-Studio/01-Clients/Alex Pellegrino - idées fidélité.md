@@ -1,3 +1,9 @@
+---
+type: client
+auteur: claude
+date: 2026-12-13
+statut: à vérifier
+---
 > **Décision (15/11) : on reste sur la v2** (`cartes-v2.html`, `planche-v2.png`). La v3 minimale (`cartes-v3.html`, `planche-v3.png`) est gardée en réserve.
 
 # Version 3 (simple, lisible sur un stand) : 3 façons de compter sans points

@@ -1,3 +1,9 @@
+---
+type: prospect
+auteur: claude
+date: 2026-12-13
+statut: à vérifier
+---
 # 📞 Listes pour les appelants
 
 > [!info] Mode d'emploi

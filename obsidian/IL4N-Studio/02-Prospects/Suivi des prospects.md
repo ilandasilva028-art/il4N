@@ -1,3 +1,9 @@
+---
+type: prospect
+auteur: claude
+date: 2026-12-13
+statut: à vérifier
+---
 # Suivi des prospects
 Statuts : à vérifier → contacté → réponse → maquette → devis → gagné / perdu
 
