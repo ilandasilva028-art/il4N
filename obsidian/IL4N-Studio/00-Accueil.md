@@ -31,6 +31,7 @@
 | 🎬 | Les vidéos faites par les agents | [[09-Posts/Vidéos - inventaire]] |
 | 🏗️ | Le rendez-vous terrassier | [[14-Dossiers/rdv-site-prospect/05-message-fixer-rdv]] |
 | 🗂️ | Tous les dossiers | [[13-Index-Dossiers]] |
+| 🧠 | Règles du coffre (tags, rangement, rituels) | [[16-Machine/GUIDE-VAULT]] |
 
 ---
 
