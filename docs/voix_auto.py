@@ -16,10 +16,13 @@ SETTINGS = [("d", 0.9, 0.30, 0.65), ("a", 0.85, 0.30, 0.8), ("c", 0.75, 0.40, 0.
 SEEDS = (1, 2, 3)
 WANT = 2          # nombre de prises justes avant de s'arrêter (pour pouvoir choisir la plus vivante)
 
-NUM = {"trente-neuf": "39", "trente neuf": "39", "vingt": "20", "quinze": "15", "dix": "10"}
+# nombres écrits en lettres dans le texte -> chiffres (Whisper écrit « 129 »), du plus long au plus court
+NUM = {"deux cent soixante et un": "261", "deux cent quatre-vingt-dix": "290", "cent vingt-neuf": "129", "quatre-vingt-dix-sept": "97",
+       "cinquante-neuf": "59", "quarante-neuf": "49", "quarante-cinq": "45", "trente-neuf": "39", "trente-cinq": "35",
+       "vingt-cinq": "25", "vingt": "20", "quinze": "15", "dix": "10"}
 def norm(s):
-    s = s.lower()
-    for k, v in NUM.items(): s = s.replace(k, v)
+    s = s.lower().replace("-", " ")
+    for k, v in NUM.items(): s = s.replace(k.replace("-", " "), v)
     s = s.replace("€", " euros")
     s = unicodedata.normalize("NFD", s); s = "".join(c for c in s if unicodedata.category(c) != "Mn")
     s = re.sub(r"[^a-z0-9 ]", " ", s)
@@ -55,7 +58,8 @@ for i, text in enumerate(PH):
             # garde-fou : pas de traîne (souffle, mot inventé) après le dernier mot
             tail = (len(wav[0]) / tts.sr - words[-1][2]) if words else 9
             if exact and tail < 1.2:
-                ok.append((liveliness(p), p)); print(f"  ✅ {i} {tag}{sd} : {heard}", flush=True)
+                rate = len(words) / max(0.3, words[-1][2] - words[0][1])   # mots/s : une prise traînante n'est pas dynamique
+                ok.append((liveliness(p) + 2.0 * rate, p)); print(f"  ✅ {i} {tag}{sd} : {heard}", flush=True)
             else:
                 print(f"  ✗ {i} {tag}{sd} : {heard}", flush=True)
             if len(ok) >= WANT: break
@@ -64,7 +68,7 @@ for i, text in enumerate(PH):
         print(f"❌ phrase {i} jamais juste après {tries} essais : « {text} » → la reformuler (plus longue, sans abréviation)", flush=True)
         best.append("ECHEC"); continue
     ok.sort(reverse=True); best.append(ok[0][1])
-    print(f"→ phrase {i} : {os.path.basename(ok[0][1])} (vivacité {ok[0][0]:.1f} demi-tons, {tries} essais)", flush=True)
+    print(f"→ phrase {i} : {os.path.basename(ok[0][1])} (score vivacité + débit {ok[0][0]:.1f}, {tries} essais)", flush=True)
 open(f"{OUT}/best.txt", "w").write(" ".join(best))
 print("BEST", " ".join(best))
 sys.exit(1 if "ECHEC" in best else 0)

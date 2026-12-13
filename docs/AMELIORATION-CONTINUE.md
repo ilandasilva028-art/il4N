@@ -90,3 +90,11 @@ Nouvelle méthode (testée sur la vidéo du 12/12, QA 10/10) :
 | Transcription | juste | juste |
 
 Écoute comparée : `posts/quotidien/2026-12-12/voix_avant_apres.m4a` (ancienne, puis nouvelle).
+
+## 8. Leçons de la vidéo du 13/12 (logo flou → net), QA 14/14
+- **Prise entière d'abord** (0,8 / 0,3, 4 graines) pour l'intonation continue (retour client : phrase par phrase = saccadé), puis **réparer seulement les phrases fautives** avec `docs/voix_auto.py`, et assembler.
+- **Mots pièges du clone** (à éviter dans les textes) : « amateur », « redessiné », les liaisons de noms propres (« Pack Artisan » entendu « pas cartisan »). Réécrire en langage parlé simple : « ça fait pas pro », « enfin net », « logo, cartes et plaquette ». Plus oral = plus humain ET moins de bugs.
+- Le début d'une phrase courte générée seule est la partie la plus fragile : préférer la couper dans une prise entière.
+- **Jamais un whoosh / thud de transition sur un mot clé** : il le masque (« enfin net » devenait « en fin de nez »). Placer la transition juste après le mot.
+- `voix_auto.py` corrigé : les nombres en lettres sont comparés aux chiffres de Whisper, et le choix récompense aussi le débit (une prise traînante n'est pas dynamique).
+- Sous-titres : `SIZES` de `subs_make.py` à refaire chaque jour (une phrase jamais coupée sur deux sous-titres).

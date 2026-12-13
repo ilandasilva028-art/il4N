@@ -8,8 +8,8 @@ Si tu le fais, la vidéo sera faite avec TA vraie voix (plus humaine, zéro faut
 
 Texte :
 > Votre logo est flou ?
-> Sur une carte, ça fait amateur.
-> Même logo, redessiné net.
+> Sur vos cartes, ça fait pas pro.
+> Le même logo, enfin net.
 > Parfait, même en très grand.
-> Pack Artisan, cent vingt-neuf euros.
+> Logo, cartes et plaquette : cent vingt-neuf euros.
 > Écrivez-moi en privé !
