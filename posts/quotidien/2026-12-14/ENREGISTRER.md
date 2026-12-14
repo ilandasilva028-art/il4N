@@ -7,9 +7,9 @@ Si tu le fais, la vidéo sera faite avec TA vraie voix (plus humaine, zéro faut
 4. Dépose le fichier ici sous le nom `voix_ilan.m4a` (ou envoie-le dans la conversation).
 
 Texte :
-> Vos horaires de fêtes, il les trouve ?
+> Votre client cherche vos horaires ?
 > Et il ne trouve rien.
-> Alors il va chez le voisin.
-> Votre site, deux cent quatre-vingt-dix euros.
+> Alors il file chez le voisin.
+> Votre site, deux cent soixante et un euros.
 > Vous validez avant de payer.
 > Écrivez-moi en privé !

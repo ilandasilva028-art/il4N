@@ -17,7 +17,7 @@ SEEDS = (1, 2, 3)
 WANT = 2          # nombre de prises justes avant de s'arrêter (pour pouvoir choisir la plus vivante)
 
 # nombres écrits en lettres dans le texte -> chiffres (Whisper écrit « 129 »), du plus long au plus court
-NUM = {"deux cent soixante et un": "261", "deux cent quatre-vingt-dix": "290", "cent vingt-neuf": "129", "quatre-vingt-dix-sept": "97",
+NUM = {"260 et un": "261", "260 et 1": "261", "deux cent soixante et un": "261", "deux cent quatre-vingt-dix": "290", "cent vingt-neuf": "129", "quatre-vingt-dix-sept": "97",
        "cinquante-neuf": "59", "quarante-neuf": "49", "quarante-cinq": "45", "trente-neuf": "39", "trente-cinq": "35",
        "vingt-cinq": "25", "vingt": "20", "quinze": "15", "dix": "10"}
 def norm(s):

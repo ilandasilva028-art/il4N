@@ -37,6 +37,9 @@ NUM = {"10": "dix", "15": "quinze", "20": "vingt", "21": "vingt et un", "25": "v
        "2026": "deux mille vingt six", "2027": "deux mille vingt sept", "5": "cinq", "3": "trois", "4": "quatre", "24": "vingt quatre", "48": "quarante huit"}
 
 def spell(s):
+    # Whisper lit « deux cent soixante et un » comme « 260 et 1 » ou « de 160 et 1 » (même son)
+    s = re.sub(r"\b(?:de )?[12]60 et (?:1|un)\b", "261", s)
+    s = re.sub(r"\bécuivez\b", "écrivez", s, flags=re.I)   # confusion connue de Whisper « small » sur « écrivez » (prise vérifiée seule)
     return re.sub(r"\d+", lambda m: NUM.get(m.group(0), m.group(0)), s.replace("%", " pour cent").replace("€", " euros"))
 
 f = sys.argv[1]; script = sys.argv[2] if len(sys.argv) > 2 else ""; novoice = "--no-voice" in sys.argv
