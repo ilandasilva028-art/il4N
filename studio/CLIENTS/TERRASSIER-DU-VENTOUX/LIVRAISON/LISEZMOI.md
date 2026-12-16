@@ -19,6 +19,15 @@ trait du menu qui glisse vers la section visible, menu burger sur mobile (devien
 (projet → coordonnées, glisse vers la droite / la gauche, barre de progression). Pas de compteur animé : aucun chiffre réel connu.
 Testé ordinateur 1440 + iPhone 13 : 0 erreur, 0 débordement, animations coupées si « réduire les animations » est activé.
 
+**v1.2 (16/12/2026) · animations au défilement, avant/après, devis branché, contrôle automatique**
+- Barre de lecture orange en haut, photo de la mini-pelle qui bouge doucement au défilement, titres qui apparaissent mot par mot.
+- **Signature du métier** : dans « Comment ça se passe », un profil de terrain (avec une tranchée) se dessine au défilement.
+- **Curseur avant / après** dans « Réalisations » (glisser à la souris, au doigt ou au clavier ; petit mouvement d'invitation). Emplacements « photo à fournir ».
+- **Formulaire de devis branché** (Netlify Forms, gratuit 100 demandes/mois) : 2 photos du terrain possibles, anti-spam, envoi sans changer de page avec une coche animée, page `merci.html` si JavaScript est coupé. En maquette : envoi simulé.
+- **Bouton WhatsApp** : ouvre WhatsApp avec un message déjà rempli (type de travaux, commune, projet, nom, téléphone).
+- Référencement : titre et description raccourcis aux bonnes longueurs, images en WebP (logo 142 → 40 Ko), dimensions et chargement différé, contrastes corrigés (orange des boutons un peu plus foncé pour être lisible).
+- **Contrôle automatique** (`studio/OUTILS/verif_site.cjs`) : **100/100**, 0 erreur ; 11 points à faire le jour de la mise en ligne (nom de domaine, robots.txt, sitemap…).
+
 ## Infos réelles utilisées (copiées de la page Facebook)
 Nom, activité, description, 4 services de la bannière, téléphone, e-mail, adresse.
 
@@ -30,7 +39,9 @@ Nom, activité, description, 4 services de la bannière, téléphone, e-mail, ad
 5. Avis clients : seulement avec leur accord, recopiés à l'identique.
 6. Horaires, zone d'intervention (non affichés car inconnus).
 7. Mentions légales : raison sociale, SIRET, gérant, hébergeur (obligatoires).
-8. Formulaire : à brancher (ex. Netlify Forms, gratuit) — pour l'instant il n'envoie rien.
+8. Formulaire : déjà branché pour Netlify Forms (v1.2). À la mise en ligne : retirer `data-maquette`, activer « Form detection » et la notification e-mail vers leterrassier.franco@gmail.com.
+10. **WhatsApp** : confirmer que le 06 15 88 52 98 a bien WhatsApp, sinon retirer le bouton « Ou envoyer par WhatsApp ».
+11. Photos avant / après d'un même chantier (même cadrage) pour le curseur de comparaison.
 9. Avant publication : enlever le bandeau jaune « Maquette » et la ligne `noindex` dans `index.html`, ajouter le vrai lien Facebook.
 
 ## Vidéo de présentation (v1.1)

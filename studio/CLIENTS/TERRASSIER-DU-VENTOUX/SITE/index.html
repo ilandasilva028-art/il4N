@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Le Terrassier du Ventoux · Terrassement, aménagement, assainissement, démolition · Sarrians (84)</title>
-<meta name="description" content="Le Terrassier du Ventoux, entreprise de terrassement à Sarrians (84260) : terrassement, création, aménagement, réseaux, assainissement et démolition. Tél. 06 15 88 52 98.">
+<title>Terrassement à Sarrians (84) · Le Terrassier du Ventoux</title>
+<meta name="description" content="Le Terrassier du Ventoux, entreprise de terrassement à Sarrians (84) : terrassement, aménagement, réseaux, assainissement, démolition. Tél. 06 15 88 52 98.">
 <meta name="robots" content="noindex"><!-- maquette : à retirer à la mise en ligne -->
 <meta property="og:title" content="Le Terrassier du Ventoux · Sarrians">
 <meta property="og:description" content="Terrassement, aménagement, assainissement, démolition. Tél. 06 15 88 52 98.">
 <meta property="og:image" content="img/pelle_carre.jpg">
 <meta name="theme-color" content="#141210">
 <link rel="icon" href="img/logo.png">
+<link rel="preload" as="image" href="img/pelle_carre.webp" fetchpriority="high">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Le Terrassier du Ventoux",
 "description":"Entreprise de terrassement, création, aménagement, réseaux et assainissement.",
@@ -24,7 +25,7 @@
 @font-face{font-family:Jost;font-weight:400;src:url(fonts/jost-latin-400-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Jost;font-weight:500;src:url(fonts/jost-latin-500-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Jost;font-weight:600;src:url(fonts/jost-latin-600-normal.woff2) format("woff2");font-display:swap}
-:root{--orange:#c2662f;--orange-v:#d9773a;--orange-f:#9e4f22;--noir:#141210;--noir-2:#1f1b18;--sable:#f3ece2;--sable-2:#e8ddcd;--blanc:#fffdf9;--texte:#2a2420;--gris:#6f655d;--r:14px}
+:root{--orange-t:#a9531f;--orange-b:#b0582a;--orange:#c2662f;--orange-v:#d9773a;--orange-f:#9e4f22;--noir:#141210;--noir-2:#1f1b18;--sable:#f3ece2;--sable-2:#e8ddcd;--blanc:#fffdf9;--texte:#2a2420;--gris:#6f655d;--r:14px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:Jost,system-ui,sans-serif;color:var(--texte);background:var(--blanc);line-height:1.6;font-size:17px}
@@ -32,11 +33,12 @@ img{display:block;max-width:100%}
 a{color:inherit}
 .wrap{width:min(1180px,100% - 40px);margin:0 auto}
 h1,h2,h3,.titre{font-family:Barlow,sans-serif;text-transform:uppercase;line-height:.98;letter-spacing:.01em}
-.sur{font-family:Barlow;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--orange);font-size:15px;display:flex;align-items:center;gap:10px}
+.sur{font-family:Barlow;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--orange-t);font-size:15px;display:flex;align-items:center;gap:10px}
+.hero .sur,.contact .sur,.bloc:not(.clair) .sur{color:var(--orange-v)}
 .sur::before{content:"";width:28px;height:3px;background:var(--orange)}
 .btn{display:inline-flex;align-items:center;gap:10px;font-family:Barlow;font-weight:700;font-size:19px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:15px 26px;border-radius:999px;transition:transform .2s,background .2s}
 .btn:hover{transform:translateY(-2px)}
-.btn-o{background:var(--orange);color:#fff}.btn-o:hover{background:var(--orange-v)}
+.btn-o{background:var(--orange-b);color:#fff}.btn-o:hover{background:var(--orange-t)}
 .btn-l{border:2px solid rgba(255,255,255,.35);color:#fff}.btn-l:hover{border-color:#fff}
 .btn svg{width:20px;height:20px}
 /* bandeau maquette */
@@ -44,14 +46,14 @@ h1,h2,h3,.titre{font-family:Barlow,sans-serif;text-transform:uppercase;line-heig
 /* barre haute */
 .top{background:var(--noir);color:#cfc5bb;font-size:14px}
 .top .wrap{display:flex;justify-content:space-between;gap:12px;padding:8px 0;flex-wrap:wrap}
-.top a{text-decoration:none;color:#fff;font-weight:500}
+.top a{text-decoration:none;color:#fff;font-weight:500;display:inline-block;padding:10px 4px;margin:-10px 0}
 /* en-tête */
 header{position:sticky;top:0;z-index:50;background:rgba(255,253,249,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--sable-2)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
 .marque{display:flex;align-items:center;gap:12px;text-decoration:none}
 .marque img{height:66px;width:auto}
 .marque span{font-family:Barlow;font-weight:800;font-size:22px;line-height:.95;text-transform:uppercase}
-.marque span i{font-style:normal;color:var(--orange);display:block;font-size:15px;letter-spacing:.12em}
+.marque span i{font-style:normal;color:var(--orange-t);display:block;font-size:15px;letter-spacing:.12em}
 nav ul{display:flex;gap:30px;list-style:none}
 nav a{text-decoration:none;font-family:Barlow;font-weight:700;font-size:18px;text-transform:uppercase;letter-spacing:.06em}
 nav a:hover{color:var(--orange)}
@@ -71,7 +73,7 @@ header .btn{padding:12px 20px;font-size:17px}
 .visuel{position:relative;justify-self:end;width:min(470px,100%)}
 .visuel .cadre{position:relative;border-radius:22px;overflow:hidden;transform:rotate(2deg);box-shadow:0 30px 80px rgba(0,0,0,.5);border:6px solid #fff}
 .visuel .cadre img{width:100%;aspect-ratio:1;object-fit:cover}
-.visuel .plaque{position:absolute;left:-34px;bottom:-26px;background:var(--orange);color:#fff;border-radius:14px;padding:16px 20px;transform:rotate(-3deg);box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.visuel .plaque{position:absolute;left:-34px;bottom:-26px;background:var(--orange-b);color:#fff;border-radius:14px;padding:16px 20px;transform:rotate(-3deg);box-shadow:0 14px 30px rgba(0,0,0,.35)}
 .visuel .plaque b{display:block;font-family:Barlow;font-weight:800;font-size:28px;line-height:1;text-transform:uppercase}
 .visuel .plaque small{font-size:14px;opacity:.9}
 .visuel .logo-hero{position:absolute;right:-26px;top:-30px;width:120px;background:#fff;border-radius:50%;padding:8px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
@@ -121,7 +123,7 @@ section{padding:100px 0}
 .bloc .adr{font-size:20px;color:#fff;margin:18px 0 24px;font-weight:500}
 .bloc.clair{background:var(--sable);color:var(--texte)}
 .bloc.clair p{color:var(--gris)}
-.empl{border:2px dashed #c9b8a4;border-radius:12px;padding:20px;margin-top:20px;color:#8a7866;font-size:15px;text-align:center}
+.empl{border:2px dashed #c9b8a4;border-radius:12px;padding:20px;margin-top:20px;color:#6b5a48;font-size:15px;text-align:center}
 .carte-geo{position:absolute;right:-40px;bottom:-40px;width:220px;opacity:.16}
 /* contact */
 .contact{background:var(--noir);color:#fff;position:relative}
@@ -205,14 +207,41 @@ form .etape-f[hidden]{display:none}
  .nav-trait{display:none}
 }
 @media (max-width:620px){form .etape-f{grid-template-columns:1fr}}
+/* v1.2 · défilement, avant/après, formulaire branché */
+.mi-lecture{--mi-accent:var(--orange)}
+.methode .wrap{position:relative}
+.terrain{display:block;width:100%;height:70px;margin:-20px 0 6px;overflow:visible}
+.terrain path{fill:none;stroke:var(--orange);stroke-width:3;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.galerie .aa-fig{grid-column:span 2;background:none}
+.galerie .avant-apres{height:100%;aspect-ratio:auto;--mi-rayon:var(--r);--mi-accent:var(--orange)}
+.ph{width:100%;height:100%;display:flex;align-items:center;font-size:14px;color:#5f5042;padding:0 7%}
+.ph b{display:block;font-family:Barlow;font-weight:700;font-size:22px;text-transform:uppercase;color:#4f4236}
+.ph-avant{background:repeating-linear-gradient(135deg,#ddd0bd 0 12px,#d6c8b3 12px 24px);align-items:flex-start;padding-top:64px}
+.ph-apres{background:#efe8dc;justify-content:flex-end;text-align:right;align-items:flex-end;padding-bottom:26px}
+.galerie figure.g{overflow:hidden}
+label i{font-style:normal;font-weight:400;color:var(--gris)}
+.fichier input{padding:10px;border-style:dashed;font-size:14px;cursor:pointer}
+.fichier input::file-selector-button{font:inherit;font-weight:600;border:0;border-radius:8px;padding:8px 12px;margin-right:10px;background:var(--sable);color:var(--texte);cursor:pointer}
+.btn-wa{background:#fff;color:#1f6f43;border:2px solid #cfe9d9!important}.btn-wa:hover{background:#eef8f2}
+.btn-wa svg{width:22px;height:22px;color:#25a35a}
+.envoi-msg{color:#a3361a;font-weight:600;font-size:14px}.envoi-msg:empty{display:none}
+.envoye{text-align:center;padding:30px 10px 16px}.envoye[hidden]{display:none}
+.envoye .coche{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--orange-b);color:#fff;animation:coche .5s cubic-bezier(.34,1.56,.64,1)}
+.envoye .coche svg{width:34px;height:34px}
+.envoye h3{font-weight:800;font-size:34px;margin:16px 0 8px}.envoye p{color:var(--gris);margin-top:6px}.envoye a{color:var(--orange-t);font-weight:600}
+.envoye .maquette-seule{display:block;margin-top:14px}
+@keyframes coche{from{transform:scale(.4);opacity:0}}
+footer a{display:inline-block;padding:12px 4px}
+@media (max-width:620px){.galerie .aa-fig{grid-row:span 2}}
 </style>
 <link rel="stylesheet" href="micro.css">
 </head>
 <body>
+<div class="mi-lecture" aria-hidden="true"></div>
 <div class="maquette">Maquette de proposition réalisée par IL4N STUDIO · non publiée · textes et photos à valider avec l'entreprise</div>
 <div class="top"><div class="wrap"><span class="zone-t">Entreprise de démolition et terrassement · Sarrians (84)</span><span>Appelez-nous : <a href="tel:+33615885298">06 15 88 52 98</a></span></div></div>
 <header><div class="wrap">
-  <a class="marque" href="#"><img src="img/logo.png" alt="Logo Le Terrassier du Ventoux"><span>Le Terrassier<i>du Ventoux</i></span></a>
+  <a class="marque" href="#"><img src="img/logo-240.webp" width="240" height="217" alt="Logo Le Terrassier du Ventoux"><span>Le Terrassier<i>du Ventoux</i></span></a>
   <nav id="nav"><ul><li><a href="#services">Services</a></li><li><a href="#methode">Méthode</a></li><li><a href="#realisations">Réalisations</a></li><li><a href="#contact">Contact</a></li></ul></nav>
   <button class="btn-menu" data-menu aria-controls="nav" aria-expanded="false" aria-label="Menu"><span class="burger"><i></i><i></i><i></i></span></button>
   <a class="btn btn-o" data-magnet href="tel:+33615885298"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Appeler</a>
@@ -231,8 +260,8 @@ form .etape-f[hidden]{display:none}
       <p class="lieu"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>321 route de crève cœur, 84260 Sarrians</p>
     </div>
     <div class="visuel rev">
-      <div class="cadre"><img src="img/pelle_carre.jpg" alt="Mini-pelle de l'entreprise sur un chantier, le mont Ventoux en arrière-plan"></div>
-      <img class="logo-hero" src="img/logo.png" alt="">
+      <div class="cadre"><img data-defile="parallaxe" src="img/pelle_carre.webp" width="328" height="328" fetchpriority="high" alt="Mini-pelle de l'entreprise sur un chantier, le mont Ventoux en arrière-plan"></div>
+      <img class="logo-hero" src="img/logo-240.webp" width="240" height="217" alt="">
       <div class="plaque"><b>Démolition<br>&amp; terrassement</b><small>Sarrians · Vaucluse</small></div>
     </div>
   </div>
@@ -245,19 +274,22 @@ form .etape-f[hidden]{display:none}
 </div></div>
 
 <section class="services" id="services"><div class="wrap">
-  <div class="entete rev"><p class="sur">Nos services</p><h2>Du premier coup de pelle à la finition</h2><p>Un seul interlocuteur pour vos travaux extérieurs, de la préparation du terrain jusqu'aux réseaux.</p></div>
+  <div class="entete rev"><p class="sur">Nos services</p><h2 data-mots>Du premier coup de pelle à la finition</h2><p>Un seul interlocuteur pour vos travaux extérieurs, de la préparation du terrain jusqu'aux réseaux.</p></div>
   <div class="grille">
-    <article data-spot class="carte rev"><span class="num">01</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18M5 18l3-6h8l3 6"/><path d="M9 12V7l5-3 4 3"/></svg></div><h3>Terrassement</h3><p>Préparation et mise à niveau de votre terrain avant construction ou aménagement.</p></article>
-    <article data-spot class="carte rev"><span class="num">02</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M7 20v-6l5-4 5 4v6"/><path d="M12 4v3"/><circle cx="12" cy="4" r="1"/></svg></div><h3>Aménagement</h3><p>Création et aménagement de vos espaces extérieurs.</p></article>
-    <article data-spot class="carte rev"><span class="num">03</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h8v8h10"/><circle cx="11" cy="8" r="2"/><circle cx="21" cy="16" r="0.5"/><path d="M3 12h4"/></svg></div><h3>Réseaux</h3><p>Pose de réseaux pour vos raccordements.</p></article>
-    <article data-spot class="carte rev"><span class="num">04</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9 15a3 3 0 0 0 3 3"/></svg></div><h3>Assainissement</h3><p>Travaux d'assainissement pour votre habitation.</p></article>
-    <article data-spot class="carte rev"><span class="num">05</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V10h5v10"/><path d="M14 20v-5h4v5"/><path d="M15 4l3 3-6 6"/></svg></div><h3>Démolition</h3><p>Démolition et évacuation pour faire place nette avant vos travaux.</p></article>
+    <article data-spot class="carte rev"><span class="num" aria-hidden="true">01</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18M5 18l3-6h8l3 6"/><path d="M9 12V7l5-3 4 3"/></svg></div><h3>Terrassement</h3><p>Préparation et mise à niveau de votre terrain avant construction ou aménagement.</p></article>
+    <article data-spot class="carte rev"><span class="num" aria-hidden="true">02</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M7 20v-6l5-4 5 4v6"/><path d="M12 4v3"/><circle cx="12" cy="4" r="1"/></svg></div><h3>Aménagement</h3><p>Création et aménagement de vos espaces extérieurs.</p></article>
+    <article data-spot class="carte rev"><span class="num" aria-hidden="true">03</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h8v8h10"/><circle cx="11" cy="8" r="2"/><circle cx="21" cy="16" r="0.5"/><path d="M3 12h4"/></svg></div><h3>Réseaux</h3><p>Pose de réseaux pour vos raccordements.</p></article>
+    <article data-spot class="carte rev"><span class="num" aria-hidden="true">04</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9 15a3 3 0 0 0 3 3"/></svg></div><h3>Assainissement</h3><p>Travaux d'assainissement pour votre habitation.</p></article>
+    <article data-spot class="carte rev"><span class="num" aria-hidden="true">05</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V10h5v10"/><path d="M14 20v-5h4v5"/><path d="M15 4l3 3-6 6"/></svg></div><h3>Démolition</h3><p>Démolition et évacuation pour faire place nette avant vos travaux.</p></article>
     <article data-spot class="carte appel rev"><div><h3>Un projet&nbsp;?<br>Parlons-en.</h3><p>Décrivez vos travaux, on vous rappelle pour en discuter.</p></div><a class="btn btn-o" href="tel:+33615885298">06 15 88 52 98</a></article>
   </div>
 </div></section>
 
 <section class="methode" id="methode"><div class="wrap">
-  <div class="entete rev"><p class="sur">Comment ça se passe</p><h2>Simple et clair, du début à la fin</h2></div>
+  <div class="entete rev"><p class="sur">Comment ça se passe</p><h2 data-mots>Simple et clair, du début à la&nbsp;fin</h2></div>
+  <svg class="terrain" data-defile="trace" data-plage=".6" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true">
+    <path pathLength="1" d="M0 34 H300 C330 34 335 60 365 60 H505 C535 60 540 34 570 34 H700 C730 34 740 18 770 18 C800 18 810 34 840 34 H1200"/>
+  </svg>
   <div class="etapes">
     <div class="etape rev"><h3>Vous nous contactez</h3><p>Par téléphone, par e-mail ou avec le formulaire : expliquez-nous votre projet.</p></div>
     <div class="etape rev"><h3>On étudie le chantier</h3><p>Nous regardons ensemble le terrain, les accès et vos besoins.</p></div>
@@ -266,11 +298,14 @@ form .etape-f[hidden]{display:none}
 </div></section>
 
 <section id="realisations"><div class="wrap">
-  <div class="entete rev"><p class="sur">Réalisations</p><h2>Nos chantiers en images</h2><p>Les photos des chantiers publiées sur la page Facebook de l'entreprise prendront place ici.</p></div>
+  <div class="entete rev"><p class="sur">Réalisations</p><h2 data-mots>Nos chantiers en images</h2><p>Les photos des chantiers publiées sur la page Facebook de l'entreprise prendront place ici. Faites glisser le curseur pour comparer avant et après.</p></div>
   <div class="galerie rev">
-    <figure class="g"><img src="img/pelle_carre.jpg" alt="Mini-pelle sur chantier"><figcaption>Le matériel de l'entreprise</figcaption></figure>
-    <figure><div class="vide"><div><b>Photo chantier</b>avant</div></div></figure>
-    <figure><div class="vide"><div><b>Photo chantier</b>après</div></div></figure>
+    <figure class="g"><img data-defile="parallaxe" src="img/pelle_carre.webp" width="328" height="328" loading="lazy" alt="Mini-pelle sur chantier"><figcaption>Le matériel de l'entreprise</figcaption></figure>
+    <figure class="aa-fig"><div class="avant-apres" data-avant-apres data-libelle="Comparer le chantier avant et après">
+      <div class="aa-apres"><div class="ph ph-apres"><div><b>Photo après</b>à fournir par l'entreprise</div></div></div>
+      <div class="aa-avant"><div class="ph ph-avant"><div><b>Photo avant</b>à fournir par l'entreprise</div></div></div>
+      <span class="aa-etiq g">Avant</span><span class="aa-etiq d">Après</span>
+    </div></figure>
     <figure><div class="vide"><div><b>Photo chantier</b>terrassement</div></div></figure>
     <figure><div class="vide"><div><b>Photo chantier</b>assainissement</div></div></figure>
   </div>
@@ -282,7 +317,7 @@ form .etape-f[hidden]{display:none}
     <h3>Basés à Sarrians</h3>
     <p class="adr">321 route de crève cœur<br>84260 Sarrians</p>
     <a class="btn btn-o" href="https://www.google.com/maps/search/?api=1&amp;query=321+route+de+cr%C3%A8ve+c%C5%93ur+84260+Sarrians" target="_blank" rel="noopener">Itinéraire</a>
-    <img class="carte-geo" src="img/logo.png" alt="">
+    <img class="carte-geo" src="img/logo.webp" width="392" height="354" loading="lazy" alt="">
   </div>
   <div class="bloc clair rev">
     <p class="sur">Avis clients</p>
@@ -294,37 +329,52 @@ form .etape-f[hidden]{display:none}
 
 <section class="contact" id="contact"><div class="wrap duo">
   <div class="rev">
-    <div class="entete" style="margin-bottom:10px"><p class="sur">Contact</p><h2>Votre projet commence par un appel</h2></div>
+    <div class="entete" style="margin-bottom:10px"><p class="sur">Contact</p><h2 data-mots>Votre projet commence par un appel</h2></div>
     <a class="tel" href="tel:+33615885298">06 15 88 52 98</a>
     <ul class="coord">
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:leterrassier.franco@gmail.com">leterrassier.franco@gmail.com</a></li>
       <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>321 route de crève cœur, 84260 Sarrians</li>
     </ul>
   </div>
-  <form class="rev" onsubmit="event.preventDefault();this.querySelector('small').textContent='Maquette : le formulaire sera relié à votre e-mail à la mise en ligne.'">
+  <form class="rev" name="devis" method="POST" action="/merci" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field" data-envoi data-maquette>
+    <input type="hidden" name="form-name" value="devis">
+    <input type="hidden" name="subject" value="Demande de devis depuis le site">
+    <p class="cache-robot" aria-hidden="true"><label>Ne pas remplir<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
     <div class="progres"><span id="pas">Étape 1 sur 2 · votre projet</span><i id="barre"></i></div>
     <div class="etapes-f" id="etf">
      <div class="etape-f">
       <label>Type de travaux<select name="type"><option>Terrassement</option><option>Aménagement</option><option>Réseaux</option><option>Assainissement</option><option>Démolition</option><option>Autre</option></select></label>
-      <label>Commune du chantier<input name="commune"></label>
+      <label>Commune du chantier<input name="commune" autocomplete="address-level2"></label>
       <label class="plein" style="grid-column:1/-1">Votre projet<textarea name="message" placeholder="Décrivez vos travaux : surface, accès, délai souhaité…"></textarea></label>
+      <label class="fichier"><span>Photo du terrain <i>(facultatif)</i></span><input type="file" name="photo1" accept="image/*"></label>
+      <label class="fichier"><span>Autre photo <i>(facultatif)</i></span><input type="file" name="photo2" accept="image/*"></label>
       <button class="btn btn-o" type="button" style="grid-column:1/-1" onclick="etapeForm(1)">Continuer</button>
      </div>
      <div class="etape-f" hidden>
       <label>Nom<input name="nom" autocomplete="name" required></label>
       <label>Téléphone<input name="tel" type="tel" autocomplete="tel" required></label>
+      <label class="plein" style="grid-column:1/-1"><span>E-mail <i>(facultatif)</i></span><input name="email" type="email" autocomplete="email"></label>
       <button class="btn btn-o" type="submit" style="grid-column:1/-1">Envoyer ma demande</button>
+      <button class="btn btn-wa" type="button" style="grid-column:1/-1" data-whatsapp="33615885298" data-intro="Bonjour, je souhaite vous parler d'un projet de travaux."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.5-.3z"/></svg>Ou envoyer par WhatsApp</button>
       <button class="retour" type="button" onclick="etapeForm(0)">← Retour</button>
      </div>
     </div>
+    <p class="envoi-msg plein" role="status"></p>
     <small class="plein">Vos informations servent uniquement à vous recontacter.</small>
+    <div class="envoye plein" hidden tabindex="-1">
+      <span class="coche" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+      <h3>Demande envoyée</h3>
+      <p>Merci ! Votre demande a bien été transmise au Terrassier du Ventoux.</p>
+      <p>Une question en attendant ? <a href="tel:+33615885298">06 15 88 52 98</a></p>
+      <small class="maquette-seule">Maquette : envoi simulé, rien n'a été transmis.</small>
+    </div>
   </form>
 </div></section>
 
 <footer><div class="wrap">
-  <div class="gauche"><img class="badge" src="img/logo.png" alt=""><div><b>Le Terrassier du Ventoux</b><br>Entreprise de démolition et terrassement · Sarrians (84)</div></div>
+  <div class="gauche"><img class="badge" src="img/logo-240.webp" width="240" height="217" loading="lazy" alt=""><div><b>Le Terrassier du Ventoux</b><br>Entreprise de démolition et terrassement · Sarrians (84)</div></div>
   <div><a href="#">Mentions légales</a> · <a href="#">Confidentialité</a></div>
-  <div class="credit">Site réalisé par <img src="img/il4n.svg" alt="il4n."></div>
+  <div class="credit">Site réalisé par <img src="img/il4n.svg" width="38" height="16" loading="lazy" alt="il4n."></div>
 </div></footer>
 <a class="btn btn-o appel-mobile" href="tel:+33615885298"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Appeler · 06 15 88 52 98</a>
 <script>

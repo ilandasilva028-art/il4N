@@ -26,6 +26,7 @@ Horaires, zone d'intervention, années d'expérience, prix, avis, nom du gérant
 | 08/12/2026 | Maquette site v1 | `SITE/`, `LIVRAISON/` | Montrée à Ilan, rien envoyé au prospect |
 | 11/12/2026 | Site v1.1 : micro-interactions (menu mobile, formulaire 2 étapes…) | `SITE/`, `LIVRAISON/` | rien envoyé au prospect |
 | 11/12/2026 | Vidéo « site en mouvement » 46 s vertical | `LIVRAISON/TERRASSIER_site_en_mouvement.mp4`, `VIDEO/outils/` | rien envoyé au prospect |
+| 16/12/2026 | Site v1.2 : défilement animé, tracé terrain, avant/après, devis Netlify + WhatsApp, contrôle 100/100 | `SITE/`, `LIVRAISON/` | rien envoyé au prospect · WhatsApp à confirmer |
 
 ## Demande en cours
 - Ilan veut proposer un site vitrine. Attendre son retour avant tout contact avec l'entreprise.

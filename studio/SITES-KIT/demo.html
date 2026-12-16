@@ -18,7 +18,14 @@ h2{margin:48px 0 12px;font-size:15px;letter-spacing:.12em;text-transform:upperca
 .grille div{background:#1f1b2c;border-radius:12px;padding:16px;text-align:center}
 .etapes>div{background:#1f1b2c;border-radius:16px;padding:20px}
 .note{opacity:.6;font-size:13px}
-</style></head><body><main>
+.aa-demo{max-width:560px}.ph{width:100%;height:100%;display:grid;place-items:center;font-weight:700;letter-spacing:.1em}
+.ph1{background:repeating-linear-gradient(135deg,#3a3346 0 12px,#332d3f 12px 24px)}.ph2{background:#d6a96a;color:#111018}
+.trace-demo{width:100%;height:80px}.trace-demo path{fill:none;stroke:#d6a96a;stroke-width:3;vector-effect:non-scaling-stroke}
+.cadre{height:260px;overflow:hidden;border-radius:16px}.cadre div{height:100%;background:linear-gradient(160deg,#3a3346,#d6a96a)}
+h3.grand{font-size:40px;margin:10px 0}
+form.demo{display:grid;gap:10px;max-width:420px}form.demo input{padding:12px;border-radius:10px;border:0;font:inherit}form.demo label{display:grid;gap:4px}
+.btn-wa{background:#25a35a;color:#fff}
+</style></head><body><div class="mi-lecture" style="--mi-accent:#d6a96a"></div><main>
 <p class="note">Exemple · démo du kit (chiffres fictifs)</p>
 <h2>1 · Bouton qui s'enfonce + 5 · magnétique</h2>
 <a class="btn" data-magnet href="#">Réserver</a> <button class="btn sec">Voir la carte</button>
@@ -37,6 +44,23 @@ h2{margin:48px 0 12px;font-size:15px;letter-spacing:.12em;text-transform:upperca
 <h2>10 · Tri animé</h2>
 <button class="btn sec" id="tri">Trier A → Z</button>
 <div class="grille" id="g"><div>Tartes</div><div>Brioches</div><div>Éclairs</div><div>Cookies</div><div>Macarons</div><div>Amandines</div></div>
+<h2>14 · Barre de lecture (en haut de la page)</h2>
+<p class="note">&lt;div class="mi-lecture"&gt;&lt;/div&gt; juste après &lt;body&gt;</p>
+<h2>15 · Image qui bouge au défilement (parallaxe)</h2>
+<div class="cadre"><div data-defile="parallaxe"></div></div>
+<h2>16 · Tracé qui se dessine au défilement (signature métier)</h2>
+<svg class="trace-demo" data-defile="trace" data-plage=".6" viewBox="0 0 1200 80" preserveAspectRatio="none"><path pathLength="1" d="M0 40 H300 C330 40 335 70 365 70 H505 C535 70 540 40 570 40 H700 C730 40 740 20 770 20 C800 20 810 40 840 40 H1200"/></svg>
+<h2>17 · Titre mot par mot</h2>
+<h3 class="grand" data-mots>Un titre qui se révèle en douceur</h3>
+<h2>18 · Avant / après (glisser, ou flèches du clavier)</h2>
+<div class="avant-apres aa-demo" data-avant-apres><div class="aa-apres"><div class="ph ph2">APRÈS</div></div><div class="aa-avant"><div class="ph ph1">AVANT</div></div><span class="aa-etiq g">Avant</span><span class="aa-etiq d">Après</span></div>
+<h2>19 + 20 · Formulaire : envoi sans changer de page + WhatsApp</h2>
+<form class="demo" name="demo" data-netlify="true" netlify-honeypot="bot-field" data-envoi data-maquette>
+<p class="cache-robot"><label>Ne pas remplir<input name="bot-field" tabindex="-1"></label></p>
+<label>Votre projet<input name="projet" value="Exemple de demande"></label><label>Nom<input name="nom" value="Exemple"></label>
+<button class="btn" type="submit">Envoyer</button><button class="btn btn-wa" type="button" data-whatsapp="33600000000">Envoyer par WhatsApp (numéro fictif)</button>
+<p class="envoi-msg"></p><div class="envoye" hidden><b>Demande envoyée ✓</b> (envoi simulé)</div></form>
+<div style="height:40vh"></div>
 </main>
 <script src="micro.js" defer></script>
 <script>addEventListener('DOMContentLoaded',()=>{tri.onclick=()=>IL4N.flip(g,()=>[...g.children].sort((a,b)=>a.textContent.localeCompare(b.textContent,'fr')).forEach(x=>g.append(x)))})</script>
