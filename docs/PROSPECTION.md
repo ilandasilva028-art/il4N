@@ -37,7 +37,10 @@ Mis à jour le 13/12/2026. Détails dans `reports/cible-client.md` et `reports/p
 
 - Valeur : offrir un **mini-constat** (3 constats vrais + 1 gain rapide) avant de vendre. Voir `reports/valeur-et-accroches.md`.
 
+- Techniques retenues (16/12/2026) : spécialisation par secteur/semaine, séquence multicanal J0/J+2/J+3 appel/J+7/J+12, mini-constat, passage sur place avec maquette A4, apporteurs d'affaires locaux, recommandation après livraison. Voir `reports/techniques-prospection.md`.
+
 ## Fichiers
+- `reports/techniques-prospection.md` : meilleures techniques et plan de reproduction.
 - `reports/cible-client.md` : cible et 10 prospects.
 - `reports/playbook-vente.md` : techniques de vente, séquence, objections.
 - `reports/campagne-mails-v4.md` : mail de base et lignes personnalisées.
