@@ -12,7 +12,7 @@ Contrôle `verif_site.cjs --en-ligne` : 54/100 → **94/100, 0 erreur**.
 - Contrastes corrigés (petits titres dorés, anciens prix, message de Noël), textes et boutons plus lisibles sur mobile.
 
 ## Avant mise en ligne (accord d'Ilan obligatoire)
-- Compléter mentions légales : statut, SIRET, adresse, durée de conservation.
-- Confirmer que le 06 10 55 71 25 a WhatsApp.
+- ✅ Mentions légales complétées (EI, SIRET, adresse, 1 an) le 16/12.
+- ✅ WhatsApp confirmé sur le 06 10 55 71 25.
 - Netlify : déployer le dossier v2, vérifier Forms > détection activée + notification e-mail.
 - Puis : `node verif_site.cjs https://il4nstudio.netlify.app --en-ligne`.
