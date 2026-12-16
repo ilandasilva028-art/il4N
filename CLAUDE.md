@@ -46,6 +46,7 @@ Lancer node avec `NODE_PATH=$(npm root -g)`. Playwright/Chromium déjà install�
 ## Sites vitrines
 Tout nouveau site applique `studio/SITES-KIT/MICRO-INTERACTIONS.md` : brancher `micro.css` + `micro.js` (kit testé, démo `demo.html`)
 et cocher sa checklist avant livraison, dont `verif_site.cjs` (0 erreur). Compteurs animés : uniquement des chiffres réels du client.
+Avant de concevoir : lire `docs/IDEES-SITES-UNIQUES.md` (un seul moment signature, parcours 30 s, un seul CTA principal, checklist publication).
 
 ## Identité IL4N
 Logo « il4n. » (Inter Black + point or) : `studio/CLIENTS/IL4N-STUDIO/LOGO/`.
