@@ -55,3 +55,9 @@ Pink Rabbit Event · Amarigot Traiteur · The Square Studio · Pâtisserie Peyre
 - **12 mails de prospection** partis entre 8h50 et 9h03 (heure de Paris) : CCI Vaucluse (tcornu@vaucluse.cci.fr), ffacommercants.org, et 10 commerces (comptoirducheveu, macedotiffany, actualite.coiffure, lateliercrea, laurentfernandez37, restaurantcourtbouillon, lamaisondesmezzes, laccoude, lecochonvolant, mirail53). Pas vérifiés un par un contre la liste « Ne plus jamais contacter » (liste par nom de commerce).
 - **Mme Akpa** : à 9h04, un mail est parti dans son fil, **sans le prix** (reprise du texte du 10/12, 16h36). Le brouillon avec « logo 20 € » (`r-3268686370080766731`) est **toujours en brouillon, non envoyé**. Elle a donc reçu deux fois le même message sans prix.
 - Ces envois ne viennent pas de la routine du matin (qui ne crée que des brouillons).
+
+## Machine du matin — 2026-12-16
+- Mails partis 14–15/12 (dans Gmail, pas de la routine) : 10 prospects (boulangerie, paysagistes, restaurant, toilettage, coiffure mariage, fleuriste…). Réponses : aucune vue dans les 20 derniers mails reçus.
+- Stop / refus : aucun.
+- Buffer : brouillon Facebook « Désigne flyer » créé (carte de visite 25 €, prix du site). Posts « kit 17 € » encore programmés : 16/12 18h (heure de Paris) et 17/12 11h. Prix non repris du site : **à décider avant 18h**.
+- Instagram toujours déconnecté. Solde crédits Buffer : 0.

@@ -9,3 +9,4 @@ Une ligne par action : ce qui a été fait → résultat réel. Rempli chaque ma
 | 11/12 | Contrôle Buffer | 10 posts 17 € programmés sans validation trouvés, signalés, non modifiés. |
 
 Bilan du vendredi (à faire le 11/12 et chaque vendredi) : 1 idée à tester la semaine suivante.
+| 16/12 | Brouillon Facebook « carte de visite 25 € » créé | Brouillon uniquement. Kit 17 € toujours programmé (16/12 18h). |
