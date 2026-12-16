@@ -185,6 +185,77 @@ input::placeholder,textarea::placeholder{color:#8a8296}
 .noel-cd i{background:#07060a!important;color:#f3eefb!important}.noel-cd i small{color:#d9a8ff!important}.noel-bar a{color:#07060a!important}.price small.promo-note{color:#d9a8ff!important}.promo-banner{background:#1d1430!important;color:#f3eefb!important;border:1px solid #3a2a52}.poster-back{background:#c98bff!important;color:#1a0f26!important}.poster-back .disc{border-color:#ead6ff!important}
 .noel-bar{background:linear-gradient(90deg,#3d0f63,#6a1fa6 50%,#3d0f63)!important}
 </style>
+<style id="signature">
+/* ===== Moment signature : le site qui se construit ===== */
+.demo{position:relative;padding-block:100px;background:radial-gradient(55% 70% at 72% 50%,#4a1679aa,transparent 70%),#07060a;color:#fbf8ff;overflow:hidden}
+.demo-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:60px;align-items:center}
+.demo h2{font-size:clamp(36px,4.6vw,62px);line-height:1;letter-spacing:-.055em;margin:18px 0 22px}
+.demo h2 em{font-family:Georgia,serif;font-weight:400;color:#c98bff}
+.demo-intro{color:#cbc3d6;max-width:460px;line-height:1.7;margin:0 0 26px}
+.metiers{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.metiers button{min-height:44px;padding:10px 18px;border-radius:50px;border:1px solid #ffffff2e;background:#ffffff08;color:#fbf8ff;font:700 14px/1 inherit;font-family:inherit;cursor:pointer;transition:background .25s,border-color .25s,color .25s}
+.metiers button[aria-selected=true]{background:#fbf8ff;color:#07060a;border-color:#fbf8ff}
+.metiers button:focus-visible{outline:3px solid #c98bff;outline-offset:3px}
+.demo-prix{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:0 0 8px;color:#cbc3d6}
+.demo-prix b{font-size:clamp(46px,6vw,72px);letter-spacing:-.06em;color:#fbf8ff;line-height:1;font-variant-numeric:tabular-nums}
+.demo-lien{display:inline-flex;align-items:center;min-height:44px;color:#fbf8ff;font-weight:700;text-decoration:underline;text-decoration-color:#b860ff;text-underline-offset:5px}
+.demo-note{margin:18px 0 0;color:#a79fb3;font-size:13px}
+/* téléphone */
+.phone-zone{perspective:1200px;display:flex;justify-content:center}
+.phone{--c1:#f2c27b;--c2:#8a4b1f;--pink:#2a1608;--pbg:#fff6e8;width:min(300px,78vw);aspect-ratio:300/610;border-radius:46px;padding:12px;background:linear-gradient(145deg,#2b2236,#0c0a10 60%);box-shadow:0 0 0 1px #ffffff1c inset,0 40px 90px #000a,0 0 120px #8c2ad144;transform:rotateY(var(--ry,-8deg)) rotateX(var(--rx,4deg));transition:transform .6s cubic-bezier(.22,1,.36,1);position:relative}
+.phone:before{content:"";position:absolute;top:22px;left:50%;width:84px;height:22px;margin-left:-42px;border-radius:20px;background:#07060a;z-index:3}
+.ecran{height:100%;border-radius:36px;overflow:hidden;background:var(--pbg);color:var(--pink);position:relative;transition:background .5s}
+.p-barre{display:flex;align-items:center;gap:7px;padding:52px 18px 12px}
+.p-barre .p-logo{width:26px;height:26px;border-radius:8px;background:var(--c2)}
+.p-barre i{height:6px;border-radius:4px;background:var(--pink);opacity:.18;flex:1}
+.p-barre i:first-of-type{flex:2.2;opacity:.75}
+.p-photo{margin:4px 14px 0;height:34%;border-radius:20px;background:linear-gradient(150deg,var(--c1),var(--c2));position:relative;overflow:hidden}
+.p-photo svg{position:absolute;inset:0;width:100%;height:100%}
+.p-tag{position:absolute;left:10px;top:10px;padding:3px 8px;border-radius:20px;background:#ffffffd9;color:#1a1420;font-size:9px;font-weight:800;letter-spacing:.04em;z-index:2}
+.p-nom{margin:16px 18px 2px;font-size:21px;font-weight:900;letter-spacing:-.04em;line-height:1.1;min-height:1.1em}
+.p-nom .curseur{display:inline-block;width:2px;height:.9em;background:var(--c2);vertical-align:-2px;margin-left:2px;animation:clig .8s steps(1) infinite}
+@keyframes clig{50%{opacity:0}}
+.p-acc{margin:0 18px 12px;font-size:12px;opacity:.7}
+.p-lignes{list-style:none;margin:0 14px;padding:0}
+.p-lignes li{display:flex;justify-content:space-between;gap:8px;padding:9px 6px;border-bottom:1px solid color-mix(in srgb,var(--pink) 14%,transparent);font-size:12.5px}
+.p-lignes b{white-space:nowrap}
+.p-btn{position:absolute;left:14px;right:14px;bottom:18px;display:flex;justify-content:center;align-items:center;height:44px;border-radius:14px;background:var(--c2);color:#fff;font-size:13px;font-weight:800}
+.p-ok{position:absolute;right:12px;top:58px;z-index:4;display:flex;align-items:center;gap:6px;padding:7px 11px;border-radius:20px;background:#0f1b14;color:#7ff0b3;font-size:11px;font-weight:800;box-shadow:0 8px 24px #0006}
+/* étapes de construction */
+.phone .p-barre,.phone .p-photo,.phone .p-acc,.phone .p-lignes li,.phone .p-btn,.phone .p-ok{transition:opacity .45s,transform .55s cubic-bezier(.22,1,.36,1),clip-path .7s cubic-bezier(.65,0,.35,1)}
+.phone.vide .p-barre{opacity:0;transform:translateY(-18px)}
+.phone.vide .p-photo{clip-path:inset(0 100% 0 0 round 20px)}
+.phone .p-photo{clip-path:inset(0 0 0 0 round 20px)}
+.phone.vide .p-acc{opacity:0}
+.phone.vide .p-lignes li{opacity:0;transform:translateX(-14px)}
+.phone.vide .p-btn{opacity:0;transform:translateY(16px) scale(.9)}
+.phone.vide .p-ok,.phone.monte .p-ok{opacity:0;transform:translateY(-8px) scale(.8)}
+.phone .p-lignes li:nth-child(2){transition-delay:.08s}.phone .p-lignes li:nth-child(3){transition-delay:.16s}
+.phone.monte .p-acc,.phone.monte .p-lignes li,.phone.monte .p-btn{opacity:0}
+.phone.monte .p-lignes li{transform:translateX(-14px)}
+.phone.monte .p-btn{transform:translateY(16px) scale(.9)}
+.phone.e2 .p-acc,.phone.e2 .p-lignes li{opacity:1;transform:none}
+.phone.e3 .p-btn{opacity:1;transform:none;transition-timing-function:cubic-bezier(.34,1.56,.64,1)}
+.phone.e4 .p-ok{opacity:1;transform:none;transition-timing-function:cubic-bezier(.34,1.56,.64,1)}
+/* ===== Héros : halo qui suit la souris + affiches en relief ===== */
+.hero{position:relative}
+.hero>.wrap{position:relative;z-index:1}
+.hero:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px circle at var(--mx,70%) var(--my,40%),#9b3be633,transparent 70%);opacity:0;transition:opacity .5s}
+.hero.halo:before{opacity:1}
+.poster-front{translate:calc(var(--px,0)*16px) calc(var(--py,0)*12px);transition:translate .4s ease-out}
+.poster-back{translate:calc(var(--px,0)*-10px) calc(var(--py,0)*-8px);transition:translate .4s ease-out}
+/* ===== Bouton principal : reflet régulier + ressort ===== */
+.btn{position:relative;overflow:hidden}
+.btn:not(.btn-outline):not(.btn-wa):after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,#ffffff55 50%,transparent 65%);transform:translateX(-120%);animation:reflet 6.5s ease-in-out infinite 2s;pointer-events:none}
+@keyframes reflet{0%,72%{transform:translateX(-120%)}86%,100%{transform:translateX(120%)}}
+.btn:active{transform:scale(.95)!important;transition:transform .08s}
+.btn{transition:transform .45s cubic-bezier(.34,1.56,.64,1),background .2s,border-color .2s}
+/* ===== Tarifs en cascade ===== */
+html.js-anim .casc{opacity:0;transform:translateY(8px)}
+html.js-anim .vu .casc{opacity:1;transform:none;transition:opacity .4s,transform .5s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--i)*70ms)}
+@media(max-width:900px){.demo-grid{grid-template-columns:minmax(0,1fr);gap:0}.demo-grid>div:first-child{display:contents}.demo .metiers{margin-bottom:26px}.phone-zone{order:1;margin-bottom:30px}.demo-prix{order:2}.demo-lien{order:3;justify-self:start}.demo-note{order:4}.demo{padding-block:72px}.phone{--ry:0deg!important;--rx:0deg!important;width:min(270px,72vw)}}
+@media(prefers-reduced-motion:reduce){.phone *,.phone{transition:none!important}.btn:after{animation:none!important}.p-nom .curseur{animation:none}html.js-anim .casc{opacity:1;transform:none}.poster-front,.poster-back{translate:none}}
+</style>
 </head>
 <body>
 <div class="mi-lecture" aria-hidden="true"></div>
@@ -195,6 +266,26 @@ input::placeholder,textarea::placeholder{color:#8a8296}
   <main id="top">
     <section class="hero"><div class="wrap hero-grid"><div><p class="eyebrow">Graphisme & sites internet · Sarrians</p><h1>Faites<br><em class="souligne">bonne impression.<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 13 C 60 5, 120 4, 170 9 S 260 16, 296 7"/></svg></em></h1><p class="hero-copy">Votre activité mérite d’être vue. Sites internet, flyers et identité graphique : je crée votre présence, sur papier comme en ligne.</p><div class="actions"><a class="btn" href="#contact">Demander un devis gratuit <span class="arrow" aria-hidden="true">↗</span></a><a class="lien-tarifs" href="#sites">Sites internet : voir les tarifs</a></div><ul class="trust"><li>Tarifs affichés</li><li>Vous validez avant de payer</li><li>Un seul interlocuteur</li></ul></div><div class="hero-art" role="img" aria-label="Deux affiches graphiques illustratives"><div class="orbit"></div><div class="poster poster-back"><span class="tiny">IL4N STUDIO / CONCEPT 02</span><strong>MAKE<br>IT<br>LOUD.</strong><span class="disc"></span><span class="tiny">CRÉATION GRAPHIQUE SUR MESURE ↗</span></div><div class="poster poster-front"><span class="tiny">IL4N STUDIO — ÉDITION CRÉATIVE</span><strong class="poster-title">GOOD<br>IDEAS<br>LOOK<br>GOOD.</strong><div class="poster-bottom"><span>DESIGN THAT CONNECTS</span><span>01 / 06</span></div></div><span class="art-tag">Aperçus illustratifs</span></div></div></section>
     <div class="ticker" aria-hidden="true"><div class="ticker-track"><div class="ticker-inner"><span>Création sur mesure</span><i>✳</i><span>Flyers</span><i>✳</i><span>Menus</span><i>✳</i><span>Cartes de visite</span><i>✳</i><span>Réseaux sociaux</span><i>✳</i><span>Identité visuelle</span><i>✳</i></div><div class="ticker-inner"><span>Création sur mesure</span><i>✳</i><span>Flyers</span><i>✳</i><span>Menus</span><i>✳</i><span>Cartes de visite</span><i>✳</i><span>Réseaux sociaux</span><i>✳</i><span>Identité visuelle</span><i>✳</i></div></div></div>
+<section class="demo" id="demo" aria-labelledby="demo-t"><div class="wrap demo-grid">
+  <div>
+    <p class="eyebrow">Démonstration</p>
+    <h2 id="demo-t">Choisissez votre métier.<br><em>Votre site se construit.</em></h2>
+    <p class="demo-intro">En trois secondes, voici à quoi pourrait ressembler le vôtre : vos photos, vos prix, un bouton pour vous contacter.</p>
+    <div class="metiers" role="tablist" aria-label="Choisir un métier"></div>
+    <p class="demo-prix">Votre site vitrine <b class="demo-montant">290 €</b></p>
+    <a class="demo-lien" href="#sites">Voir tout ce qui est compris ↓</a>
+    <p class="demo-note">Exemples · commerces imaginaires</p>
+  </div>
+  <div class="phone-zone"><div class="phone vide" role="img" aria-label="Exemple de site sur téléphone pour un commerce imaginaire">
+    <div class="ecran" aria-hidden="true">
+      <div class="p-barre"><span class="p-logo"></span><i></i><i></i><i></i></div>
+      <div class="p-photo"><span class="p-tag">Exemple</span><svg viewBox="0 0 280 200" preserveAspectRatio="xMidYMid slice"></svg></div>
+      <p class="p-nom"></p><p class="p-acc"></p>
+      <ul class="p-lignes"><li></li><li></li><li></li></ul>
+      <span class="p-btn"></span><span class="p-ok">● En ligne</span>
+    </div>
+  </div></div>
+</div></section>
 <section class="web-service" id="sites"><div class="wrap"><p class="eyebrow">Nouveau / Création de sites internet</p><div class="section-head"><h2 data-mots>Votre activité.<br><em>Votre site. Tout simplement.</em></h2><p class="intro">Du premier échange à la mise en ligne, je m’occupe de votre site de A à Z. Vous gardez du temps pour ce que vous faites de mieux.</p></div><div class="web-cards"><article class="web-card"><span class="web-label">01 / CRÉATION</span><h3>Un site à votre image.</h3><p>Présentez votre activité, vos services et vos coordonnées sur un site clair, adapté aux téléphones comme aux ordinateurs.</p><p class="web-price">290 €<small>pour la création du site</small></p><ul><li>Conception et mise en page personnalisées</li><li>Présentation de votre activité et de vos services</li><li>Affichage adapté au mobile et à l’ordinateur</li><li>Accompagnement jusqu’à la mise en ligne</li></ul><a class="btn" href="#contact" data-offer="Site internet — 290 €">Parlons de mon site ↗</a></article><article class="web-card web-care"><span class="web-label">02 / OPTION TRANQUILLITÉ</span><h3>Et après ? Je m’en occupe.</h3><p>Votre site suit la vie de votre activité. Vous m’envoyez vos changements, je m’occupe de les mettre en ligne.</p><p class="web-price">100 €<small>par an · en complément de la création</small></p><ul><li>Gestion de l’hébergement</li><li>Nom de domaine en .fr, sous réserve de disponibilité</li><li>Mise à jour de vos informations et promotions</li><li>Changements de contenu au fil de l’année</li></ul><a class="btn" href="#contact" data-offer="Site internet + option tranquillité — 100 €/an">Choisir la tranquillité ↗</a></article></div><p class="web-note">Avec l’option : 390 € la première année (290 € de création + 100 € de gestion annuelle), puis 100 €/an pour la gestion. Les pages, fonctionnalités et modalités des modifications sont définies ensemble dans le devis.</p></div></section>
     <section class="works wrap" id="realisations"><div class="section-head"><div><p class="eyebrow">Réalisations</p><h2 data-mots>Un style pour<br>chaque métier.</h2></div><p class="intro">D’abord de vrais travaux réalisés pour mes clients, puis des exemples pour montrer d’autres styles. Cliquez sur une image pour l’agrandir.</p></div>
       <p class="works-label">Pour de vrais clients</p><div class="works-grid duo">
@@ -556,5 +647,76 @@ input::placeholder,textarea::placeholder{color:#8a8296}
 </script>
 <script>window.__ouvert=performance.now();{const b=document.querySelector('.m-cta'),c=document.getElementById('contact');if(b&&c&&'IntersectionObserver' in window){const vus=new Set(),obsCta=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vus.add(e.target):vus.delete(e.target));b.classList.toggle('cache',vus.size>0)});obsCta.observe(c);const h=document.querySelector('.hero .btn');if(h)obsCta.observe(h)}}</script>
 <script src="micro.js"></script>
+<script>
+{
+const reduit=matchMedia('(prefers-reduced-motion: reduce)').matches, fin=matchMedia('(hover:hover) and (pointer:fine)').matches;
+document.documentElement.classList.add('js-anim');
+// ---- Démonstration : le site qui se construit ----
+const ILLU={
+boulangerie:'<ellipse cx="140" cy="168" rx="120" ry="18" fill="#0002"/><g transform="rotate(-14 140 110)"><rect x="40" y="92" width="200" height="40" rx="20" fill="#e9b56a"/><rect x="40" y="92" width="200" height="16" rx="8" fill="#f6d39a"/><path d="M80 100l18 22M120 100l18 22M160 100l18 22M200 100l14 18" stroke="#a8692c" stroke-width="5" stroke-linecap="round"/></g><circle cx="215" cy="58" r="22" fill="#fff6" />',
+coiffure:'<circle cx="104" cy="140" r="24" fill="none" stroke="#fff" stroke-width="10"/><circle cx="176" cy="140" r="24" fill="none" stroke="#fff" stroke-width="10"/><path d="M118 120L196 36M162 120L84 36" stroke="#fff" stroke-width="10" stroke-linecap="round"/><circle cx="140" cy="88" r="7" fill="#6d1f4a"/>',
+restaurant:'<circle cx="140" cy="104" r="64" fill="#fff"/><circle cx="140" cy="104" r="46" fill="#f3e3d6"/><circle cx="128" cy="96" r="14" fill="#c0563b"/><circle cx="152" cy="112" r="11" fill="#6c9a4b"/><path d="M52 50v40M44 50v22a8 8 0 0016 0V50M52 90v70M228 50c-12 10-12 40 0 50v60" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"/>',
+fleuriste:'<path d="M140 180V104" stroke="#2f7a4b" stroke-width="7"/><path d="M140 150c-26-4-36-20-38-34 18 0 34 12 38 34zM140 140c22-6 32-20 34-32-18 0-30 12-34 32z" fill="#2f7a4b"/><g fill="#ff8fb7"><circle cx="140" cy="62" r="20"/><circle cx="114" cy="82" r="20"/><circle cx="166" cy="82" r="20"/><circle cx="124" cy="108" r="20"/><circle cx="156" cy="108" r="20"/></g><circle cx="140" cy="88" r="15" fill="#ffd36e"/>',
+artisan:'<path d="M60 176V100l80-56 80 56v76z" fill="#fff"/><path d="M48 106l92-66 92 66" stroke="#3b2a16" stroke-width="9" fill="none" stroke-linecap="round"/><rect x="122" y="124" width="36" height="52" rx="4" fill="#3b2a16"/><rect x="80" y="112" width="28" height="24" rx="3" fill="#f0b45c"/><rect x="172" y="112" width="28" height="24" rx="3" fill="#f0b45c"/>'};
+const M=[
+{k:'boulangerie',l:'Boulangerie',nom:'Fournil Lumen',acc:'Pain au levain, cuit sur place',c1:'#f6c98a',c2:'#8a4b1f',ink:'#2a1608',bg:'#fff6e8',it:[['Baguette tradition','1,30 €'],['Pain au levain','4,20 €'],['Croissant','1,20 €']],btn:'Commander pour demain'},
+{k:'coiffure',l:'Coiffure',nom:'Studio Mèche',acc:'Coupe, couleur, barbe',c1:'#f6b3d1',c2:'#6d1f4a',ink:'#2a0d1d',bg:'#fff0f6',it:[['Coupe femme','35 €'],['Coupe homme','22 €'],['Barbe','15 €']],btn:'Réserver un créneau'},
+{k:'restaurant',l:'Restaurant',nom:'La Table d’Orphée',acc:'Cuisine du marché',c1:'#eaa985',c2:'#5e1622',ink:'#250a0e',bg:'#fbf1ea',it:[['Menu du midi','19 €'],['Plat du jour','14 €'],['Dessert maison','7 €']],btn:'Réserver une table'},
+{k:'fleuriste',l:'Fleuriste',nom:'Atelier Pétale',acc:'Bouquets de saison',c1:'#b4e6bb',c2:'#1f5a3a',ink:'#0d2416',bg:'#f1fbf3',it:[['Bouquet du jour','25 €'],['Composition','45 €'],['Plante verte','18 €']],btn:'Commander un bouquet'},
+{k:'artisan',l:'Artisan',nom:'Bâti Nova',acc:'Maçonnerie et rénovation',c1:'#f3c27a',c2:'#3b2a16',ink:'#1e1409',bg:'#fbf5ea',it:[['Rénovation','sur devis'],['Terrasse','sur devis'],['Façade','sur devis']],btn:'Demander un devis'}];
+const demo=document.getElementById('demo'),ph=demo&&demo.querySelector('.phone');
+if(ph){
+  const bar=demo.querySelector('.metiers'),q=c=>ph.querySelector(c),nom=q('.p-nom');
+  bar.innerHTML=M.map((m,i)=>`<button type="button" role="tab" id="met-${m.k}" aria-selected="${i?'false':'true'}">${m.l}</button>`).join('');
+  let cur=-1,tps=[],auto=null,vu=false,touche=false;
+  const stop=()=>{tps.forEach(clearTimeout);tps=[]},at=(f,ms)=>tps.push(setTimeout(f,ms));
+  function montre(i){
+    stop();cur=i;const m=M[i];
+    bar.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+    ph.setAttribute('aria-label','Exemple de site sur téléphone pour '+m.l.toLowerCase()+' imaginaire : '+m.nom);
+    const pose=()=>{ph.style.setProperty('--c1',m.c1);ph.style.setProperty('--c2',m.c2);ph.style.setProperty('--pink',m.ink);ph.style.setProperty('--pbg',m.bg);
+      q('.p-photo svg').innerHTML=ILLU[m.k];q('.p-acc').textContent=m.acc;q('.p-btn').textContent=m.btn;
+      ph.querySelectorAll('.p-lignes li').forEach((li,j)=>{li.innerHTML='';const a=document.createElement('span'),b=document.createElement('b');a.textContent=m.it[j][0];b.textContent=m.it[j][1];li.append(a,b)})};
+    if(reduit){pose();nom.textContent=m.nom;ph.className='phone e2 e3 e4';return}
+    ph.className='phone vide';nom.textContent='';
+    at(()=>{pose();ph.className='phone monte'},420);
+    [...m.nom].forEach((c,j)=>at(()=>{nom.innerHTML='';nom.append(m.nom.slice(0,j+1));const k=document.createElement('span');k.className='curseur';nom.append(k)},900+j*55));
+    const t=900+m.nom.length*55;
+    at(()=>ph.className='phone monte e2',t+150);
+    at(()=>ph.className='phone monte e2 e3',t+700);
+    at(()=>{ph.className='phone monte e2 e3 e4';nom.textContent=m.nom},t+1250);
+  }
+  bar.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;touche=true;clearInterval(auto);montre([...bar.children].indexOf(b))});
+  bar.addEventListener('keydown',e=>{if(!/Arrow(Left|Right)/.test(e.key))return;e.preventDefault();touche=true;clearInterval(auto);const n=(cur+(e.key==='ArrowRight'?1:M.length-1))%M.length;montre(n);bar.children[n].focus()});
+  ph.addEventListener('pointerdown',()=>{touche=true;clearInterval(auto)});
+  const lance=()=>{clearInterval(auto);if(touche||reduit)return;auto=setInterval(()=>{if(vu)montre((cur+1)%M.length)},5200)};
+  const obsDemo=new IntersectionObserver(es=>{vu=es[0].isIntersecting;if(vu&&cur<0){montre(0);lance()}},{threshold:.35});obsDemo.observe(demo);
+  if(fin&&!reduit){demo.addEventListener('pointermove',e=>{const r=ph.getBoundingClientRect(),x=(e.clientX-r.left-r.width/2)/r.width,y=(e.clientY-r.top-r.height/2)/r.height;ph.style.setProperty('--ry',(x*16).toFixed(1)+'deg');ph.style.setProperty('--rx',(-y*10).toFixed(1)+'deg')});demo.addEventListener('pointerleave',()=>{ph.style.removeProperty('--ry');ph.style.removeProperty('--rx')})}
+}
+// ---- Prix comptés jusqu'au vrai montant ----
+const compte=(noeud,final)=>{const n=parseInt(final.replace(/\D/g,''),10);if(!n||reduit){noeud.nodeValue=final;return}
+  const t0=performance.now(),d=1100;const pas=t=>{const p=Math.min(1,(t-t0)/d),e=1-Math.pow(1-p,3);noeud.nodeValue=final.replace(/\d+/,Math.round(n*e));if(p<1)requestAnimationFrame(pas);else noeud.nodeValue=final};requestAnimationFrame(pas)};
+const texteNum=el=>[...el.childNodes].find(x=>x.nodeType===3&&/\d/.test(x.nodeValue));
+const prixDemo=()=>{const w=document.querySelector('.web-price');if(!w)return null;const t=texteNum(w);return t?t.nodeValue.trim():null};
+setTimeout(()=>{
+  const dm=document.querySelector('.demo-montant'),pv=prixDemo();if(dm&&pv)dm.textContent=pv;
+  const cibles=[...document.querySelectorAll('.web-price'),dm].filter(Boolean);
+  const obsPrix=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;obsPrix.unobserve(e.target);const t=e.target.classList.contains('demo-montant')?e.target.firstChild:texteNum(e.target);if(t)compte(t,t.nodeValue)}),{threshold:.6});
+  cibles.forEach(c=>obsPrix.observe(c));
+},300);
+// ---- Tarifs en cascade ----
+const cartes=[...document.querySelectorAll('.web-card,.product')];
+cartes.forEach(c=>c.querySelectorAll('li').forEach((li,i)=>{li.classList.add('casc');li.style.setProperty('--i',i)}));
+const obsCasc=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vu');obsCasc.unobserve(e.target)}}),{threshold:.2});
+cartes.forEach(c=>obsCasc.observe(c));
+// ---- Héros : halo + relief, bouton magnétique (ordinateur seulement) ----
+if(fin&&!reduit){
+  const h=document.querySelector('.hero');
+  if(h){h.addEventListener('pointermove',e=>{const r=h.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;h.style.setProperty('--mx',x+'px');h.style.setProperty('--my',y+'px');h.style.setProperty('--px',((x/r.width)-.5).toFixed(3));h.style.setProperty('--py',((y/r.height)-.5).toFixed(3));h.classList.add('halo')});
+    h.addEventListener('pointerleave',()=>{h.classList.remove('halo');h.style.setProperty('--px',0);h.style.setProperty('--py',0)})}
+  document.querySelectorAll('.hero .btn,.header-cta').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${((e.clientX-r.left)/r.width-.5)*10}px,${((e.clientY-r.top)/r.height-.5)*8}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')});
+}
+}
+</script>
 </body>
 </html>

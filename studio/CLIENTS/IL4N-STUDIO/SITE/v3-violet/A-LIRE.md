@@ -2,3 +2,9 @@
 Copie de v2 avec la palette noir + violet demandée par Ilan (réf. capture Dribbble « MuktaAgency », seulement les couleurs).
 Noir #07060a · fond #0b0910 · cartes #14101c · violet bouton #8c2ad1 · violet texte #b860ff · lavande #d9a8ff.
 Le point du logo reste or (#d6a96a) : ne pas le changer sans accord. verif_site 98/100.
+
+## Animations uniques (16/12)
+- Moment signature (dossier §1) : section `#demo`, on choisit un métier → un téléphone construit le site (barre, photo, nom tapé, prix, bouton, « En ligne »). 5 métiers imaginaires étiquetés « Exemple ». Défile seul toutes les 5 s jusqu au premier toucher ; flèches clavier ; relief 3D à la souris.
+- Prix comptés jusqu au vrai montant (lu sur la page, donc 261 € pendant Noël, 290 € après).
+- Tarifs en cascade, halo violet qui suit la souris + affiches en relief (ordinateur), bouton principal avec reflet régulier, effet ressort et aimant.
+- Tout est coupé avec « réduire les animations ». verif 98/100, Lighthouse mobile 98/100/100/100.
