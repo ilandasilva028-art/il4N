@@ -7,10 +7,9 @@ Si tu le fais, la vidéo sera faite avec TA vraie voix (plus humaine, zéro faut
 4. Dépose le fichier ici sous le nom `voix_ilan.m4a` (ou envoie-le dans la conversation).
 
 Texte :
-> Votre flyer : lu ou jeté ?
+> Votre flyer finit à la poubelle ?
 > Trois règles le font garder.
-> Un message. Un chiffre. Un contact.
-> Un flyer, dès vingt et un euros.
+> Un message, un chiffre, un contact.
+> Votre flyer, à partir de seize euros.
 > Vous validez avant de payer.
 > Écrivez-moi en privé !
-

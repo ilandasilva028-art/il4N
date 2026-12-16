@@ -31,7 +31,7 @@ def wer(ref, hyp):
             d[i][j] = min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (r[i - 1] != h[j - 1]))
     return d[-1][-1] / max(1, len(r))
 
-NUM = {"10": "dix", "15": "quinze", "20": "vingt", "21": "vingt et un", "25": "vingt cinq", "35": "trente cinq", "39": "trente neuf",
+NUM = {"10": "dix", "15": "quinze", "16": "seize", "20": "vingt", "21": "vingt et un", "25": "vingt cinq", "35": "trente cinq", "39": "trente neuf",
        "45": "quarante cinq", "49": "quarante neuf", "59": "cinquante neuf", "90": "quatre vingt dix", "97": "quatre vingt dix sept",
        "100": "cent", "129": "cent vingt neuf", "261": "deux cent soixante et un", "290": "deux cent quatre vingt dix",
        "2026": "deux mille vingt six", "2027": "deux mille vingt sept", "5": "cinq", "3": "trois", "4": "quatre", "24": "vingt quatre", "48": "quarante huit"}
