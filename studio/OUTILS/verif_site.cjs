@@ -79,7 +79,7 @@ const ko = (n, x) => `${x} ${n > 1 ? 'éléments' : 'élément'}`;
       images: qa('img').map(i => { const r = i.getBoundingClientRect(); return { src: i.getAttribute('src'), alt: i.getAttribute('alt'), nw: i.naturalWidth, w: r.width, haut: r.top + scrollY, lazy: i.loading === 'lazy', dims: i.hasAttribute('width') && i.hasAttribute('height') }; }),
       liens: qa('a[href]').map(a => ({ h: a.getAttribute('href'), t: (a.textContent || a.getAttribute('aria-label') || (a.querySelector('img') || {}).alt || '').trim(), blank: a.target === '_blank', rel: a.rel })),
       ids: [...ids], vh,
-      formulaires: qa('form').map(f => ({ nom: f.getAttribute('name'), netlify: f.hasAttribute('data-netlify') || f.hasAttribute('netlify'), miel: f.getAttribute('netlify-honeypot'), maquette: f.hasAttribute('data-maquette'), action: f.getAttribute('action'),
+      formulaires: qa('form').map(f => ({ nom: f.getAttribute('name'), netlify: f.hasAttribute('data-netlify') || f.hasAttribute('netlify'), traite: !!f.querySelector('input[type=hidden][name=form-name]'), miel: f.getAttribute('netlify-honeypot') || (f.querySelector('[name=bot-field]') && !f.hasAttribute('data-netlify') ? 'bot-field' : null), maquette: f.hasAttribute('data-maquette'), action: f.getAttribute('action'),
         sansLib: [...f.elements].filter(e => /^(INPUT|SELECT|TEXTAREA)$/.test(e.tagName) && !/^(hidden|submit|button)$/.test(e.type) && !e.classList.contains('cache-robot') && !e.closest('.cache-robot') && !(e.labels && e.labels.length) && !e.getAttribute('aria-label')).map(e => e.name || e.type),
         fichiers: [...f.querySelectorAll('input[type=file]')].map(i => i.name), tel: !!f.querySelector('input[type=tel]') })),
       boutonsSansNom: qa('button,[role=button]').filter(b => !(b.textContent.trim() || b.getAttribute('aria-label') || b.title)).length,
@@ -108,7 +108,8 @@ const ko = (n, x) => `${x} ${n > 1 ? 'éléments' : 'élément'}`;
   if (!d.ld.length) err(C, 'pas de données structurées (JSON-LD LocalBusiness)');
   d.ld.forEach(j => {
     if (j.__erreur) return err(C, 'JSON-LD illisible : ' + j.__erreur);
-    const t = j['@type'], manque = ['name', 'telephone', 'address'].filter(k => !j[k]);
+    const t = j['@type']; if (/^(FAQPage|WebSite|WebPage|BreadcrumbList|ItemList|Product|Event|Article)$/.test(t)) return ok(C, `JSON-LD ${t}`);
+    const manque = ['name', 'telephone', 'address'].filter(k => !j[k]);
     manque.length ? att(C, `JSON-LD ${t} : manque ${manque.join(', ')}`) : ok(C, `JSON-LD ${t} (nom, téléphone, adresse)`);
     ['openingHoursSpecification', 'url', 'image', 'areaServed'].filter(k => !j[k]).forEach(k => info(C, `JSON-LD ${t} : « ${k} » absent (à ajouter si l'info est réelle)`));
   });
@@ -152,7 +153,7 @@ const ko = (n, x) => `${x} ${n > 1 ? 'éléments' : 'élément'}`;
   const F = 'Formulaires';
   d.formulaires.forEach((f, i) => {
     const n = f.nom || `n°${i + 1}`;
-    f.netlify ? ok(F, `« ${n} » branché à Netlify Forms`) : err(F, `« ${n} » n'est relié à rien (ajouter name + data-netlify="true")`);
+    f.netlify ? ok(F, `« ${n} » branché à Netlify Forms`) : f.traite ? att(F, `« ${n} » : page téléchargée depuis Netlify (attribut data-netlify retiré au déploiement) → le remettre dans la source avant de redéployer`) : err(F, `« ${n} » n'est relié à rien (ajouter name + data-netlify="true")`);
     if (f.netlify && !f.nom) err(F, 'formulaire Netlify sans attribut name');
     f.miel ? ok(F, `« ${n} » anti-spam (champ piège)`) : att(F, `« ${n} » sans champ anti-spam (netlify-honeypot)`);
     if (f.maquette) (enLigne ? err : info)(F, `« ${n} » en mode maquette (data-maquette) : envoi simulé` + (enLigne ? ' → à retirer' : ''));
@@ -165,7 +166,7 @@ const ko = (n, x) => `${x} ${n > 1 ? 'éléments' : 'élément'}`;
   // ---- ACCESSIBILITÉ ----
   const A = 'Accessibilité';
   d.boutonsSansNom ? err(A, `${d.boutonsSansNom} bouton(s) sans nom (texte ou aria-label)`) : ok(A, 'tous les boutons ont un nom');
-  d.contrastes.length ? att(A, `${d.contrastes.length} texte(s) peu contrasté(s) : ${d.contrastes.slice(0, 6).join(' · ')}${d.contrastes.length > 6 ? '…' : ''}`) : ok(A, 'contrastes de texte suffisants');
+  d.contrastes.length ? att(A, `${d.contrastes.length} texte(s) peu contrasté(s) : ${d.contrastes.slice(0, 40).join(' · ')}${d.contrastes.length > 6 ? '…' : ''}`) : ok(A, 'contrastes de texte suffisants');
 
   // ---- PERFORMANCE ----
   const P = 'Performance';
@@ -189,7 +190,7 @@ const ko = (n, x) => `${x} ${n > 1 ? 'éléments' : 'élément'}`;
     // descendre toute la page pour déclencher les animations au défilement
     for (let y = 0; y < document.documentElement.scrollHeight; y += innerHeight * .7) { scrollTo(0, y); await new Promise(r => setTimeout(r, 60)); }
     const debord2 = document.documentElement.scrollWidth - innerWidth; scrollTo(0, 0);
-    const petitsTxt = [...document.querySelectorAll('p,li,a,span,label,small,td')].filter(e => e.offsetParent && e.textContent.trim().length > 3 && [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim()) && parseFloat(getComputedStyle(e).fontSize) < 12).map(e => e.textContent.trim().slice(0, 30));
+    const petitsTxt = [...document.querySelectorAll('p,li,a,span,label,small,td')].filter(e => e.offsetParent && !e.closest('[aria-hidden=true],[role=img]') && e.textContent.trim().length > 3 && [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim()) && parseFloat(getComputedStyle(e).fontSize) < 12).map(e => e.textContent.trim().slice(0, 30));
     const cibles = [...document.querySelectorAll('a,button,input,select,textarea')].filter(e => { const r = e.getBoundingClientRect(), s = getComputedStyle(e); return r.width && r.height && s.visibility !== 'hidden' && !e.closest('p,li') && (r.height < 40 || r.width < 40) && e.type !== 'hidden' && e.type !== 'range'; }).map(e => (e.textContent || e.name || e.getAttribute('aria-label') || e.tagName).trim().slice(0, 25));
     return { debord, debord2, petitsTxt, cibles, vp: !!document.querySelector('meta[name=viewport]') };
   });
