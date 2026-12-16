@@ -6,7 +6,7 @@ FILM = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SR = 48000; PER = 0.468779
 TAKES = sys.argv[1:7] if len(sys.argv) > 6 else [sys.argv[1]] * 6
 # premier mot de chaque phrase (minuscule, sans ponctuation) et début de plan (beats)
-STARTS = [(("votre","flyer"), 0.4, 5.9), (("trois",), 6.2, 10.0), (("un","message"), 10.3, 16.1), (("votre","flyer"), 16.5, 23.3), (("vous",), 23.7, 29.0), (("écrivez",), 29.4, 33.0)]
+STARTS = [(("votre","flyer"), 0.4, 5.9), (("trois",), 6.2, 10.0), (("un","message"), 10.3, 16.1), (("votre","flyer"), 17.0, 23.0), (("vous",), 23.2, 29.0), (("écrivez",), 28.9, 33.0)]
 def norm(w): return w.lower().strip(" ,.!?…:;'’-€").replace("’", "'")
 # repère l'index de début de chaque phrase dans l'ordre
 def find(words, n):

@@ -29,3 +29,10 @@ Tenir un tableau simple : messages envoyés / réponses / devis demandés / vent
 - Sources majoritairement commerciales ou de blogueurs ; aucune étude indépendante.
 - Aucune donnée spécifique Vaucluse. Les chiffres de réponse (15 %, 18–22 %, 20–30 %) ne sont pas transposables sans test.
 - Rien ici ne justifie d'inventer résultat, témoignage ou client.
+
+## Voix plus humaine — test du 16/12 (outils)
+- **Qwen3-TTS 1.7B (Apache-2.0)** installé dans /home/user/qwen-env (CPU, ~15 s/phrase). Sur 33 prises : lecture Whisper exacte, y compris les mots pièges du clone Chatterbox (« flyer », « Écrivez », « chez le voisin »). Ressemblance à la vraie voix (WavLM) 0,74–0,94 selon la prise → on garde la meilleure de 3.
+- **Chaîne de traitement** (docs/revoix.sh) : corps +2 dB à 180 Hz, −2 dB à 3 kHz, de-esser doux, compression 2,5:1, air +1,5 dB.
+- Pas retenus : XTTS-v2 et Voxtral (poids non commerciaux), Kokoro (pas de clonage), Fish Speech (plafond de CA), Seed-VC (utile seulement pour convertir un enregistrement réel).
+- La meilleure option reste la vraie voix d'Ilan, traitée avec la même chaîne.
+Sources : [AssemblyAI](https://www.assemblyai.com/blog/free-open-source-text-to-speech), [Pinggy](https://pinggy.io/blog/best_open_source_self_hosted_text_to_speech_models/), [Sonarworks](https://www.sonarworks.com/blog/learn/mastering-ai-vocals-eq-and-compression-tips), [Respeecher](https://www.respeecher.com/blog/how-to-make-ai-voice-sound-human), [Seed-VC](https://arxiv.org/html/2411.09943v1).

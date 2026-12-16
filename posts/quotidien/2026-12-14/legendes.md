@@ -1,7 +1,7 @@
 # Lundi 14/12/2026 — « Votre client cherche vos horaires »
 Vidéo : `final.mp4` (14,5 s, 1080×1920, 60 i/s, −14 LUFS) · couverture : `couverture.png` · contrôle qualité : `qa.txt` (**14/14**, rythme compris) · script : 100/100.
 Pilier : offre. **Site 261 € (offre de Noël −10 %, 290 € au lieu de…) — prix et dates lus sur le site le 14/12 au matin : l'offre est affichée du 01/12 au 31/12/2026.** Bandeau « Exemple · commerce imaginaire » sur la recherche (Boulangerie des Halles / Aubert = exemples inventés, aucun vrai commerce).
-Voix (ta voix clonée, méthode dynamique, chaque phrase vérifiée) : « Votre client cherche vos horaires ? Et il ne trouve rien. Alors il file chez le voisin. Votre site, deux cent soixante et un euros. Vous validez avant de payer. Écrivez-moi en privé ! »
+Voix (clone Qwen3-TTS + traitement « voix humaine », refait le 16/12) : « Votre client cherche vos horaires ? Et il ne trouve rien. Alors il file chez le voisin. Votre site, deux cent soixante et un euros. Vous validez avant de payer. Écrivez-moi en privé ! »
 Heure conseillée : 18h30 (Facebook), 19h (Instagram).
 
 ## Facebook

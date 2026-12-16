@@ -3,13 +3,13 @@
 ✅ yuv420p — yuv420p
 ✅ Durée 10-18 s — 14.50 s
 ✅ Son présent — 
-✅ Loudness -14 LUFS (±1) — -14.1 LUFS
-✅ Crête ≤ -1 dBTP — -2.4 dBTP
+✅ Loudness -14 LUFS (±1) — -14.0 LUFS
+✅ Crête ≤ -1 dBTP — -3.9 dBTP
 ✅ Aucune image noire > 0,15 s — aucune
 ✅ Pas d'image figée > 2,5 s (hors fin) — aucune
 ✅ Rythme : rien de quasi immobile > 1,5 s (hors fin) — aucun
-✅ Voix = texte (erreur ≤ 5 %) — 3 % · entendu : Votre client cherche vos horaires et il ne trouve rien.  Alors, il file chez le voisin.  Votre site, 261€, vous validez avant de payer.  Écoupez-moi en privé.
+✅ Voix = texte (erreur ≤ 5 %) — 0 % · entendu : Votre client cherche vos horaires et il ne trouve rien. Alors il file chez le  voisin votre site 261 euros, vous validez avant de payer.  Écrivez-moi en privé.
 ✅ Accroche : voix avant 0,6 s — 0.00 s
-✅ Aucun blanc > 0,9 s dans la voix — plus long 0.46 s à 7.3 s
-✅ Débit ≥ 2,5 mots/s — 2.60 mots/s
+✅ Aucun blanc > 0,9 s dans la voix — plus long 0.66 s à 11.2 s
+✅ Débit ≥ 2,5 mots/s — 2.70 mots/s
 SCORE 14/14
