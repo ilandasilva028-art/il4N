@@ -19,6 +19,7 @@ visuels réseaux, identités, sites vitrines. Site : il4nstudio.netlify.app. Bud
 
 ## Avant chaque travail : LIS
 1. `docs/LECONS.md` : les erreurs déjà faites et les préférences apprises. **À relire à chaque session.**
+1b. `docs/TECHNIQUES-GRAPHISTE.md` : les techniques des graphistes pros (composition, typo, couleur, impression, mentions légales flyer/menu, carte de fidélité) + checklist finale. **Avant toute création print.**
 2. La fiche du client : `studio/CLIENTS/<CLIENT>/CLAUDE.md` (sinon la créer depuis `studio/CLIENTS/_MODELE/`).
 3. `docs/REPRISE.md` pour l'état général des chantiers.
 4. `studio/REFERENCES/` pour le niveau de qualité attendu.

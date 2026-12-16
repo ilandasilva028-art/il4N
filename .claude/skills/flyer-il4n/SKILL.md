@@ -7,6 +7,7 @@ description: Créer un flyer, une invitation, une affiche ou un post réseaux pr
 
 ## 0. Préparer (obligatoire)
 - Lire `docs/LECONS.md` et la fiche `studio/CLIENTS/<CLIENT>/CLAUDE.md`. Pas de fiche → copier `studio/CLIENTS/_MODELE/` et la remplir.
+- Lire `docs/TECHNIQUES-GRAPHISTE.md` (règles de composition, mentions légales du support, checklist §9 à cocher avant livraison).
 - Lister les infos disponibles **et leur source**. Ce qui manque : ne pas l'inventer, le signaler à Ilan.
 - Récupérer les vrais visuels : logo client (non modifié), photos officielles des produits (site, boutique), puis `studio/OUTILS/detourage.py`.
 - Regarder `studio/REFERENCES/` : c'est le niveau minimum attendu.
