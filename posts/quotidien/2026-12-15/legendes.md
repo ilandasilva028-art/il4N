@@ -1,6 +1,6 @@
 # Mardi 15/12/2026 — « Votre flyer finit à la poubelle ? »
 Vidéo : `final.mp4` (15,9 s, 1080×1920, 60 i/s, −14 LUFS) · couverture : `couverture.png` · contrôle qualité : `qa.txt` (**14/14**) · script : 100/100.
-Voix : clone Qwen3-TTS (refait le 16/12, 0 % d'erreur de lecture) + traitement « voix humaine » (docs/revoix.sh). Provisoire tant que ta vraie voix n'est pas enregistrée.
+Voix : clone Qwen3-TTS version dynamique (référence = ton passage le plus vivant, phrases qui s'enchaînent, débit ~3 mots/s) + traitement « voix humaine » (docs/revoix.sh). Provisoire tant que ta vraie voix n'est pas enregistrée.
 Pilier : éducation + offre. Promesse : 3 règles pour qu'un flyer soit gardé (un message, un chiffre, un contact).
 Prix : **Flyer Start dès 16 € au lieu de 21 € (−20 % flyers jusqu'au 31/12)** — lus sur le tableau du site (capture réelle dans la vidéo). Le flyer « jeté » montré est un exemple, pas une réalisation client.
 Heure conseillée : 18h30 (Facebook), 19h (Instagram).

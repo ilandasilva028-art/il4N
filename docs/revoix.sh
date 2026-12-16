@@ -6,7 +6,7 @@ D=$1; T=$2; shift 2
 R=/home/user/il4N; V=$R/video-quotidien; SK=$(cat /tmp/claude-0/SK)
 for p in "$@"; do [ -f "$p.words.json" ] || /home/user/tts-env/bin/python /tmp/claude-0/wh.py "$p" >/dev/null 2>&1; done
 # chaîne « voix humaine » douce (recherche 16/12) : corps +2 dB, creux −2 dB à 3 kHz, de-esser doux, compression 2.5:1
-export CHAIN="highpass=f=80,equalizer=f=180:t=q:w=1:g=2,equalizer=f=3000:t=q:w=1.2:g=-2,deesser=i=0.3:m=0.5:f=0.5,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=3,equalizer=f=10000:t=h:w=2000:g=1.5,alimiter=limit=0.89"
+export CHAIN="highpass=f=80,equalizer=f=180:t=q:w=1:g=2,equalizer=f=3000:t=q:w=1.2:g=-2,deesser=i=0.3:m=0.5:f=0.5,acompressor=threshold=-22dB:ratio=3:attack=6:release=90:makeup=4,equalizer=f=10000:t=h:w=2000:g=1.5,alimiter=limit=0.89"
 cd $V/$D/audio
 TBASE=${TBASE:-1.0} /home/user/tts-env/bin/python vo_sync_dyn.py "$@"
 /home/user/tts-env/bin/python /tmp/claude-0/wh.py vo.wav >/dev/null 2>&1

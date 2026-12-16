@@ -26,8 +26,8 @@ const HITS = [
   [21.2, 'dès 16', 'impact'],
   [23.7, 'validez', 'pop', { pitch: 'D6' }],
   [28.7, 'volet', 'whoosh', { len: 0.3, from: 400, to: 1800 }],
-  [29.2, 'carte de fin', 'impact'],
-  [29.8, 'logo', 'bell', { pitch: 'D6' }],
+  [27.0, 'carte de fin', 'impact'],
+  [27.6, 'logo', 'bell', { pitch: 'D6' }],
 ];
 
 // ---------------------------------------------------------------- helpers
@@ -85,7 +85,7 @@ function halo(ctx, x, y, r, a) {
 }
 
 
-const TL = { s2: 6.0, s3: 10.3, s4: 16.3, s5: 23.6, end: 29.2 };   // débuts de scène (beats) : calés sur la voix
+const TL = { s2: 6.0, s3: 10.3, s4: 16.3, s5: 23.6, end: 27.0 };   // débuts de scène (beats) : calés sur la voix
 const dots = (ctx, u) => {
   ctx.fillStyle = 'rgba(13,13,16,0.10)';
   for (let y = 20; y < H; y += 56) for (let x = 20 + ((y / 56) % 2) * 28; x < W; x += 56) ctx.fillRect(x, y, 5, 5);

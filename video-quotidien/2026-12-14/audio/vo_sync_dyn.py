@@ -6,7 +6,7 @@ FILM = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SR = 48000; PER = 0.468779
 TAKES = sys.argv[1:7] if len(sys.argv) > 6 else [sys.argv[1]] * 6
 # premier mot de chaque phrase (minuscule, sans ponctuation) et début de plan (beats)
-STARTS = [(("votre", "client"), 0.2, 5.4), (("et", "il"), 5.8, 8.5), (("alors",), 8.7, 13.3), (("votre", "site"), 13.9, 20.2), (("vous",), 20.5, 25.6), (("écrivez",), 26.0, 30.4)]
+STARTS = [(("votre", "client"), 0.2, 5.4), (("et", "il"), 5.8, 8.5), (("alors",), 8.7, 13.3), (("votre", "site"), 13.9, 20.2), (("vous",), 20.5, 25.6), (("écrivez",), 24.8, 30.4)]
 def norm(w): return w.lower().strip(" ,.!?…:;'’-€").replace("’", "'")
 # repère l'index de début de chaque phrase dans l'ordre
 def find(words, n):
@@ -21,7 +21,7 @@ def load(p):
     x, sr = sf.read(p); x = x if x.ndim == 1 else x.mean(1)
     return np.interp(np.linspace(0, len(x) - 1, int(len(x) * SR / sr)), np.arange(len(x)), x) if sr != SR else x
 out = np.zeros(int(14.5 * SR), np.float32)
-report = []
+report = []; prev_end = 0.0
 for n, (key, b0, b1) in enumerate(STARTS):
     words = json.load(open(TAKES[n] + ".words.json")); x = load(TAKES[n])
     # une prise = une phrase : du premier au dernier mot
@@ -37,9 +37,12 @@ for n, (key, b0, b1) in enumerate(STARTS):
     sf.write(tmp_in, seg, SR)
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp_in, "-af", f"atempo={tempo:.3f}", "-ar", str(SR), tmp_out], check=True)
     y, _ = sf.read(tmp_out); y = y.astype(np.float32)
-    p0 = int(b0 * PER * SR); y = y[:len(out) - p0]
+    # FLOW : la phrase peut partir jusqu'à 0,6 s avant son plan pour enchaîner (pas de blanc > 0,35 s)
+    st = b0 * PER
+    if n and os.environ.get('FLOW', '1') == '1': st = max(st - 0.6, min(st, prev_end + 0.35))
+    p0 = int(st * SR); y = y[:len(out) - p0]; prev_end = st + len(y) / SR
     out[p0:p0 + len(y)] += y
-    report.append((' '.join(key), round(len(seg) / SR, 2), round(win, 2), round(tempo, 3), round(b0 * PER + len(y) / SR, 2)))
+    report.append((' '.join(key), round(len(seg) / SR, 2), round(win, 2), round(tempo, 3), round(prev_end, 2)))
 for r in report: print("phrase %-12s dur %.2f fen %.2f tempo %.3f fin %.2f s" % r)
 raw = f"{FILM}/audio/vo_raw.wav"; sf.write(raw, out / max(1e-6, np.abs(out).max()) * 0.89, SR)
 CH = os.environ.get("CHAIN") or "highpass=f=90,equalizer=f=230:t=q:w=1:g=-2.5,equalizer=f=3200:t=q:w=1.2:g=3.5,acompressor=threshold=-22dB:ratio=4:attack=5:release=70:makeup=5,alimiter=limit=0.89"

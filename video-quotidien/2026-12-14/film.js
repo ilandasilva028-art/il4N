@@ -22,8 +22,8 @@ const HITS = [
   [16.4, 'cercle', 'blip', { pitch: 'A5' }],
   [20.4, 'validez', 'pop', { pitch: 'D6' }],
   [24.5, 'volet', 'whoosh', { len: 0.3, from: 400, to: 1800 }],
-  [25.4, 'carte de fin', 'impact'],
-  [26.0, 'logo', 'bell', { pitch: 'D6' }],
+  [24.6, 'carte de fin', 'impact'],
+  [25.2, 'logo', 'bell', { pitch: 'D6' }],
 ];
 
 // ---------------------------------------------------------------- helpers
@@ -199,7 +199,7 @@ function sPrice(ctx, u, IMG) {
 const PILL = { x: X0, y: 1150, w: W - 2 * X0, h: 140 };
 function sEnd(ctx, u) {
   fill(ctx, C.night); halo(ctx, 800, 560, 760, 0.16);
-  const T = 25.4;
+  const T = 24.6;
   const L = springLine(ctx, 'il4n', X0 - 6, 600, font(170, 900, D), C.white, u, T, { stagger: 0.06, drop: 140, track: -8 });
   const kd = springU(u, T + 0.5, SPRING.wobbly);
   if (kd > 0) { ctx.beginPath(); ctx.arc(X0 - 6 + L.width + 26, 588, 17 * kd, 0, M.TAU); ctx.fillStyle = C.gold; ctx.fill(); }
@@ -262,7 +262,7 @@ function drawScene(ctx, u, t, IMG) {
     ctx.save(); ctx.translate((1 - Math.min(1, k)) * W, 0); sPrice(ctx, u, IMG); ctx.restore();
     return;
   }
-  const m = E.inOutCubic(prog(u, 24.9, 25.4));
+  const m = E.inOutCubic(prog(u, 24.1, 24.6));
   sEnd(ctx, u);
   if (m < 1) {
     const lg = (a, b) => a * (b / a) ** m;

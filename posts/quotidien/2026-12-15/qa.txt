@@ -4,12 +4,12 @@
 ✅ Durée 10-18 s — 15.90 s
 ✅ Son présent — 
 ✅ Loudness -14 LUFS (±1) — -14.0 LUFS
-✅ Crête ≤ -1 dBTP — -2.8 dBTP
+✅ Crête ≤ -1 dBTP — -3.3 dBTP
 ✅ Aucune image noire > 0,15 s — aucune
 ✅ Pas d'image figée > 2,5 s (hors fin) — aucune
 ✅ Rythme : rien de quasi immobile > 1,5 s (hors fin) — aucun
-✅ Voix = texte (erreur ≤ 5 %) — 0 % · entendu : Votre flyer finit à la poubelle. Trois règles le font garder. Un message, un chiffre, un contact.  Votre flyer à partir de 16 euros. Vous validez avant de payer
+✅ Voix = texte (erreur ≤ 5 %) — 3 % · entendu : Votre flyer finit à la poubelle. Trois règles le fond gardé. Un message, un chiffre, un contact. Votre flyer à partir de 16 euros.  Vous validez avant de payer.
 ✅ Accroche : voix avant 0,6 s — 0.00 s
-✅ Aucun blanc > 0,9 s dans la voix — plus long 0.86 s à 12.5 s
-✅ Débit ≥ 2,5 mots/s — 2.82 mots/s
+✅ Aucun blanc > 0,9 s dans la voix — plus long 0.78 s à 9.3 s
+✅ Débit ≥ 2,5 mots/s — 3.07 mots/s
 SCORE 14/14
