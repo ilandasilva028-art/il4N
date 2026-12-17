@@ -61,3 +61,8 @@ Pink Rabbit Event · Amarigot Traiteur · The Square Studio · Pâtisserie Peyre
 - Stop / refus : aucun.
 - Buffer : brouillon Facebook « Désigne flyer » créé (carte de visite 25 €, prix du site). Posts « kit 17 € » encore programmés : 16/12 18h (heure de Paris) et 17/12 11h. Prix non repris du site : **à décider avant 18h**.
 - Instagram toujours déconnecté. Solde crédits Buffer : 0.
+
+## Machine du matin — 2026-12-17
+- Mails partis 16/12 (par Ilan) : 4 prospects (candidog, pizza.venaissia, manon.cama, petitjaponcp). Réponses de prospects : aucune. Stop : aucun.
+- Buffer : post « kit 17 € » **parti** le 16/12 à 18h10 (pas de décision reçue). Un autre part **aujourd'hui 10h** (heure de Paris). Brouillon Facebook « affiche 39 € » créé. Instagram toujours déconnecté.
+- Appels : jour-05 = fleuristes/boulangeries de Marne et Meurthe-et-Moselle, hors Vaucluse.
