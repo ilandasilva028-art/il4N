@@ -1,0 +1,6 @@
+Ce que je ferais pour un restaurant !
+Un seul style d'écriture.
+Des prix alignés, sans le signe euro.
+La formule du midi, bien en vue.
+Votre menu, trente-neuf euros.
+Écrivez CARTE en commentaire !

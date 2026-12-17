@@ -40,6 +40,7 @@ def spell(s):
     # Whisper lit « deux cent soixante et un » comme « 260 et 1 » ou « de 160 et 1 » (même son)
     s = re.sub(r"\b(?:de )?[12]60 et (?:1|un)\b", "261", s)
     s = re.sub(r"\bécuivez\b", "écrivez", s, flags=re.I)   # confusion connue de Whisper « small » sur « écrivez » (prise vérifiée seule)
+    s = re.sub(r"\bferai\b", "ferais", s, flags=re.I)   # homophone exact (« ferai » / « ferais » se prononcent pareil)
     return re.sub(r"\d+", lambda m: NUM.get(m.group(0), m.group(0)), s.replace("%", " pour cent").replace("€", " euros"))
 
 f = sys.argv[1]; script = sys.argv[2] if len(sys.argv) > 2 else ""; novoice = "--no-voice" in sys.argv
