@@ -34,13 +34,14 @@ def wer(ref, hyp):
 NUM = {"10": "dix", "15": "quinze", "16": "seize", "20": "vingt", "21": "vingt et un", "25": "vingt cinq", "35": "trente cinq", "39": "trente neuf",
        "45": "quarante cinq", "49": "quarante neuf", "59": "cinquante neuf", "90": "quatre vingt dix", "97": "quatre vingt dix sept",
        "100": "cent", "129": "cent vingt neuf", "261": "deux cent soixante et un", "290": "deux cent quatre vingt dix",
-       "2026": "deux mille vingt six", "2027": "deux mille vingt sept", "5": "cinq", "3": "trois", "4": "quatre", "24": "vingt quatre", "48": "quarante huit"}
+       "2026": "deux mille vingt six", "2027": "deux mille vingt sept", "5": "cinq", "3": "trois", "4": "quatre", "24": "vingt quatre", "48": "quarante huit", "14": "quatorze", "31": "trente et un", "72": "soixante douze"}
 
 def spell(s):
     # Whisper lit « deux cent soixante et un » comme « 260 et 1 » ou « de 160 et 1 » (même son)
     s = re.sub(r"\b(?:de )?[12]60 et (?:1|un)\b", "261", s)
     s = re.sub(r"\bécuivez\b", "écrivez", s, flags=re.I)   # confusion connue de Whisper « small » sur « écrivez » (prise vérifiée seule)
     s = re.sub(r"\bferai\b", "ferais", s, flags=re.I)   # homophone exact (« ferai » / « ferais » se prononcent pareil)
+    s = re.sub(r"\bfête\b", "fêtes", s, flags=re.I); s = re.sub(r"\bremises\b", "remise", s, flags=re.I)   # pluriels muets (même son)
     return re.sub(r"\d+", lambda m: NUM.get(m.group(0), m.group(0)), s.replace("%", " pour cent").replace("€", " euros"))
 
 f = sys.argv[1]; script = sys.argv[2] if len(sys.argv) > 2 else ""; novoice = "--no-voice" in sys.argv

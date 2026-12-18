@@ -10,7 +10,7 @@ export CHAIN="highpass=f=80,equalizer=f=180:t=q:w=1:g=2,equalizer=f=3000:t=q:w=1
 cd $V/$D/audio
 TBASE=${TBASE:-1.0} /home/user/tts-env/bin/python vo_sync_dyn.py "$@"
 /home/user/tts-env/bin/python /tmp/claude-0/wh.py vo.wav >/dev/null 2>&1
-python3 subs_make.py | tail -2
+SCRIPT=$R/posts/quotidien/$D/script.txt python3 subs_make.py | tail -2
 cd $V && node $SK/scripts/render.mjs --film $D --format 9x16 --video-only 2>&1 | tail -1
 node $SK/scripts/mix.mjs $D --music-db -4 --sfx-db -2 --vo-db 4 2>&1 | tail -1
 cd $R && /home/user/tts-env/bin/python docs/qa_video.py $V/out/$D/final.mp4 "$T" > /tmp/claude-0/qa_$D.txt 2>&1; grep -E "❌|SCORE|Débit|Voix =" /tmp/claude-0/qa_$D.txt | cut -c1-220
