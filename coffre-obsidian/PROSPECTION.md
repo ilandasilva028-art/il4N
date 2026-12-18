@@ -1,0 +1,50 @@
+# Prospection IL4N STUDIO : contexte à relire avant toute recherche
+
+Mis à jour le 13/12/2026. Détails dans `reports/cible-client.md` et `reports/playbook-vente.md`.
+
+## Qui et quoi
+- **Ilan**, graphiste et créateur de sites à Sarrians (84). Site : il4nstudio.netlify.app · Instagram @il4n_studio.
+- Services : sites (création, gestion, hébergement, nom de domaine), logos, flyers, menus, visuels réseaux.
+- Zone prioritaire : Sarrians, Carpentras, Orange, Avignon et alentours. France entière possible.
+- **Offre actuelle (Noël) :** site complet **261 €** ; option **100 €** pour que Ilan s'occupe de tout (nom de domaine, hébergement). **À confirmer :** les 100 € sont-ils uniques ou par an ? Date de fin de l'offre ? Les mails actuels **ne citent pas de prix** : ils proposent une maquette gratuite sur un « oui ».
+- Le prix de marché d'un site freelance est de 800 à 3 500 € : le prix de Noël est une accroche, pas un tarif durable.
+
+## Cible type (à utiliser pour toutes les recherches)
+1. **Nouveaux créateurs** (moins de 2 ans), métiers de proximité, sans site.
+2. **Artisans du bâtiment et services à domicile** (plombier, électricien, maçon, plaquiste, paysagiste) : environ un sur deux n'a pas de site.
+3. **Artisans d'art, boutiques, ateliers** avec Facebook seulement ou un vieux site gratuit.
+4. **Restaurants et pizzerias** sur adresse gratuite (eatbu, webself, wixsite, workers.dev).
+
+**À écarter :** franchises et chaînes, entreprises radiées ou en liquidation, sites récents et bien faits, commerces saisonniers fermés l'hiver, prospects qui ont dit « stop ».
+
+## Règles de travail
+- **Jamais d'information inventée** sur un prospect : un défaut cité doit avoir été vu. Dire « je n'ai pas trouvé de site » plutôt que « vous n'avez pas de site ».
+- **Rien n'est envoyé sans validation explicite d'Ilan.** Préparer des brouillons, pas des envois.
+- Vérifier les doublons avant d'ajouter un prospect (`reports/prospection.md`, `reports/campagne-mails-v4.md`, Gmail).
+- Chaque message contient un détail réel, une seule demande, une phrase d'opposition (« stop »).
+- 2 ou 3 contacts par jour. Séquence : J0, J+3 (exemple), J+7 (question), J+12 (dernier message).
+- Un « stop » ou « non » : plus jamais de contact.
+
+## Outils et limites
+- Les sites web et Facebook ne s'ouvrent pas depuis la session : les défauts viennent de la recherche. Toujours demander à Ilan de vérifier.
+- Gmail : connecteur `Gmail` (pas `plugin:small-business:gmail`, qui refuse l'authentification). Il se déconnecte souvent : `/mcp`, choisir Gmail, reconnecter.
+- Facebook, Instagram, groupes : Ilan publie lui-même, je rédige.
+
+## Méthode à suivre (priorité)
+- Lire `reports/methode-prospects.md` : un prospect n'entre en liste d'appel qu'avec **7 points sur 10**, dont la **preuve vue par Ilan** (site ou fiche ouverts).
+- Scripts : raison + 30 secondes, **une question**, un bénéfice, un petit oui (« 3 constats gratuits » avant la maquette).
+- Meilleure source de nouveaux prospects : le registre officiel (date de création + code d'activité). L'API `recherche-entreprises.api.gouv.fr` est autorisée mais a refusé la connexion le 11/12/2026 : à retester.
+
+- Valeur : offrir un **mini-constat** (3 constats vrais + 1 gain rapide) avant de vendre. Voir `reports/valeur-et-accroches.md`.
+
+- Techniques retenues (16/12/2026) : spécialisation par secteur/semaine, séquence multicanal J0/J+2/J+3 appel/J+7/J+12, mini-constat, passage sur place avec maquette A4, apporteurs d'affaires locaux, recommandation après livraison. Voir `reports/techniques-prospection.md`.
+
+## Fichiers
+- `reports/techniques-prospection.md` : meilleures techniques et plan de reproduction.
+- `reports/cible-client.md` : cible et 10 prospects.
+- `reports/playbook-vente.md` : techniques de vente, séquence, objections.
+- `reports/campagne-mails-v4.md` : mail de base et lignes personnalisées.
+- `reports/methode-prospects.md` : méthode de qualification, sources et scripts par profil.
+- `reports/speechs-percutants.md` : accroches de 10 secondes, speech de 30 secondes, objections.
+- `reports/valeur-et-accroches.md` : mini-constat et formules d'accroche.
+- `reports/appels-*.md` : listes d'appel et scripts.
