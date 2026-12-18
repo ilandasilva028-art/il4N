@@ -20,3 +20,5 @@ Corrections issues du test du 12/12 :
 - Limites connues : pour une association, SIRET, médiateur de la consommation et Place ID Google dans `A_COMPLETER` n'ont pas de sens (à rendre conditionnels par type) ; le libellé « Ils en parlent » est à adapter.
 
 - Avant de livrer un site : parcours `docs/CHECKLIST-MISE-EN-LIGNE.md` (20 points) et dis à Ilan ce qui reste à faire.
+
+- Prérequis du générateur (test 18/12) : `pip install fonttools brotli` avant `generer.py` (sinon plantage marque.py/woff2) ; Playwright pour `qa.js`. Lance un 1er essai complet avant de promettre un délai.
