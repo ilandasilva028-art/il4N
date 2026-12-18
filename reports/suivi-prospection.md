@@ -66,3 +66,8 @@ Pink Rabbit Event · Amarigot Traiteur · The Square Studio · Pâtisserie Peyre
 - Mails partis 16/12 (par Ilan) : 4 prospects (candidog, pizza.venaissia, manon.cama, petitjaponcp). Réponses de prospects : aucune. Stop : aucun.
 - Buffer : post « kit 17 € » **parti** le 16/12 à 18h10 (pas de décision reçue). Un autre part **aujourd'hui 10h** (heure de Paris). Brouillon Facebook « affiche 39 € » créé. Instagram toujours déconnecté.
 - Appels : jour-05 = fleuristes/boulangeries de Marne et Meurthe-et-Moselle, hors Vaucluse.
+
+## Machine du matin — 2026-12-18
+- Mails partis 17/12 (Gmail, pas la routine) : relances J+3 à 5 prospects (maisonprovencio, mydogcarpentras, belkasadoui, audroledoiseau, christophevalentin1) ; **belkasadoui, audroledoiseau et christophevalentin1 ont reçu la relance en double**. Réponses de prospects : aucune. Stop : aucun.
+- Buffer : aujourd'hui 8h24 affiche 39 € (Facebook) ; 10h deux posts « fiche Google + kit 17 € » (Facebook + LinkedIn, vidéo), créés le 17/12 à 21h55, non validés dans nos notes. Pas de nouveau brouillon (déjà 3 posts aujourd'hui). Instagram toujours déconnecté.
+- Appels : jour-06 = Buxerolles (86), hors Vaucluse.

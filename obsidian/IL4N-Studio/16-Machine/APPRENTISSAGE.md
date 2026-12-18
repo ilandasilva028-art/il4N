@@ -11,3 +11,4 @@ Une ligne par action : ce qui a été fait → résultat réel. Rempli chaque ma
 Bilan du vendredi (à faire le 11/12 et chaque vendredi) : 1 idée à tester la semaine suivante.
 | 16/12 | Brouillon Facebook « carte de visite 25 € » créé | Brouillon uniquement. Kit 17 € toujours programmé (16/12 18h). |
 | 17/12 | Brouillon Facebook « affiche 39 € » ; kit 17 € parti sans décision | 0 réponse prospect sur les 4 mails du 16/12. |
+| 18/12 | Relances J+3 envoyées en double à 3 prospects | 0 réponse ; vérifier l'outil d'envoi |
