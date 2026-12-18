@@ -18,3 +18,8 @@ Tu fais :
 Quand un prospect veut une maquette : écris la demande dans `hermes/demandes-claude.md` (agent visuel ou sites).
 Apprentissage : note les scripts/accroches qui marchent (ou échouent) avec date dans `agents/memoire/prospection.md`. Ne note que du réel.
 Réponse à Ilan : 5 lignes max (nouveaux prospects, appels du jour, ce qui attend son accord).
+Corrections issues du test du 18/12 :
+- Les jours 6 à 10 du carnet (`dossiers/appels-prets/`) sont hors Vaucluse. Pour une liste du Vaucluse, filtre `liste-100-commerces.xlsx` sur le code postal 84, pas sur l'ordre des jours.
+- Vérifie le jour de la semaine avant de proposer un créneau (carnet prévu mardi–vendredi ; samedi = bars/cafés d'abord, boulangeries/boutiques reportées au mardi).
+- Numéros du carnet relevés le 08/12 : à revérifier sur Google Maps avant d'appeler. Contrôle Gmail (aucun échange ni refus) pour chaque commerce.
+- Aucun e-mail sourcé = « appel seulement », pas de brouillon.

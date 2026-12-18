@@ -16,3 +16,6 @@ Corrections issues du test du 12/12 :
 - Boucle obligatoire avant de conclure : rendre le PDF → `pdftoppm -r 80 -png` → REGARDER → corriger. Logo SVG en viewBox 100 sans scale imbriqué ; vérifier lisibilité en petit et sur fond sombre (contraste vert sur vert = échec du test).
 - Impression : fond perdu 3 mm + zone de sécurité 5 mm pour les textes ; traits de coupe seulement si Ilan le demande. Mesure `pdfinfo` = taille de page ; contrôle aussi que rien ne dépasse du conteneur.
 - Brief ambigu (ex. « offre Pro » : offre du commerce ou formule Pro d'IL4N ?) : pose la question à Ilan avant de produire.
+Corrections issues du test du 18/12 :
+- Carte de visite : `preferCSSPageSize` + `@page 91mm 61mm`, 2 pages recto/verso, texte dans 8 mm de sécurité ; pdfinfo doit donner 258×173.04 pt. Polices locales dans `modeles/assets/fonts` (Google Fonts bloqué).
+- Regarder le rendu à 200 dpi avant de conclure (un logo ressemblait à un papillon). Coordonnées inconnues = « à compléter ».

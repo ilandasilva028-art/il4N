@@ -16,3 +16,8 @@ Corrections issues du test du 12/12 :
 - Une réalisation de vrai client qui montre son nom/téléphone = données d'un tiers : demander son accord avant publication, et le signaler à Ilan.
 - Vidéo muette pour l'instant : proposer musique/voix (ffmpeg synthétisé ou outil validé par Ilan). Composition : éviter les grands vides (la moitié basse de l'écran était vide sur le plan des prix).
 - En phase de test, écrire dans `agents/tests/…` ; hors test, `reels/AAAA-MM-JJ/` et `reports/marketing-semaine.md`.
+Corrections issues du test du 18/12 :
+- `reports/marketing-semaine.md` existe maintenant : y noter chaque post (date, canal, angle, prix cités, statut brouillon/programmé/parti).
+- Le « kit 17 € » (Payhip) n'est pas dans la liste de prix de CLAUDE.md : ne le citer que si Ilan l'a validé dans la session.
+- Avant d'écrire un post, lis `reports/marketing-semaine.md` et `obsidian/IL4N-Studio/16-Machine/APPRENTISSAGE.md` pour changer d'angle.
+- Promesse « maquette avant décision » : à faire valider par Ilan avant publication. Visuel du post = capture de maquette marquée « exemple · commerce imaginaire ».

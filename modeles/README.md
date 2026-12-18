@@ -61,3 +61,6 @@ Une seule page + mentions/confidentialité/merci. Pas de panier ni de réservati
 - **Scène animée par métier** (boulangerie : four, flamme, vapeur ; barbier : enseigne, ciseaux) à la place de l'illustration générique quand il n'y a pas de photo ; animée seulement ordinateur + mouvement autorisé. Autres types : illustration fixe pour l'instant.
 - **Style du titre** : `accroche` avec `*mots*` en valeur ; `decoupe: "oblique"` (accueil en biais, cadre photo oblique). Facultatifs.
 - **Contraste sur photo** : `node modeles/qa-contraste-hero.js /chemin/absolu/site` mesure le contraste réel du texte d'accueil sur la photo (7 largeurs). À lancer quand `photo_accueil` est fournie. Seuil visé 4,5.
+
+## Prérequis du générateur
+`pip install fonttools brotli` avant `python3 modeles/generer.py` (sinon plantage dans `marque.py`).

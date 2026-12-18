@@ -126,3 +126,4 @@ Le constat du 14/11 « aucune prospection sortante » était **faux** : il repos
 - 16/12 : techniques de croissance ajoutées dans obsidian/IL4N-Studio/03-Offres/Techniques-croissance.md (à relire).
 
 - 2026-12-18 : test video-shotcraft → reel 9:16 15 s affiche 39 € rendu (reels/reel-affiche-39e-test.mp4), exemple fictif, rien publié ni programmé. Remotion OK sur Linux avec --concurrency=2 + chrome-headless-shell de /opt/pw-browsers. Lien ~/.claude/skills refusé (non fait).
+- 18/12 : améliorations des 5 tests d'agents intégrées dans .claude/agents/*.md (prospection, marketing, visuel, sites) + modeles/README.md + reports/marketing-semaine.md.
