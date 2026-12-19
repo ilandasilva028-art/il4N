@@ -15,7 +15,7 @@ Prix = ventes ou annonces eBay/Leboncoin trouvées (sources en bas). « Non vér
 | 9 | **Coffret Virax « Série Limitée »** 4 pin's (photo 1) | 10 € | 5 € | **non vérifié** (aucun comparable) | |
 | 10 | **Obélix** (carton) | 4 € | 2 € | eBay : pin's Astérix-Obélix Hachette vendu 2,90 € | « © Goscinny-Uderzo » |
 
-**Total du top 10 : ~86 € affiché, ~42 € plancher.**
+**Total du top 10 : ~86 € affiché, ~41 € plancher.**
 
 ## Le bonus « Auvergne » (à vendre ensemble)
 La Montagne, Ville de Clermont-Ferrand (×3), sapeurs-pompiers agglomération clermontoise, Royat, Ceyrat, Saulzet-le-Chaud, collège de Ceyrat, Saint-Saturnin : **lot à 15 €** (plancher 8 €), **non vérifié**. Acheteurs : collectionneurs du Puy-de-Dôme.
