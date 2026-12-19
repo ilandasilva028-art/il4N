@@ -47,3 +47,21 @@ Confiance globale : **faible à moyenne**. Presque aucun prix de vente réel tro
 - Muratori : annonces à 25 € (Rakuten), 35 € (eBay), 65 € (cuivre ancien générique, Vinted) : tous des prix demandés. Aucun prix vendu trouvé. « Breveté S.G.D.G. » : mention d'avant 1968. Une annonce Catawiki date des Muratori de 1955-1965. Le « 69 » sur l'étiquette n'est pas forcément une date.
 - Christofle : neuf 85 à 345 € la pièce (Galeries Lafayette), mais l'occasion dépareillée vaut beaucoup moins ; ménagères complètes 383 € (24 pièces) à 2 200 € (127 p.). Aucun prix de pièce isolée trouvé : mes 5 à 12 € la pièce Christofle sont une estimation non sourcée.
 - Poinçons : la plupart sont carrés ou rectangulaires = très probablement métal argenté (les poinçons d'argent massif français sont en losange, avec une tête de Minerve). À confirmer : chercher la tête de Minerve. Si présente, vendre au poids/à un expert.
+
+---
+## Mise à jour 3 (photos 33 à 40)
+| # | Objet | Rapide | Juste | Ambitieux | Délai* | Où |
+|---|---|---|---|---|---|---|
+| 11 | Portefeuille en peau de crocodile/caïman | **NE PAS METTRE EN VENTE avant vérification CITES** | (si légal : ~20 à 35 €, estimation non sourcée) | | | |
+| 12 | Distributeur de cigarettes bois sculpté (3 niveaux, rosaces laiton) | 15 € | 25 € | 40 € | 3 à 6 sem. | Leboncoin |
+| 13 | Série de 5 casseroles cuivre, manches laiton | 45 € | 70 € | 110 € | 2 à 4 sem. | Vinted, Leboncoin |
+| 14 | Ustensiles cuivre/laiton (louche, écumoire, spatule, fourchette, cuillère) | 15 € | 25 € | 40 € | 2 à 4 sem. | avec le lot casseroles |
+
+Conseil : vendre 13 + 14 ensemble (« batterie de cuisine cuivre ») : 80 à 150 €.
+**Nouveau total, prix juste, sans le portefeuille : ~600 €** (fourchette 380 à 750 €).
+
+### Données
+- Croco : les peaux de crocodile et produits dérivés sont réglementés CITES (annexe B UE). Vente licite si l'origine est prouvée (permis/certificat). Sanctions pouvant aller jusqu'à 15 000 € + saisie (source DREAL). Je n'ai pas trouvé la règle précise pour un portefeuille ancien : à demander à la DREAL ou à la douane. https://www.douane.gouv.fr/demarche/vous-voyagez-avec-des-specimens-proteges-cites
+- Casseroles cuivre (prix demandés) : lot de 5 à 175 € et 40 € (Vinted), lot de 6 à 169 €, lot de 3 anciennes à 52 €, set cuivre/alu à 25 € (Leboncoin).
+- Distributeur de cigarettes : 30 € (boîte sculptée courante, eBay) à 220–390 € (pièces signées/anciennes chez antiquaires). Le tien n'est pas signé et semble récent (années 60-70).
+- Ustensiles : aucun prix trouvé pour ce type de set.
