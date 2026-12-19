@@ -32,3 +32,18 @@ Confiance globale : **faible à moyenne**. Presque aucun prix de vente réel tro
 - Douille d'obus : ne vendre que vidée, inerte, sans amorce.
 - Couverts : regarder les poinçons (Christofle, Ercuis, Orbrille…) : une marque change tout.
 - Reliure lourde et encombrante : main propre seulement, ne pas expédier.
+
+---
+## Mise à jour 2 (photos 17 à 32)
+| # | Objet | Rapide | Juste | Ambitieux | Délai* | Où |
+|---|---|---|---|---|---|---|
+| 10 | Pulvérisateur cuivre/laiton « Muratori, à haute pression, Paris » (sangle cuir, manomètre, 2 étiquettes d'origine) | 30 € | 50 € | 75 € | 2 à 5 sem. | Leboncoin, eBay |
+| 8 (révisé) | Couverts métal argenté mélangés, dont des pièces **Christofle** | 25 € | 40 € | 60 € | 1 à 3 sem. | Leboncoin, trié par modèle |
+| 7 (précisé) | Vierge étain « Les Étains du Galion, 82 %, ciselé main » : décor récent, aucune fiche trouvée sur la marque | 15 € | 25 € | 35 € | 2 à 6 sem. | Leboncoin |
+
+**Nouveau total, prix juste : ~480 €** (fourchette 300 à 580 €).
+
+### Données
+- Muratori : annonces à 25 € (Rakuten), 35 € (eBay), 65 € (cuivre ancien générique, Vinted) : tous des prix demandés. Aucun prix vendu trouvé. « Breveté S.G.D.G. » : mention d'avant 1968. Une annonce Catawiki date des Muratori de 1955-1965. Le « 69 » sur l'étiquette n'est pas forcément une date.
+- Christofle : neuf 85 à 345 € la pièce (Galeries Lafayette), mais l'occasion dépareillée vaut beaucoup moins ; ménagères complètes 383 € (24 pièces) à 2 200 € (127 p.). Aucun prix de pièce isolée trouvé : mes 5 à 12 € la pièce Christofle sont une estimation non sourcée.
+- Poinçons : la plupart sont carrés ou rectangulaires = très probablement métal argenté (les poinçons d'argent massif français sont en losange, avec une tête de Minerve). À confirmer : chercher la tête de Minerve. Si présente, vendre au poids/à un expert.
