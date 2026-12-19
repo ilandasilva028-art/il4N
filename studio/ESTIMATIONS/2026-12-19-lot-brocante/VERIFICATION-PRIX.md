@@ -35,4 +35,4 @@ Recherche web du jour. Limite : Leboncoin et Vinted ne publient pas les prix de 
 - https://www.leboncoin.fr/ck/arts_de_la_table/mini-casserole (mini casseroles)
 - https://www.paruvendu.fr/annonces/casserole-en-cuivre/ (casseroles déco)
 - https://www.ebay.de/itm/173874629125 (journal de naissance)
-- https://www.artcurial.com/ventes/IT6056/lots/49-a (lot couverts)
+- Artcurial, vente IT6056 (lot couverts ; numéro de lot exact non vérifié)
