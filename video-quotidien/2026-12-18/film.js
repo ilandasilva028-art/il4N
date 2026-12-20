@@ -125,9 +125,9 @@ function sHook(ctx, u) {
 function sDays(ctx, u) {
   bgRed(ctx, u);
   ctx.save(); M.zoomAbout(ctx, 1 + 0.06 * prog(u, TL.s2, TL.s3), 540, 700);
-  springLine(ctx, 'Il reste', X0 - 4, 360, font(110, 900, D), C.white, u, TL.s2 - 0.1, { track: -4, drop: 120, cfg: SPRING.snappy });
-  springLine(ctx, '14 jours', X0 - 8, 640, font(250, 900, D), C.gold, u, TL.s2 + 0.3, { track: -10, drop: 200, stagger: 0.06, cfg: SPRING.wobbly });
-  // calendrier : du 18 au 31, les cases s'allument une à une
+  springLine(ctx, 'L’offre finit le', X0 - 4, 360, font(110, 900, D), C.white, u, TL.s2 - 0.1, { track: -4, drop: 120, cfg: SPRING.snappy });
+  springLine(ctx, '31 décembre', X0 - 8, 600, font(150, 900, D), C.gold, u, TL.s2 + 0.3, { track: -8, drop: 200, stagger: 0.04, cfg: SPRING.wobbly });
+  // calendrier de fin de mois (18 -> 31), les cases s'allument une à une ; aucune date « aujourd'hui » affichée
   const n = 14, cw = 118, gap = 12, cols = 7, x0 = (W - (cols * cw + (cols - 1) * gap)) / 2;
   for (let i = 0; i < n; i++) {
     const k = springU(u, TL.s2 + 0.6 + i * 0.09, SPRING.snappy); if (k <= 0.001) continue;

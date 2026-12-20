@@ -8,8 +8,8 @@ Avec ta vraie voix, la vidéo sera plus humaine. En attendant, le clone (version
 
 Texte :
 > Votre flyer de fêtes, pas encore fait ?
-> Il reste quatorze jours.
+> L'offre finit le trente et un décembre.
 > Vous m'envoyez vos infos.
 > En formule Pro, je livre en quarante-huit heures.
-> Vingt pour cent de remise, jusqu'au trente et un décembre.
+> Vingt pour cent de remise, sur les trois formules.
 > Écrivez-moi en privé !

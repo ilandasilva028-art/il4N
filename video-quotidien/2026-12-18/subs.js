@@ -21,7 +21,7 @@ export const SUBS = [
 {
 "w": "fêtes",
 "key": true,
-"a": 0.96
+"a": 0.98
 }
 ]
 },
@@ -47,57 +47,56 @@ export const SUBS = [
 ]
 },
 {
-"t0": 2.47,
-"t1": 3.23,
+"t0": 2.43,
+"t1": 3.29,
 "words": [
 {
-"w": "il",
+"w": "l’offre",
 "key": false,
-"a": 2.48
+"a": 2.44
 },
 {
-"w": "reste",
+"w": "finit",
 "key": false,
-"a": 2.6
-},
-{
-"w": "14",
-"key": true,
-"a": 2.86
+"a": 2.94
 }
 ]
 },
 {
-"t0": 3.23,
-"t1": 3.8,
+"t0": 3.29,
+"t1": 4.43,
 "words": [
 {
-"w": "jours",
+"w": "le",
+"key": false,
+"a": 3.3
+},
+{
+"w": "31",
 "key": true,
-"a": 3.24
+"a": 3.42
+},
+{
+"w": "décembre",
+"key": true,
+"a": 3.7
 }
 ]
 },
 {
-"t0": 4.19,
-"t1": 4.91,
+"t0": 4.43,
+"t1": 5.51,
 "words": [
 {
-"w": "vous",
+"w": "Vous",
 "key": false,
-"a": 4.2
+"a": 4.44
 },
 {
 "w": "m’envoyez",
 "key": false,
 "a": 4.52
-}
-]
 },
-{
-"t0": 4.91,
-"t1": 5.74,
-"words": [
 {
 "w": "vos",
 "key": false,
@@ -111,18 +110,18 @@ export const SUBS = [
 ]
 },
 {
-"t0": 6.01,
-"t1": 6.87,
+"t0": 5.51,
+"t1": 7.03,
 "words": [
 {
 "w": "en",
 "key": false,
-"a": 6.02
+"a": 5.52
 },
 {
 "w": "formule",
 "key": false,
-"a": 6.22
+"a": 6.18
 },
 {
 "w": "pro",
@@ -132,81 +131,97 @@ export const SUBS = [
 ]
 },
 {
-"t0": 6.87,
-"t1": 8.5,
+"t0": 7.03,
+"t1": 7.35,
 "words": [
 {
 "w": "je",
 "key": false,
-"a": 6.88
+"a": 7.04
 },
 {
 "w": "livre",
 "key": false,
 "a": 7.1
+}
+]
 },
+{
+"t0": 7.35,
+"t1": 8.52,
+"words": [
 {
 "w": "en",
 "key": false,
 "a": 7.36
 },
 {
-"w": "48h",
+"w": "48",
 "key": true,
 "a": 7.5
+},
+{
+"w": "heures",
+"key": false,
+"a": 7.94
 }
 ]
 },
 {
-"t0": 8.77,
-"t1": 10.05,
+"t0": 8.75,
+"t1": 10.38,
 "words": [
 {
 "w": "20 %",
 "key": true,
-"a": 8.78
+"a": 8.76
 },
 {
 "w": "de",
 "key": false,
-"a": 9.38
+"a": 9.46
 },
 {
 "w": "remise",
 "key": true,
-"a": 9.52
+"a": 9.66
 }
 ]
 },
 {
-"t0": 10.05,
-"t1": 11.7,
+"t0": 10.73,
+"t1": 12.01,
 "words": [
 {
-"w": "jusqu’au",
+"w": "Sur",
 "key": false,
-"a": 10.06
+"a": 10.74
 },
 {
-"w": "31",
-"key": true,
-"a": 10.56
+"w": "les",
+"key": false,
+"a": 10.96
 },
 {
-"w": "décembre",
-"key": true,
-"a": 10.84
+"w": "trois",
+"key": false,
+"a": 11.1
+},
+{
+"w": "formules",
+"key": false,
+"a": 11.32
 }
 ]
 },
 {
-"t0": 11.99,
+"t0": 12.01,
 "t1": 13.56,
 "words": [
 {
 "w": "écrivez-moi",
 "key": false,
-"a": 12.0
+"a": 12.02
 },
 {
 "w": "en",

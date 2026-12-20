@@ -138,8 +138,8 @@ function sSearch(ctx, u) {
   const o1 = E.inCubic(prog(u, 5.3, 5.8));
   if (o1 < 1) {
     ctx.save(); ctx.globalAlpha = 1 - o1; ctx.translate(0, -o1 * 60);
-    ctx.font = font(100, 900, D); springLine(ctx, 'Votre client', X0 - 2, 390, font(112, 900, D), C.white, u, -0.25, { track: -4, drop: 150 });
-    springLine(ctx, 'cherche', X0 - 2, 505, font(112, 900, D), C.white, u, 0.3, { track: -4, drop: 150 });
+    ctx.font = font(100, 900, D); springLine(ctx, 'Votre client', X0 - 2, 390, font(112, 900, D), C.white, u, -2.5, { track: -4, drop: 150 });
+    springLine(ctx, 'cherche', X0 - 2, 505, font(112, 900, D), C.white, u, -2.0, { track: -4, drop: 150 });
     const f2 = font(120, 400, A), L2 = layout(ctx, 'vos horaires ?', f2, -2);
     L2.glyphs.forEach((g, j) => { const k = springU(u, 1.0 + j * 0.035, SPRING.bouncy); if (k <= 0.001) return; glyph(ctx, g.ch, X0 + g.cx, 640 + (1 - k) * 140, f2, C.gold, clamp(k, 0, 1.3), clamp(k, 0, 1.3)); });
     ctx.restore();

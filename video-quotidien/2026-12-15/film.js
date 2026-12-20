@@ -133,7 +133,7 @@ function cleanFlyer(ctx, u, cx, cy, w, h, rot, hl) {   // hl = [message, chiffre
 function sLU(ctx, u) {
   fill(ctx, C.yellow); dots(ctx, u); ribbon(ctx, u);
   kicker(ctx, 'VOTRE FLYER, IL FINIT OÙ ?', 270, C.black, E.outCubic(prog(u, -0.2, 0.7)));
-  springLine(ctx, 'LU', X0 - 8, 650, font(380, 900, D), C.black, u, -0.25, { track: -14, drop: 260, stagger: 0.08 });
+  springLine(ctx, 'LU', X0 - 8, 650, font(380, 900, D), C.black, u, -2.5, { track: -14, drop: 260, stagger: 0.08 });
   const k = springU(u, 1.5, SPRING.snappy);
   if (k > 0) {
     ctx.save(); ctx.translate(745, 520); ctx.rotate(-0.09 + 0.03 * wobble(u - 2.2, 2.2, 5)); ctx.scale(k, k);

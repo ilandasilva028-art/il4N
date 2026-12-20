@@ -47,10 +47,10 @@ NW = {"vingt": "20", "quatorze": "14", "trente": "30", "seize": "16", "cinq": "5
 def nrm(x): x = x.lower().strip(" ,.!?…:;'’-%€"); return NW.get(x, x)
 heads = []
 if os.environ.get("SCRIPT"):
-    heads = [nrm(l.split()[0]) for l in open(os.environ["SCRIPT"]).read().splitlines() if l.strip()][1:]
+    heads = [nrm(l.split()[0].replace("’", "'").split("'")[0]) for l in open(os.environ["SCRIPT"]).read().splitlines() if l.strip()][1:]
 starts, h = set(), 0
 for i, t in enumerate(toks):
-    if h < len(heads) and i > 0 and nrm(t[0].split("’")[0].split()[0]) == heads[h]: starts.add(i); h += 1
+    if h < len(heads) and i > 0 and nrm(t[0].replace("’", "'").split("'")[0].split()[0]) == heads[h]: starts.add(i); h += 1
 sentences, cur = [], []
 for i, t in enumerate(toks):
     cur.append(t)

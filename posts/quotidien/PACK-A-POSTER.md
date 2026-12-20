@@ -8,6 +8,6 @@ Pour chaque vidéo : ouvre `final.mp4` sur ton téléphone, colle la légende du
 | 3 | Lun 21/12 · 18 h 30 | `2026-12-15` Votre flyer finit à la poubelle ? | Flyers −20 % : finit le 31/12 |
 | 4 | Mar 22/12 · 18 h 30 | `2026-12-17` Ce que je ferais pour un restaurant | Menu de réveillon : à publier avant Noël |
 | 5 | Mer 23/12 · 18 h 30 | `2026-12-19` Votre Instagram donne envie ? | Sans date limite |
-| — | **Ne pas poster** | `2026-12-18` flyer de fêtes | Dit « il reste quatorze jours » : faux depuis le 18/12. À refaire si tu veux |
+| 6 | Jeu 24/12 · 11 h | `2026-12-18` Votre flyer de fêtes, pas encore fait ? | Refaite le 20/12 : plus de « quatorze jours », elle dit « l'offre finit le 31 décembre » |
 
 Après chaque publication, note-la dans `SUIVI.csv` (date, vidéo, réseau, vues à 24 h, messages reçus). Au bout de 2 semaines, on garde les formats qui ont déclenché des messages.
