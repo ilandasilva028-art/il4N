@@ -1,5 +1,7 @@
 # Foot By Il4n · installer threads-auto-poster + créer l'accès API Threads
 
+> **Option avancée, pas nécessaire pour démarrer.** La voie la plus simple : programmer les posts directement dans Threads avec `SEMAINE-TEST-A-COPIER.html` (0 €, aucun outil connecté). Ce guide sert si tu veux ensuite automatiser avec threads-auto-poster.
+
 Rédigé le 2026-12-19. Sources : README / SETUP.md / GETTING_STARTED.md du dépôt `yanstd888/threads-auto-poster` (lus par Claude) et documentation officielle Meta (developers.facebook.com/documentation/threads).
 **Ce que Claude n'a PAS lu** : le planificateur, le tableau de bord, la base de données du dépôt. Les noms de boutons ci-dessous viennent de la doc du dépôt, ils peuvent différer à l'écran.
 

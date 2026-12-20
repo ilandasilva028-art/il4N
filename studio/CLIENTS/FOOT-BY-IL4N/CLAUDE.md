@@ -16,13 +16,17 @@
 
 ## Fichiers
 - `GUIDE-INSTALLATION.md` : installer l'outil + créer l'accès API Threads
-- `STYLE-POSTS.md` : ligne éditoriale + prompt de rédaction
-- `SEMAINE-TEST.md` : semaine de posts de test (21 → 27 déc. 2026)
+- `STYLE-POSTS.md` : ligne éditoriale v2 + prompt de rédaction + checklist
+- `SEMAINE-TEST.md` : 13 posts finaux (21 → 27 déc. 2026) + tableau de suivi
+- `SEMAINE-TEST-A-COPIER.html` : même semaine, bouton Copier (à ouvrir sur téléphone)
+- `KIT-DU-JOUR.md` : modèles d'actu à écrire le jour même (facultatif)
 
 ## Historique
 | Date | Version | Dossier | Statut |
 |---|---|---|---|
-| 2026-12-19 | v1 | ce dossier | à valider par Ilan |
+| 2026-12-19 | v1 | ce dossier | remplacée |
+| 2026-12-20 | v2 | ce dossier | à valider par Ilan |
 
 ## Demande en cours
-- Installer l'outil, créer l'app Meta, tester une semaine avec validation humaine.
+- Voie retenue : programmation native de Threads (Ilan colle et programme lui-même ; aucun outil connecté). `GUIDE-INSTALLATION.md` (threads-auto-poster) = option avancée pour plus tard.
+- Aucun outil de Claude n'est relié à @il4nfc : Claude ne publie pas.
