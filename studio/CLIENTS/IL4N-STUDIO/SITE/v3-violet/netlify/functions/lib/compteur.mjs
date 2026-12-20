@@ -10,6 +10,14 @@ export function trouver(annonceurs, id) {
   return a;
 }
 
+/* Ajoute les repères de campagne : l'annonceur voit les visites venant de la page dans ses propres statistiques. */
+export function avecUtm(lien) {
+  const u = new URL(lien);
+  u.searchParams.set('utm_source', 'il4nstudio');
+  u.searchParams.set('utm_medium', 'page-blanche');
+  return u.toString();
+}
+
 export const estRobot = ua => !ua || ROBOTS.test(ua);
 
 /* +1 sur la clé « id:mois », avec nouvel essai si deux clics arrivent en même temps. */

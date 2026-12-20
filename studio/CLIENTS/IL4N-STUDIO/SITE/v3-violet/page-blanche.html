@@ -67,8 +67,8 @@ h2{font-size:clamp(1.7rem,4.2vw,2.8rem);line-height:1.08;letter-spacing:-.04em;f
 .l-libre{border:1.5px dashed #8a8497}
 .l-ex{background:linear-gradient(135deg,#6d28d9,#ec4899)}
 .cadre{background:#1b1626;border-radius:20px;padding:clamp(8px,2vw,22px);box-shadow:0 30px 80px rgba(0,0,0,.5)}
-.feuille{position:relative;width:100%;aspect-ratio:20/16;background:#fffdf8;border-radius:6px;overflow:hidden}
-.zone{position:absolute;left:calc(var(--x)*5%);top:calc(var(--y)/16*100%);width:calc(var(--w)*5%);height:calc(var(--h)/16*100%);padding:3px;opacity:0;transform:scale(.93);transition:opacity .5s cubic-bezier(.22,1,.36,1),transform .5s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--i)*55ms)}
+.feuille{position:relative;width:100%;aspect-ratio:20/17;background:#fffdf8;border-radius:6px;overflow:hidden}
+.zone{position:absolute;left:calc(var(--x)*5%);top:calc(var(--y)/17*100%);width:calc(var(--w)*5%);height:calc(var(--h)/17*100%);padding:3px;opacity:0;transform:scale(.93);transition:opacity .5s cubic-bezier(.22,1,.36,1),transform .5s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--i)*55ms)}
 .feuille.vu .zone{opacity:1;transform:none}
 .zone.mute{opacity:.16!important;transition-delay:0ms}
 .zone>*{width:100%;height:100%;border-radius:6px}
@@ -118,6 +118,7 @@ button.libre.avec-nom b,button.libre.avec-nom span:not(.nom){display:none}
 .carte h3{font-size:1.1rem;color:var(--white)}
 .carte .p{font-size:2.4rem;font-weight:900;letter-spacing:-.04em;color:var(--white);font-variant-numeric:tabular-nums}
 .carte .p small{font-size:1rem;font-weight:700;color:var(--muted);letter-spacing:0}
+.carte .p.txt{font-size:1.55rem;line-height:1.35;padding:.45rem 0}
 .carte .m{color:var(--lavande);font-weight:700;font-size:.92rem}
 .carte p{color:var(--muted);font-size:.92rem}
 .carte .btn{margin-top:auto;align-self:flex-start}
@@ -156,9 +157,11 @@ input:focus,select:focus,textarea:focus{outline:3px solid #b860ff77;border-color
 .petit-txt{grid-column:1/-1;font-size:.82rem;color:var(--muted)}
 .actions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px}
 .hp{position:absolute;left:-9999px}
+.barre-fixe{display:none}
+@media(max-width:820px){.barre-fixe{display:flex;position:fixed;left:16px;right:16px;bottom:14px;z-index:30;justify-content:center;transform:translateY(160%);transition:transform .35s cubic-bezier(.22,1,.36,1);box-shadow:0 10px 30px rgba(0,0,0,.5)}.barre-fixe.on{transform:none}footer{padding-bottom:96px}}
 @media(max-width:900px){.tarifs{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:820px){.etapes,.avantages,.formcadre,form{grid-template-columns:1fr}.hero{padding-top:52px}.header-right nav{display:none}}
-@media(max-width:560px){.tarifs{grid-template-columns:1fr}.legende{display:none}[data-onglets] button{padding:13px 11px;font-size:13px}.zone .ex small{display:none}.zone[data-t=petit] button.libre .prix{display:none}button.libre span:not(.prix):not(.nom){display:none}.zone[data-t=grand] button.libre span:not(.nom),.zone[data-t=bandeau] button.libre span:not(.nom){display:block}}
+@media(max-width:560px){.pris .fond{display:none}.feuille{aspect-ratio:20/19}.tarifs{grid-template-columns:1fr}.legende{display:none}[data-onglets] button{padding:13px 11px;font-size:13px}.zone .ex small{display:none}.zone[data-t=petit] button.libre .prix{display:none}button.libre span:not(.prix):not(.nom){display:none}.zone[data-t=grand] button.libre span:not(.nom),.zone[data-t=bandeau] button.libre span:not(.nom){display:block}}
 @media(prefers-reduced-motion:reduce){.zone{opacity:1;transform:none;transition:none}}
 </style>
 <link rel="stylesheet" href="micro.css">
@@ -208,9 +211,9 @@ input:focus,select:focus,textarea:focus{outline:3px solid #b860ff77;border-color
 
 <section id="tarifs"><div class="wrap">
   <h2 data-mots>Des prix simples.</h2>
-  <p class="sous">Par an, sans surprise. Prix de lancement.</p>
+  <p class="sous">Par an, sans surprise. Prix de lancement : garanti à votre premier renouvellement.</p>
   <div class="tarifs">
-    <div class="carte fav"><span class="tag">Le plus visible</span><h3>Bandeau</h3><div class="p">Sur demande</div><p>La grande bande en haut de la page, pour un seul annonceur.</p><a class="btn" href="#reserver" data-taille="Bandeau">Me renseigner</a></div>
+    <div class="carte fav"><span class="tag">Le plus visible</span><h3>Bandeau</h3><div class="p txt">Sur demande</div><p>La grande bande en haut de la page, pour un seul annonceur.</p><a class="btn" href="#reserver" data-taille="Bandeau">Me renseigner</a></div>
     <div class="carte"><h3>Grand</h3><div class="p">100 € <small>/ an</small></div><div class="m">soit 8,33 € par mois</div><p>Une grande case, 2 disponibles.</p><a class="btn" href="#reserver" data-taille="Grand">Je veux un Grand</a></div>
     <div class="carte"><h3>Moyen</h3><div class="p">40 € <small>/ an</small></div><div class="m">soit 3,33 € par mois</div><p>Le bon équilibre, 4 disponibles.</p><a class="btn" href="#reserver" data-taille="Moyen">Je veux un Moyen</a></div>
     <div class="carte"><h3>Petit</h3><div class="p">10 € <small>/ an</small></div><div class="m">moins d’1 € par mois</div><p>Pour tester, 10 disponibles.</p><a class="btn" href="#reserver" data-taille="Petit">Je veux un Petit</a></div>
@@ -244,12 +247,25 @@ input:focus,select:focus,textarea:focus{outline:3px solid #b860ff77;border-color
   <h2 data-mots>Vos questions.</h2>
   <div style="max-width:780px;margin-top:20px">
     <div data-depliable><button type="button" data-bascule>Combien de personnes verront mon logo ? <span class="plus"></span></button><div class="depli"><div><p>Je ne promets pas de nombre de visites. La page est promue chaque jour sur Instagram, et votre logo y reste visible pendant un an.</p></div></div></div>
-    <div data-depliable><button type="button" data-bascule>Combien de temps dure un emplacement ? <span class="plus"></span></button><div class="depli"><div><p>Un an à partir de la mise en ligne de votre logo.</p></div></div></div>
+    <div data-depliable><button type="button" data-bascule>Combien de temps dure un emplacement ? <span class="plus"></span></button><div class="depli"><div><p>12 mois à partir de la mise en ligne de votre logo. Si la page est indisponible plus de 7 jours d’affilée, la durée est prolongée d’autant.</p></div></div></div>
     <div data-depliable><button type="button" data-bascule>Quand est-ce que je paie ? <span class="plus"></span></button><div class="depli"><div><p>Après avoir validé votre aperçu, jamais avant. Les modalités de paiement vous sont indiquées par écrit.</p></div></div></div>
     <div data-depliable><button type="button" data-bascule>Je n’ai pas de logo, c’est possible ? <span class="plus"></span></button><div class="depli"><div><p>Oui. il4n Studio peut le créer, sur devis.</p></div></div></div>
     <div data-depliable><button type="button" data-bascule>Mon logo peut-il être refusé ? <span class="plus"></span></button><div class="depli"><div><p>Oui, s’il est illégal, trompeur ou choquant. Dans ce cas, vous n’avez rien à payer.</p></div></div></div>
     <div data-depliable><button type="button" data-bascule>Puis-je changer mon lien ? <span class="plus"></span></button><div class="depli"><div><p>Oui, écrivez-moi : le lien (site ou Instagram) peut être modifié.</p></div></div></div>
   </div>
+</div></section>
+
+<section id="conditions"><div class="wrap">
+  <h2 data-mots>Les conditions, en bref.</h2>
+  <ul class="avantages">
+    <li><b>Durée :</b> 12 mois à partir de la mise en ligne de votre logo. Si la page est indisponible plus de 7 jours d’affilée, la durée est prolongée d’autant.</li>
+    <li><b>Prix :</b> ceux affichés, par an. Prix de lancement garanti à votre premier renouvellement.</li>
+    <li><b>Paiement :</b> après validation de votre aperçu, jamais avant. Une facture vous est remise.</li>
+    <li><b>Contenu :</b> un visuel illégal, trompeur ou choquant est refusé. Dans ce cas, vous n’avez rien à payer.</li>
+    <li><b>Lien :</b> modifiable sur simple demande (site ou Instagram).</li>
+    <li><b>Visites :</b> aucun nombre de visites n’est promis. Les logos sont des liens publicitaires, signalés comme tels.</li>
+    <li><b>Fin des 12 mois :</b> la case vous est proposée en renouvellement. Sans réponse de votre part, elle est remise en vente.</li>
+  </ul>
 </div></section>
 
 <section id="reserver"><div class="wrap">
@@ -278,19 +294,20 @@ input:focus,select:focus,textarea:focus{outline:3px solid #b860ff77;border-color
 
 <footer><div class="wrap footer-inner"><a class="logo" href="/">il4n<span>.</span></a><p>il4n Studio · Graphiste à Sarrians (84) · <a href="https://www.instagram.com/il4n_studio/" target="_blank" rel="noopener">Instagram @il4n_Studio</a> · <a href="tel:+33610557125">06 10 55 71 25</a> · <a href="https://search.google.com/local/reviews?placeid=ChIJHRMtbtZ5eiARl3RvzOk1EEA" target="_blank" rel="noopener">Avis Google</a><br>© 2026 il4n Studio. Prix de lancement, à confirmer. · <a href="/mentions-legales">Mentions légales</a> · <a href="/confidentialite">Confidentialité</a> · <a href="/cgu">CGU</a></p></div></footer>
 
+<a class="btn barre-fixe" id="barre-fixe" href="#reserver">Réserver mon emplacement</a>
 <script>
 /* Données : PRIX en euros par an (null = sur demande). Modifier ici pour changer les prix. */
 const SUIVI_CLICS=false; /* passer à true quand /go et /stats sont en ligne (déploiement Git ou CLI Netlify) */
 const PRIX={bandeau:null,grand:100,moyen:40,petit:10};
 const TAILLES={bandeau:'Bandeau',grand:'Grand',moyen:'Moyen',petit:'Petit'};
-/* Grille 20 × 16 : x, y, w, h en cases. ex = aperçu imaginaire (« Voir un exemple »). pris = vraie réservation (vide pour l'instant) */
+/* Grille 20 × 17 : x, y, w, h en cases. ex = aperçu imaginaire (« Voir un exemple »). pris = vraie réservation (vide pour l'instant) */
 const ZONES=[
- {t:'bandeau',x:0,y:0,w:20,h:2,ex:{c:'a',n:'Votre logo ici',s:'Exemple · commerce imaginaire'}},
- {t:'grand',x:0,y:2,w:10,h:5},
- {t:'grand',x:10,y:2,w:10,h:5,ex:{c:'b',n:'Café Imaginaire',s:'Exemple · commerce imaginaire'}},
- {t:'moyen',x:0,y:7,w:5,h:3},{t:'moyen',x:5,y:7,w:5,h:3,ex:{c:'c',n:'Fleurs Démo',s:'Exemple'}},{t:'moyen',x:10,y:7,w:5,h:3},{t:'moyen',x:15,y:7,w:5,h:3},
- {t:'petit',x:0,y:10,w:4,h:3},{t:'petit',x:4,y:10,w:4,h:3},{t:'petit',x:8,y:10,w:4,h:3,ex:{c:'d',n:'Garage Démo',s:'Exemple'}},{t:'petit',x:12,y:10,w:4,h:3},{t:'petit',x:16,y:10,w:4,h:3},
- {t:'petit',x:0,y:13,w:4,h:3},{t:'petit',x:4,y:13,w:4,h:3},{t:'petit',x:8,y:13,w:4,h:3},{t:'petit',x:12,y:13,w:4,h:3},{t:'petit',x:16,y:13,w:4,h:3,ex:{c:'a',n:'Atelier Démo',s:'Exemple'}}
+ {t:'bandeau',x:0,y:0,w:20,h:3,ex:{c:'a',n:'Votre logo ici',s:'Exemple · commerce imaginaire'}},
+ {t:'grand',x:0,y:3,w:10,h:5},
+ {t:'grand',x:10,y:3,w:10,h:5,ex:{c:'b',n:'Café Imaginaire',s:'Exemple · commerce imaginaire'}},
+ {t:'moyen',x:0,y:8,w:5,h:3},{t:'moyen',x:5,y:8,w:5,h:3,ex:{c:'c',n:'Fleurs Démo',s:'Exemple'}},{t:'moyen',x:10,y:8,w:5,h:3},{t:'moyen',x:15,y:8,w:5,h:3},
+ {t:'petit',x:0,y:11,w:4,h:3},{t:'petit',x:4,y:11,w:4,h:3},{t:'petit',x:8,y:11,w:4,h:3,ex:{c:'d',n:'Garage Démo',s:'Exemple'}},{t:'petit',x:12,y:11,w:4,h:3},{t:'petit',x:16,y:11,w:4,h:3},
+ {t:'petit',x:0,y:14,w:4,h:3},{t:'petit',x:4,y:14,w:4,h:3},{t:'petit',x:8,y:14,w:4,h:3},{t:'petit',x:12,y:14,w:4,h:3},{t:'petit',x:16,y:14,w:4,h:3,ex:{c:'a',n:'Atelier Démo',s:'Exemple'}}
 ];
 const note=document.getElementById('note'),feuille=document.getElementById('feuille'),sel=document.getElementById('emp'),choix=document.getElementById('choix'),act=document.getElementById('act');
 const prixTxt=t=>PRIX[t]==null?'Prix du bandeau : sur demande':PRIX[t]+' € par an';
@@ -299,7 +316,8 @@ const libres=ZONES.filter(z=>!z.pris).length;
 document.getElementById('libres').textContent=`${libres} emplacements libres sur ${ZONES.length}`;
 let courant=-1,A=[];
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function lienDe(a){return SUIVI_CLICS?'/go/'+encodeURIComponent(a.id):a.lien}
+function lienDe(a){if(SUIVI_CLICS)return '/go/'+encodeURIComponent(a.id);
+ try{const u=new URL(a.lien);u.searchParams.set('utm_source','il4nstudio');u.searchParams.set('utm_medium','page-blanche');return u.toString()}catch(_){return a.lien}}
 function rendreAnnonceurs(){
  A.forEach(a=>{const d=feuille.children[a.zone-1];if(!d||ZONES[a.zone-1].pris)return;ZONES[a.zone-1].pris=a;
   d.dataset.ex='';d.querySelector('button.libre').hidden=true;
@@ -311,13 +329,18 @@ function rendreAnnonceurs(){
  const n=ZONES.filter(z=>!z.pris).length;
  document.getElementById('libres').textContent=n===0?'Toutes les cases sont prises. Écrivez-moi pour la liste d’attente.':`${n} ${n>1?'emplacements libres':'emplacement libre'} sur ${ZONES.length}`;
  if(A.length)note.textContent=`${A.length} ${A.length>1?'annonceurs sont':'annonceur est'} déjà sur la page.`;
- const u=A.find(a=>a.une);if(u){const e=document.getElementById('une');e.hidden=false;e.innerHTML=`<div class="t">À la une aujourd’hui</div><a href="${esc(lienDe(u))}" target="_blank" rel="noopener sponsored">${u.logo?`<img src="${esc(u.logo)}" alt="">`:''}<div><strong>${esc(u.nom)}</strong><span>Cliquez pour découvrir</span></div></a>`}
+ const u=A.find(a=>a.une)||(A.length?A[Math.floor(Date.now()/864e5)%A.length]:null);if(u){const e=document.getElementById('une');e.hidden=false;e.innerHTML=`<div class="t">À la une aujourd’hui</div><a href="${esc(lienDe(u))}" target="_blank" rel="noopener sponsored">${u.logo?`<img src="${esc(u.logo)}" alt="">`:''}<div><strong>${esc(u.nom)}</strong><span>Cliquez pour découvrir</span></div></a>`}
  const f=A.filter(a=>a.fondateur);if(f.length){const e=document.getElementById('fondateurs');e.hidden=false;e.innerHTML='<div class="t">Le mur des fondateurs</div><ul>'+f.map(a=>`<li><a href="${esc(lienDe(a))}" target="_blank" rel="noopener sponsored">${a.logo?`<img src="${esc(a.logo)}" alt="">`:''}${esc(a.nom)}</a></li>`).join('')+'</ul>'}
 }
 if(SUIVI_CLICS)document.querySelectorAll('[data-suivi]').forEach(e=>e.hidden=false);
 fetch('annonceurs.json').then(r=>r.ok?r.json():{annonceurs:[]}).then(j=>{A=j.annonceurs||[];rendreAnnonceurs()}).catch(()=>{});
 /* partage : un annonceur satisfait en amène un autre */
 const lienPage=location.origin+location.pathname,msgPartage='Regarde la Page Blanche : des commerces locaux affichent leur logo, un clic ouvre leur site ou leur Instagram. '+lienPage;
+/* barre « Réserver » : mobile seulement, après le premier écran, cachée quand le formulaire est visible */
+const bf=document.getElementById('barre-fixe');let apresHero=false;const vus=new Set();const majBf=()=>bf.classList.toggle('on',apresHero&&vus.size===0);
+addEventListener('scroll',()=>{apresHero=scrollY>700;majBf()},{passive:true});
+const obsBf=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vus.add(e.target.id):vus.delete(e.target.id));majBf()});
+['feuille','reserver'].forEach(i=>obsBf.observe(document.getElementById(i)));
 document.getElementById('partage-wa').href='https://wa.me/?text='+encodeURIComponent(msgPartage);
 document.getElementById('copie').addEventListener('click',e=>{(navigator.clipboard?navigator.clipboard.writeText(lienPage):Promise.reject()).then(()=>e.target.textContent='Lien copié ✓').catch(()=>e.target.textContent=lienPage)});
 ZONES.forEach((z,i)=>{

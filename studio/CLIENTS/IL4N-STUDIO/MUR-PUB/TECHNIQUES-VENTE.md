@@ -10,7 +10,7 @@ Règle d'Ilan : rien d'inventé. Donc **aucune fausse urgence, aucun faux compte
 | Prix par mois (reformulation) | 10 €/an = moins d'1 € par mois ; 40 €/an = 3,33 € ; 100 €/an = 8,33 € | oui |
 | Ancrage | on montre d'abord le Grand et le Bandeau « sur demande » : le Moyen et le Petit paraissent légers | oui |
 | Rareté réelle | « X emplacements libres sur 17 », calculé depuis les vraies données | oui |
-| Prix de lancement | marqué « prix de lancement » ; **à confirmer par Ilan** : jusqu'à quand, et le prix garanti combien de temps | à confirmer |
+| Prix de lancement | « garanti à votre premier renouvellement » (écrit sur la page et dans les conditions) | oui |
 | Réduction du risque | « Vous validez votre visuel avant de payer » (déjà un argument du site) | oui |
 | Visualisation | le visiteur tape son activité, elle s'affiche dans la case choisie ; bouton « voir un exemple » (logos imaginaires étiquetés) | oui |
 | Facilité | formulaire de 5 champs + bouton WhatsApp (numéro déjà sur le site) | oui |
@@ -57,12 +57,19 @@ Techniques : commencer par les commerçants déjà connus (confiance) · montrer
 | # | Amélioration | État |
 |---|---|---|
 | 1 | Public local (Sarrians et environs) | Fait : texte de la page |
-| 2 | Annonceur à la une dans le post du jour | Fait : bandeau « À la une » sur la page (invisible tant qu'il n'y a personne) + `POSTS-QUOTIDIENS.md` ; **à confirmer par Ilan avant de le promettre** |
+| 2 | Annonceur à la une dans le post du jour | Fait : bandeau « À la une » qui **tourne seul chaque jour** (sans déploiement, donc sans consommer de crédits Netlify) ; l'annonceur du jour est le même que celui de ton post. Champ `une:true` pour en forcer un. Invisible tant qu'il n'y a personne. |
 | 3 | Compteur de clics par logo + bilan mensuel | Code prêt (`netlify/functions/go.mjs`, `stats.mjs`, test de la logique OK avec un faux stockage). **Pas encore testé sur le vrai Netlify** et il faut un déploiement Git ou CLI (le glisser-déposer ne déploie pas les fonctions). Interrupteur `SUIVI_CLICS` sur la page, éteint. |
 | 4 | Rareté réelle | Fait : « X emplacements libres sur 17 » calculé |
 | 5 | Mur des fondateurs | Fait : étiquette « Fondateur » sur la case + bandeau (invisible tant que vide). Combien de fondateurs et quel avantage : décision d'Ilan |
 | 6 | Annonceurs qui repartagent | Fait : après l'envoi du formulaire, boutons « envoyer la page à un commerçant » et « copier le lien » + message dans `POSTS-QUOTIDIENS.md` |
 | 7 | Rappel avant renouvellement | Fait : `suivi.py rappels` (testé) : liste + message prêt, rien n'est envoyé tout seul |
+
+## 7 bis. Corrections issues de l'analyse du 20/12
+- Les liens portent automatiquement `utm_source=il4nstudio&utm_medium=page-blanche` : l'annonceur voit dans ses propres statistiques les visites venant de la page (marche sans fonction Netlify).
+- Conditions écrites sur la page (durée 12 mois, prolongée si la page est indisponible plus de 7 jours, paiement après validation, facture, contenu refusé = rien à payer, renouvellement, aucune visite promise, liens publicitaires).
+- Barre « Réserver » mobile : apparaît après le premier écran, disparaît sur le mur et le formulaire.
+- Bandeau agrandi (3 rangées) : plus visible, plus facile à toucher sur téléphone.
+- Documents : `MODELE-FACTURE.md`, `TEST-7-JOURS.md`.
 
 ## 8. Pour ajouter un vrai annonceur
 Ajouter une ligne dans `annonceurs.json` (voir A-LIRE.md) et déposer son logo dans `annonceurs/`. La page se met à jour : case prise, compteur, fondateurs, à la une.
