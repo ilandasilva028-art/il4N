@@ -1,0 +1,9 @@
+{
+  "prenom": "Ilan",
+  "telephone": "06 00 00 00 00",
+  "siret": "000 000 000 00000",
+  "lien_resto": "https://exemple.netlify.app/restaurant/",
+  "lien_coiffure": "https://exemple.netlify.app/coiffure/",
+  "prix_site": 290,
+  "prix_mensuel": 29
+}
