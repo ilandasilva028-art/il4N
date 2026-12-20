@@ -11,7 +11,7 @@ Le point du logo reste or (#d6a96a) : ne pas le changer sans accord. verif_site 
 
 ## Page Blanche (20/12) · `page-blanche.html`
 Page de vente des emplacements, même design que le site. **Non publiée** : `noindex`, formulaire en mode maquette (`data-maquette`, envoi simulé).
-- Prix = ceux d'Ilan : Petit 10 €/an, Moyen 40 €/an, Grand 100 €/an ; Bandeau « sur demande ». Modifiables dans le script (`PRIX`). Prix de lancement garanti au premier renouvellement (écrit sur la page).
+- Prix = ceux d'Ilan : Petit 10 €/an, Moyen 40 €/an, Grand 100 €/an ; Bandeau 190 €/an. Pas de TVA (art. 293 B du CGI, écrit sur la page). Modifiables dans le script (`PRIX`). Prix de lancement garanti au premier renouvellement (écrit sur la page).
 - Vrais annonceurs : `annonceurs.json` → `{"annonceurs":[{"id":"cafe-du-coin","zone":5,"nom":"…","logo":"annonceurs/cafe.png","lien":"https://…","fondateur":true,"une":false,"debut":"2027-01-10","contact":"…"}]}` (`zone` = numéro de la case ; `lien` en https obligatoire). Logos : dossier `annonceurs/`.
 - Compteur de clics : `netlify/functions` (`/go/<id>`, `/stats?cle=…`). Il faut : déploiement par Git ou CLI Netlify, variable `STATS_KEY` dans Netlify, puis `SUIVI_CLICS=true` dans la page. Tant que ce n'est pas fait, les logos ouvrent directement le lien.
 - Avant mise en ligne : retirer `noindex`, retirer `data-maquette`, ajouter la page au `sitemap.xml`, relancer `verif_site.cjs --en-ligne`, adapter mentions légales / CGU (vente d'emplacements publicitaires).

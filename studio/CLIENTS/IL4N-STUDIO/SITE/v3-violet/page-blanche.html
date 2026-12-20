@@ -40,15 +40,16 @@ footer .footer-inner{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:flex-
 footer a{text-underline-offset:3px}
 
 /* hero */
-.hero{padding:84px 0 44px;text-align:center}
-.etiq{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
-h1{font-size:clamp(2.4rem,7vw,5.2rem);line-height:1;letter-spacing:-.05em;font-weight:900;color:var(--white)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero{padding:36px 0 4px;text-align:center}
+.etiq{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+h1{font-size:clamp(2.1rem,5.2vw,4.2rem);line-height:1;letter-spacing:-.05em;font-weight:900;color:var(--white)}
 h1 em{font-style:normal;color:var(--accent)}
-.lead{max-width:640px;margin:24px auto 32px;color:var(--muted);font-size:1.12rem}
+.lead{max-width:640px;margin:14px auto 14px;color:var(--muted);font-size:1.12rem}
 .lead b{color:var(--white)}
-.garanties{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;margin-top:22px;color:var(--muted);font-size:.9rem;list-style:none}
+.garanties{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;margin-top:16px;color:var(--muted);font-size:.9rem;list-style:none}
 .garanties li::before{content:"✓ ";color:var(--accent);font-weight:900}
-.libres{display:inline-block;margin-top:18px;font-size:.92rem;color:var(--lavande);font-weight:700}
+.libres{display:inline-block;margin-top:12px;font-size:.92rem;color:var(--lavande);font-weight:700}
 
 section{padding:60px 0}
 h2{font-size:clamp(1.7rem,4.2vw,2.8rem);line-height:1.08;letter-spacing:-.04em;font-weight:900;margin-bottom:12px;color:var(--white)}
@@ -66,8 +67,10 @@ h2{font-size:clamp(1.7rem,4.2vw,2.8rem);line-height:1.08;letter-spacing:-.04em;f
 .legende i{width:14px;height:14px;border-radius:3px;display:inline-block}
 .l-libre{border:1.5px dashed #8a8497}
 .l-ex{background:linear-gradient(135deg,#6d28d9,#ec4899)}
-.cadre{background:#1b1626;border-radius:20px;padding:clamp(8px,2vw,22px);box-shadow:0 30px 80px rgba(0,0,0,.5)}
-.feuille{position:relative;width:100%;aspect-ratio:20/17;background:#fffdf8;border-radius:6px;overflow:hidden}
+#mur{padding-top:14px}
+#mur .wrap{width:min(1240px,calc(100% - 24px))}
+.cadre{background:#1b1626;border-radius:22px;padding:clamp(6px,1.3vw,18px);box-shadow:0 0 0 1px #b860ff55,0 0 90px #b860ff40,0 40px 100px rgba(0,0,0,.6)}
+.feuille{position:relative;width:100%;aspect-ratio:20/17;background:#fffdf8;border-radius:8px;overflow:hidden;box-shadow:0 0 0 1px #fff3,0 0 40px #fff2}
 .zone{position:absolute;left:calc(var(--x)*5%);top:calc(var(--y)/17*100%);width:calc(var(--w)*5%);height:calc(var(--h)/17*100%);padding:3px;opacity:0;transform:scale(.93);transition:opacity .5s cubic-bezier(.22,1,.36,1),transform .5s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--i)*55ms)}
 .feuille.vu .zone{opacity:1;transform:none}
 .zone.mute{opacity:.16!important;transition-delay:0ms}
@@ -161,7 +164,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid #b860ff77;border-color
 @media(max-width:820px){.barre-fixe{display:flex;position:fixed;left:16px;right:16px;bottom:14px;z-index:30;justify-content:center;transform:translateY(160%);transition:transform .35s cubic-bezier(.22,1,.36,1);box-shadow:0 10px 30px rgba(0,0,0,.5)}.barre-fixe.on{transform:none}footer{padding-bottom:96px}}
 @media(max-width:900px){.tarifs{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:820px){.etapes,.avantages,.formcadre,form{grid-template-columns:1fr}.hero{padding-top:52px}.header-right nav{display:none}}
-@media(max-width:560px){.pris .fond{display:none}.feuille{aspect-ratio:20/19}.tarifs{grid-template-columns:1fr}.legende{display:none}[data-onglets] button{padding:13px 11px;font-size:13px}.zone .ex small{display:none}.zone[data-t=petit] button.libre .prix{display:none}button.libre span:not(.prix):not(.nom){display:none}.zone[data-t=grand] button.libre span:not(.nom),.zone[data-t=bandeau] button.libre span:not(.nom){display:block}}
+@media(max-width:560px){.garanties{gap:4px 16px;font-size:.8rem}.etiq{letter-spacing:.08em}.pris .fond{display:none}.feuille{aspect-ratio:20/19}.tarifs{grid-template-columns:1fr}.legende{display:none}[data-onglets] button{padding:13px 11px;font-size:13px}.zone .ex small{display:none}.zone[data-t=petit] button.libre .prix{display:none}button.libre span:not(.prix):not(.nom){display:none}.zone[data-t=grand] button.libre span:not(.nom),.zone[data-t=bandeau] button.libre span:not(.nom){display:block}}
 @media(prefers-reduced-motion:reduce){.zone{opacity:1;transform:none;transition:none}}
 </style>
 <link rel="stylesheet" href="micro.css">
@@ -176,16 +179,14 @@ input:focus,select:focus,textarea:focus{outline:3px solid #b860ff77;border-color
 <main>
 <section class="hero"><div class="wrap">
   <span class="etiq">Les commerces de Sarrians et des environs · la Page Blanche</span>
-  <h1>Votre logo sur la<br><em>page blanche.</em></h1>
-  <p class="lead">Un clic sur votre logo ouvre <b>votre site ou votre Instagram</b>. Un emplacement pour un an, à partir de <b>10 €</b>. La page est promue chaque jour sur Instagram.</p>
-  <a class="btn grand" href="#mur" data-magnet>Choisir mon emplacement <span aria-hidden="true">↓</span></a>
-  <ul class="garanties"><li>Tarifs affichés</li><li>Vous validez votre visuel avant de payer</li><li>Un seul annonceur par zone</li></ul>
+  <h1>Votre logo sur la <em>page blanche.</em></h1>
+  <p class="lead">Un clic sur votre logo ouvre <b>votre site ou votre Instagram</b>. Un emplacement pour un an, à partir de <b>10 €</b>.</p>
+  <ul class="garanties"><li>Promue chaque jour sur les réseaux d’il4n Studio</li><li>Vous validez votre visuel avant de payer</li><li>Un seul annonceur par zone</li></ul>
   <span class="libres" id="libres">17 emplacements libres sur 17</span>
 </div></section>
 
 <section id="mur"><div class="wrap">
-  <h2 data-mots>Choisissez votre case.</h2>
-  <p class="sous">Touchez un emplacement libre. Le prix par an s’affiche dans la case. Tapez ensuite le nom de votre activité dans le formulaire : vous le verrez à l’écran.</p>
+  <h2 class="sr">Choisissez votre case</h2>
   <div class="barre">
     <div data-onglets role="tablist" aria-label="Filtrer par taille" id="filtres">
       <button role="tab" aria-selected="true" data-f="tous">Tous</button>
@@ -201,6 +202,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid #b860ff77;border-color
   </div>
   <div class="cadre"><div class="feuille" id="feuille" aria-label="Page blanche découpée en emplacements"></div></div>
   <p class="note" id="note">Tous les emplacements sont libres. Le premier annonceur aura la place qu’il choisit.</p>
+  <p class="note">Touchez une case libre : le prix par an s’affiche. Tapez le nom de votre activité dans le formulaire : vous le verrez dans la case.</p>
   <div class="choix" id="choix" hidden>
     <div><p>Emplacement choisi</p><strong id="choix-nom"></strong><p id="choix-prix"></p></div>
     <a class="btn" href="#reserver">Réserver cet emplacement</a>
@@ -211,9 +213,9 @@ input:focus,select:focus,textarea:focus{outline:3px solid #b860ff77;border-color
 
 <section id="tarifs"><div class="wrap">
   <h2 data-mots>Des prix simples.</h2>
-  <p class="sous">Par an, sans surprise. Prix de lancement : garanti à votre premier renouvellement.</p>
+  <p class="sous">Par an, sans surprise. Prix nets : TVA non applicable, art. 293 B du CGI. Prix de lancement : garanti à votre premier renouvellement.</p>
   <div class="tarifs">
-    <div class="carte fav"><span class="tag">Le plus visible</span><h3>Bandeau</h3><div class="p txt">Sur demande</div><p>La grande bande en haut de la page, pour un seul annonceur.</p><a class="btn" href="#reserver" data-taille="Bandeau">Me renseigner</a></div>
+    <div class="carte fav"><span class="tag">Le plus visible</span><h3>Bandeau</h3><div class="p">190 € <small>/ an</small></div><div class="m">soit 15,83 € par mois</div><p>La grande bande en haut de la page, pour un seul annonceur.</p><a class="btn" href="#reserver" data-taille="Bandeau">Je veux le Bandeau</a></div>
     <div class="carte"><h3>Grand</h3><div class="p">100 € <small>/ an</small></div><div class="m">soit 8,33 € par mois</div><p>Une grande case, 2 disponibles.</p><a class="btn" href="#reserver" data-taille="Grand">Je veux un Grand</a></div>
     <div class="carte"><h3>Moyen</h3><div class="p">40 € <small>/ an</small></div><div class="m">soit 3,33 € par mois</div><p>Le bon équilibre, 4 disponibles.</p><a class="btn" href="#reserver" data-taille="Moyen">Je veux un Moyen</a></div>
     <div class="carte"><h3>Petit</h3><div class="p">10 € <small>/ an</small></div><div class="m">moins d’1 € par mois</div><p>Pour tester, 10 disponibles.</p><a class="btn" href="#reserver" data-taille="Petit">Je veux un Petit</a></div>
@@ -236,7 +238,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid #b860ff77;border-color
     <li><b>Un lien direct.</b> Un clic sur votre logo, et votre client est chez vous.</li>
     <li><b>Un an d’affichage.</b> Un seul paiement par an, pas d’abonnement caché.</li>
     <li><b>Un seul annonceur par zone.</b> Votre logo ne se noie pas dans une liste.</li>
-    <li><b>Une promotion quotidienne.</b> La page est partagée chaque jour sur Instagram @il4n_Studio.</li>
+    <li><b>Une promotion quotidienne.</b> La page est promue chaque jour sur les réseaux sociaux d’il4n Studio (Instagram @il4n_Studio).</li>
     <li data-suivi hidden><b>Un bilan de vos clics.</b> Chaque mois, vous recevez le nombre de clics sur votre logo.</li>
     <li><b>Un graphiste local.</b> Basé à Sarrians, un seul interlocuteur.</li>
     <li><b>Vous gardez la main.</b> Vous validez l’aperçu avant de payer.</li>
@@ -246,7 +248,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid #b860ff77;border-color
 <section><div class="wrap">
   <h2 data-mots>Vos questions.</h2>
   <div style="max-width:780px;margin-top:20px">
-    <div data-depliable><button type="button" data-bascule>Combien de personnes verront mon logo ? <span class="plus"></span></button><div class="depli"><div><p>Je ne promets pas de nombre de visites. La page est promue chaque jour sur Instagram, et votre logo y reste visible pendant un an.</p></div></div></div>
+    <div data-depliable><button type="button" data-bascule>Combien de personnes verront mon logo ? <span class="plus"></span></button><div class="depli"><div><p>Je ne promets pas de nombre de visites. La page est promue chaque jour sur les réseaux sociaux d’il4n Studio, et votre logo y reste visible pendant un an.</p></div></div></div>
     <div data-depliable><button type="button" data-bascule>Combien de temps dure un emplacement ? <span class="plus"></span></button><div class="depli"><div><p>12 mois à partir de la mise en ligne de votre logo. Si la page est indisponible plus de 7 jours d’affilée, la durée est prolongée d’autant.</p></div></div></div>
     <div data-depliable><button type="button" data-bascule>Quand est-ce que je paie ? <span class="plus"></span></button><div class="depli"><div><p>Après avoir validé votre aperçu, jamais avant. Les modalités de paiement vous sont indiquées par écrit.</p></div></div></div>
     <div data-depliable><button type="button" data-bascule>Je n’ai pas de logo, c’est possible ? <span class="plus"></span></button><div class="depli"><div><p>Oui. il4n Studio peut le créer, sur devis.</p></div></div></div>
@@ -259,7 +261,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid #b860ff77;border-color
   <h2 data-mots>Les conditions, en bref.</h2>
   <ul class="avantages">
     <li><b>Durée :</b> 12 mois à partir de la mise en ligne de votre logo. Si la page est indisponible plus de 7 jours d’affilée, la durée est prolongée d’autant.</li>
-    <li><b>Prix :</b> ceux affichés, par an. Prix de lancement garanti à votre premier renouvellement.</li>
+    <li><b>Prix :</b> ceux affichés, par an, nets (TVA non applicable, art. 293 B du CGI). Prix de lancement garanti à votre premier renouvellement.</li>
     <li><b>Paiement :</b> après validation de votre aperçu, jamais avant. Une facture vous est remise.</li>
     <li><b>Contenu :</b> un visuel illégal, trompeur ou choquant est refusé. Dans ce cas, vous n’avez rien à payer.</li>
     <li><b>Lien :</b> modifiable sur simple demande (site ou Instagram).</li>
@@ -296,9 +298,9 @@ input:focus,select:focus,textarea:focus{outline:3px solid #b860ff77;border-color
 
 <a class="btn barre-fixe" id="barre-fixe" href="#reserver">Réserver mon emplacement</a>
 <script>
-/* Données : PRIX en euros par an (null = sur demande). Modifier ici pour changer les prix. */
+/* Données : PRIX en euros par an, nets (TVA non applicable). Modifier ici pour changer les prix. */
 const SUIVI_CLICS=false; /* passer à true quand /go et /stats sont en ligne (déploiement Git ou CLI Netlify) */
-const PRIX={bandeau:null,grand:100,moyen:40,petit:10};
+const PRIX={bandeau:190,grand:100,moyen:40,petit:10};
 const TAILLES={bandeau:'Bandeau',grand:'Grand',moyen:'Moyen',petit:'Petit'};
 /* Grille 20 × 17 : x, y, w, h en cases. ex = aperçu imaginaire (« Voir un exemple »). pris = vraie réservation (vide pour l'instant) */
 const ZONES=[

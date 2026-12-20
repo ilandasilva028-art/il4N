@@ -8,7 +8,7 @@ Règle d'Ilan : rien d'inventé. Donc **aucune fausse urgence, aucun faux compte
 | Bénéfice dans le titre | « Votre logo sur la page blanche » + un clic = leur site ou leur Instagram | oui |
 | Prix affichés, simples | 3 prix par an, pas de devis pour commencer (l'argument « tarifs affichés » du site IL4N) | oui |
 | Prix par mois (reformulation) | 10 €/an = moins d'1 € par mois ; 40 €/an = 3,33 € ; 100 €/an = 8,33 € | oui |
-| Ancrage | on montre d'abord le Grand et le Bandeau « sur demande » : le Moyen et le Petit paraissent légers | oui |
+| Ancrage | on montre d'abord le Bandeau à 190 €, puis le Grand à 100 € : le Moyen et le Petit paraissent légers | oui |
 | Rareté réelle | « X emplacements libres sur 17 », calculé depuis les vraies données | oui |
 | Prix de lancement | « garanti à votre premier renouvellement » (écrit sur la page et dans les conditions) | oui |
 | Réduction du risque | « Vous validez votre visuel avant de payer » (déjà un argument du site) | oui |
@@ -47,11 +47,8 @@ Techniques : commencer par les commerçants déjà connus (confiance) · montrer
 - Montrer un logo sans l'accord de son propriétaire (aperçus : envoi privé seulement).
 
 ## 6. À décider par Ilan
-1. Prix de lancement : jusqu'à quelle date, ou pour les X premiers ? Combien de temps le prix est-il garanti ?
-2. Prix du bandeau (affiché « sur demande » en attendant).
-3. « Annonceur à la une » dans le post : oui/non.
-4. Facture / statut : à vérifier avant le premier paiement.
-5. Mentions légales et CGV : adapter celles du site.
+Décidé le 20/12/2026 : bandeau 190 €/an · Ilan poste chaque jour sur les réseaux · pas de TVA (« TVA non applicable, art. 293 B du CGI »).
+Reste : mentions légales et CGU à adapter à la vente d'emplacements (celles du site IL4N).
 
 ## 7. Les 7 améliorations du concept : où elles en sont
 | # | Amélioration | État |
@@ -68,7 +65,8 @@ Techniques : commencer par les commerçants déjà connus (confiance) · montrer
 - Les liens portent automatiquement `utm_source=il4nstudio&utm_medium=page-blanche` : l'annonceur voit dans ses propres statistiques les visites venant de la page (marche sans fonction Netlify).
 - Conditions écrites sur la page (durée 12 mois, prolongée si la page est indisponible plus de 7 jours, paiement après validation, facture, contenu refusé = rien à payer, renouvellement, aucune visite promise, liens publicitaires).
 - Barre « Réserver » mobile : apparaît après le premier écran, disparaît sur le mur et le formulaire.
-- Bandeau agrandi (3 rangées) : plus visible, plus facile à toucher sur téléphone.
+- Bandeau agrandi (3 rangées) : plus visible, plus facile à toucher sur téléphone. Prix : 190 €/an.
+- La page blanche est remontée dans le premier écran, plus grande, avec un halo violet : c'est la première chose qu'on voit.
 - Documents : `MODELE-FACTURE.md`, `TEST-7-JOURS.md`.
 
 ## 8. Pour ajouter un vrai annonceur
