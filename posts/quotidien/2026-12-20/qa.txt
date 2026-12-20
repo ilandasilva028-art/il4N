@@ -1,0 +1,15 @@
+✅ Format 1080×1920 — 1080×1920
+✅ 60 images/s — 60/1
+✅ yuv420p — yuv420p
+✅ Durée 10-18 s — 13.50 s
+✅ Son présent — 
+✅ Loudness -14 LUFS (±1) — -14.0 LUFS
+✅ Crête ≤ -1 dBTP — -3.7 dBTP
+✅ Aucune image noire > 0,15 s — aucune
+✅ Pas d'image figée > 2,5 s (hors fin) — aucune
+✅ Rythme : rien de quasi immobile > 1,5 s (hors fin) — aucun
+✅ Voix = texte (erreur ≤ 5 %) — 0 % · entendu : Bleu ou orange pour votre carte ?  Même carte, même logo.  En bleu, on pense banque.  En orange, on pense chantier.  Une couleur change tout.  Votre carte de vi
+✅ Accroche : voix avant 0,6 s — 0.00 s
+✅ Aucun blanc > 0,9 s dans la voix — plus long 0.30 s à 7.1 s
+✅ Débit ≥ 2,5 mots/s — 2.94 mots/s
+SCORE 14/14
