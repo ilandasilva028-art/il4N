@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Page Blanche · votre pub sur un emplacement réservé · il4n Studio</title>
+<meta name="description" content="Une page blanche découpée en emplacements : chaque annonceur réserve sa zone, avec son visuel et un lien vers son activité. Démo.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#111018">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<meta property="og:type" content="website"><meta property="og:title" content="La Page Blanche · votre pub sur un emplacement réservé"><meta property="og:description" content="Une page blanche découpée en emplacements : chaque annonceur réserve sa zone. Démo il4n Studio."><meta property="og:image" content="og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"il4n Studio","founder":{"@type":"Person","name":"Ilan Da Silva"},"email":"ilandasilva028@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Sarrians","postalCode":"84260","addressCountry":"FR"}}</script>
+<style>
+@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(fonts/Inter-500.ttf) format("truetype")}
+@font-face{font-family:Inter;font-weight:700;font-display:swap;src:url(fonts/Inter-700.ttf) format("truetype")}
+@font-face{font-family:Inter;font-weight:900;font-display:swap;src:url(fonts/Inter-900.ttf) format("truetype")}
+:root{--nuit:#111018;--encre:#17131d;--papier:#f4f0e8;--blanc:#fffdf8;--or:#d6a96a;--or-fonce:#8a5f22;--gris:#b9b3c4;--ligne:rgba(255,253,248,.14);--r:14px;--ease:cubic-bezier(.22,1,.36,1);--mi-accent:#d6a96a;--mi-onglet:#d6a96a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--nuit);color:var(--blanc);line-height:1.55;font-weight:500;overflow-x:hidden}
+a{color:inherit}
+.wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+
+/* entête */
+.top{position:sticky;top:0;z-index:50;background:rgba(17,16,24,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--ligne)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:inline-flex;align-items:center;min-height:44px;font-weight:900;font-size:1.5rem;letter-spacing:-.04em;text-decoration:none}
+.logo i{font-style:normal;color:var(--or)}
+.btn{display:inline-flex;align-items:center;gap:.5em;border:0;border-radius:999px;padding:.85em 1.5em;font:700 1rem/1 Inter,sans-serif;text-decoration:none;cursor:pointer;background:var(--or);color:var(--nuit)}
+.btn:hover{background:#e6bd82}
+.btn.petit{padding:.9em 1.2em;font-size:.9rem;min-height:44px}
+.btn.ligne{background:transparent;color:var(--blanc);box-shadow:inset 0 0 0 1.5px var(--ligne)}
+
+/* hero */
+.hero{padding:72px 0 40px;text-align:center}
+.etiq{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--or);margin-bottom:18px}
+h1{font-size:clamp(2.4rem,7.2vw,5.4rem);line-height:1;letter-spacing:-.045em;font-weight:900}
+h1 em{font-style:normal;color:var(--or)}
+.hero p.lead{max-width:600px;margin:24px auto 34px;color:var(--gris);font-size:1.1rem}
+.hero .btn{font-size:1.1rem}
+.hero small{display:block;margin-top:16px;color:var(--gris);font-size:.88rem}
+
+/* mur */
+section{padding:56px 0}
+h2{font-size:clamp(1.7rem,4.2vw,2.8rem);line-height:1.08;letter-spacing:-.035em;font-weight:900;margin-bottom:12px}
+.sous{color:var(--gris);max-width:640px;margin-bottom:28px}
+.barre{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-bottom:18px}
+[data-onglets]{background:rgba(255,253,248,.07);border-radius:999px;padding:4px;--mi-onglet:var(--or)}
+[data-onglets] button{background:none;border:0;color:var(--blanc);font:700 .9rem Inter,sans-serif;padding:.85em 1.1em;min-height:44px;border-radius:999px;cursor:pointer;transition:color .25s}
+[data-onglets] button[aria-selected=true]{color:var(--nuit)}
+.legende{display:flex;gap:16px;font-size:.85rem;color:var(--gris)}
+.legende span{display:inline-flex;align-items:center;gap:7px}
+.legende i{width:14px;height:14px;border-radius:3px;display:inline-block}
+.l-libre{border:1.5px dashed #8a8497}
+.l-pris{background:var(--or)}
+
+.cadre{background:#25212e;border-radius:18px;padding:clamp(8px,2vw,22px);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.feuille{position:relative;width:100%;aspect-ratio:20/14;background:var(--blanc);border-radius:6px;box-shadow:0 2px 0 #e8e1d2,0 0 0 1px #e8e1d2 inset;overflow:hidden}
+.zone{position:absolute;left:calc(var(--x)*5%);top:calc(var(--y)/14*100%);width:calc(var(--w)*5%);height:calc(var(--h)/14*100%);padding:3px}
+.zone>*{width:100%;height:100%;border-radius:6px}
+.zone{opacity:0;transform:scale(.92);transition:opacity .5s var(--ease),transform .5s var(--ease);transition-delay:calc(var(--i)*70ms)}
+.feuille.vu .zone{opacity:1;transform:none}
+.zone.mute{opacity:.18!important;transition-delay:0ms}
+.zone button.libre{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:transparent;border:1.5px dashed #b7b0a0;color:#6d6759;cursor:pointer;font:700 clamp(.75rem,1.5vw,.95rem)/1.15 Inter,sans-serif;transition:background .2s,border-color .2s,color .2s,transform .18s}
+.zone button.libre b{font-size:clamp(.8rem,2.2vw,1.5rem);font-weight:900;color:#2a2533}
+.zone button.libre span{opacity:.85}
+.zone button.libre:hover{background:#fbf3e2;border-color:var(--or-fonce);color:var(--or-fonce)}
+.zone button.libre[aria-pressed=true]{background:var(--nuit);border:1.5px solid var(--nuit);color:var(--or)}
+.zone button.libre[aria-pressed=true] b{color:var(--or)}
+.pris{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6px;color:#fff;font-weight:900;line-height:1.1;position:relative;overflow:hidden}
+.pris strong{font-size:clamp(.8rem,2.2vw,1.6rem);letter-spacing:-.02em}
+.pris small{font-size:clamp(.75rem,1.1vw,.82rem);font-weight:700;opacity:.9;margin-top:3px}
+.pris em{position:absolute;right:5px;bottom:3px;font:700 clamp(.42rem,.85vw,.6rem)/1 Inter,sans-serif;font-style:normal;opacity:.75;letter-spacing:.04em;text-transform:uppercase}
+.p1{background:linear-gradient(135deg,#c2410c,#f59e0b)}
+.p2{background:linear-gradient(135deg,#0f766e,#22c55e)}
+.p3{background:linear-gradient(135deg,#6d28d9,#ec4899)}
+.p4{background:linear-gradient(135deg,#1d4ed8,#06b6d4)}
+.note-demo{margin-top:12px;font-size:.84rem;color:var(--gris);text-align:center}
+
+/* fiche emplacement choisi */
+.choix{margin-top:22px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;border:1px solid var(--ligne);border-radius:var(--r);padding:18px 22px;background:rgba(255,253,248,.04)}
+.choix p{color:var(--gris)}
+.choix strong{display:block;color:var(--blanc);font-size:1.25rem;letter-spacing:-.02em}
+.choix[hidden]{display:none}
+
+/* étapes */
+.etapes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none;counter-reset:e}
+.etapes li{counter-increment:e;border:1px solid var(--ligne);border-radius:var(--r);padding:24px;background:rgba(255,253,248,.04)}
+.etapes li::before{content:counter(e);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--or);color:var(--nuit);font-weight:900;margin-bottom:14px}
+.etapes h3{font-size:1.15rem;margin-bottom:6px;letter-spacing:-.02em}
+.etapes p{color:var(--gris);font-size:.96rem}
+
+.regles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px 28px;list-style:none;color:var(--gris)}
+.regles li{padding-left:26px;position:relative}
+.regles li::before{content:"";position:absolute;left:0;top:.55em;width:12px;height:2px;background:var(--or)}
+.regles b{color:var(--blanc)}
+
+/* formulaire */
+.formcadre{background:var(--blanc);color:var(--encre);border-radius:20px;padding:clamp(22px,4vw,44px);display:grid;grid-template-columns:1fr 1.15fr;gap:36px}
+.formcadre h2{color:var(--encre)}
+.formcadre .sous{color:#5b5566}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:start}
+.field{display:flex;flex-direction:column;gap:6px}
+.wide{grid-column:1/-1}
+label{font-size:.85rem;font-weight:700}
+input,select,textarea{font:500 1rem Inter,sans-serif;border:1.5px solid #d4cdbd;border-radius:10px;padding:.8em .9em;background:#fff;color:var(--encre);width:100%}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(214,169,106,.55);border-color:var(--or-fonce)}
+form .btn{background:var(--nuit);color:var(--or);justify-self:start}
+form .btn:hover{background:#221e2c}
+.envoi-msg{grid-column:1/-1;color:#a11d2b;font-size:.9rem;min-height:1em}
+.envoye{grid-column:1/-1;padding:24px;border-radius:12px;background:#f3ecdc;font-weight:700}
+.petit-txt{grid-column:1/-1;font-size:.8rem;color:#6a6474}
+
+footer{padding:36px 0 56px;border-top:1px solid var(--ligne);color:var(--gris);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+
+@media(max-width:480px){
+ [data-onglets] button{padding:.85em .72em;font-size:.84rem}
+ .pris strong{font-size:.78rem}
+ .pris{padding:3px}
+ .pris small{display:none}
+}
+@media(max-width:820px){
+ .pris em{display:none}
+ .zone button.libre span{display:none}
+ .zone[data-t=grand] button.libre span{display:block}
+ .zone[data-t=bandeau] button.libre{flex-direction:row;gap:8px}
+ .zone[data-t=bandeau] button.libre span{display:inline}
+
+ .etapes,.regles{grid-template-columns:1fr}
+ .formcadre{grid-template-columns:1fr}
+ .hero{padding-top:48px}
+ form{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){.zone{opacity:1;transform:none;transition:none}}
+</style>
+<link rel="stylesheet" href="micro.css">
+</head>
+<body>
+<div class="mi-lecture"></div>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#haut" aria-label="il4n Studio">il4n<i>.</i></a>
+  <a class="btn petit" href="#mur">Voir les emplacements</a>
+</div></header>
+
+<main id="haut">
+<section class="hero"><div class="wrap">
+  <span class="etiq">Démo · concept en cours de préparation</span>
+  <h1>Une page blanche.<br><em>Votre pub dessus.</em></h1>
+  <p class="lead">La page est découpée en emplacements. Chaque annonceur réserve sa zone : son visuel, et un lien vers son activité. Une zone, un seul annonceur.</p>
+  <a class="btn" href="#mur" data-magnet>Choisir mon emplacement <span aria-hidden="true">↓</span></a>
+  <small>Les annonceurs affichés plus bas sont imaginaires.</small>
+</div></section>
+
+<section id="mur"><div class="wrap">
+  <h2 data-mots>Quatre tailles, douze emplacements.</h2>
+  <p class="sous">Touchez un emplacement libre pour le choisir. Les zones déjà prises sont affichées en couleur.</p>
+
+  <div class="barre">
+    <div data-onglets role="tablist" aria-label="Filtrer par taille" id="filtres">
+      <button role="tab" aria-selected="true" data-f="tous">Tous</button>
+      <button role="tab" aria-selected="false" data-f="bandeau">Bandeau</button>
+      <button role="tab" aria-selected="false" data-f="grand">Grand</button>
+      <button role="tab" aria-selected="false" data-f="moyen">Moyen</button>
+      <button role="tab" aria-selected="false" data-f="petit">Petit</button>
+    </div>
+    <div class="legende"><span><i class="l-libre"></i>Libre</span><span><i class="l-pris"></i>Pris</span></div>
+  </div>
+
+  <div class="cadre"><div class="feuille" id="feuille" aria-label="Page blanche découpée en emplacements publicitaires"></div></div>
+  <p class="note-demo">Exemple · commerces imaginaires. Rien n’est réservé pour de vrai.</p>
+
+  <div class="choix" id="choix" hidden>
+    <div><p>Emplacement choisi</p><strong id="choix-nom"></strong><p id="choix-prix"></p></div>
+    <a class="btn" href="#reserver">Réserver cet emplacement</a>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 data-mots>Comment ça marche.</h2>
+  <ol class="etapes">
+    <li><h3>Vous choisissez</h3><p>Une taille, un emplacement libre sur la page.</p></li>
+    <li><h3>On crée votre visuel</h3><p>Vous envoyez votre logo, ou bien il4n Studio dessine la pub pour vous (sur devis).</p></li>
+    <li><h3>Votre pub s’affiche</h3><p>Votre zone est mise en ligne avec un lien vers votre site, votre page ou votre numéro.</p></li>
+  </ol>
+</div></section>
+
+<section><div class="wrap">
+  <h2 data-mots>Les règles, claires.</h2>
+  <ul class="regles">
+    <li><b>Un annonceur par zone.</b> Pas de partage, pas de pub qui en cache une autre.</li>
+    <li><b>Contenu vérifié.</b> Rien d’illégal, de trompeur ou de choquant : il4n Studio peut refuser un visuel.</li>
+    <li><b>Durée de l’emplacement :</b> à définir avant l’ouverture.</li>
+    <li><b>Prix :</b> à définir avant l’ouverture, annoncé clairement avant tout paiement.</li>
+    <li><b>Aucun résultat promis.</b> Votre zone est visible sur la page ; le nombre de visites dépend de la diffusion de la page.</li>
+    <li><b>Paiement :</b> seulement après votre accord écrit.</li>
+  </ul>
+</div></section>
+
+<section id="reserver"><div class="wrap">
+  <div class="formcadre">
+    <div>
+      <h2>Réserver ma zone</h2>
+      <p class="sous">Dites-nous quel emplacement vous intéresse. Nous revenons vers vous avec le prix, la durée et la suite. Aucun paiement n’est demandé ici.</p>
+    </div>
+    <form name="reservation-mur" method="POST" action="/merci" data-netlify="true" netlify-honeypot="bot-field" data-envoi data-maquette data-erreur="L’envoi n’a pas fonctionné. Écrivez à ilandasilva028@gmail.com.">
+      <input type="hidden" name="form-name" value="reservation-mur">
+      <p class="cache-robot" aria-hidden="true"><label>Ne pas remplir <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <div class="field wide"><label for="emp">Emplacement souhaité</label><select id="emp" name="emplacement" required></select></div>
+      <div class="field"><label for="nom">Votre nom</label><input id="nom" name="nom" required minlength="2" maxlength="80" autocomplete="name"></div>
+      <div class="field"><label for="commerce">Votre activité</label><input id="commerce" name="activite" required maxlength="100" autocomplete="organization"></div>
+      <div class="field"><label for="mail">E-mail</label><input id="mail" type="email" name="email" required maxlength="120" autocomplete="email" inputmode="email"></div>
+      <div class="field"><label for="lien">Lien de votre pub <span style="font-weight:500;color:#6a6474">(facultatif)</span></label><input id="lien" name="lien" maxlength="200" placeholder="votre-site.fr ou page Instagram" inputmode="url"></div>
+      <div class="field wide"><label for="msg">Votre message</label><textarea id="msg" name="message" maxlength="2000" placeholder="Votre pub est prête, ou vous voulez que il4n Studio la crée ?"></textarea></div>
+      <p class="petit-txt">Vos informations servent uniquement à répondre à cette demande.</p>
+      <button class="btn" type="submit">Envoyer ma demande</button>
+      <p class="envoi-msg" role="status" aria-live="polite"></p>
+      <div class="envoye" hidden tabindex="-1">Merci ! Votre demande est bien partie. Nous revenons vers vous rapidement.</div>
+    </form>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span><b style="color:var(--blanc)">il4n Studio</b> · Ilan Da Silva · Sarrians (84)</span>
+  <a href="mailto:ilandasilva028@gmail.com">ilandasilva028@gmail.com</a>
+</div></footer>
+
+<script>
+/* Données de la page. PRIX : à fixer par Ilan (null = « à définir ») : rien d'inventé. */
+const PRIX={bandeau:null,grand:null,moyen:null,petit:null};
+const TAILLES={bandeau:'Bandeau',grand:'Grand',moyen:'Moyen',petit:'Petit'};
+/* x, y, w, h en cases d'une grille 20 × 14. pris = annonceur imaginaire (démo) */
+const ZONES=[
+ {t:'bandeau',x:0,y:0,w:20,h:2},
+ {t:'grand',x:0,y:2,w:10,h:6},
+ {t:'grand',x:10,y:2,w:10,h:6,pris:{c:'p3',n:'Atelier Exemple',s:'Votre texte ici'}},
+ {t:'moyen',x:0,y:8,w:5,h:3},
+ {t:'moyen',x:5,y:8,w:5,h:3,pris:{c:'p1',n:'Café Imaginaire',s:'Exemple'}},
+ {t:'moyen',x:10,y:8,w:5,h:3},
+ {t:'moyen',x:15,y:8,w:5,h:3,pris:{c:'p2',n:'Fleurs Démo',s:'Exemple'}},
+ {t:'petit',x:0,y:11,w:4,h:3},
+ {t:'petit',x:4,y:11,w:4,h:3},
+ {t:'petit',x:8,y:11,w:4,h:3,pris:{c:'p4',n:'Garage Démo',s:'Exemple'}},
+ {t:'petit',x:12,y:11,w:4,h:3},
+ {t:'petit',x:16,y:11,w:4,h:3}
+];
+const feuille=document.getElementById('feuille'),sel=document.getElementById('emp'),choix=document.getElementById('choix');
+const prixTxt=t=>PRIX[t]==null?'Prix : à définir':'Prix : '+PRIX[t]+' €';
+const nom=(z,i)=>`Emplacement ${i+1} · ${TAILLES[z.t]}`;
+let courant=null;
+ZONES.forEach((z,i)=>{
+ const d=document.createElement('div');d.className='zone';d.dataset.t=z.t;
+ d.style.cssText=`--x:${z.x};--y:${z.y};--w:${z.w};--h:${z.h};--i:${i}`;
+ if(z.pris){d.innerHTML=`<div class="pris ${z.pris.c}"><strong>${z.pris.n}</strong><small>${z.pris.s}</small><em>Exemple · imaginaire</em></div>`}
+ else{
+  d.innerHTML=`<button type="button" class="libre" aria-pressed="false" aria-label="Choisir l’${nom(z,i).toLowerCase()}"><b>${i+1}</b><span>${TAILLES[z.t]}</span></button>`;
+  d.firstChild.addEventListener('click',()=>choisir(i));
+  const o=document.createElement('option');o.value=nom(z,i);o.textContent=nom(z,i);sel.appendChild(o);
+ }
+ feuille.appendChild(d);
+});
+function choisir(i){
+ courant=i;const z=ZONES[i];
+ feuille.querySelectorAll('button.libre').forEach(b=>b.setAttribute('aria-pressed','false'));
+ feuille.children[i].querySelector('button').setAttribute('aria-pressed','true');
+ sel.value=nom(z,i);
+ document.getElementById('choix-nom').textContent=nom(z,i);
+ document.getElementById('choix-prix').textContent=prixTxt(z.t);
+ choix.hidden=false;
+}
+sel.addEventListener('change',()=>{const i=[...feuille.children].findIndex((d,k)=>nom(ZONES[k],k)===sel.value);if(i>=0)choisir(i)});
+
+/* filtres par taille (l'indicateur de l'onglet glisse via micro.js) */
+document.getElementById('filtres').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;const f=b.dataset.f;
+ [...feuille.children].forEach(d=>d.classList.toggle('mute',f!=='tous'&&d.dataset.t!==f));
+});
+
+/* signature : la page est blanche, puis les emplacements apparaissent un à un */
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){feuille.classList.add('vu');io.disconnect()}}),{threshold:.25});
+io.observe(feuille);
+</script>
+<script src="micro.js" defer></script>
+</body>
+</html>
