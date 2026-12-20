@@ -16,7 +16,7 @@ Longueurs : toutes sous 500 caractères (la plupart sous 250).
 ## Lundi 21
 
 **1 · 12 h 30 · Question · ✅**
-> Un 0-0 : chef-d'œuvre tactique ou perte de temps ? Défends ton camp en un mot. 👇
+> Un 0-0 : chef-d'œuvre tactique ou perte de temps ? Défends ton camp en une phrase. 👇
 
 **2 · 19 h · Opinion · ✅**
 > Opinion impopulaire : un bon milieu défensif vaut plus qu'un attaquant à 20 buts. On ne fait jamais de poster d'un récupérateur, et pourtant c'est lui qui tient l'équipe. Tu es d'accord ?
@@ -38,7 +38,7 @@ Longueurs : toutes sous 500 caractères (la plupart sous 250).
 ## Mercredi 23
 
 **5 · 12 h 30 · Question · ✅**
-> Le VAR : tu l'aimes, tu le supportes ou tu veux le jeter ? Réponds par un chiffre. 1 = je l'adore, 5 = qu'on le supprime.
+> Le VAR a rendu le foot plus juste, mais les arrêts de jeu interminables tuent l'ambiance. Pour toi, ça vaut le coup ? Dis-moi pourquoi.
 
 **6 · 19 h · Opinion · ✅**
 > Un entraîneur, il lui faut 3 ans pour construire quelque chose ou on juge sur 10 matchs ? Moi je crois à la patience… jusqu'au 5e match sans victoire. 😅
@@ -77,7 +77,7 @@ Longueurs : toutes sous 500 caractères (la plupart sous 250).
 ## Dimanche 27
 
 **12 · 12 h 30 · Question · ✅**
-> Ton moment foot de la semaine : un but, un arrêt, une vanne entre potes ? Je lis tout. 👇
+> Ton moment foot de la semaine : un but, un arrêt, une vanne entre potes ? Raconte la scène en deux lignes. 👇
 
 **13 · 19 h · Sondage maison · ✅**
 > Je règle le compte avec toi : tu veux ici plus d'actu, plus d'opinions ou plus de débats ? Réponds « actu », « opinion » ou « débat ». Je m'adapte.

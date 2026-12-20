@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Foot By Il4n · semaine de test</title>
+<style>body{font:16px/1.45 system-ui,sans-serif;background:#111018;color:#f4f0e8;margin:0;padding:16px;max-width:640px;margin:auto}
+h1{font-size:20px}h2{font-size:15px;color:#d6a96a;margin:24px 0 8px;text-transform:uppercase;letter-spacing:.05em}
+.c{background:#17131d;border:1px solid #2b2535;border-radius:12px;padding:12px;margin:0 0 12px}.m{font-size:12px;color:#a9a3b5;margin-bottom:6px}
+textarea{width:100%;box-sizing:border-box;background:#fffdf8;color:#17131d;border:0;border-radius:8px;padding:10px;font:16px/1.4 inherit;resize:none;min-height:96px}
+button{margin-top:8px;width:100%;padding:12px;border:0;border-radius:8px;background:#d6a96a;color:#111018;font-weight:700;font-size:15px}
+.w{background:#3a2a12;border-radius:8px;padding:8px;font-size:13px;margin-top:8px}.i{font-size:14px;color:#cfc9da}</style></head><body>
+<h1>Foot By Il4n · semaine de test 21→27 déc. 2026</h1>
+<p class="i">Pour chaque post : <b>Copier</b>, ouvre Threads, colle, puis menu « ⋯ » → <b>Programmer</b>, choisis le jour et l'heure. Les libellés peuvent varier selon ta version de l'app. Les posts ✏️ contiennent des <b>[champs]</b> à remplir avec une info vérifiée le jour même : ne les programme pas d'avance.</p>
+<h2>Lundi 21</h2>
+<div class="c"><div class="m">1 · 12:30 · Question ✅</div><textarea readonly id="p1">Un 0-0 : chef-d&#x27;œuvre tactique ou perte de temps ? Défends ton camp en une phrase. 👇</textarea><button onclick="cp('p1',this)">Copier</button></div>
+<h2>Mardi 22</h2>
+<div class="c"><div class="m">3 · 12:30 · Question ✅</div><textarea readonly id="p3">90 minutes au stade sous la pluie ou le match depuis le canapé avec tout le confort ? Pas de mauvaise réponse. Enfin si, un peu.</textarea><button onclick="cp('p3',this)">Copier</button></div>
+<h2>Mercredi 23</h2>
+<div class="c"><div class="m">5 · 12:30 · Question ✅</div><textarea readonly id="p5">Le VAR a rendu le foot plus juste, mais les arrêts de jeu interminables tuent l&#x27;ambiance. Pour toi, ça vaut le coup ? Dis-moi pourquoi.</textarea><button onclick="cp('p5',this)">Copier</button></div>
+<h2>Jeudi 24</h2>
+<div class="c"><div class="m">7 · 12:30 · Question ✅</div><textarea readonly id="p7">Le joueur qui t&#x27;a fait aimer le foot, c&#x27;est qui ? Pas forcément le plus fort : celui qui t&#x27;a fait tomber dedans.</textarea><button onclick="cp('p7',this)">Copier</button></div>
+<h2>Vendredi 25 (Noël, 1 seul post)</h2>
+<div class="c"><div class="m">9 · 12:30 · Question ✅</div><textarea readonly id="p9">Joyeux Noël à tous les fans de ballon rond ! Le cadeau foot le plus nul que tu aies déjà reçu ? Je ris d&#x27;avance. 🎄</textarea><button onclick="cp('p9',this)">Copier</button></div>
+<h2>Samedi 26</h2>
+<div class="c"><div class="m">10 · 12:30 · Supporter ✅</div><textarea readonly id="p10">Le supporter qui critique son équipe à chaque match mais ne la quitterait jamais : c&#x27;est pas de la haine, c&#x27;est de l&#x27;amour avec les nerfs.</textarea><button onclick="cp('p10',this)">Copier</button></div>
+<h2>Dimanche 27</h2>
+<div class="c"><div class="m">12 · 12:30 · Question ✅</div><textarea readonly id="p12">Ton moment foot de la semaine : un but, un arrêt, une vanne entre potes ? Raconte la scène en deux lignes. 👇</textarea><button onclick="cp('p12',this)">Copier</button></div>
+<script>function cp(i,b){var e=document.getElementById(i);e.focus();e.select();e.setSelectionRange(0,99999);var ok=false;try{ok=document.execCommand('copy')}catch(_){}
+if(navigator.clipboard){navigator.clipboard.writeText(e.value).then(function(){b.textContent='Copié ✓'},function(){b.textContent=ok?'Copié ✓':'Texte sélectionné : copie-le'})}else{b.textContent=ok?'Copié ✓':'Texte sélectionné : copie-le'}setTimeout(function(){b.textContent='Copier'},2500)}</script></body></html>
