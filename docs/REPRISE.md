@@ -30,3 +30,7 @@ Numéros de suivi des cartes déjà attribués : 0001-0024 (billet), 0025-0051 (
 - PDF imprimeur depuis Chromium : polices **TTF** (pas OTF/CFF ni variables → Type3), pas de `text-stroke`, dégradés ou opacité (rasterisés).
 - Voix clonée Chatterbox : accélération ≤ ×1,05 ; vérification Whisper avec le modèle **medium** (small se trompe).
 - Mentions « tu as gagné » : le lot doit être réel et sans obligation d'achat ; pas de noms de jeux FDJ ; pas de dépôt dans la rue.
+
+## Qualité des visuels (20/12/2026)
+Outils en place : `verif_visuel.cjs` (contrôle auto), `docs/GRILLE-CRITIQUE.md` (10 critères, rien sous 8), agent `.claude/agents/directeur-artistique.md`, `BRIEF.md` + `STYLE.md` dans `studio/CLIENTS/_MODELE/`.
+À faire : remplir un `STYLE.md` pour chaque client existant (Régine Roux, Pellegrino, IL4N, Terrassier).

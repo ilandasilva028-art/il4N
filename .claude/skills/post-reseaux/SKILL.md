@@ -12,4 +12,5 @@ description: Créer des visuels réseaux sociaux percutants (post Instagram/Face
 5b. Carrousel (`modele: carrousel`), série de la semaine (`jour` sur chaque post) et légendes (`LEGENDES.txt`) : voir le GUIDE §5.
 6. Lire `_rapport.txt` et **regarder `_planche.jpg`**. Corriger le brief (titre plus court, autre modèle) tant que ce n'est pas parfait.
 7. Livrer selon la structure standard (`2-RESEAUX/` + `LEGENDE.txt`), aperçu filigrané dans `A-ENVOYER/` avant paiement.
+7b. Contrôle : `verif_visuel.cjs <post.html> post` si le visuel est refait à la main, puis grille `docs/GRILLE-CRITIQUE.md` (rien sous 8/10).
 8. Envoyer la planche à Ilan (SendUserFile). Rien n'est publié sans son accord.

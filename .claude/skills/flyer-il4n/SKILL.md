@@ -6,6 +6,8 @@ description: Créer un flyer, une invitation, une affiche ou un post réseaux pr
 # Flyer IL4N, du brief au dossier final
 
 ## 0. Préparer (obligatoire)
+- Remplir le brief (`studio/CLIENTS/_MODELE/BRIEF.md`) : objectif, cible, message unique, action unique, source de chaque info. Lire / créer le `STYLE.md` du client.
+- Pour un nouveau support : montrer d'abord **3 pistes** (sage · audacieuse · surprise) en vignettes, sauf si Ilan veut aller direct.
 - Lire `docs/LECONS.md` et la fiche `studio/CLIENTS/<CLIENT>/CLAUDE.md`. Pas de fiche → copier `studio/CLIENTS/_MODELE/` et la remplir.
 - Lire `docs/TECHNIQUES-GRAPHISTE.md` (règles de composition, mentions légales du support, checklist §9 à cocher avant livraison).
 - Lister les infos disponibles **et leur source**. Ce qui manque : ne pas l'inventer, le signaler à Ilan.
@@ -22,6 +24,10 @@ description: Créer un flyer, une invitation, une affiche ou un post réseaux pr
 ## 2. Regarder et corriger (au moins 2 passes)
 - Rendre en PNG et **regarder l'image** : texte coupé, décor sur un texte, un logo ou un produit, blanc sur blanc, produits qui flottent, marges.
 - Zoomer sur les zones denses (crop) avant de valider.
+
+## 2b. Contrôler (obligatoire)
+- `NODE_PATH=$(npm root -g) node studio/OUTILS/verif_visuel.cjs recto.html print 154 216` (ou `post`) → 0 erreur, regarder `test-plissement.jpg`.
+- Noter les 10 critères de `docs/GRILLE-CRITIQUE.md` : aucun sous 8. Livrable important : agent `directeur-artistique`.
 
 ## 3. Exporter
 ```

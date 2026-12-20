@@ -24,6 +24,12 @@ visuels réseaux, identités, sites vitrines. Site : il4nstudio.netlify.app. Bud
 3. `docs/REPRISE.md` pour l'état général des chantiers.
 4. `studio/REFERENCES/` pour le niveau de qualité attendu.
 
+## Qualité avant envoi (visuels)
+1. `verif_visuel.cjs` sur chaque page HTML : 0 erreur.
+2. Regarder `rendu.png` + `test-plissement.jpg`, puis noter les 10 critères de `docs/GRILLE-CRITIQUE.md` : **rien ne part sous 8/10**, joindre les notes.
+3. Livrable important : demander l'avis de l'agent `directeur-artistique` (`.claude/agents/`), relecteur indépendant.
+4. Avant de créer : remplir `BRIEF.md` (modèle dans `studio/CLIENTS/_MODELE/`) et lire/créer `STYLE.md` du client.
+
 ## Commandes (skills)
 - `/flyer-il4n` : brief → maquette → contrôle → dossier final (flyer, invitation, affiche, post).
 - `/dossier-imprimeur` : contrôle d'un PDF et dossier final imprimeur + réseaux.
@@ -40,6 +46,7 @@ visuels réseaux, identités, sites vitrines. Site : il4nstudio.netlify.app. Bud
 | `filigrane.py` | aperçu anti-copie : un seul filigrane « IL4N STUDIO » rouge transparent, basse déf. |
 | `detourage.py` | détourer une photo produit sur fond blanc (`--seul`) |
 | `verif_site.cjs` | contrôle d'un site : référencement, images, liens, formulaire, contrastes, mobile, vitesse → note /100 (`--en-ligne` le jour J, `--captures dossier`) |
+| `verif_visuel.cjs` | contrôle d'un flyer/carte/post HTML : texte hors zone, coupé, recouvert par un décor, trop petit, contraste, images pixelisées + test du plissement d'yeux → note /100 (`print L H` ou `post`) |
 | `../MODELES-RESEAUX/moteur/generer.cjs` | visuels réseaux : `node generer.cjs brief.json` → post + story + carré contrôlés (8 modèles, 8 thèmes) |
 Lancer node avec `NODE_PATH=$(npm root -g)`. Playwright/Chromium déjà installés dans le cloud.
 
