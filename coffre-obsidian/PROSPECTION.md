@@ -25,6 +25,8 @@ Mis à jour le 13/12/2026. Détails dans `reports/cible-client.md` et `reports/p
 - 2 ou 3 contacts par jour. Séquence : J0, J+3 (exemple), J+7 (question), J+12 (dernier message).
 - Un « stop » ou « non » : plus jamais de contact.
 
+- **Règles ajoutées (20/12/2026) :** ne jamais inventer de prétexte (« je cherchais… ») ni de proximité (Ilan est basé à Sarrians) ; chaque mail porte identité, source de l'adresse et « stop » ; un groupe Facebook par jour, un texte par groupe, message à l'administrateur avant ; suivi dans `reports/suivi.csv`.
+
 ## Outils et limites
 - Les sites web et Facebook ne s'ouvrent pas depuis la session : les défauts viennent de la recherche. Toujours demander à Ilan de vérifier.
 - Gmail : connecteur `Gmail` (pas `plugin:small-business:gmail`, qui refuse l'authentification). Il se déconnecte souvent : `/mcp`, choisir Gmail, reconnecter.
@@ -40,6 +42,7 @@ Mis à jour le 13/12/2026. Détails dans `reports/cible-client.md` et `reports/p
 - Techniques retenues (16/12/2026) : spécialisation par secteur/semaine, séquence multicanal J0/J+2/J+3 appel/J+7/J+12, mini-constat, passage sur place avec maquette A4, apporteurs d'affaires locaux, recommandation après livraison. Voir `reports/techniques-prospection.md`.
 
 ## Fichiers
+- `reports/messages-ceyrat.md` : mails, DM, posts de groupes et script (version finale). `reports/suivi.csv` : suivi des contacts.
 - `reports/techniques-prospection.md` : meilleures techniques et plan de reproduction.
 - `reports/cible-client.md` : cible et 10 prospects.
 - `reports/playbook-vente.md` : techniques de vente, séquence, objections.

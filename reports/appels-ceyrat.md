@@ -26,7 +26,7 @@ Aucun numéro dans les résultats. Cherche chacun sur Google Maps (30 secondes),
 Ordre conseillé : **Tout un Jardin** (c'est un paysagiste : sujet « visuels de saison » facile) puis **FM Déco**, puis les autres.
 
 ## Script (version courte, à adapter après vérification)
-**Ouverture :** « Bonjour, Ilan, graphiste à votre voisinage (je suis à Ceyrat en ce moment). Je vous appelle pour une raison précise : j'ai regardé [votre fiche Google / votre site] et j'ai trois idées simples. Je peux vous les dire en 30 secondes ? »
+**Ouverture :** Voir le script corrigé dans `messages-ceyrat.md` (section 4). Ouverture : « Bonjour, c'est Ilan, graphiste indépendant, IL4N Studio. Je vous appelle pour une raison précise : j'ai trouvé votre entreprise et j'ai une idée pour votre page en ligne. Je peux vous la dire en 30 secondes ? »
 **Constat (à remplir avec ce que TU as vu) :** « J'ai remarqué que [détail réel vu]. »
 **Valeur :** « Je crée ou je refais des sites qui accrochent, donnent envie de contacter et sont pensés pour être mieux trouvés sur Google. »
 **Petit oui :** « Si vous me dites oui aujourd'hui, je vous prépare une maquette gratuite, sans engagement. Je vous l'envoie par mail ? »
