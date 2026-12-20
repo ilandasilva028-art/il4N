@@ -22,3 +22,5 @@ Page de vente des emplacements, même design que le site. **Non publiée** : `no
 
 ### Mise à jour 20/12 · page unique
 La page est maintenant une seule immense feuille blanche de 41 cases (2 grilles), avec au milieu : explications, prix, formulaire, bloc « Payer » (`PAIEMENT` à renseigner). Case de test : n° 12, il4n Studio (`annonceurs.json`). Voir `../../MUR-PUB/FONCTIONNEMENT.md`.
+
+> 20/12 (suite) : la Page Blanche a quitté ce dossier. Elle vit dans `../../PAGE-BLANCHE-WEB/` (autonome, Cloudflare Pages). Les fonctions `/go` et `/stats` ci-dessus ne sont plus utilisées par elle.

@@ -5,9 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>La Page Blanche · votre logo sur un emplacement réservé · il4n Studio</title>
 <meta name="description" content="Réservez un emplacement sur la Page Blanche : votre logo, et un clic ouvre votre site ou votre Instagram. À partir de 10 € par an. il4n Studio, Sarrians.">
-<meta name="robots" content="noindex,nofollow">
+<meta name="robots" content="index,follow">
 <meta name="theme-color" content="#07060a">
-<link rel="canonical" href="https://il4nstudio.netlify.app/page-blanche">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -96,6 +95,7 @@ button.libre.avec-nom>b,button.libre.avec-nom>span:not(.nom){display:none}
 .carte{border:1px solid var(--line);border-radius:16px;padding:20px 18px;background:#0f0b16;display:flex;flex-direction:column;gap:4px;position:relative}
 .carte.fav{border-color:var(--accent)}
 .carte .tag{position:absolute;top:-11px;left:14px;background:var(--accent);color:var(--night);font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:3px 10px;border-radius:99px}
+.mini{display:block;height:30px;margin:2px 0 8px}.mini i{display:block;width:calc(var(--w)*7px);height:calc(var(--h)*7px);border:1.5px dashed var(--accent);border-radius:3px;background:#b860ff1f}
 .carte .p{font-size:2rem;font-weight:900;letter-spacing:-.04em;color:var(--white);font-variant-numeric:tabular-nums;line-height:1.1}
 .carte .p small{font-size:.9rem;font-weight:700;color:var(--muted);letter-spacing:0}
 .carte .m{color:var(--lavande);font-weight:700;font-size:.88rem}
@@ -163,9 +163,9 @@ footer a{text-underline-offset:3px}
 <div class="mi-lecture"></div>
 
 <header class="site-header"><div class="header-inner">
-  <a class="logo" href="/" aria-label="il4n Studio, accueil">il4n<span>.</span></a>
+  <a class="logo" href="https://il4nstudio.netlify.app/" aria-label="il4n Studio, accueil">il4n<span>.</span></a>
   <div class="accroche"><h1 class="t">Votre logo sur la <em>page blanche.</em></h1><p class="s">Un clic sur votre logo ouvre votre site ou votre Instagram · à partir de 10 € par an</p></div>
-  <div class="header-right"><a class="retour" href="/">← Retour au site</a><a class="header-cta" href="#centre">Réserver ↓</a></div>
+  <div class="header-right"><a class="retour" href="https://il4nstudio.netlify.app/">← Retour au site</a><a class="header-cta" href="#centre">Réserver ↓</a></div>
 </div></header>
 
 <div class="outils"><div class="outils-in">
@@ -186,7 +186,7 @@ footer a{text-underline-offset:3px}
 <main>
 <div class="page" id="page" aria-label="Page blanche découpée en emplacements publicitaires">
   <h2 class="sr">Choisissez votre case</h2>
-  <div class="grille" id="g-haut" style="--rows:13"></div>
+  <div class="grille" id="g-haut" style="--rows:12"></div>
 
   <section class="centre" id="centre">
     <span class="etiq">Les commerces de Sarrians et des environs</span>
@@ -196,10 +196,10 @@ footer a{text-underline-offset:3px}
     <div class="bloc">
       <h3 class="t">Les prix, par an</h3>
       <div class="tarifs">
-        <div class="carte fav"><span class="tag">Le plus visible</span><h3>Bandeau</h3><div class="p">190 € <small>/ an</small></div><div class="m">soit 15,83 € par mois</div><p>La grande bande en haut, pour un seul annonceur.</p><a class="btn petit" href="#reserver" data-taille="Bandeau">Je veux le Bandeau</a></div>
-        <div class="carte"><h3>Grand</h3><div class="p">100 € <small>/ an</small></div><div class="m">soit 8,33 € par mois</div><p>Une grande case, <span data-n="grand">2</span> disponibles.</p><a class="btn petit" href="#reserver" data-taille="Grand">Je veux un Grand</a></div>
-        <div class="carte"><h3>Moyen</h3><div class="p">40 € <small>/ an</small></div><div class="m">soit 3,33 € par mois</div><p>Le bon équilibre, <span data-n="moyen">8</span> disponibles.</p><a class="btn petit" href="#reserver" data-taille="Moyen">Je veux un Moyen</a></div>
-        <div class="carte"><h3>Petit</h3><div class="p">10 € <small>/ an</small></div><div class="m">moins d’1 € par mois</div><p>Pour tester, <span data-n="petit">30</span> disponibles.</p><a class="btn petit" href="#reserver" data-taille="Petit">Je veux un Petit</a></div>
+        <div class="carte fav"><span class="tag">Le plus visible</span><span class="mini" aria-hidden="true"><i style="--w:20;--h:3"></i></span><h3>Bandeau</h3><div class="p">190 € <small>/ an</small></div><div class="m">soit 15,83 € par mois</div><p>La grande bande en haut, pour un seul annonceur.</p><a class="btn petit" href="#reserver" data-taille="Bandeau">Je veux le Bandeau</a></div>
+        <div class="carte"><span class="mini" aria-hidden="true"><i style="--w:10;--h:5"></i></span><h3>Grand</h3><div class="p">100 € <small>/ an</small></div><div class="m">soit 8,33 € par mois</div><p>Une grande case, <span data-n="grand">2</span> disponibles.</p><a class="btn petit" href="#reserver" data-taille="Grand">Je veux un Grand</a></div>
+        <div class="carte"><span class="mini" aria-hidden="true"><i style="--w:5;--h:4"></i></span><h3>Moyen</h3><div class="p">40 € <small>/ an</small></div><div class="m">soit 3,33 € par mois</div><p>Le bon équilibre, <span data-n="moyen">8</span> disponibles.</p><a class="btn petit" href="#reserver" data-taille="Moyen">Je veux un Moyen</a></div>
+        <div class="carte"><span class="mini" aria-hidden="true"><i style="--w:4;--h:2"></i></span><h3>Petit</h3><div class="p">10 € <small>/ an</small></div><div class="m">moins d’1 € par mois</div><p>Pour tester, <span data-n="petit">30</span> disponibles.</p><a class="btn petit" href="#reserver" data-taille="Petit">Je veux un Petit</a></div>
       </div>
       <p class="tva">Prix nets : TVA non applicable, art. 293 B du CGI. Prix de lancement : garanti à votre premier renouvellement.</p>
     </div>
@@ -217,10 +217,9 @@ footer a{text-underline-offset:3px}
 
     <div class="bloc" id="reserver">
       <h3 class="t">1 · Réserver ma case</h3>
-      <p class="sous">Cinq champs, une minute. Aucun paiement n’est demandé ici : je reviens vers vous avec l’aperçu de votre logo sur la page.</p>
-      <form name="reservation-page-blanche" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" data-envoi data-maquette data-erreur="L’envoi n’a pas fonctionné. Écrivez à ilandasilva028@gmail.com ou appelez le 06 10 55 71 25.">
-        <input type="hidden" name="form-name" value="reservation-page-blanche">
-        <p class="hp" aria-hidden="true"><label>Ne pas remplir <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <p class="sous">Cinq champs, une minute. Aucun paiement n’est demandé ici : votre demande part sur mon WhatsApp (ou par e-mail) et je reviens vers vous avec l’aperçu de votre logo sur la page.</p>
+      <form name="reservation-page-blanche" id="resa" data-sans-serveur novalidate>
+                <p class="hp" aria-hidden="true"><label>Ne pas remplir <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
         <div class="field wide"><label for="emp">Emplacement souhaité</label><select id="emp" name="emplacement" required></select></div>
         <div class="field"><label for="nom">Votre nom</label><input id="nom" name="nom" required minlength="2" maxlength="80" autocomplete="name"></div>
         <div class="field"><label for="act">Votre activité <span class="fac">(affichée dans la case)</span></label><input id="act" name="activite" required maxlength="40" autocomplete="organization"></div>
@@ -228,9 +227,9 @@ footer a{text-underline-offset:3px}
         <div class="field"><label for="lien">Lien du clic <span class="fac">(site ou Instagram)</span></label><input id="lien" name="lien" maxlength="200" placeholder="votre-site.fr ou instagram.com/…" inputmode="url"></div>
         <div class="field wide"><label for="msg">Un message ? <span class="fac">(facultatif)</span></label><textarea id="msg" name="message" maxlength="2000" placeholder="Votre logo est prêt, ou vous voulez que je le crée ?"></textarea></div>
         <p class="petit-txt">Vos informations servent uniquement à répondre à cette demande.</p>
-        <div class="actions"><button class="btn" type="submit">Envoyer ma demande</button><button class="btn contour" type="button" data-whatsapp="33610557125" data-intro="Bonjour Ilan, je suis intéressé par un emplacement sur la Page Blanche.">Ou par WhatsApp</button></div>
+        <div class="actions"><button class="btn" type="submit">Envoyer ma demande par WhatsApp</button><button class="btn contour" type="button" id="par-mail">Ou par e-mail</button></div>
         <p class="envoi-msg" role="status" aria-live="polite"></p>
-        <div class="envoye" hidden tabindex="-1">Merci ! Votre demande est bien partie. Je reviens vers vous rapidement avec l’aperçu de votre logo.<div class="partage"><span>Un commerçant autour de vous serait intéressé ?</span><a class="btn contour petit" id="partage-wa" target="_blank" rel="noopener" href="#">Lui envoyer la page (WhatsApp)</a><button type="button" class="btn contour petit" id="copie">Copier le lien</button></div></div>
+        <div class="envoye" hidden tabindex="-1">Merci ! Votre message est prêt : envoyez-le dans WhatsApp (ou par e-mail) pour que je le reçoive. Je reviens vers vous avec l’aperçu de votre logo.<div class="partage"><span>Un commerçant autour de vous serait intéressé ?</span><a class="btn contour petit" id="partage-wa" target="_blank" rel="noopener" href="#">Lui envoyer la page (WhatsApp)</a><button type="button" class="btn contour petit" id="copie">Copier le lien</button></div></div>
       </form>
     </div>
 
@@ -264,7 +263,7 @@ footer a{text-underline-offset:3px}
 </div>
 </main>
 
-<footer><div class="footer-inner"><a class="logo" href="/">il4n<span>.</span></a><p>il4n Studio · Graphiste à Sarrians (84) · <a href="https://www.instagram.com/il4n_studio/" target="_blank" rel="noopener">Instagram @il4n_Studio</a> · <a href="tel:+33610557125">06 10 55 71 25</a> · <a href="https://search.google.com/local/reviews?placeid=ChIJHRMtbtZ5eiARl3RvzOk1EEA" target="_blank" rel="noopener">Avis Google</a><br>© 2026 il4n Studio. Prix de lancement, à confirmer. · <a href="/mentions-legales">Mentions légales</a> · <a href="/confidentialite">Confidentialité</a> · <a href="/cgu">CGU</a></p></div></footer>
+<footer><div class="footer-inner"><a class="logo" href="https://il4nstudio.netlify.app/">il4n<span>.</span></a><p>il4n Studio · Graphiste à Sarrians (84) · <a href="https://www.instagram.com/il4n_studio/" target="_blank" rel="noopener">Instagram @il4n_Studio</a> · <a href="tel:+33610557125">06 10 55 71 25</a> · <a href="https://search.google.com/local/reviews?placeid=ChIJHRMtbtZ5eiARl3RvzOk1EEA" target="_blank" rel="noopener">Avis Google</a><br>© 2026 il4n Studio. Prix de lancement. · <a href="https://il4nstudio.netlify.app/mentions-legales">Mentions légales</a> · <a href="https://il4nstudio.netlify.app/confidentialite">Confidentialité</a> · <a href="https://il4nstudio.netlify.app/cgu">CGU</a></p></div></footer>
 
 <a class="btn barre-fixe" id="barre-fixe" href="#centre">Réserver mon emplacement</a>
 
@@ -273,7 +272,7 @@ footer a{text-underline-offset:3px}
 const SUIVI_CLICS=false; /* true quand /go et /stats sont en ligne (déploiement Git ou CLI Netlify) */
 const PRIX={bandeau:190,grand:100,moyen:40,petit:10}; /* euros par an, nets (TVA non applicable) */
 /* Moyens de paiement affichés dans « Payer ». null = « lien de paiement envoyé après validation ».
-   paypal : pseudo PayPal.me · lien : lien de paiement https://… · virement : {titulaire:'…', iban:'…'} */
+   paypal : pseudo PayPal.me · lien : lien de paiement https://… (ou un lien par taille : {petit:'…',moyen:'…',grand:'…',bandeau:'…'}) · virement : {titulaire:'…', iban:'…'} */
 const PAIEMENT={paypal:null,lien:null,virement:null};
 const TAILLES={bandeau:'Bandeau',grand:'Grand',moyen:'Moyen',petit:'Petit'};
 
@@ -281,8 +280,8 @@ const TAILLES={bandeau:'Bandeau',grand:'Grand',moyen:'Moyen',petit:'Petit'};
 const ZONES=[];
 const add=(g,t,x,y,w,h,ex)=>ZONES.push({g,t,x,y,w,h,ex:ex||null});
 add('haut','bandeau',0,0,20,3,{c:'a',n:'Votre logo ici',s:'Exemple · commerce imaginaire'});
-add('haut','grand',0,3,10,6);add('haut','grand',10,3,10,6,{c:'b',n:'Café Imaginaire',s:'Exemple · commerce imaginaire'});
-for(let c=0;c<4;c++)add('haut','moyen',c*5,9,5,4,c===1?{c:'c',n:'Fleurs Démo',s:'Exemple'}:null);
+add('haut','grand',0,3,10,5);add('haut','grand',10,3,10,5,{c:'b',n:'Café Imaginaire',s:'Exemple · commerce imaginaire'});
+for(let c=0;c<4;c++)add('haut','moyen',c*5,8,5,4,c===1?{c:'c',n:'Fleurs Démo',s:'Exemple'}:null);
 for(let c=0;c<4;c++)add('bas','moyen',c*5,0,5,4,c===2?{c:'d',n:'Atelier Démo',s:'Exemple'}:null);
 for(let r=0;r<6;r++)for(let c=0;c<5;c++)add('bas','petit',c*4,4+r*2,4,2,(r===1&&c===3)?{c:'d',n:'Garage Démo',s:'Exemple'}:(r===3&&c===1)?{c:'a',n:'Boutique Démo',s:'Exemple'}:(r===5&&c===4)?{c:'b',n:'Boulangerie Démo',s:'Exemple'}:null);
 
@@ -322,8 +321,9 @@ function majPaiement(){
  const z=ZONES[courant],p=PRIX[z.t];m.textContent=p+' €';
  let n=0;
  if(PAIEMENT.paypal){n++;modes.insertAdjacentHTML('beforeend',`<a class="btn" target="_blank" rel="noopener" href="https://www.paypal.me/${encodeURIComponent(PAIEMENT.paypal)}/${p}EUR">Payer ${p} € avec PayPal</a>`)}
- if(PAIEMENT.lien){n++;modes.insertAdjacentHTML('beforeend',`<a class="btn" target="_blank" rel="noopener" href="${esc(PAIEMENT.lien)}">Payer par carte</a>`)}
- if(PAIEMENT.virement){n++;modes.insertAdjacentHTML('beforeend',`<div><p>Virement à ${esc(PAIEMENT.virement.titulaire)} · motif : Page Blanche ${esc(nom(z,courant))}</p><code>${esc(PAIEMENT.virement.iban)}</code></div>`)}
+ const lc=typeof PAIEMENT.lien==='object'&&PAIEMENT.lien?PAIEMENT.lien[z.t]:PAIEMENT.lien;
+ if(lc){n++;modes.insertAdjacentHTML('beforeend',`<a class="btn" target="_blank" rel="noopener" href="${esc(lc)}">Payer ${p} € par carte</a>`)}
+ if(PAIEMENT.virement){n++;modes.insertAdjacentHTML('beforeend',`<div><p>Virement à ${esc(PAIEMENT.virement.titulaire)} · motif : Page Blanche ${esc(nom(z,courant))}</p><code>${esc(PAIEMENT.virement.iban)}</code>${PAIEMENT.virement.bic?`<code>BIC ${esc(PAIEMENT.virement.bic)}</code>`:''}<button type="button" class="btn contour petit" id="copie-iban">Copier l’IBAN</button></div>`);setTimeout(()=>{const c=$('copie-iban');if(c)c.onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(PAIEMENT.virement.iban):Promise.reject()).then(()=>c.textContent='IBAN copié ✓').catch(()=>{})}})}
  txt.textContent=n?'Payez seulement après avoir validé votre aperçu.':'Une fois votre aperçu validé, vous recevez votre lien de paiement par e-mail ou par WhatsApp.';
 }
 majPaiement();
@@ -360,6 +360,17 @@ Object.values(grilles).forEach(g=>io.observe(g));
 let apres=false,vuCentre=false;const majBf=()=>barre.classList.toggle('on',apres&&!vuCentre);
 addEventListener('scroll',()=>{apres=scrollY>300;majBf()},{passive:true});
 new IntersectionObserver(es=>{vuCentre=es[0].isIntersecting;majBf()}).observe($('centre'));
+
+/* ===== ENVOI : WhatsApp ou e-mail (aucun serveur nécessaire) ===== */
+const WA='33610557125',MAIL='ilandasilva028@gmail.com',f=$('resa');
+function texte(){const g=n=>f.elements[n].value.trim();
+ return ['Bonjour Ilan, je souhaite réserver un emplacement sur la Page Blanche.','Emplacement : '+g('emplacement'),'Nom : '+g('nom'),'Activité : '+g('activite'),'E-mail : '+g('email'),'Lien du clic : '+(g('lien')||'—'),...(g('message')?['Message : '+g('message')]:[])].join('\n')}
+function pret(){const m=f.querySelector('.envoi-msg');m.textContent='';
+ if(f.elements['bot-field'].value)return false;
+ if(!f.checkValidity()){f.reportValidity();m.textContent='Complétez les champs demandés.';return false}return true}
+function fini(){[...f.children].forEach(x=>{if(!x.classList.contains('envoye'))x.hidden=true});const o=f.querySelector('.envoye');o.hidden=false;o.focus()}
+f.addEventListener('submit',e=>{e.preventDefault();if(!pret())return;window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(texte()),'_blank','noopener');fini()});
+$('par-mail').addEventListener('click',()=>{if(!pret())return;location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Page Blanche · '+f.elements['emplacement'].value)+'&body='+encodeURIComponent(texte());fini()});
 
 /* ===== PARTAGE (après envoi du formulaire) ===== */
 const lienPage=location.origin+location.pathname,msgPartage='Regarde la Page Blanche : des commerces locaux affichent leur logo, un clic ouvre leur site ou leur Instagram. '+lienPage;

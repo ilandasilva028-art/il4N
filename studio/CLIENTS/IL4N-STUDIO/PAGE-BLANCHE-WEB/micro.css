@@ -1,0 +1,95 @@
+/* IL4N · micro-interactions premium (sites vitrines) — CSS seul, aucune librairie.
+   Brancher : <link rel="stylesheet" href="micro.css"> + <script src="micro.js" defer></script>
+   Règles : 150–400 ms, transform/opacity uniquement, effets souris desktop seulement, prefers-reduced-motion respecté. */
+:root{--mi-ease:cubic-bezier(.22,1,.36,1);--mi-ressort:cubic-bezier(.34,1.56,.64,1)}
+
+/* 1. Bouton qui s'enfonce (ressort) — tous les boutons/liens-boutons */
+.btn,button,[role=button]{transition:transform .18s var(--mi-ressort),background-color .2s,color .2s;-webkit-tap-highlight-color:transparent}
+.btn:active,button:active,[role=button]:active{transform:scale(.96)}
+
+/* 2. Onglets : surlignage qui glisse (position + largeur) */
+[data-onglets]{position:relative;display:inline-flex;isolation:isolate}
+[data-onglets] .onglet-fond{position:absolute;left:0;top:0;height:100%;z-index:-1;border-radius:inherit;background:var(--mi-onglet,currentColor);
+ transition:transform .35s var(--mi-ease),width .35s var(--mi-ease);will-change:transform}
+
+/* 3. Compteurs : chiffres qui ne tremblent pas */
+[data-compteur]{font-variant-numeric:tabular-nums}
+
+/* 4. Cartes / accordéons qui grandissent sur place */
+[data-depliable] .depli{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s var(--mi-ease)}
+[data-depliable] .depli>*{overflow:hidden;min-height:0}
+[data-depliable].ouvert .depli{grid-template-rows:1fr}
+
+/* 7. Icônes qui se transforment : burger → croix, flèche, + → − */
+.burger{width:28px;height:20px;position:relative;display:inline-block}
+.burger i{position:absolute;left:0;right:0;height:2px;background:currentColor;border-radius:2px;transition:transform .3s var(--mi-ease),opacity .2s}
+.burger i:nth-child(1){top:0}.burger i:nth-child(2){top:9px}.burger i:nth-child(3){top:18px}
+.ouvert>.burger i:nth-child(1),.burger.ouvert i:nth-child(1){transform:translateY(9px) rotate(45deg)}
+.ouvert>.burger i:nth-child(2),.burger.ouvert i:nth-child(2){opacity:0;transform:scaleX(.2)}
+.ouvert>.burger i:nth-child(3),.burger.ouvert i:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
+.fleche{display:inline-block;transition:transform .3s var(--mi-ease)}
+.ouvert .fleche{transform:rotate(180deg)}
+.plus{position:relative;width:16px;height:16px;display:inline-block}
+.plus::before,.plus::after{content:"";position:absolute;left:0;right:0;top:7px;height:2px;background:currentColor;transition:transform .3s var(--mi-ease)}
+.plus::after{transform:rotate(90deg)}
+.ouvert .plus::after{transform:rotate(0)}
+
+/* 9. Sens de navigation (formulaire en étapes) : droite = avancer, gauche = retour */
+.etape-entre-droite{animation:mi-droite .35s var(--mi-ease)}
+.etape-entre-gauche{animation:mi-gauche .35s var(--mi-ease)}
+@keyframes mi-droite{from{opacity:0;transform:translateX(40px)}}
+@keyframes mi-gauche{from{opacity:0;transform:translateX(-40px)}}
+
+/* 8. Bouton icône qui révèle son libellé (survol + clavier) */
+.btn-revele{display:inline-flex;align-items:center;overflow:hidden;white-space:nowrap}
+.btn-revele .libelle{display:inline-block;overflow:hidden;vertical-align:middle;max-width:0;opacity:0;transition:max-width .35s var(--mi-ease),opacity .25s,margin .35s var(--mi-ease)}
+.btn-revele:hover .libelle,.btn-revele:focus-visible .libelle{max-width:16em;opacity:1;margin-left:.5em}
+
+/* 5–6. Effets souris : desktop uniquement */
+@media (hover:hover) and (pointer:fine){
+ [data-magnet]{transform:translate(var(--mx,0),var(--my,0));transition:transform .35s var(--mi-ease)}
+ [data-magnet]:active{transform:translate(var(--mx,0),var(--my,0)) scale(.96)}
+ [data-spot]{position:relative;overflow:hidden}
+ [data-spot]::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;
+  background:radial-gradient(300px circle at var(--x,50%) var(--y,50%),var(--mi-spot,rgba(255,255,255,.10)),transparent 70%)}
+ [data-spot]:hover::after{opacity:1}
+}
+
+/* 14. Barre de lecture (haut de page) */
+.mi-lecture{position:fixed;left:0;top:0;width:100%;height:3px;z-index:999;pointer-events:none;transform-origin:0 50%;transform:scaleX(var(--p,0));background:var(--mi-accent,currentColor)}
+
+/* 15. Défilement : piloté par --vp / --ve (micro.js) — transform/opacity seulement */
+[data-defile=parallaxe]{transform:translate3d(0,calc((var(--vp,.5) - .5) * var(--force,-70px)),0) scale(var(--echelle,1.14));will-change:transform}
+[data-defile=zoom]{transform:scale(calc(.88 + .12 * var(--ve,1)));opacity:calc(.3 + .7 * var(--ve,1))}
+[data-defile=monte]{transform:translate3d(0,calc((1 - var(--ve,1)) * 60px),0);opacity:var(--ve,1)}
+[data-defile=trace] path,[data-defile=trace] .trace{stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--ve,1))}
+
+/* 17. Titre mot par mot */
+[data-mots] .mot{display:inline-block;opacity:0;transform:translateY(.55em);transition:opacity .5s var(--mi-ease),transform .6s var(--mi-ease);transition-delay:calc(var(--i) * 55ms)}
+[data-mots].vu .mot{opacity:1;transform:none}
+
+/* 18. Avant / après */
+.avant-apres{position:relative;overflow:hidden;border-radius:var(--mi-rayon,14px);aspect-ratio:var(--ratio,4/3);touch-action:pan-y;user-select:none;cursor:ew-resize;--pos:50%}
+.avant-apres>.aa-apres,.avant-apres>.aa-avant{position:absolute;inset:0}
+.avant-apres img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.avant-apres>.aa-avant{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.aa-poignee{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.15);pointer-events:none}
+.aa-poignee::after{content:"‹ ›";position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:#fff;color:#222;
+ display:grid;place-items:center;font:700 18px/1 system-ui;letter-spacing:2px;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .25s var(--mi-ressort)}
+.avant-apres.tire .aa-poignee::after,.avant-apres:hover .aa-poignee::after{transform:scale(1.1)}
+.aa-range{position:absolute;inset:auto 0 0 0;width:100%;opacity:0;height:44px;margin:0;pointer-events:none}
+.aa-range:focus-visible+.aa-poignee::after{outline:3px solid var(--mi-accent,#000);outline-offset:3px}
+.aa-etiq{position:absolute;top:14px;padding:5px 12px;border-radius:99px;background:rgba(0,0,0,.6);color:#fff;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;pointer-events:none}
+.aa-etiq.g{left:14px}.aa-etiq.d{right:14px}
+
+/* 20. Envoi : bouton en attente */
+.envoi{opacity:.7;pointer-events:none}
+.envoi::after{content:"";width:16px;height:16px;margin-left:10px;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;animation:mi-tourne .7s linear infinite;display:inline-block;vertical-align:-3px}
+@keyframes mi-tourne{to{transform:rotate(1turn)}}
+form [hidden]{display:none!important}
+.cache-robot{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+
+/* Accessibilité : on coupe le mouvement non essentiel */
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:1ms!important;animation-iteration-count:1!important;transition-duration:1ms!important;scroll-behavior:auto!important}
+}
