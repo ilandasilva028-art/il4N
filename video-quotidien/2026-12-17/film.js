@@ -101,7 +101,7 @@ function sHook(ctx, u, IMG) {
   bgOlive(ctx, u);
   ctx.save(); M.zoomAbout(ctx, 1 + 0.05 * prog(u, 0, TL.s2), 540, 700);
   kicker(ctx, 'ÉPISODE 1 · LA SÉRIE', 240, C.gold, E.outCubic(prog(u, -0.2, 0.6)));
-  springLine(ctx, 'Ce que je ferais', X0 - 4, 370, font(112, 900, D), C.white, u, -0.25, { track: -4, drop: 140, stagger: 0.03, cfg: SPRING.snappy });
+  springLine(ctx, 'Ce que je ferais', X0 - 4, 370, font(112, 900, D), C.white, u, -2.5, { track: -4, drop: 140, stagger: 0.03, cfg: SPRING.snappy });
   springLine(ctx, 'pour un', X0 - 4, 490, font(112, 900, D), C.white, u, 0.9, { track: -4, drop: 140, stagger: 0.04, cfg: SPRING.snappy });
   const f2 = font(150, 400, A), L2 = layout(ctx, 'restaurant.', f2, -3);
   L2.glyphs.forEach((g, j) => { const k = springU(u, 1.5 + j * 0.03, SPRING.bouncy); if (k <= 0.001) return; glyph(ctx, g.ch, X0 + g.cx, 645 + (1 - k) * 130, f2, C.gold, clamp(k, 0, 1.3), clamp(k, 0, 1.3)); });

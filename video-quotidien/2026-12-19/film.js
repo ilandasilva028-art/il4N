@@ -159,7 +159,7 @@ function feed(ctx, u, wave, scroll = 0, flagBlur = 0) {
 function sHook(ctx, u) {
   bgNight(ctx, u);
   ctx.save(); M.zoomAbout(ctx, 1 + 0.05 * prog(u, 0, TL.s2), 540, 800);
-  springLine(ctx, 'Votre Instagram', X0 - 4, 300, font(112, 900, D), C.white, u, -0.25, { track: -4, drop: 140, stagger: 0.025, cfg: SPRING.snappy });
+  springLine(ctx, 'Votre Instagram', X0 - 4, 300, font(112, 900, D), C.white, u, -2.5, { track: -4, drop: 140, stagger: 0.025, cfg: SPRING.snappy });
   const f2 = font(140, 400, A), L2 = layout(ctx, 'donne envie ?', f2, -3);
   L2.glyphs.forEach((g, j) => { const k = springU(u, 0.7 + j * 0.03, SPRING.bouncy); if (k <= 0.001) return; glyph(ctx, g.ch, X0 + g.cx, 445 + (1 - k) * 130, f2, C.gold, clamp(k, 0, 1.3), clamp(k, 0, 1.3)); });
   const kf = springU(u, 0.35, SPRING.bouncy);

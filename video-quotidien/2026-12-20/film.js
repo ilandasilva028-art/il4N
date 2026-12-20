@@ -127,7 +127,7 @@ function title2(ctx, u, t0, a, b, colB, fa = 104, fb = 124) {
 function sHook(ctx, u, IMG) {
   bgNight(ctx, u, 0.14);
   ctx.save(); M.zoomAbout(ctx, 1 + 0.05 * prog(u, 0, TL.s2), 540, 800);
-  springLine(ctx, 'Bleu ou orange,', X0 - 4, 300, font(108, 900, D), C.white, u, -0.25, { track: -4, drop: 140, stagger: 0.025, cfg: SPRING.snappy });
+  springLine(ctx, 'Bleu ou orange,', X0 - 4, 300, font(108, 900, D), C.white, u, -2.5, { track: -4, drop: 140, stagger: 0.025, cfg: SPRING.snappy });
   const f2 = font(112, 400, A), L2 = layout(ctx, 'pour votre carte ?', f2, -3);
   L2.glyphs.forEach((g, j) => { const k = springU(u, 0.7 + j * 0.025, SPRING.bouncy); if (k <= 0.001) return; glyph(ctx, g.ch, X0 + g.cx, 430 + (1 - k) * 130, f2, C.gold, clamp(k, 0, 1.3), clamp(k, 0, 1.3)); });
   const kf = springU(u, 0.3, SPRING.bouncy);

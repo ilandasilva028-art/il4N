@@ -8,7 +8,7 @@
 ✅ Aucune image noire > 0,15 s — aucune
 ✅ Pas d'image figée > 2,5 s (hors fin) — aucune
 ✅ Rythme : rien de quasi immobile > 1,5 s (hors fin) — aucun
-✅ Voix = texte (erreur ≤ 5 %) — 0 % · entendu : Votre flyer de fête pas encore fait, il reste 14 jours, vous m'envoyez vos infos.  En formule pro, je livre en 48 heures, 20% de remises jusqu'au 31 décembre.  
+✅ Voix = texte (erreur ≤ 5 %) — 5 % · entendu : Votre flyer de fête pas encore fait, il reste 14 jours, vous m'envoyez vos infos.  En formule pro, je livre en 48h, 20% de remise jusqu'au 31 décembre.  Écrivez
 ✅ Accroche : voix avant 0,6 s — 0.00 s
 ✅ Aucun blanc > 0,9 s dans la voix — plus long 0.66 s à 3.6 s
 ✅ Débit ≥ 2,5 mots/s — 3.72 mots/s

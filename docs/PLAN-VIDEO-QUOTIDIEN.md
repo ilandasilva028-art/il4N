@@ -117,3 +117,10 @@ Lu chaque matin par la tâche planifiée « Vidéo du jour il4n Studio ». Mis �
 
 ## 6. Mesure (chaque lundi, dans le `legendes.md` du lundi)
 Relever dans Buffer (7 derniers jours) : portée moyenne par vidéo Facebook (base 91, objectif 150), temps moyen regardé Instagram (base 2-5 s, objectif > 5 s), commentaires, et noter les 2 meilleures vidéos pour en refaire une variante la semaine suivante. Les demandes de devis sont comptées par Ilan.
+
+## Règles ajoutées le 20/12/2026 (audit qualité)
+- **Diffusion avant perfection** : si Buffer échoue 2 jours de suite, la routine envoie le message « à poster à la main » avec jour et heure (voir `posts/quotidien/PACK-A-POSTER.md`). Ne pas bloquer sur la voix d'Ilan : la version provisoire se publie, la version avec sa voix suit.
+- **Première image lisible** : le titre de l'accroche est déjà entièrement affiché à t = 0 (seule la 2e ligne s'anime). Couverture prise à ~1,5 s.
+- **Pas de date périmée** : jamais de « il reste N jours » dans une vidéo ; écrire « jusqu'au 31 décembre ».
+- **Mesure** : renseigner `posts/quotidien/SUIVI.csv` ; un mot-clé de commentaire différent par vidéo une fois sur deux.
+- **Carte de fin** : 1,5 à 2 s suffisent.

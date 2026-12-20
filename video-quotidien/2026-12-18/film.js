@@ -105,7 +105,7 @@ function sHook(ctx, u) {
   bgRed(ctx, u);
   ctx.save(); M.zoomAbout(ctx, 1 + 0.05 * prog(u, 0, TL.s2), 540, 800);
   kicker(ctx, 'OFFRE FLYERS · −20 %', 240, C.gold, E.outCubic(prog(u, -0.2, 0.6)));
-  springLine(ctx, 'Votre flyer', X0 - 4, 390, font(128, 900, D), C.white, u, -0.25, { track: -4, drop: 140, stagger: 0.03, cfg: SPRING.snappy });
+  springLine(ctx, 'Votre flyer', X0 - 4, 390, font(128, 900, D), C.white, u, -2.5, { track: -4, drop: 140, stagger: 0.03, cfg: SPRING.snappy });
   const f2 = font(140, 400, A), L2 = layout(ctx, 'de fêtes,', f2, -3);
   L2.glyphs.forEach((g, j) => { const k = springU(u, 1.0 + j * 0.03, SPRING.bouncy); if (k <= 0.001) return; glyph(ctx, g.ch, X0 + g.cx, 530 + (1 - k) * 130, f2, C.gold, clamp(k, 0, 1.3), clamp(k, 0, 1.3)); });
   springLine(ctx, 'pas encore fait ?', X0 - 4, 650, font(92, 900, D), C.white, u, 1.9, { track: -3, drop: 110, stagger: 0.025, cfg: SPRING.snappy });

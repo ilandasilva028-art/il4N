@@ -8,8 +8,8 @@
 ✅ Aucune image noire > 0,15 s — aucune
 ✅ Pas d'image figée > 2,5 s (hors fin) — aucune
 ✅ Rythme : rien de quasi immobile > 1,5 s (hors fin) — aucun
-✅ Voix = texte (erreur ≤ 5 %) — 0 % · entendu : Ce que je ferai pour un restaurant,  un seul style d'écriture,  des prix alignés sans le signe euro,  la formule du midi bien en vue,  votre menu, 39 euros.  Éc
+✅ Voix = texte (erreur ≤ 5 %) — 0 % · entendu : Ce que je ferai pour un restaurant  Un seul style d'écriture  Des prix alignés sans le signe euro  La formule du midi bien en vue  Votre menu 39€  Écrivez carte
 ✅ Accroche : voix avant 0,6 s — 0.00 s
-✅ Aucun blanc > 0,9 s dans la voix — plus long 0.86 s à 10.1 s
-✅ Débit ≥ 2,5 mots/s — 3.13 mots/s
+✅ Aucun blanc > 0,9 s dans la voix — plus long 0.80 s à 10.1 s
+✅ Débit ≥ 2,5 mots/s — 2.99 mots/s
 SCORE 14/14
