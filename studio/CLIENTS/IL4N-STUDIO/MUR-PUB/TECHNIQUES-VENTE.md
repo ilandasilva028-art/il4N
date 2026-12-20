@@ -9,7 +9,7 @@ Règle d'Ilan : rien d'inventé. Donc **aucune fausse urgence, aucun faux compte
 | Prix affichés, simples | 3 prix par an, pas de devis pour commencer (l'argument « tarifs affichés » du site IL4N) | oui |
 | Prix par mois (reformulation) | 10 €/an = moins d'1 € par mois ; 40 €/an = 3,33 € ; 100 €/an = 8,33 € | oui |
 | Ancrage | on montre d'abord le Bandeau à 190 €, puis le Grand à 100 € : le Moyen et le Petit paraissent légers | oui |
-| Rareté réelle | « X emplacements libres sur 17 », calculé depuis les vraies données | oui |
+| Rareté réelle | « X emplacements libres sur 41 », calculé depuis les vraies données | oui |
 | Prix de lancement | « garanti à votre premier renouvellement » (écrit sur la page et dans les conditions) | oui |
 | Réduction du risque | « Vous validez votre visuel avant de payer » (déjà un argument du site) | oui |
 | Visualisation | le visiteur tape son activité, elle s'affiche dans la case choisie ; bouton « voir un exemple » (logos imaginaires étiquetés) | oui |
@@ -56,7 +56,7 @@ Reste : mentions légales et CGU à adapter à la vente d'emplacements (celles d
 | 1 | Public local (Sarrians et environs) | Fait : texte de la page |
 | 2 | Annonceur à la une dans le post du jour | Fait : bandeau « À la une » qui **tourne seul chaque jour** (sans déploiement, donc sans consommer de crédits Netlify) ; l'annonceur du jour est le même que celui de ton post. Champ `une:true` pour en forcer un. Invisible tant qu'il n'y a personne. |
 | 3 | Compteur de clics par logo + bilan mensuel | Code prêt (`netlify/functions/go.mjs`, `stats.mjs`, test de la logique OK avec un faux stockage). **Pas encore testé sur le vrai Netlify** et il faut un déploiement Git ou CLI (le glisser-déposer ne déploie pas les fonctions). Interrupteur `SUIVI_CLICS` sur la page, éteint. |
-| 4 | Rareté réelle | Fait : « X emplacements libres sur 17 » calculé |
+| 4 | Rareté réelle | Fait : « X emplacements libres sur 41 » calculé |
 | 5 | Mur des fondateurs | Fait : étiquette « Fondateur » sur la case + bandeau (invisible tant que vide). Combien de fondateurs et quel avantage : décision d'Ilan |
 | 6 | Annonceurs qui repartagent | Fait : après l'envoi du formulaire, boutons « envoyer la page à un commerçant » et « copier le lien » + message dans `POSTS-QUOTIDIENS.md` |
 | 7 | Rappel avant renouvellement | Fait : `suivi.py rappels` (testé) : liste + message prêt, rien n'est envoyé tout seul |

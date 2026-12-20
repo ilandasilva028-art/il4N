@@ -1,1 +1,3 @@
-{ "annonceurs": [] }
+{ "annonceurs": [
+  { "id": "il4n-studio", "zone": 12, "nom": "il4n Studio", "logo": "annonceurs/il4n-studio.png", "w": 480, "h": 206, "lien": "https://il4nstudio.netlify.app/", "fondateur": false, "une": false, "debut": "2026-12-20", "contact": "Ilan (test sur sa propre case)" }
+] }

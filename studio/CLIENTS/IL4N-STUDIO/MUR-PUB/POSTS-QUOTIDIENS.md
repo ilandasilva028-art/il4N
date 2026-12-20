@@ -7,7 +7,7 @@ Visuels : partir de `studio/MODELES-RESEAUX/` (un message, titre 2 à 6 mots, un
 | Jour | Post | Texte prêt à adapter |
 |---|---|---|
 | Lundi | Annonce de la page | « La Page Blanche : votre logo, un clic vers votre site ou votre Instagram. À partir de 10 € par an. Pour les commerces de Sarrians et des environs. Lien en bio. » |
-| Mardi | Cases libres | « Il reste [nombre réel] cases libres sur 17. Laquelle serait la vôtre ? » (le nombre vient de la page, jamais d'un chiffre inventé) |
+| Mardi | Cases libres | « Il reste [nombre réel] cases libres sur 41. Laquelle serait la vôtre ? » (le nombre vient de la page, jamais d'un chiffre inventé) |
 | Mercredi | Annonceur à la une | « Aujourd'hui à la une : [nom]. [une phrase donnée par lui]. Un clic sur la page vous mène chez lui. » |
 | Jeudi | Coulisses | Vidéo ou photo : création d'un visuel pour un annonceur (avec son accord). « Votre logo n'est pas prêt ? Je le crée. » |
 | Vendredi | Annonceur à la une (2e) | Même modèle que mercredi, un autre annonceur. |

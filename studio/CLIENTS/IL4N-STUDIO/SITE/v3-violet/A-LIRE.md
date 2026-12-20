@@ -18,3 +18,7 @@ Page de vente des emplacements, même design que le site. **Non publiée** : `no
 - Documents de vente : `../../MUR-PUB/TECHNIQUES-VENTE.md`, `POSTS-QUOTIDIENS.md`, script `suivi.py`.
 - **Crédits Netlify (plan gratuit) :** chaque déploiement en consomme ; au-delà du quota le projet est suspendu jusqu'à la fin du mois, **site principal compris** (chiffres à vérifier sur netlify.com/pricing, les sources divergent). Regrouper les ajouts d'annonceurs en un seul déploiement. L'annonceur « à la une » tourne seul : aucun déploiement quotidien.
 - Facture : `../../MUR-PUB/MODELE-FACTURE.md`. Test de vente : `../../MUR-PUB/TEST-7-JOURS.md`.
+
+
+### Mise à jour 20/12 · page unique
+La page est maintenant une seule immense feuille blanche de 41 cases (2 grilles), avec au milieu : explications, prix, formulaire, bloc « Payer » (`PAIEMENT` à renseigner). Case de test : n° 12, il4n Studio (`annonceurs.json`). Voir `../../MUR-PUB/FONCTIONNEMENT.md`.
