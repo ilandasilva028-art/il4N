@@ -19,5 +19,5 @@ Au milieu de la page : explications, prix, formulaire de réservation, bloc « P
 La page est un dossier autonome `PAGE-BLANCHE-WEB/` (zip prêt), pensé pour Cloudflare Pages gratuit : voir `PAGE-BLANCHE-WEB/A-LIRE.md`. Elle est séparée du site principal (Netlify), donc aucun risque de suspension de ton site.
 
 ## Reste à décider
-- Paiement : renseigner `PAIEMENT` (IBAN pour le virement, liens de paiement carte). Tant que c'est vide, la page promet un lien de paiement après validation de l'aperçu.
+- Paiement : virement branché (IBAN affiché dans le bloc « Payer », titulaire Ilan Da Silva). Carte : à ajouter plus tard via `PAIEMENT.lien` (un lien par taille) une fois un compte de paiement créé.
 - Compteur de clics : retiré de cette version (il dépendait de Netlify). Le code reste dans `SITE/v3-violet/netlify/` ; à refaire sur Cloudflare (Pages Function + KV) si tu veux des stats.
