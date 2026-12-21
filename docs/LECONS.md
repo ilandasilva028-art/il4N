@@ -9,6 +9,9 @@ Format : date · contexte · leçon. Ajouter une ligne après chaque retour clie
 - 2026-12 · Quand il dit « finalise », enlever filigrane ET mention « Maquette · à valider ».
 - 2026-12 · Il travaille aussi avec Claude Code sur son PC et avec Grok : garder les fichiers de contexte (`CLAUDE.md`) à jour.
 
+- 2026-12-21 · Objectif d'Ilan : **500 € nets/mois**, **25 h/semaine**, entreprise individuelle créée vers octobre 2026 (ACRE à vérifier : délai de 60 jours). Il veut un **prix modéré qui donne envie** : offre « Pack Présence » (site 290 € + Tranquillité 100 €/an + abonnement réseaux 39 €/mois). Dossier : `studio/OFFRE-PACK-PRESENCE/`, plan : `docs/PLAN-CASHFLOW-30J.md`.
+- 2026-12-21 · Quand Ilan colle un long texte sans question, c'est une demande d'exécution : l'adapter à sa situation réelle (dépôt), vérifier les chiffres officiels sur le web, ne rien inventer, puis livrer fichiers + résumé court.
+
 ## Préférences clients
 - 2026-12 · Régine Roux (LR) : aime **les couleurs vives, flashy**, dans l'esprit des visuels parfums LR (dégradés rose/orange/bleu/vert, reflets de lumière). Le sobre ne lui plaît pas.
 - 2026-12 · Régine : quand elle dit « ajoute X », c'est **dans le flyer existant**, pas un nouveau support à part. Demander si doute.

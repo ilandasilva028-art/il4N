@@ -1,0 +1,24 @@
+{
+  "client": "Le Zinc Rouge Mois",
+  "fictif": true,
+  "activite": "Bar à vin",
+  "ville": "Sarrians",
+  "hashtags": ["barAVin", "apero"],
+  "theme": "bistrot",
+  "logo": "../images/demo_logo_zinc.svg",
+  "contact": { "insta": "@lezincrouge", "adresse": "Place du marché" },
+  "formats": ["post", "story"],
+  "source": "EXEMPLE FICTIF · abonnement réseaux IL4N (4 visuels par mois)",
+  "posts": [
+    { "jour": "Lundi", "modele": "choc", "sur_titre": "Nouvelle année", "titre": "Le Zinc *vous attend*", "cta": "Passez nous voir" },
+    { "jour": "Mercredi", "modele": "liste", "sur_titre": "À partager", "titre": "Nos *planches*",
+      "items": [
+        { "nom": "La Mixte", "detail": "Charcuterie & fromages affinés", "prix": "18 €" },
+        { "nom": "La Végé", "detail": "Tapenade, houmous, légumes grillés", "prix": "14 €" },
+        { "nom": "La Mer", "detail": "Rillettes de thon, anchoïade", "prix": "16 €" }
+      ],
+      "note": "Exemple de carte" },
+    { "jour": "Vendredi", "modele": "evenement", "date": { "jour": "15", "mois": "Janv.", "semaine": "Vendredi" }, "sur_titre": "Soirée spéciale", "titre": "Le *grand* quiz", "heure": "À partir de 20 h", "cta": "Réservez" },
+    { "jour": "Dimanche", "modele": "info", "icone": "soleil", "sur_titre": "Bonne nouvelle", "titre": "Terrasse *ouverte* ce dimanche", "cta": "On vous attend" }
+  ]
+}

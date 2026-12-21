@@ -16,7 +16,9 @@
 | Vidéo prospection 10 s (musique, sans voix) + légendes | claude-code-ios `…/video-prospection/publication/` | prête, non publiée |
 | Reels Noël : flyers −20 % et site 261 € (voix clonée ref22, sous-titres) | il4N `reels/2026-11-noel/*/livraison/final.mp4` + `LIVRAISON.md` | prêts ; **flyers à publier avant le 25/11** |
 | Visuels fixes Noël (post + story : flyers, site, menu 39 €) | il4N `posts/2026-11-noel-20/` | prêts, non publiés |
-| Plan cash flow 30 jours (offre « Pack Présence », calculs, scripts, feuille de route) | il4N `docs/PLAN-CASHFLOW-30J.md` | V1 faite le 20/12/2026 ; **Ilan doit valider offre et prix** |
+| Plan cash flow 30 jours (offre « Pack Présence », calculs, feuille de route) | il4N `docs/PLAN-CASHFLOW-30J.md` | V2 du 20/12/2026 (500 € nets, 25 h/sem, abonnement réseaux 39 €/mois) |
+| Dossier de lancement Pack Présence : prospection, conditions (brouillon), rapport mensuel, suivi, KPI, checklist, exemple d'un mois de visuels | il4N `studio/OFFRE-PACK-PRESENCE/` | prêt le 21/12/2026 ; **Ilan : ACRE, choix v2/v3, Stripe, mise en ligne** |
+| Site v2 avec l'offre « Abonnement réseaux » (98/100 en mode mise en ligne, 0 erreur) + zip à déposer | il4N `studio/CLIENTS/IL4N-STUDIO/SITE/v2/` et `site-v2-pret-a-deployer.zip` | **non en ligne** (accord d'Ilan + Netlify) |
 | Cartes de visite v1 à v7 (sobre, billet, ticket, ticket découpé + CutContour, ticket gagnant, MAXI MAQUETTE à gratter, MAXI MAQUETTE carte) | il4N `studio/CLIENTS/IL4N-STUDIO/CARTES-VISITE/LIVRAISON/` (+ `LISEZMOI.md`) | prêtes ; **Ilan doit choisir et imprimer** |
 
 Numéros de suivi des cartes déjà attribués : 0001-0024 (billet), 0025-0051 (tickets), 0052-0078 (gagnant), 0079-0114 (maxi à gratter), 0115-0141 (maxi carte). Prochain numéro libre : **0142**.
