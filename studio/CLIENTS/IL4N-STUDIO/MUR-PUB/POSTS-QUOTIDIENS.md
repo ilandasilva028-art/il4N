@@ -22,3 +22,6 @@ Règle : s'il n'y a pas encore d'annonceur, remplacer mercredi et vendredi par �
 
 **Rappel de renouvellement** (30 jours avant la fin) : généré par `python3 suivi.py rappels`.
 **Bilan de clics du mois** (si le compteur est en ligne) : généré par `python3 suivi.py rapport stats.json AAAA-MM`.
+
+## Semaine 1 déjà prête
+Dossier `POSTS-SEMAINE-1/` : 7 posts + 7 stories (planche `_planche.jpg`), légendes dans `LEGENDES-PRETES.md`. Pas d'annonceur encore : mercredi et vendredi présentent le Bandeau et le Petit. Publication seulement avec l'accord d'Ilan.

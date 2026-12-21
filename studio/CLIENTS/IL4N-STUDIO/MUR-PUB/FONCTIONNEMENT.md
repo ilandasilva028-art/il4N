@@ -21,3 +21,8 @@ La page est un dossier autonome `PAGE-BLANCHE-WEB/` (zip prêt), pensé pour Clo
 ## Reste à décider
 - Paiement : choix d'Ilan (21/12) = l'IBAN n'est **pas** affiché sur la page ; tu l'envoies par WhatsApp ou e-mail une fois l'aperçu validé. Carte : à ajouter plus tard via `PAIEMENT.lien` (un lien par taille) une fois un compte de paiement créé.
 - Compteur de clics : retiré de cette version (il dépendait de Netlify). Le code reste dans `SITE/v3-violet/netlify/` ; à refaire sur Cloudflare (Pages Function + KV) si tu veux des stats.
+
+## Plan des 30 jours : où sont les outils
+- Semaine 1 : `POSTS-SEMAINE-1/` (visuels + légendes) et `POSTS-QUOTIDIENS.md`.
+- Semaines 2-3 : `DEMARCHAGE.md` + `apercu_commerce.cjs`.
+- Semaine 4 : bilan avec `TEST-7-JOURS.md`.

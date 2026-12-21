@@ -1,0 +1,25 @@
+{
+ "client": "IL4N STUDIO",
+ "source": "Décisions d'Ilan du 20/12/2026 (prix, durée, promesse de post quotidien) et page PAGE-BLANCHE-WEB/index.html",
+ "fictif": false,
+ "activite": "Graphiste",
+ "theme": "nuit",
+ "logo": "../../LOGO/il4n_logo_blanc.png",
+ "contact": { "insta": "@il4n_Studio" },
+ "formats": ["post", "story"],
+ "posts": [
+  { "jour": "Lundi", "modele": "choc", "sur_titre": "La Page Blanche", "titre": "Votre logo *ici*", "texte": "Un clic sur votre logo ouvre votre site ou votre Instagram.", "cta": "Dès 10 € par an · lien en bio" },
+  { "jour": "Mardi", "modele": "choc", "sur_titre": "La Page Blanche", "titre": "41 cases, *4* tailles", "texte": "Bandeau, Grand, Moyen, Petit. Laquelle serait la vôtre ?", "cta": "Lien en bio" },
+  { "jour": "Mercredi", "modele": "offre", "offre": "190 €", "offre_sous": "par an", "titre": "Le *Bandeau*", "conditions": "La plus grande case, en haut de la page. Un seul annonceur.", "cta": "Lien en bio" },
+  { "jour": "Jeudi", "modele": "choc", "sur_titre": "Pas de logo ?", "titre": "Je le *crée*", "texte": "il4n Studio, graphiste à Sarrians. Sur devis.", "cta": "Message en privé" },
+  { "jour": "Vendredi", "modele": "offre", "offre": "10 €", "offre_sous": "par an", "titre": "Le *Petit*", "conditions": "Moins d'1 € par mois pour votre logo sur la page.", "cta": "Lien en bio" },
+  { "jour": "Samedi", "modele": "choc", "sur_titre": "Commerçants de Sarrians", "titre": "Où mettriez-vous *votre* logo ?", "texte": "Répondez en commentaire.", "cta": "" },
+  { "jour": "Dimanche", "modele": "liste", "titre": "Comment ça *marche*", "items": [
+     { "nom": "1. Vous choisissez", "detail": "Une case libre sur la page" },
+     { "nom": "2. Vous validez", "detail": "Je prépare l'aperçu de votre logo" },
+     { "nom": "3. Vous payez", "detail": "Seulement après votre accord" }
+   ], "note": "12 mois d'affichage · prix nets, TVA non applicable" }
+ ],
+ "ville": "Sarrians",
+ "hashtags": ["#Sarrians", "#CommerceLocal", "#Vaucluse", "#il4nStudio"]
+}

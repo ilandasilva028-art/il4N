@@ -1,0 +1,24 @@
+Rapport IL4N STUDIO · 21/12/2026 09:56:28
+Source des infos : Décisions d'Ilan du 20/12/2026 (prix, durée, promesse de post quotidien) et page PAGE-BLANCHE-WEB/index.html
+
+Fichiers :
+  il4n-studio_01-choc_post.jpg
+  il4n-studio_01-choc_story.jpg
+  il4n-studio_02-choc_post.jpg
+  il4n-studio_02-choc_story.jpg
+  il4n-studio_03-offre_post.jpg
+  il4n-studio_03-offre_story.jpg
+  il4n-studio_04-choc_post.jpg
+  il4n-studio_04-choc_story.jpg
+  il4n-studio_05-offre_post.jpg
+  il4n-studio_05-offre_story.jpg
+  il4n-studio_06-choc_post.jpg
+  il4n-studio_06-choc_story.jpg
+  il4n-studio_07-liste_post.jpg
+  il4n-studio_07-liste_story.jpg
+
+Aucune erreur.
+
+À vérifier :
+  • post 03 : offre « 190 € » — vérifier qu'elle vient bien du client (source : Décisions d'Ilan du 20/12/2026 (prix, durée, promesse de post quotidien) et page PAGE-BLANCHE-WEB/index.html).
+  • post 05 : offre « 10 € » — vérifier qu'elle vient bien du client (source : Décisions d'Ilan du 20/12/2026 (prix, durée, promesse de post quotidien) et page PAGE-BLANCHE-WEB/index.html).
