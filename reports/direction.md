@@ -128,3 +128,4 @@ Le constat du 14/11 « aucune prospection sortante » était **faux** : il repos
 - 2026-12-18 : test video-shotcraft → reel 9:16 15 s affiche 39 € rendu (reels/reel-affiche-39e-test.mp4), exemple fictif, rien publié ni programmé. Remotion OK sur Linux avec --concurrency=2 + chrome-headless-shell de /opt/pw-browsers. Lien ~/.claude/skills refusé (non fait).
 - 18/12 : améliorations des 5 tests d'agents intégrées dans .claude/agents/*.md (prospection, marketing, visuel, sites) + modeles/README.md + reports/marketing-semaine.md.
 - 20/12 : routine du matin révisée dans agents/ROUTINE-MATIN.md (appels d'abord, garde-fou doublons, zone 84). Le déclencheur planifié n'est pas modifié : à valider par Ilan.
+- 21/12 : offre « reel animé » rédigée dans docs/OFFRE-REEL-ANIME.md (prix à fixer par Ilan, rien publié).
