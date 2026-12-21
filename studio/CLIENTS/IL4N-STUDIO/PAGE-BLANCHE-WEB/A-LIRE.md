@@ -15,7 +15,7 @@ Ce dossier est **autonome** : `index.html` + images + `annonceurs.json`. Rien à
 2. Re-zipper le dossier, Cloudflare → le projet → **Créer un déploiement** → glisser le zip.
 
 ## Réglages dans `index.html` (en haut du script)
-- `PAIEMENT` : `virement:{titulaire:'…',iban:'…',bic:'…'}` et/ou `lien:{petit:'https://…',moyen:'…',grand:'…',bandeau:'…'}` (liens de paiement carte). Vide = « lien de paiement envoyé après validation ».
+- `PAIEMENT` : `virement:{titulaire:'…',iban:'…',bic:'…'}` et/ou `lien:{petit:'https://…',moyen:'…',grand:'…',bandeau:'…'}` (liens de paiement carte). Vide (choix actuel) = la page dit que les coordonnées de paiement sont envoyées après validation de l'aperçu ; l'IBAN n'est pas affiché publiquement.
 - `PRIX`, numéro WhatsApp (`WA`) et e-mail (`MAIL`) du formulaire.
 
 ## À faire avant d'annoncer

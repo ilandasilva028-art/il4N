@@ -7,7 +7,7 @@ Au milieu de la page : explications, prix, formulaire de réservation, bloc « P
 ## Le parcours d'un commerçant
 1. Il touche une case libre (son prix s'affiche), remplit le formulaire (nom, activité, e-mail, lien) : le bouton ouvre **WhatsApp** avec le message déjà écrit (ou e-mail).
 2. **Toi** : tu reçois la demande sur ton WhatsApp. Tu prépares l'aperçu de son logo dans la case, tu le lui envoies.
-3. Il valide → tu lui envoies le lien de paiement (ou il utilise le bloc « Payer » une fois un moyen de paiement configuré) → tu lui remets la facture (`MODELE-FACTURE.md`).
+3. Il valide → tu lui envoies tes coordonnées de virement (le bloc « Payer » de la page affiche seulement le montant) → tu lui remets la facture (`MODELE-FACTURE.md`).
 4. **Toi** : tu ajoutes son logo dans `PAGE-BLANCHE-WEB/annonceurs/` et une ligne dans `PAGE-BLANCHE-WEB/annonceurs.json` (id, zone, nom, logo, lien https, debut), puis tu publies le site. La case se remplit toute seule.
 5. 12 mois plus tard : `python3 suivi.py rappels` te dit qui relancer.
 
@@ -19,5 +19,5 @@ Au milieu de la page : explications, prix, formulaire de réservation, bloc « P
 La page est un dossier autonome `PAGE-BLANCHE-WEB/` (zip prêt), pensé pour Cloudflare Pages gratuit : voir `PAGE-BLANCHE-WEB/A-LIRE.md`. Elle est séparée du site principal (Netlify), donc aucun risque de suspension de ton site.
 
 ## Reste à décider
-- Paiement : virement branché (IBAN affiché dans le bloc « Payer », titulaire Ilan Da Silva). Carte : à ajouter plus tard via `PAIEMENT.lien` (un lien par taille) une fois un compte de paiement créé.
+- Paiement : choix d'Ilan (21/12) = l'IBAN n'est **pas** affiché sur la page ; tu l'envoies par WhatsApp ou e-mail une fois l'aperçu validé. Carte : à ajouter plus tard via `PAIEMENT.lien` (un lien par taille) une fois un compte de paiement créé.
 - Compteur de clics : retiré de cette version (il dépendait de Netlify). Le code reste dans `SITE/v3-violet/netlify/` ; à refaire sur Cloudflare (Pages Function + KV) si tu veux des stats.

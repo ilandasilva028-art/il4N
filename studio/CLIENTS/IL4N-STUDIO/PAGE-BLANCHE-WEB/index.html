@@ -273,7 +273,7 @@ const SUIVI_CLICS=false; /* true quand /go et /stats sont en ligne (déploiement
 const PRIX={bandeau:190,grand:100,moyen:40,petit:10}; /* euros par an, nets (TVA non applicable) */
 /* Moyens de paiement affichés dans « Payer ». null = « lien de paiement envoyé après validation ».
    paypal : pseudo PayPal.me · lien : lien de paiement https://… (ou un lien par taille : {petit:'…',moyen:'…',grand:'…',bandeau:'…'}) · virement : {titulaire:'…', iban:'…'} */
-const PAIEMENT={paypal:null,lien:null,virement:{titulaire:'Ilan Da Silva',iban:'FR76 4061 8804 2000 0406 1848 214'}};
+const PAIEMENT={paypal:null,lien:null,virement:null};
 const TAILLES={bandeau:'Bandeau',grand:'Grand',moyen:'Moyen',petit:'Petit'};
 
 /* ===== EMPLACEMENTS : 2 grilles de 20 colonnes (haut : 13 rangées, bas : 16), le bloc du milieu sépare les deux ===== */
@@ -324,7 +324,7 @@ function majPaiement(){
  const lc=typeof PAIEMENT.lien==='object'&&PAIEMENT.lien?PAIEMENT.lien[z.t]:PAIEMENT.lien;
  if(lc){n++;modes.insertAdjacentHTML('beforeend',`<a class="btn" target="_blank" rel="noopener" href="${esc(lc)}">Payer ${p} € par carte</a>`)}
  if(PAIEMENT.virement){n++;modes.insertAdjacentHTML('beforeend',`<div><p>Virement à ${esc(PAIEMENT.virement.titulaire)} · motif : Page Blanche ${esc(nom(z,courant))}</p><code>${esc(PAIEMENT.virement.iban)}</code>${PAIEMENT.virement.bic?`<code>BIC ${esc(PAIEMENT.virement.bic)}</code>`:''}<button type="button" class="btn contour petit" id="copie-iban">Copier l’IBAN</button></div>`);setTimeout(()=>{const c=$('copie-iban');if(c)c.onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(PAIEMENT.virement.iban):Promise.reject()).then(()=>c.textContent='IBAN copié ✓').catch(()=>{})}})}
- txt.textContent=n?'Payez seulement après avoir validé votre aperçu.':'Une fois votre aperçu validé, vous recevez votre lien de paiement par e-mail ou par WhatsApp.';
+ txt.textContent=n?'Payez seulement après avoir validé votre aperçu.':'Une fois votre aperçu validé, je vous envoie mes coordonnées de paiement (virement) par WhatsApp ou par e-mail.';
 }
 majPaiement();
 
