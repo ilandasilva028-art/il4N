@@ -8,6 +8,7 @@
 - [ ] SIRET et adresse d'Ilan renseignés dans le pied de page.
 - [ ] Liste STOP à jour : toute réponse « STOP » = adresse supprimée tout de suite, colonne `stop` = oui.
 - [ ] Prix cités = prix **affichés sur le site en ligne** (site v2 à mettre en ligne d'abord).
+- [ ] **Email 2 : ne pas joindre `exemple-mois/_planche.jpg` tant que le directeur artistique n'a pas donné 8/10** (7,8/10 le 21/12/2026). En attendant, remplacer la pièce jointe par un lien vers une vraie réalisation du site.
 
 ## Script réseau (WhatsApp / SMS, contacts qui ont un commerce)
 > Salut [PRÉNOM], c'est Ilan (IL4N STUDIO). Je lance un « Pack Présence » pour les commerçants : un site + 4 visuels réseaux par mois, à partir de 39 €/mois pour les visuels. Maquette gratuite d'abord, tu paies seulement après l'avoir validée. Ça t'intéresse, ou tu connais quelqu'un à qui ça servirait ? Je peux t'appeler 5 minutes cette semaine.

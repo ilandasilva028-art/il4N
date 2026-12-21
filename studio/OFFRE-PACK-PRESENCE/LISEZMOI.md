@@ -13,7 +13,7 @@ Le raisonnement et les chiffres sont dans `docs/PLAN-CASHFLOW-30J.md`.
 | `04-SUIVI-PROSPECTS.csv` | tableau des prospects (vide, à remplir) |
 | `05-KPI-30J.csv` | objectifs semaine par semaine du 21/12/2026 au 19/01/2027 + colonnes « réel » |
 | `06-CHECKLIST-ILAN.md` | ce qu'Ilan doit faire lui-même, dans l'ordre |
-| `exemple-mois/` | **exemple d'un mois d'abonnement** (4 visuels, post + story, « Exemple · commerce imaginaire ») à montrer aux prospects |
+| `exemple-mois/` | **exemple d'un mois d'abonnement** (4 visuels, post + story, « Exemple · commerce imaginaire ») **NE PAS ENVOYER pour l'instant** : note du directeur artistique 7,8/10 le 21/12/2026 (seuil : 8). Reste : badge sur l'anneau du post « choc », vide entre le texte et le bouton du post « événement », rendu en aplat sans ombre ni photo |
 
 ## Produire un mois d'abonnement pour un vrai client
 1. Copier `studio/CLIENTS/_MODELE/` vers `studio/CLIENTS/<CLIENT>/` ; remplir `CLAUDE.md`, `BRIEF.md`, `STYLE.md` avec les infos exactes du client.
