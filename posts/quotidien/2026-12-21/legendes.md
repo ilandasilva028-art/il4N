@@ -30,3 +30,8 @@ Heure conseillée (lundi) : 18h30. Aujourd'hui : « Commente CARTE » (une vidé
 
 ## Threads
 > Une carte de réveillon sur Word : quatre polices, des prix qui dansent. Une seule écriture et les prix s'alignent : le client lit, et commande. Menu de restaurant, 39 € sur mon site. Je vous montre le vôtre ?
+
+## Bilan Buffer — 7 derniers jours (14→21/12, org « My organization »)
+18 posts publiés (tous réseaux confondus, dont des posts qui ne viennent pas de cette série) · portée 780 personnes · 17 réactions · 23 partages · 0 commentaire · taux d'engagement 4,71 %.
+Lecture honnête : petit volume, aucun commentaire → le « Commente CARTE » d'aujourd'hui est un vrai test. Instagram reste déconnecté dans Buffer.
+Brouillon Facebook créé (reel, lundi 21/12 18h30) : à valider dans Buffer.
