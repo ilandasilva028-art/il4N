@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Fabrique — Barbier, coiffeur homme, tatoueur & concept store à Lyon 2e</title>
+<meta name="description" content="La Fabrique, barbier, coiffeur homme, tatoueur et concept store au 13 rue de la Charité, Lyon 2e, à deux pas de Bellecour. Réservez en ligne sur Planity.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "La Fabrique",
+  "description": "Barbier, coiffeur homme, tatoueur et concept store à Lyon 2e.",
+  "image": "images/01-interieur-salon-miroir-dore.jpg",
+  "telephone": "+33437573357",
+  "email": "lafabriquelyon2@gmail.com",
+  "url": "https://www.planity.com/la-fabrique-69002-lyon",
+  "sameAs": ["https://www.facebook.com/conceptlafabrique/"],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "13 rue de la Charité",
+    "postalCode": "69002",
+    "addressLocality": "Lyon",
+    "addressCountry": "FR"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "1426",
+    "bestRating": "5"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "10:00", "closes": "19:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday"], "opens": "10:00", "closes": "20:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "18:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:00", "closes": "14:30"}
+  ]
+}
+</script>
+<style>
+  :root{
+    --sauge:#6f7d74; --sauge-fonce:#56635b;
+    --noir:#0d0f0e; --noir-2:#161917;
+    --creme:#f4efe6; --creme-2:#ebe4d6;
+    --laiton:#b08d57; --laiton-clair:#d2b27c;
+    --texte-sombre:#2a2e2b;
+    --serif:"Playfair Display", Georgia, serif;
+    --sans:"Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);background:var(--creme);color:var(--texte-sombre);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .container{width:min(1140px,92%);margin:0 auto}
+  .grain::after{content:"";position:fixed;inset:-50%;pointer-events:none;opacity:.05;z-index:999;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+  h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;color:var(--noir)}
+  h2{font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:.6rem}
+  .eyebrow{font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--laiton);font-weight:600;margin-bottom:.8rem;display:block}
+  .lead{font-size:1.05rem;color:#4b514d;max-width:60ch}
+  .section{padding:clamp(4rem,9vw,7rem) 0}
+  .section-head{text-align:center;margin-bottom:3rem}
+  .section-head .lead{margin:0 auto}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.9rem 1.5rem;border-radius:2px;text-decoration:none;font-weight:500;font-size:.95rem;letter-spacing:.04em;border:1px solid transparent;transition:all .25s ease;cursor:pointer;white-space:nowrap}
+  .btn-or{background:var(--laiton);color:var(--noir);border-color:var(--laiton)}
+  .btn-or:hover{background:var(--laiton-clair);border-color:var(--laiton-clair)}
+  .btn-ghost{background:transparent;color:var(--creme);border-color:rgba(244,239,230,.55)}
+  .btn-ghost:hover{border-color:var(--laiton-clair);color:var(--laiton-clair)}
+  .btn-sombre{background:var(--noir);color:var(--creme)}
+  .btn-sombre:hover{background:var(--sauge-fonce)}
+
+  /* Bandeau */
+  .bandeau{background:var(--noir-2);color:#b9b2a3;font-size:.78rem;text-align:center;padding:.45rem 1rem;letter-spacing:.03em}
+  .bandeau strong{color:var(--laiton-clair);font-weight:500}
+
+  /* En-tête */
+  header.top{position:sticky;top:0;z-index:50;background:rgba(13,15,14,.92);backdrop-filter:blur(8px);color:var(--creme);transition:padding .3s ease}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+  .logo{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+  .logo img{height:38px;width:auto;filter:invert(1) brightness(1.05)}
+  .logo span{font-family:var(--serif);font-size:1.15rem;letter-spacing:.12em;text-transform:uppercase}
+  nav.menu{display:none;gap:1.8rem}
+  nav.menu a{text-decoration:none;font-size:.88rem;letter-spacing:.06em;opacity:.85;transition:color .2s}
+  nav.menu a:hover{color:var(--laiton-clair);opacity:1}
+  .burger{background:none;border:0;color:var(--creme);width:40px;height:40px;cursor:pointer;display:flex;flex-direction:column;justify-content:center;gap:6px;align-items:center}
+  .burger span{width:24px;height:1.5px;background:currentColor;display:block;transition:transform .3s}
+  .mobile-menu{display:none;flex-direction:column;background:var(--noir);padding:1rem 4% 1.5rem;gap:.2rem;border-top:1px solid rgba(255,255,255,.08)}
+  .mobile-menu.open{display:flex}
+  .mobile-menu a{color:var(--creme);text-decoration:none;padding:.7rem 0;border-bottom:1px solid rgba(255,255,255,.06)}
+  .mobile-menu .btn{margin-top:.8rem;border-bottom:0}
+  .hdr-cta{display:none}
+
+  /* Hero */
+  .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;color:var(--creme);overflow:hidden;background:var(--noir)}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;transform:scale(1.06);animation:zoom 14s ease-out forwards}
+  @keyframes zoom{to{transform:scale(1)}}
+  .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,15,14,.35) 0%,rgba(13,15,14,.55) 45%,rgba(13,15,14,.92) 100%);z-index:1}
+  .hero-content{position:relative;z-index:2;padding:0 0 clamp(3.5rem,9vh,6rem);max-width:760px}
+  .badge{display:inline-flex;align-items:center;gap:.55rem;border:1px solid rgba(210,178,124,.6);color:var(--laiton-clair);padding:.4rem .9rem;border-radius:999px;font-size:.82rem;margin-bottom:1.4rem;background:rgba(13,15,14,.4);backdrop-filter:blur(4px)}
+  .badge .etoiles{letter-spacing:.1em}
+  .hero h1{color:var(--creme);font-size:clamp(2.6rem,7.5vw,5.4rem);margin-bottom:1rem;font-weight:400}
+  .hero h1 em{color:var(--laiton-clair);font-style:italic}
+  .hero .sub{font-size:clamp(1rem,2vw,1.2rem);color:#e4dccb;margin-bottom:2.2rem;max-width:52ch}
+  .hero .actions{display:flex;flex-wrap:wrap;gap:.8rem}
+  .hero-foot{position:absolute;right:4%;bottom:2rem;z-index:2;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(244,239,230,.6);writing-mode:vertical-rl;display:none}
+
+  /* Univers */
+  .univers{background:var(--creme)}
+  .univers-intro{max-width:720px;margin:0 auto 3.5rem;text-align:center}
+  .univers-intro p+p{margin-top:1rem}
+  .cartes{display:grid;gap:1.4rem;grid-template-columns:1fr}
+  .carte{position:relative;overflow:hidden;border-radius:2px;background:var(--noir);color:var(--creme);min-height:380px;display:flex;align-items:flex-end}
+  .carte img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s ease,opacity .5s;opacity:.8}
+  .carte:hover img{transform:scale(1.05);opacity:.65}
+  .carte::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(13,15,14,.95) 0%,rgba(13,15,14,.1) 65%)}
+  .carte-txt{position:relative;z-index:2;padding:1.8rem}
+  .carte-txt .num{font-family:var(--serif);color:var(--laiton-clair);font-size:.95rem;letter-spacing:.15em}
+  .carte-txt h3{color:var(--creme);font-size:1.6rem;margin:.3rem 0 .5rem}
+  .carte-txt p{font-size:.93rem;color:#d8d0bf}
+
+  /* Prestations */
+  .prestations{background:var(--noir);color:var(--creme)}
+  .prestations h2,.prestations h3{color:var(--creme)}
+  .prestations .lead{color:#b9b2a3}
+  .prestations .eyebrow{color:var(--laiton-clair)}
+  .tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-bottom:2.5rem}
+  .tab{background:none;border:1px solid rgba(244,239,230,.25);color:var(--creme);padding:.6rem 1.1rem;font-family:var(--sans);font-size:.85rem;letter-spacing:.06em;cursor:pointer;transition:all .2s;border-radius:2px}
+  .tab[aria-selected="true"],.tab:hover{background:var(--laiton);border-color:var(--laiton);color:var(--noir)}
+  .panel{display:none;max-width:820px;margin:0 auto}
+  .panel.actif{display:block;animation:fondu .5s ease}
+  @keyframes fondu{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .liste-tarifs{list-style:none}
+  .liste-tarifs li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.1rem 0;border-bottom:1px solid rgba(244,239,230,.12)}
+  .liste-tarifs .nom{font-family:var(--serif);font-size:1.15rem;color:var(--creme)}
+  .liste-tarifs .detail{display:block;font-family:var(--sans);font-size:.82rem;color:#9f9888;margin-top:.15rem}
+  .liste-tarifs .prix{font-family:var(--serif);font-size:1.25rem;color:var(--laiton-clair);white-space:nowrap}
+  .liste-tarifs .prix small{display:block;font-family:var(--sans);font-size:.72rem;color:#9f9888;text-align:right}
+  .note-tarifs{text-align:center;font-size:.85rem;color:#9f9888;margin-top:2rem}
+
+  /* Head spa */
+  .headspa{background:var(--sauge);color:var(--creme);position:relative;overflow:hidden}
+  .headspa .wrap{display:grid;gap:2.5rem;align-items:center;grid-template-columns:1fr}
+  .headspa h2{color:var(--creme)}
+  .headspa .lead{color:#eef0ea}
+  .headspa .eyebrow{color:var(--noir)}
+  .headspa-offres{display:grid;gap:1rem;grid-template-columns:1fr 1fr;margin:1.8rem 0}
+  .offre{background:rgba(13,15,14,.18);border:1px solid rgba(244,239,230,.25);padding:1.2rem;border-radius:2px}
+  .offre h4{font-family:var(--serif);font-size:1.1rem;font-weight:600;margin-bottom:.3rem}
+  .offre p{font-size:.85rem;color:#eef0ea}
+  .offre .prix{font-family:var(--serif);font-size:1.5rem;color:var(--noir);margin-top:.5rem;display:block}
+  .headspa-img{position:relative;border-radius:2px;overflow:hidden;aspect-ratio:4/3}
+  .headspa-img img{width:100%;height:100%;object-fit:cover}
+  .headspa .note{font-size:.85rem;color:#eef0ea;margin-top:1rem}
+
+  /* Galerie */
+  .galerie{background:var(--creme-2)}
+  .masonry{column-count:2;column-gap:12px}
+  .masonry a{display:block;margin-bottom:12px;break-inside:avoid;overflow:hidden;border-radius:2px;position:relative}
+  .masonry img{width:100%;height:auto;transition:transform .6s ease,filter .4s;filter:saturate(.92)}
+  .masonry a:hover img{transform:scale(1.04);filter:saturate(1.05)}
+  .lightbox{position:fixed;inset:0;background:rgba(8,9,8,.94);display:none;align-items:center;justify-content:center;z-index:200;padding:2rem}
+  .lightbox.open{display:flex;animation:fondu .3s ease}
+  .lightbox img{max-width:min(1100px,100%);max-height:86vh;width:auto;height:auto;border-radius:2px}
+  .lightbox button{position:absolute;background:none;border:0;color:var(--creme);font-size:2.2rem;cursor:pointer;padding:.5rem 1rem;line-height:1}
+  .lb-close{top:.5rem;right:.5rem}
+  .lb-prev{left:.5rem;top:50%;transform:translateY(-50%)}
+  .lb-next{right:.5rem;top:50%;transform:translateY(-50%)}
+
+  /* Équipe */
+  .equipe{background:var(--creme)}
+  .membres{display:grid;gap:1.2rem;grid-template-columns:repeat(2,1fr)}
+  .membre{text-align:center;padding:2rem 1rem;background:#fff;border:1px solid rgba(111,125,116,.2);border-radius:2px;transition:transform .3s,box-shadow .3s}
+  .membre:hover{transform:translateY(-4px);box-shadow:0 12px 30px -18px rgba(13,15,14,.4)}
+  .initiale{width:88px;height:88px;margin:0 auto 1rem;border-radius:50%;border:1px solid var(--laiton);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:2.2rem;color:var(--laiton);background:radial-gradient(circle at 30% 25%,#fff,var(--creme-2))}
+  .membre h3{font-size:1.25rem}
+  .membre p{font-size:.85rem;color:var(--sauge-fonce);margin-top:.2rem}
+
+  /* Avis */
+  .avis{background:var(--noir);color:var(--creme)}
+  .avis h2{color:var(--creme)}
+  .avis .lead{color:#b9b2a3}
+  .avis .eyebrow{color:var(--laiton-clair)}
+  .avis-top{display:grid;gap:2.5rem;grid-template-columns:1fr;align-items:center}
+  .note-globale{text-align:center}
+  .note-grosse{font-family:var(--serif);font-size:clamp(4.5rem,12vw,7rem);line-height:1;color:var(--laiton-clair)}
+  .note-grosse small{font-size:.35em;color:#9f9888}
+  .etoiles{color:var(--laiton-clair);letter-spacing:.2em;font-size:1.1rem;margin:.6rem 0}
+  .sous-notes{display:grid;gap:1rem;grid-template-columns:1fr 1fr}
+  .sous-note{border-top:1px solid rgba(244,239,230,.15);padding-top:.9rem}
+  .sous-note .label{font-size:.8rem;letter-spacing:.08em;color:#b9b2a3;text-transform:uppercase}
+  .sous-note .val{font-family:var(--serif);font-size:1.9rem;color:var(--creme)}
+  .barre{height:3px;background:rgba(244,239,230,.12);margin-top:.5rem;overflow:hidden}
+  .barre span{display:block;height:100%;width:0;background:var(--laiton);transition:width 1.4s ease}
+  .extraits{display:grid;gap:1.2rem;grid-template-columns:1fr;margin-top:3.5rem}
+  .extrait{background:rgba(244,239,230,.04);border:1px solid rgba(244,239,230,.1);padding:1.6rem;border-radius:2px}
+  .extrait q{font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--creme);display:block;margin-bottom:.9rem;quotes:"« " " »"}
+  .extrait .meta{font-size:.8rem;color:#9f9888}
+  .avis-cta{text-align:center;margin-top:2.5rem}
+
+  /* Infos */
+  .infos{background:var(--creme)}
+  .infos-grid{display:grid;gap:2.5rem;grid-template-columns:1fr}
+  .tableau{width:100%;border-collapse:collapse;font-size:.95rem}
+  .tableau td{padding:.8rem 0;border-bottom:1px solid rgba(111,125,116,.25)}
+  .tableau td:last-child{text-align:right;font-weight:500;color:var(--noir)}
+  .tableau tr.aujourdhui td{color:var(--sauge-fonce)}
+  .contact{margin-top:1.8rem;display:grid;gap:.9rem}
+  .contact div{display:flex;gap:.8rem;align-items:flex-start}
+  .contact .ico{width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:var(--sauge);color:var(--creme);display:flex;align-items:center;justify-content:center;font-size:.85rem}
+  .contact a{text-decoration:none;color:var(--noir);border-bottom:1px solid var(--laiton)}
+  .map{border-radius:2px;overflow:hidden;min-height:340px;background:var(--creme-2)}
+  .map iframe{width:100%;height:100%;min-height:340px;border:0;filter:grayscale(.35) contrast(1.02)}
+
+  /* CTA final */
+  .cta-final{background:linear-gradient(135deg,var(--sauge) 0%,var(--sauge-fonce) 100%);color:var(--creme);text-align:center;padding:clamp(4rem,8vw,6rem) 0;position:relative;overflow:hidden}
+  .cta-final h2{color:var(--creme);max-width:18ch;margin:0 auto 1rem}
+  .cta-final p{color:#eef0ea;max-width:52ch;margin:0 auto 2rem}
+  .cta-final .actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+
+  /* Pied */
+  footer{background:var(--noir);color:#9f9888;padding:3.5rem 0 2rem;font-size:.9rem}
+  footer .wrap{display:grid;gap:2rem;grid-template-columns:1fr}
+  footer .logo span{color:var(--creme)}
+  footer .logo img{height:32px}
+  footer .liens{display:flex;flex-wrap:wrap;gap:1.2rem}
+  footer .liens a{color:var(--laiton-clair);text-decoration:none;border-bottom:1px solid transparent}
+  footer .liens a:hover{border-color:var(--laiton-clair)}
+  footer .legal{border-top:1px solid rgba(244,239,230,.1);margin-top:2rem;padding-top:1.5rem;font-size:.8rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem}
+  footer .legal a{color:#b9b2a3}
+
+  /* Reveal au scroll */
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
+  .reveal.visible{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+    .reveal{opacity:1;transform:none}
+  }
+
+  /* Responsive */
+  @media (min-width:640px){
+    .masonry{column-count:3}
+    .membres{grid-template-columns:repeat(4,1fr)}
+    .extraits{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (min-width:860px){
+    .hdr-cta{display:inline-flex}
+    .burger{display:none}
+    nav.menu{display:flex}
+    .mobile-menu{display:none!important}
+    .cartes{grid-template-columns:repeat(3,1fr)}
+    .headspa .wrap{grid-template-columns:1.1fr .9fr}
+    .avis-top{grid-template-columns:.8fr 1.2fr}
+    .infos-grid{grid-template-columns:1fr 1fr}
+    .hero-foot{display:block}
+    .masonry{column-count:4}
+    footer .wrap{grid-template-columns:1.4fr 1fr}
+  }
+</style>
+</head>
+<body class="grain">
+
+<div class="bandeau">Aperçu préparé par <strong>il4n Studio</strong> — sans engagement</div>
+
+<header class="top" id="haut">
+  <div class="container wrap">
+    <a class="logo" href="#haut" aria-label="La Fabrique, retour en haut">
+      <img src="images/12-logo-la-fabrique.jpg" alt="Logo La Fabrique, Lifestyle for gentlemen">
+    </a>
+    <nav class="menu" aria-label="Navigation principale">
+      <a href="#univers">L'univers</a>
+      <a href="#prestations">Prestations</a>
+      <a href="#equipe">Équipe</a>
+      <a href="#avis">Avis</a>
+      <a href="#infos">Infos</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:.6rem">
+      <a class="btn btn-or hdr-cta" href="https://www.planity.com/la-fabrique-69002-lyon" target="_blank" rel="noopener">Prendre RDV</a>
+      <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile"><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="menu-mobile">
+    <a href="#univers">L'univers</a>
+    <a href="#prestations">Prestations</a>
+    <a href="#equipe">Équipe</a>
+    <a href="#avis">Avis</a>
+    <a href="#infos">Infos</a>
+    <a class="btn btn-or" href="https://www.planity.com/la-fabrique-69002-lyon" target="_blank" rel="noopener">Prendre RDV</a>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" aria-label="Présentation">
+  <img src="images/01-interieur-salon-miroir-dore.jpg" alt="Intérieur de La Fabrique : grand miroir doré, fauteuil de barbier et étagères">
+  <div class="container hero-content">
+    <div class="badge"><span class="etoiles">★★★★★</span> 4,9/5 · 1 426 avis Planity</div>
+    <h1>La Fabrique<br><em>pour les hommes</em></h1>
+    <p class="sub">Barbier · Coiffeur · Tatoueur · Concept store — Lyon 2e, à deux pas de Bellecour</p>
+    <div class="actions">
+      <a class="btn btn-or" href="https://www.planity.com/la-fabrique-69002-lyon" target="_blank" rel="noopener">Réserver sur Planity</a>
+      <a class="btn btn-ghost" href="tel:+33437573357">Appeler le 04 37 57 33 57</a>
+    </div>
+  </div>
+  <span class="hero-foot">13 rue de la Charité · Lyon 2e</span>
+</section>
+
+<!-- L'UNIVERS -->
+<section class="section univers" id="univers">
+  <div class="container">
+    <div class="univers-intro reveal">
+      <span class="eyebrow">L'univers</span>
+      <h2>Un havre de paix dans l'univers de l'homme</h2>
+      <p class="lead">Un salon qui réunit coiffeur pour homme, barbier et tatoueur, avec un coin babyfoot, un coffee shop qui sert des boissons sans alcool et une boutique d'objets pour hommes.</p>
+    </div>
+    <div class="cartes">
+      <article class="carte reveal">
+        <img src="images/08-poste-coupe-miroir-dore.jpg" alt="Poste de coupe avec miroir doré baroque" loading="lazy">
+        <div class="carte-txt">
+          <span class="num">01</span>
+          <h3>Coiffure &amp; barbe</h3>
+          <p>Coupes homme, taille de barbe et rasage à l'ancienne dans un cadre baroque et soigné.</p>
+        </div>
+      </article>
+      <article class="carte reveal">
+        <img src="images/06-espace-tatouage-fauteuil.jpg" alt="Espace tatouage avec fauteuil et toile" loading="lazy">
+        <div class="carte-txt">
+          <span class="num">02</span>
+          <h3>Tatouage</h3>
+          <p>Un espace dédié au tatouage, où le tatoueur travaille sur place, au calme.</p>
+        </div>
+      </article>
+      <article class="carte reveal">
+        <img src="images/15-boutique-etageres-objets.jpg" alt="Boutique avec étagères d'objets" loading="lazy">
+        <div class="carte-txt">
+          <span class="num">03</span>
+          <h3>Concept store &amp; coffee shop</h3>
+          <p>Bijoux « La Fabrique » en pierres naturelles made in Lyon, couteaux, déco, cosmétiques, et un babyfoot pour la pause.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PRESTATIONS -->
+<section class="section prestations" id="prestations">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Prestations &amp; tarifs</span>
+      <h2>Choisissez votre rituel</h2>
+      <p class="lead">Tarifs affichés, sans surprise. Réservez le créneau de votre choix en ligne.</p>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Catégories de prestations">
+      <button class="tab" role="tab" aria-selected="true" aria-controls="p-coupe" id="t-coupe">Coupe</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-barbe" id="t-barbe">Barbe</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-rasage" id="t-rasage">Rasage</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-couleur" id="t-couleur">Couleur</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-soins" id="t-soins">Soins</button>
+    </div>
+
+    <div class="panel actif" role="tabpanel" id="p-coupe" aria-labelledby="t-coupe">
+      <ul class="liste-tarifs">
+        <li><div><span class="nom">Coupe homme</span><span class="detail">30 min</span></div><span class="prix">33 €</span></li>
+        <li><div><span class="nom">Coupe homme avec soin du cheveu</span><span class="detail">30 min</span></div><span class="prix">39 €</span></li>
+        <li><div><span class="nom">Coupe transformation</span><span class="detail">Cheveux longs à courts · 30 min</span></div><span class="prix">44 €</span></li>
+        <li><div><span class="nom">Coupe et soin du visage</span><span class="detail">1 h</span></div><span class="prix">61 €</span></li>
+        <li><div><span class="nom">Cheveux et barbe</span><span class="detail">1 h</span></div><span class="prix">58 €</span></li>
+      </ul>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-barbe" aria-labelledby="t-barbe" hidden>
+      <ul class="liste-tarifs">
+        <li><div><span class="nom">Taille de barbe + soin de la barbe</span><span class="detail">20 min</span></div><span class="prix">30 €</span></li>
+        <li><div><span class="nom">Taille de barbe avec contour à la cire</span><span class="detail">Soin naturel, cire, serviette chaude · 30 min</span></div><span class="prix">34 €</span></li>
+        <li><div><span class="nom">Taille de barbe avec coloration</span><span class="detail">30 min</span></div><span class="prix">58 €</span></li>
+        <li><div><span class="nom">Taille de barbe + soin du visage</span><span class="detail">1 h</span></div><span class="prix">61 €</span></li>
+      </ul>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-rasage" aria-labelledby="t-rasage" hidden>
+      <ul class="liste-tarifs">
+        <li><div><span class="nom">Rasage à l'ancienne et son rituel</span><span class="detail">Mousse naturelle bio, vapeur d'ozone, serviette chaude · 30 min</span></div><span class="prix">33 €</span></li>
+      </ul>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-couleur" aria-labelledby="t-couleur" hidden>
+      <ul class="liste-tarifs">
+        <li><div><span class="nom">Couleur naturelle REDKEN</span><span class="detail">15 min</span></div><span class="prix">35 €</span></li>
+        <li><div><span class="nom">Coloration de la barbe</span><span class="detail">30 min</span></div><span class="prix">35 €</span></li>
+        <li><div><span class="nom">Décoloration</span><span class="detail">1 h · sur devis, par téléphone</span></div><span class="prix">Sur devis</span></li>
+        <li><div><span class="nom">Patine</span><span class="detail">20 min · sur devis</span></div><span class="prix">Sur devis</span></li>
+        <li><div><span class="nom">Prothèse capillaire</span><span class="detail">1 h 30</span></div><span class="prix">À partir de 480 €</span></li>
+      </ul>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-soins" aria-labelledby="t-soins" hidden>
+      <ul class="liste-tarifs">
+        <li><div><span class="nom">Soin du visage</span><span class="detail">30 min</span></div><span class="prix">45 €</span></li>
+        <li><div><span class="nom">Épilations</span><span class="detail">Sur devis</span></div><span class="prix">Sur devis</span></li>
+        <li><div><span class="nom">Prestation extérieure</span><span class="detail">Sur devis</span></div><span class="prix">Sur devis</span></li>
+      </ul>
+    </div>
+
+    <p class="note-tarifs">Les tarifs ci-dessus sont ceux affichés sur Planity.</p>
+  </div>
+</section>
+
+<!-- HEAD SPA -->
+<section class="section headspa" aria-labelledby="headspa-titre">
+  <div class="container wrap">
+    <div class="reveal">
+      <span class="eyebrow">Mis en avant</span>
+      <h2 id="headspa-titre">Head Spa, le rituel japonais</h2>
+      <p class="lead">Massages profonds du cuir chevelu et arche d'eau relaxante. Un moment pour lâcher prise, au milieu de la journée ou après le travail.</p>
+      <div class="headspa-offres">
+        <div class="offre">
+          <h4>Soin de relaxation</h4>
+          <p>30 minutes</p>
+          <span class="prix">55 €</span>
+        </div>
+        <div class="offre">
+          <h4>Relaxation + soin du visage</h4>
+          <p>1 heure</p>
+          <span class="prix">95 €</span>
+        </div>
+      </div>
+      <a class="btn btn-sombre" href="tel:+33437573357">Réserver par téléphone</a>
+      <p class="note">Le Head Spa se réserve par téléphone au 04 37 57 33 57.</p>
+    </div>
+    <div class="headspa-img reveal">
+      <img src="images/07-salon-vue-ensemble.jpg" alt="Vue d'ensemble du salon, escalier et coin canapé" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- GALERIE -->
+<section class="section galerie" id="galerie">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Galerie</span>
+      <h2>Le lieu en images</h2>
+      <p class="lead">Cliquez sur une photo pour l'agrandir.</p>
+    </div>
+    <div class="masonry" id="masonry">
+      <a href="images/01-interieur-salon-miroir-dore.jpg"><img src="images/01-interieur-salon-miroir-dore.jpg" alt="Intérieur avec grand miroir doré" loading="lazy"></a>
+      <a href="images/02-bar-coffee-shop-babyfoot.jpg"><img src="images/02-bar-coffee-shop-babyfoot.jpg" alt="Bar coffee shop avec tabourets et babyfoot" loading="lazy"></a>
+      <a href="images/03-salon-postes-coupe.jpg"><img src="images/03-salon-postes-coupe.jpg" alt="Postes de coupe et fauteuils verts" loading="lazy"></a>
+      <a href="images/04-facade-rue-charite.jpg"><img src="images/04-facade-rue-charite.jpg" alt="Façade vert-de-gris rue de la Charité" loading="lazy"></a>
+      <a href="images/05-devanture-enseigne.jpg"><img src="images/05-devanture-enseigne.jpg" alt="Devanture avec l'enseigne La Fabrique" loading="lazy"></a>
+      <a href="images/06-espace-tatouage-fauteuil.jpg"><img src="images/06-espace-tatouage-fauteuil.jpg" alt="Espace tatouage, fauteuil et toile" loading="lazy"></a>
+      <a href="images/07-salon-vue-ensemble.jpg"><img src="images/07-salon-vue-ensemble.jpg" alt="Vue d'ensemble du salon" loading="lazy"></a>
+      <a href="images/08-poste-coupe-miroir-dore.jpg"><img src="images/08-poste-coupe-miroir-dore.jpg" alt="Poste de coupe avec miroir doré" loading="lazy"></a>
+      <a href="images/09-espace-tatouage-tableau.jpg"><img src="images/09-espace-tatouage-tableau.jpg" alt="Espace tatouage avec tableau" loading="lazy"></a>
+      <a href="images/10-concept-store-vitrine.jpg"><img src="images/10-concept-store-vitrine.jpg" alt="Vitrine du concept store, couteaux et bijoux" loading="lazy"></a>
+      <a href="images/11-salon-canape-cuir.jpg"><img src="images/11-salon-canape-cuir.jpg" alt="Coin canapé en cuir" loading="lazy"></a>
+      <a href="images/13-produits-ca-va-barber.jpg"><img src="images/13-produits-ca-va-barber.jpg" alt="Produits Ça Va Barber" loading="lazy"></a>
+      <a href="images/14-bouteilles-deco-crane.jpg"><img src="images/14-bouteilles-deco-crane.jpg" alt="Bouteilles déco et crâne rouge dans la boutique" loading="lazy"></a>
+      <a href="images/15-boutique-etageres-objets.jpg"><img src="images/15-boutique-etageres-objets.jpg" alt="Étagères d'objets de la boutique" loading="lazy"></a>
+      <a href="images/16-poste-barbier-miroir.jpg"><img src="images/16-poste-barbier-miroir.jpg" alt="Poste barbier et miroir doré" loading="lazy"></a>
+      <a href="images/17-tatoueur-en-action.jpg"><img src="images/17-tatoueur-en-action.jpg" alt="Tatoueur au travail" loading="lazy"></a>
+    </div>
+  </div>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo agrandie">
+    <button class="lb-close" aria-label="Fermer">×</button>
+    <button class="lb-prev" aria-label="Photo précédente">‹</button>
+    <img id="lb-img" src="" alt="">
+    <button class="lb-next" aria-label="Photo suivante">›</button>
+  </div>
+</section>
+
+<!-- ÉQUIPE -->
+<section class="section equipe" id="equipe">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Équipe</span>
+      <h2>L'équipe de La Fabrique</h2>
+      <p class="lead">Quatre professionnels à votre écoute.</p>
+    </div>
+    <div class="membres">
+      <div class="membre reveal"><div class="initiale" aria-hidden="true">W</div><h3>Werner</h3></div>
+      <div class="membre reveal"><div class="initiale" aria-hidden="true">P</div><h3>Pedro</h3></div>
+      <div class="membre reveal"><div class="initiale" aria-hidden="true">T</div><h3>Tom</h3></div>
+      <div class="membre reveal"><div class="initiale" aria-hidden="true">R</div><h3>Roméo</h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- AVIS -->
+<section class="section avis" id="avis">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Avis clients</span>
+      <h2>Ils nous recommandent</h2>
+    </div>
+    <div class="avis-top">
+      <div class="note-globale reveal">
+        <div class="note-grosse">4,9<small>/5</small></div>
+        <div class="etoiles" aria-label="5 étoiles sur 5">★★★★★</div>
+        <p class="lead" style="margin:0 auto;color:#b9b2a3">1 426 avis sur Planity<br>100 % de recommandations sur Facebook (12 avis)</p>
+      </div>
+      <div class="sous-notes reveal">
+        <div class="sous-note"><div class="label">Accueil</div><div class="val">4,9</div><div class="barre"><span data-w="98"></span></div></div>
+        <div class="sous-note"><div class="label">Propreté</div><div class="val">4,9</div><div class="barre"><span data-w="98"></span></div></div>
+        <div class="sous-note"><div class="label">Cadre &amp; ambiance</div><div class="val">4,9</div><div class="barre"><span data-w="98"></span></div></div>
+        <div class="sous-note"><div class="label">Qualité de la prestation</div><div class="val">4,9</div><div class="barre"><span data-w="98"></span></div></div>
+      </div>
+    </div>
+    <div class="extraits">
+      <blockquote class="extrait reveal"><q>Excellent comme toujours !</q><span class="meta">★★★★★ · Avis Planity, 13/12/2026</span></blockquote>
+      <blockquote class="extrait reveal"><q>Salon à recommander sans hésitation</q><span class="meta">★★★★★ · Avis Planity, 11/12/2026</span></blockquote>
+      <blockquote class="extrait reveal"><q>Toujours aussi bien, merci beaucoup !</q><span class="meta">★★★★★ · Avis Planity, 05/12/2026</span></blockquote>
+      <blockquote class="extrait reveal"><q>Pedro est un magicien</q><span class="meta">★★★★★ · Avis Planity, 28/11/2026</span></blockquote>
+    </div>
+    <div class="avis-cta">
+      <a class="btn btn-or" href="https://www.planity.com/la-fabrique-69002-lyon" target="_blank" rel="noopener">Lire tous les avis sur Planity</a>
+    </div>
+  </div>
+</section>
+
+<!-- INFOS -->
+<section class="section infos" id="infos">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Horaires &amp; accès</span>
+      <h2>Venez nous voir</h2>
+    </div>
+    <div class="infos-grid">
+      <div class="reveal">
+        <table class="tableau" aria-label="Horaires d'ouverture">
+          <tr><td>Lundi</td><td>10:00 – 19:00</td></tr>
+          <tr><td>Mardi à vendredi</td><td>10:00 – 20:00</td></tr>
+          <tr><td>Samedi</td><td>09:00 – 18:00</td></tr>
+          <tr><td>Dimanche</td><td>10:00 – 14:30</td></tr>
+        </table>
+        <div class="contact">
+          <div><span class="ico">⌖</span><span>13 rue de la Charité<br>69002 Lyon, à deux pas de la place Bellecour</span></div>
+          <div><span class="ico">☏</span><a href="tel:+33437573357">04 37 57 33 57</a></div>
+          <div><span class="ico">✉</span><a href="mailto:lafabriquelyon2@gmail.com">lafabriquelyon2@gmail.com</a></div>
+        </div>
+      </div>
+      <div class="map reveal">
+        <iframe title="Plan de La Fabrique, 13 rue de la Charité, Lyon" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=13+rue+de+la+Charit%C3%A9+69002+Lyon&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final">
+  <div class="container reveal">
+    <span class="eyebrow" style="color:var(--noir)">Réservation</span>
+    <h2>Votre prochain rendez-vous est à un clic</h2>
+    <p>Réservez 24h/24 sur Planity, paiement sur place, confirmation immédiate.</p>
+    <div class="actions">
+      <a class="btn btn-sombre" href="https://www.planity.com/la-fabrique-69002-lyon" target="_blank" rel="noopener">Prendre RDV sur Planity</a>
+      <a class="btn btn-ghost" href="tel:+33437573357" style="border-color:rgba(13,15,14,.5);color:var(--noir)">Appeler</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container wrap">
+    <div>
+      <a class="logo" href="#haut"><span>La Fabrique</span></a>
+      <p style="margin-top:.8rem;max-width:40ch">Lifestyle for gentlemen. Barbier, coiffeur homme, tatoueur et concept store à Lyon 2e.</p>
+    </div>
+    <div class="liens">
+      <a href="https://www.facebook.com/conceptlafabrique/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.planity.com/la-fabrique-69002-lyon" target="_blank" rel="noopener">Planity</a>
+      <a href="https://maps.google.com/?q=13+rue+de+la+Charit%C3%A9+69002+Lyon" target="_blank" rel="noopener">Google Maps</a>
+    </div>
+  </div>
+  <div class="container legal">
+    <span>© La Fabrique SAS · 13 rue de la Charité, 69002 Lyon</span>
+    <span>Maquette réalisée par il4n Studio</span>
+  </div>
+</footer>
+
+<script>
+  // Menu mobile
+  const burger = document.querySelector('.burger');
+  const menuMobile = document.getElementById('menu-mobile');
+  burger.addEventListener('click', () => {
+    const ouvert = menuMobile.classList.toggle('open');
+    burger.setAttribute('aria-expanded', ouvert);
+  });
+  menuMobile.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    menuMobile.classList.remove('open');
+    burger.setAttribute('aria-expanded', 'false');
+  }));
+
+  // Onglets prestations
+  const onglets = document.querySelectorAll('.tab');
+  onglets.forEach(tab => tab.addEventListener('click', () => {
+    onglets.forEach(t => t.setAttribute('aria-selected', 'false'));
+    document.querySelectorAll('.panel').forEach(p => { p.classList.remove('actif'); p.hidden = true; });
+    tab.setAttribute('aria-selected', 'true');
+    const panel = document.getElementById(tab.getAttribute('aria-controls'));
+    panel.classList.add('actif');
+    panel.hidden = false;
+  }));
+
+  // Lightbox galerie
+  const liens = Array.from(document.querySelectorAll('#masonry a'));
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lb-img');
+  let index = 0;
+  function afficher(i) {
+    index = (i + liens.length) % liens.length;
+    lbImg.src = liens[index].getAttribute('href');
+    lbImg.alt = liens[index].querySelector('img').alt;
+  }
+  liens.forEach((a, i) => a.addEventListener('click', e => {
+    e.preventDefault();
+    afficher(i);
+    lb.classList.add('open');
+  }));
+  document.querySelector('.lb-close').onclick = () => lb.classList.remove('open');
+  document.querySelector('.lb-prev').onclick = () => afficher(index - 1);
+  document.querySelector('.lb-next').onclick = () => afficher(index + 1);
+  lb.addEventListener('click', e => { if (e.target === lb) lb.classList.remove('open'); });
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') lb.classList.remove('open');
+    if (e.key === 'ArrowLeft') afficher(index - 1);
+    if (e.key === 'ArrowRight') afficher(index + 1);
+  });
+
+  // Apparition au scroll et barres de notes
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        entry.target.querySelectorAll('[data-w]').forEach(b => b.style.width = b.dataset.w + '%');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>

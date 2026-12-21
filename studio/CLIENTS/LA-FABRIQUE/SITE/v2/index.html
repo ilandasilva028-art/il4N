@@ -1,0 +1,1331 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d0f0e">
+<title>La Fabrique — Barbier, coiffeur homme & tatoueur à Lyon 2e</title>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="La Fabrique — Barbier, coiffeur homme & tatoueur à Lyon 2e">
+<meta property="og:description" content="Barbier, coiffeur homme, tatoueur et concept store au 13 rue de la Charité, Lyon 2e. Réservez en ligne sur Planity.">
+<meta name="description" content="La Fabrique, barbier, coiffeur homme, tatoueur et concept store au 13 rue de la Charité, Lyon 2e, à deux pas de Bellecour. Réservez en ligne sur Planity.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "La Fabrique",
+  "description": "Barbier, coiffeur homme, tatoueur et concept store à Lyon 2e.",
+  "image": "images/01-interieur-salon-miroir-dore.jpg",
+  "telephone": "+33437573357",
+  "email": "lafabriquelyon2@gmail.com",
+  "url": "https://www.planity.com/la-fabrique-69002-lyon",
+  "sameAs": ["https://www.facebook.com/conceptlafabrique/"],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "13 rue de la Charité",
+    "postalCode": "69002",
+    "addressLocality": "Lyon",
+    "addressCountry": "FR"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "1426",
+    "bestRating": "5"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "10:00", "closes": "19:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday"], "opens": "10:00", "closes": "20:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "18:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:00", "closes": "14:30"}
+  ]
+}
+</script>
+<style>
+  :root{
+    --sauge:#6f7d74; --sauge-fonce:#56635b; --sauge-nuit:#44504a;
+    --noir:#0d0f0e; --noir-2:#161917;
+    --creme:#f4efe6; --creme-2:#ebe4d6;
+    --laiton:#b08d57; --laiton-clair:#d2b27c; --laiton-texte:#7a5c2b;
+    --texte-sombre:#2a2e2b;
+    --ok:#7fd0a0; --bientot:#e8b95f; --ferme:#e48a7e;
+    --serif:"Playfair Display", Georgia, serif;
+    --sans:"Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    --ease:cubic-bezier(.22,1,.36,1);
+    --ressort:cubic-bezier(.34,1.56,.64,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  [hidden]{display:none!important}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);background:var(--creme);color:var(--texte-sombre);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  section[id]{scroll-margin-top:64px}
+  :focus-visible{outline:2px solid var(--laiton-clair);outline-offset:3px}
+  .container{width:min(1140px,92%);margin:0 auto}
+  .grain::after{content:"";position:fixed;inset:-50%;pointer-events:none;opacity:.05;z-index:999;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+  h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;color:var(--noir)}
+  h2{font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:.6rem}
+  .eyebrow{font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--laiton-texte);font-weight:600;margin-bottom:.8rem;display:flex;align-items:center;gap:.8rem}
+  .eyebrow::before{content:"";width:34px;height:1px;background:currentColor;transform-origin:left;transform:scaleX(0);transition:transform 1s var(--ease) .2s}
+  .section-head .eyebrow{justify-content:center}
+  .section-head .eyebrow::after{content:"";width:34px;height:1px;background:currentColor;transform-origin:right;transform:scaleX(0);transition:transform 1s var(--ease) .2s}
+  .visible .eyebrow::before,.visible .eyebrow::after,.eyebrow.visible::before,.eyebrow.visible::after,html:not(.js) .eyebrow::before,html:not(.js) .eyebrow::after{transform:scaleX(1)}
+  .lead{font-size:1.05rem;color:#4b514d;max-width:60ch}
+  .section{padding:clamp(4rem,9vw,7rem) 0}
+  .section-head{text-align:center;margin-bottom:3rem}
+  .section-head .lead{margin:0 auto}
+
+  /* Boutons : ressort, reflet, magnétique */
+  .btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.9rem 1.5rem;min-height:44px;border-radius:2px;text-decoration:none;font-weight:500;font-size:.95rem;letter-spacing:.04em;border:1px solid transparent;transition:background .25s,color .25s,border-color .25s,transform .35s var(--ressort);cursor:pointer;white-space:nowrap;font-family:var(--sans)}
+  .btn::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);pointer-events:none}
+  .btn:hover::after{transform:translateX(120%);transition:transform .8s var(--ease)}
+  .btn:active{transform:scale(.96)!important}
+  .btn-or{background:var(--laiton);color:var(--noir);border-color:var(--laiton)}
+  .btn-or:hover{background:var(--laiton-clair);border-color:var(--laiton-clair)}
+  .btn-ghost{background:transparent;color:var(--creme);border-color:rgba(244,239,230,.55)}
+  .btn-ghost:hover{border-color:var(--laiton-clair);color:var(--laiton-clair)}
+  .btn-sombre{background:var(--noir);color:var(--creme)}
+  .btn-sombre:hover{background:var(--sauge-nuit)}
+  .btn .onde{position:absolute;border-radius:50%;background:rgba(255,255,255,.45);transform:scale(0);animation:onde .65s ease-out forwards;pointer-events:none}
+  @keyframes onde{to{transform:scale(1);opacity:0}}
+
+  /* Barre de progression + anneau de curseur */
+  .progres{position:fixed;left:0;top:0;height:3px;width:100%;z-index:120;background:linear-gradient(90deg,var(--laiton),var(--laiton-clair));transform:scaleX(0);transform-origin:left;pointer-events:none}
+  .anneau{position:fixed;left:0;top:0;z-index:300;width:34px;height:34px;margin:-17px 0 0 -17px;border:1px solid var(--laiton-clair);border-radius:50%;pointer-events:none;opacity:0;transition:width .3s var(--ease),height .3s var(--ease),margin .3s var(--ease),background .3s,opacity .3s;display:flex;align-items:center;justify-content:center;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--noir);mix-blend-mode:normal}
+  .anneau.vu{opacity:.9}
+  .anneau.gros{width:56px;height:56px;margin:-28px 0 0 -28px;background:rgba(210,178,124,.2)}
+  body.lb-ouvert .anneau{opacity:0!important}
+  .anneau.voir{width:76px;height:76px;margin:-38px 0 0 -38px;background:var(--laiton-clair)}
+
+  /* Bandeau */
+  .bandeau{background:var(--noir-2);color:#b9b2a3;font-size:.78rem;text-align:center;padding:.45rem 1rem;letter-spacing:.03em}
+  .bandeau strong{color:var(--laiton-clair);font-weight:500}
+
+  /* En-tête */
+  header.top{position:sticky;top:0;z-index:50;background:rgba(13,15,14,.92);backdrop-filter:blur(8px);color:var(--creme);transition:box-shadow .3s}
+  header.top.compact{box-shadow:0 10px 30px -18px rgba(0,0,0,.7)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;transition:padding .3s var(--ease)}
+  header.top.compact .wrap{padding:.45rem 0}
+  .logo{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+  .logo img{height:44px;width:auto;border-radius:3px;background:#fff;transition:height .3s var(--ease)}
+  header.top.compact .logo img{height:36px}
+  nav.menu{display:none;gap:1.8rem}
+  nav.menu a{position:relative;text-decoration:none;font-size:.88rem;letter-spacing:.06em;opacity:.85;transition:color .2s,opacity .2s;padding:.4rem 0}
+  nav.menu a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--laiton-clair);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease)}
+  nav.menu a:hover,nav.menu a[aria-current="true"]{color:var(--laiton-clair);opacity:1}
+  nav.menu a:hover::after,nav.menu a[aria-current="true"]::after{transform:scaleX(1)}
+  .burger{background:none;border:0;color:var(--creme);width:44px;height:44px;cursor:pointer;display:flex;flex-direction:column;justify-content:center;gap:6px;align-items:center}
+  .burger span{width:24px;height:1.5px;background:currentColor;display:block;transition:transform .4s var(--ease)}
+  .burger[aria-expanded="true"] span:first-child{transform:translateY(3.75px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:last-child{transform:translateY(-3.75px) rotate(-45deg)}
+  .mobile-menu{display:grid;grid-template-rows:0fr;background:var(--noir);transition:grid-template-rows .45s var(--ease)}
+  .mobile-menu>div{overflow:hidden;display:flex;flex-direction:column;padding:0 4%;gap:.2rem}
+  .mobile-menu.open{grid-template-rows:1fr;border-top:1px solid rgba(255,255,255,.08)}
+  .mobile-menu.open>div{padding:1rem 4% 1.5rem}
+  .mobile-menu a{color:var(--creme);text-decoration:none;padding:.8rem 0;border-bottom:1px solid rgba(255,255,255,.06)}
+  .mobile-menu .btn{margin-top:.8rem;border-bottom:0}
+  .hdr-cta{display:none}
+  .hdr-droite{display:flex;align-items:center;gap:.8rem}
+
+  /* Pastille ouvert / fermé (calculée en direct) */
+  .statut{display:none;align-items:center;gap:.5rem;font-size:.78rem;letter-spacing:.03em;color:#d8d0bf;white-space:nowrap}
+  .statut.pret{display:inline-flex}
+  .statut i{width:9px;height:9px;border-radius:50%;background:var(--ok);position:relative;flex:none}
+  .statut i::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1px solid currentColor;color:var(--ok);animation:pulse 2s ease-out infinite}
+  .statut.bientot i{background:var(--bientot)}.statut.bientot i::after{color:var(--bientot)}
+  .statut.ferme i{background:var(--ferme)}.statut.ferme i::after{animation:none;opacity:0}
+  @keyframes pulse{0%{transform:scale(.6);opacity:.9}100%{transform:scale(1.8);opacity:0}}
+  .hdr-statut{display:none!important}
+
+  /* Hero */
+  .hero{position:relative;min-height:max(560px,calc(100vh - 112px));min-height:max(560px,calc(100svh - 112px));display:flex;align-items:flex-end;color:var(--creme);overflow:hidden;background:var(--noir)}
+  .hero-img{position:absolute;inset:-6% 0;z-index:0;will-change:transform}
+  .hero-img img{width:100%;height:100%;object-fit:cover;object-position:center;transform:scale(1.1);animation:zoom 16s var(--ease) forwards;filter:saturate(1.05) contrast(1.03)}
+  @keyframes zoom{to{transform:scale(1)}}
+  .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,15,14,.4) 0%,rgba(13,15,14,.55) 45%,rgba(13,15,14,.94) 100%);z-index:1}
+  .poussiere{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+  .hero-content{position:relative;z-index:2;padding:0 0 clamp(3.5rem,9vh,6rem);max-width:760px;margin:0 auto 0 max(4vw,calc((100vw - 1140px)/2))}
+  .badge{display:inline-flex;align-items:center;gap:.55rem;border:1px solid rgba(210,178,124,.6);color:var(--laiton-clair);padding:.4rem .9rem;border-radius:999px;font-size:.82rem;margin-bottom:1.4rem;background:rgba(13,15,14,.4);backdrop-filter:blur(4px)}
+  .badge .etoiles{letter-spacing:.1em}
+  .hero h1{color:var(--creme);font-size:clamp(2.6rem,7.5vw,5.4rem);margin-bottom:1rem;font-weight:400}
+  .hero h1 em{color:var(--laiton-clair);font-style:italic}
+  .ligne{display:block;overflow:hidden;padding-bottom:.12em;margin-bottom:-.12em}
+  .ligne>span{display:block}
+  .hero .filet{display:block;height:1px;width:min(220px,50%);background:linear-gradient(90deg,var(--laiton-clair),transparent);margin:0 0 1.2rem;transform-origin:left}
+  .hero .sub{font-size:clamp(1rem,2vw,1.2rem);color:#e4dccb;margin-bottom:2.2rem;max-width:52ch}
+  .hero .actions{display:flex;flex-wrap:wrap;gap:.8rem}
+  .hero .statut{margin-bottom:1rem;font-size:.85rem}
+  .hero-foot{position:absolute;right:4%;bottom:2rem;z-index:2;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(244,239,230,.6);writing-mode:vertical-rl;display:none}
+  .js .anim-hero{opacity:0;transform:translateY(18px);animation:entree 1s var(--ease) forwards;animation-delay:var(--a,0s)}
+  .js .ligne>span{transform:translateY(112%);animation:monte 1.1s var(--ease) forwards;animation-delay:var(--a,0s)}
+  .js .hero .filet{transform:scaleX(0);animation:trait 1.2s var(--ease) .75s forwards}
+  @keyframes entree{to{opacity:1;transform:none}}
+  @keyframes monte{to{transform:none}}
+  @keyframes trait{to{transform:scaleX(1)}}
+
+  /* Bande défilante */
+  .bande{background:var(--noir);color:var(--creme);overflow:hidden;border-top:1px solid rgba(210,178,124,.25);border-bottom:1px solid rgba(210,178,124,.25);padding:1.05rem 0}
+  .bande-piste{display:flex;width:max-content;animation:defile 42s linear infinite}
+  .bande:hover .bande-piste{animation-play-state:paused}
+  .bande ul{display:flex;list-style:none;flex:none}
+  .bande li{font-family:var(--serif);font-style:italic;font-size:clamp(1.15rem,2.4vw,1.6rem);padding:0 1.4rem;display:flex;align-items:center;gap:2.8rem;white-space:nowrap;color:#e4dccb}
+  .bande li::after{content:"";width:9px;height:9px;background:var(--laiton);transform:rotate(45deg);flex:none}
+  @keyframes defile{to{transform:translateX(-50%)}}
+
+  /* Apparitions */
+  .js .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+  .js .reveal.visible{opacity:1;transform:none}
+  .js .mot{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}
+  .js .mot>span{display:inline-block;transform:translateY(110%);transition:transform .9s var(--ease);transition-delay:calc(var(--i,0)*70ms)}
+  .js .visible .mot>span,.js .mot.visible>span{transform:none}
+
+  /* Univers */
+  .univers{background:var(--creme)}
+  .univers-intro{max-width:720px;margin:0 auto 3.5rem;text-align:center}
+  .univers-intro .eyebrow{justify-content:center}
+  .univers-intro .eyebrow::after{content:"";width:34px;height:1px;background:currentColor}
+  .univers-intro p+p{margin-top:1rem}
+  .cartes{display:grid;gap:1.4rem;grid-template-columns:1fr;perspective:1100px}
+  .carte{position:relative;min-height:380px}
+  .carte-in{position:absolute;inset:0;overflow:hidden;border-radius:2px;background:var(--noir);color:var(--creme);display:flex;align-items:flex-end;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s var(--ease),box-shadow .5s;box-shadow:0 16px 40px -28px rgba(13,15,14,.6)}
+  .carte.tilt .carte-in{transition:transform .08s linear,box-shadow .5s}
+  .carte:hover .carte-in{box-shadow:0 30px 60px -28px rgba(13,15,14,.8)}
+  .carte img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease),opacity .5s;opacity:.82}
+  .carte:hover img{transform:scale(1.07);opacity:.68}
+  .carte-in::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(13,15,14,.95) 0%,rgba(13,15,14,.1) 65%)}
+  .carte-in::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(420px circle at var(--gx,50%) var(--gy,50%),rgba(210,178,124,.28),transparent 60%);opacity:0;transition:opacity .4s;pointer-events:none}
+  .carte:hover .carte-in::before{opacity:1}
+  .carte-txt{position:relative;z-index:2;padding:1.8rem;transform:translateY(8px);transition:transform .6s var(--ease)}
+  .carte:hover .carte-txt{transform:none}
+  .carte-txt .num{font-family:var(--serif);color:var(--laiton-clair);font-size:.95rem;letter-spacing:.15em}
+  .carte-txt h3{color:var(--creme);font-size:1.6rem;margin:.3rem 0 .5rem}
+  .carte-txt p{font-size:.93rem;color:#d8d0bf}
+
+  /* Prestations */
+  .prestations{background:var(--noir);color:var(--creme)}
+  .prestations h2,.prestations h3{color:var(--creme)}
+  .prestations .lead{color:#b9b2a3}
+  .prestations .eyebrow{color:var(--laiton-clair)}
+  .astuce{display:flex;align-items:center;justify-content:center;gap:.6rem;font-size:.85rem;color:#b9b2a3;margin:-1rem auto 1.8rem;text-align:center}
+  .astuce b{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;border:1px solid var(--laiton-clair);color:var(--laiton-clair);font-weight:500;line-height:1}
+  .tabs{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-bottom:2.5rem}
+  .tab-ind{position:absolute;left:0;top:0;height:3px;background:var(--laiton-clair);border-radius:2px;pointer-events:none;transition:transform .45s var(--ease),width .45s var(--ease);opacity:0;z-index:2}
+  .tab-ind.pret{opacity:1}
+  .tab{position:relative;z-index:1;background:none;border:1px solid rgba(244,239,230,.25);color:var(--creme);padding:.6rem 1.1rem;min-height:44px;font-family:var(--sans);font-size:.85rem;letter-spacing:.06em;cursor:pointer;transition:color .25s,border-color .25s;border-radius:2px}
+  .tab:hover{border-color:var(--laiton-clair)}
+  .tab[aria-selected="true"]{color:var(--laiton-clair);border-color:var(--laiton)}
+  .panel{display:none;max-width:820px;margin:0 auto}
+  .panel.actif{display:block}
+  .panel.actif .liste-tarifs li{animation:fondu .6s var(--ease) both;animation-delay:calc(var(--k,0)*70ms)}
+  @keyframes fondu{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .liste-tarifs{list-style:none}
+  .liste-tarifs li{position:relative;display:flex;align-items:center;gap:1rem;padding:1.1rem .4rem;border-bottom:1px solid rgba(244,239,230,.12);transition:background .3s}
+  .liste-tarifs li::before{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:100%;background:var(--laiton-clair);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+  .liste-tarifs li:hover::before,.liste-tarifs li.choisi::before{transform:scaleX(1)}
+  .liste-tarifs li.choisi{background:rgba(176,141,87,.1)}
+  .liste-tarifs li>div:first-child{flex:1;min-width:0}
+  .liste-tarifs .nom{font-family:var(--serif);font-size:1.15rem;color:var(--creme)}
+  .liste-tarifs .detail{display:block;font-family:var(--sans);font-size:.82rem;color:#a69f8e;margin-top:.15rem}
+  .liste-tarifs .prix{font-family:var(--serif);font-size:1.25rem;color:var(--laiton-clair);white-space:nowrap;text-align:right}
+  .liste-tarifs .prix small{display:block;font-family:var(--sans);font-size:.72rem;color:#a69f8e;text-align:right}
+  .ajout{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:none;color:var(--laiton-clair);cursor:pointer;display:flex;align-items:center;justify-content:center;position:relative}
+  .ajout::before{content:"";position:absolute;inset:6px;border-radius:50%;border:1px solid var(--laiton-clair);transition:background .3s,transform .4s var(--ressort)}
+  .ajout:hover::before{transform:scale(1.12)}
+  .ajout span{position:relative;font-size:1.3rem;line-height:1;transition:transform .45s var(--ressort),color .25s}
+  .ajout[aria-pressed="true"]::before{background:var(--laiton)}
+  .ajout[aria-pressed="true"] span{transform:rotate(45deg);color:var(--noir)}
+  .note-tarifs{text-align:center;font-size:.85rem;color:#a69f8e;margin-top:2rem}
+
+  /* Quiz « que choisir ? » */
+  .quiz{max-width:820px;margin:0 auto 2.6rem;border:1px solid rgba(210,178,124,.35);background:linear-gradient(135deg,rgba(176,141,87,.12),rgba(244,239,230,.02));border-radius:2px;padding:1.4rem 1.4rem 1.2rem}
+  .quiz h3{font-size:1.25rem;margin-bottom:.2rem}
+  .quiz-sous{font-size:.85rem;color:#b9b2a3;margin-bottom:1rem}
+  .quiz-etape{display:none}
+  .quiz-etape.on{display:block;animation:fondu .5s var(--ease)}
+  .quiz-q{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--laiton-clair);margin-bottom:.7rem}
+  .puces{display:flex;flex-wrap:wrap;gap:.5rem}
+  .puce{background:none;border:1px solid rgba(244,239,230,.3);color:var(--creme);padding:.55rem 1rem;min-height:44px;border-radius:999px;font-family:var(--sans);font-size:.88rem;cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .35s var(--ressort)}
+  .puce:hover{border-color:var(--laiton-clair);transform:translateY(-2px)}
+  .puce:active{transform:scale(.95)}
+  .quiz-res{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
+  .quiz-res p{font-size:.95rem;max-width:62ch}
+  .quiz-res strong{font-family:var(--serif);font-weight:600;color:var(--laiton-clair)}
+  .quiz-res .btns{display:flex;gap:.6rem;flex-wrap:wrap}
+  .lien-discret{background:none;border:0;color:#b9b2a3;text-decoration:underline;cursor:pointer;font-family:var(--sans);font-size:.85rem;min-height:44px;padding:0 .4rem}
+
+  /* Mon rituel (récapitulatif flottant) */
+  .rituel{position:sticky;bottom:1rem;z-index:30;max-width:820px;margin:2rem auto 0;border:1px solid var(--laiton);background:rgba(22,25,23,.96);backdrop-filter:blur(10px);border-radius:3px;box-shadow:0 24px 50px -20px rgba(0,0,0,.9);opacity:0;transform:translateY(30px) scale(.98);pointer-events:none;transition:opacity .5s var(--ease),transform .6s var(--ressort)}
+  .rituel.on{opacity:1;transform:none;pointer-events:auto}
+  .rituel-detail{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+  .rituel.ouvert .rituel-detail{grid-template-rows:1fr}
+  .rituel-detail>div{overflow:hidden}
+  .rituel-corps{padding:1rem 1.2rem .2rem;border-bottom:1px solid rgba(244,239,230,.12)}
+  .rituel-corps ul{list-style:none}
+  .rituel-corps li{display:flex;justify-content:space-between;gap:1rem;font-size:.9rem;padding:.35rem 0;color:#e4dccb}
+  .rituel-corps li span:last-child{color:var(--laiton-clair);white-space:nowrap}
+  .rituel-corps li button{background:none;border:0;color:#a69f8e;cursor:pointer;font-size:.8rem;text-decoration:underline;margin-left:.6rem;font-family:var(--sans)}
+  .rituel-note{font-size:.78rem;color:#a69f8e;margin:.6rem 0 .3rem}
+  .rituel-note a{color:var(--laiton-clair)}
+  .rituel-actions{display:flex;gap:.4rem;flex-wrap:wrap;padding:.3rem 0 .6rem}
+  .rituel-barre{display:flex;align-items:center;gap:.8rem 1.2rem;flex-wrap:wrap;padding:.7rem .8rem .7rem 1rem}
+  .rituel-toggle{display:flex;align-items:center;gap:.6rem;background:none;border:0;color:var(--creme);cursor:pointer;font-family:var(--serif);font-size:1.05rem;min-height:44px;padding-right:.4rem}
+  .rituel-nb{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:26px;border-radius:50%;background:var(--laiton);color:var(--noir);font-family:var(--sans);font-size:.8rem;font-weight:600}
+  .chev{width:9px;height:9px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .4s var(--ease)}
+  .rituel.ouvert .chev{transform:rotate(-135deg)}
+  .rituel-chiffres{display:flex;align-items:baseline;gap:.7rem;margin-left:auto}
+  .rituel-chiffres b{font-family:var(--serif);font-size:1.5rem;color:var(--laiton-clair);font-weight:600;font-variant-numeric:tabular-nums}
+  .rituel-chiffres span{font-size:.85rem;color:#b9b2a3}
+  .rituel .btn{padding:.7rem 1.2rem}
+  .toast{position:fixed;left:50%;bottom:5.5rem;z-index:260;transform:translate(-50%,20px);background:var(--noir);color:var(--creme);border:1px solid var(--laiton);padding:.7rem 1.2rem;border-radius:3px;font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .4s var(--ease),transform .5s var(--ressort)}
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+
+  /* Head spa */
+  .headspa{background:linear-gradient(135deg,var(--sauge-fonce) 0%,var(--sauge-nuit) 100%);color:var(--creme);position:relative;overflow:hidden}
+  .headspa .wrap{display:grid;gap:2.5rem;align-items:center;grid-template-columns:1fr;position:relative;z-index:1}
+  .headspa h2{color:var(--creme)}
+  .headspa .lead{color:#eef0ea}
+  .headspa .eyebrow{color:var(--laiton-clair)}
+  .ondes{position:absolute;right:-120px;top:-120px;width:520px;height:520px;pointer-events:none;opacity:.5}
+  .ondes i{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(244,239,230,.45);animation:onde-eau 7s ease-out infinite;animation-delay:calc(var(--n)*1.75s);transform:scale(.1);opacity:0}
+  @keyframes onde-eau{0%{transform:scale(.1);opacity:.9}100%{transform:scale(1);opacity:0}}
+  .headspa-offres{display:grid;gap:1rem;grid-template-columns:1fr 1fr;margin:1.8rem 0}
+  .offre{position:relative;background:rgba(13,15,14,.22);border:1px solid rgba(244,239,230,.25);padding:1.2rem;border-radius:2px;transition:transform .5s var(--ease),border-color .3s,background .3s}
+  .offre:hover{transform:translateY(-4px);border-color:var(--laiton-clair)}
+  .offre.choisi{border-color:var(--laiton-clair);background:rgba(13,15,14,.4)}
+  .offre h3{font-family:var(--serif);font-size:1.1rem;font-weight:600;margin-bottom:.3rem;padding-right:2rem}
+  .offre p{font-size:.85rem;color:#eef0ea}
+  .offre .prix{font-family:var(--serif);font-size:1.5rem;color:var(--laiton-clair);margin-top:.5rem;display:block}
+  .offre .ajout{position:absolute;right:.2rem;top:.2rem}
+  .headspa-img{position:relative;border-radius:2px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+  .headspa-img img{width:100%;height:116%;object-fit:cover;will-change:transform}
+  .headspa .note{font-size:.85rem;color:#eef0ea;margin-top:1rem}
+
+  /* Galerie */
+  .galerie{background:var(--creme-2)}
+  .filtres{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:-1.2rem 0 2rem}
+  .filtre{background:none;border:1px solid rgba(42,46,43,.3);color:var(--texte-sombre);padding:.5rem 1rem;min-height:44px;border-radius:999px;font-family:var(--sans);font-size:.85rem;cursor:pointer;transition:background .3s,color .3s,border-color .3s,transform .35s var(--ressort)}
+  .filtre:hover{border-color:var(--noir)}
+  .filtre[aria-pressed="true"]{background:var(--noir);color:var(--creme);border-color:var(--noir)}
+  .filtre small{opacity:.65;margin-left:.3rem}
+  .grille{display:grid;gap:12px;grid-template-columns:repeat(2,1fr)}
+  .tuile{position:relative;display:block;overflow:hidden;border-radius:2px;aspect-ratio:773/460;background:var(--noir)}
+  .tuile.pop{animation:pop .6s var(--ease) both;animation-delay:calc(var(--k,0)*45ms)}
+  .tuile.cache{display:none}
+  @keyframes pop{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
+  .tuile img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease),filter .5s;filter:saturate(.92)}
+  .tuile:hover img{transform:scale(1.07);filter:saturate(1.08)}
+  .tuile::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(13,15,14,.75),transparent 55%);opacity:0;transition:opacity .4s}
+  .tuile:hover::after,.tuile:focus-visible::after{opacity:1}
+  .tuile .leg{position:absolute;left:.8rem;right:.8rem;bottom:.7rem;z-index:2;color:var(--creme);font-size:.8rem;transform:translateY(12px);opacity:0;transition:transform .5s var(--ease),opacity .4s}
+  .tuile:hover .leg,.tuile:focus-visible .leg{transform:none;opacity:1}
+  .lightbox{position:fixed;inset:0;background:rgba(8,9,8,.95);display:none;flex-direction:column;align-items:center;justify-content:center;z-index:200;padding:2rem 1rem 1rem;touch-action:pan-y}
+  .lightbox.open{display:flex;animation:fondu .35s ease}
+  .lb-scene{position:relative;display:flex;align-items:center;justify-content:center;max-width:100%}
+  .lightbox img{max-width:min(1100px,94vw);max-height:76vh;width:auto;height:auto;border-radius:2px;transition:opacity .3s,transform .5s var(--ease);box-shadow:0 30px 80px -20px #000}
+  .lightbox img.sort{opacity:0;transform:scale(.97)}
+  .lb-info{margin-top:1rem;text-align:center;color:#d8d0bf;font-size:.88rem;max-width:60ch}
+  .lb-info b{display:block;font-family:var(--serif);font-weight:400;color:var(--laiton-clair);letter-spacing:.15em;margin-bottom:.2rem}
+  .lightbox button{position:absolute;background:none;border:0;color:var(--creme);font-size:2.2rem;cursor:pointer;width:56px;height:56px;line-height:1;transition:color .2s,transform .3s var(--ressort)}
+  .lightbox button:hover{color:var(--laiton-clair);transform:scale(1.15)}
+  .lb-close{top:.5rem;right:.5rem}
+  .lb-prev{left:.3rem;top:50%;margin-top:-28px}
+  .lb-next{right:.3rem;top:50%;margin-top:-28px}
+
+  /* Équipe */
+  .equipe{background:var(--creme)}
+  .membres{display:grid;gap:1.2rem;grid-template-columns:repeat(2,1fr)}
+  .membre{text-align:center;padding:2rem 1rem;background:#fff;border:1px solid rgba(111,125,116,.2);border-radius:2px;transition:transform .5s var(--ease),box-shadow .5s}
+  .membre:hover{transform:translateY(-6px)!important;box-shadow:0 18px 36px -20px rgba(13,15,14,.45)}
+  .initiale{position:relative;width:88px;height:88px;margin:0 auto 1rem;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:2.2rem;color:var(--laiton-texte)}
+  .initiale svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+  .initiale circle{fill:none;stroke:var(--laiton);stroke-width:1.2}
+  .js .initiale circle{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.6s var(--ease) .3s}
+  .js .visible .initiale circle{stroke-dashoffset:0}
+  .initiale span{transition:transform .6s var(--ressort)}
+  .membre:hover .initiale span{transform:scale(1.18) rotate(-6deg)}
+  .membre h3{font-size:1.25rem}
+  .membre p{font-size:.85rem;color:var(--sauge-fonce);margin-top:.2rem}
+
+  /* Avis */
+  .avis{background:var(--noir);color:var(--creme)}
+  .avis h2{color:var(--creme)}
+  .avis .lead{color:#b9b2a3}
+  .avis .eyebrow{color:var(--laiton-clair)}
+  .avis-top{display:grid;gap:2.5rem;grid-template-columns:1fr;align-items:center}
+  .note-globale{text-align:center}
+  .note-grosse{font-family:var(--serif);font-size:clamp(4.5rem,12vw,7rem);line-height:1;color:var(--laiton-clair);font-variant-numeric:tabular-nums}
+  .note-grosse small{font-size:.35em;color:#a69f8e}
+  .etoiles{color:var(--laiton-clair);letter-spacing:.2em;font-size:1.1rem;margin:.6rem 0}
+  .js .etoiles.anim{clip-path:inset(0 100% 0 0);transition:clip-path 1.4s var(--ease) .3s}
+  .js .visible .etoiles.anim{clip-path:inset(0 0 0 0)}
+  .sous-notes{display:grid;gap:1rem;grid-template-columns:1fr 1fr}
+  .sous-note{border-top:1px solid rgba(244,239,230,.15);padding-top:.9rem}
+  .sous-note .label{font-size:.8rem;letter-spacing:.08em;color:#b9b2a3;text-transform:uppercase}
+  .sous-note .val{font-family:var(--serif);font-size:1.9rem;color:var(--creme);font-variant-numeric:tabular-nums}
+  .barre{height:3px;background:rgba(244,239,230,.12);margin-top:.5rem;overflow:hidden}
+  .barre span{display:block;height:100%;width:0;background:var(--laiton);transition:width 1.6s var(--ease)}
+  html:not(.js) .barre span{width:98%}
+  .car{position:relative;max-width:820px;margin:3.5rem auto 0;text-align:center}
+  .car-slides{display:grid}
+  .car-slide{grid-area:1/1;opacity:0;transform:translateY(14px);transition:opacity .7s var(--ease),transform .7s var(--ease);visibility:hidden;padding:0 .5rem}
+  .car-slide.actif{opacity:1;transform:none;visibility:visible}
+  .car-slide q{display:block;font-family:var(--serif);font-style:italic;font-size:clamp(1.5rem,3.6vw,2.3rem);line-height:1.3;color:var(--creme);quotes:"« " " »"}
+  .car-slide .meta{display:block;margin-top:1.2rem;font-size:.85rem;color:#a69f8e}
+  .car-ctrl{display:flex;align-items:center;justify-content:center;gap:.4rem;margin-top:1.8rem}
+  .car-ctrl button{background:none;border:0;color:var(--creme);cursor:pointer;width:44px;height:44px;font-size:1.4rem;transition:color .2s,transform .3s var(--ressort)}
+  .car-ctrl button:hover{color:var(--laiton-clair);transform:scale(1.2)}
+  .car-ctrl .pt{position:relative;width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:0}
+  .car-ctrl .pt::before{content:"";width:9px;height:9px;border-radius:50%;background:rgba(244,239,230,.3);transition:background .3s,transform .4s var(--ressort)}
+  .car-ctrl .pt[aria-current="true"]::before{background:var(--laiton);transform:scale(1.5)}
+  .car-barre{height:2px;background:rgba(244,239,230,.1);max-width:220px;margin:.2rem auto 0;overflow:hidden}
+  .car-barre span{display:block;height:100%;background:var(--laiton);transform:scaleX(0);transform-origin:left}
+  .avis-cta{text-align:center;margin-top:2.5rem}
+
+  /* Infos */
+  .infos{background:var(--creme)}
+  .infos-grid{display:grid;gap:2.5rem;grid-template-columns:1fr}
+  .tableau{width:100%;border-collapse:collapse;font-size:.95rem}
+  .tableau td{padding:.8rem .5rem;border-bottom:1px solid rgba(111,125,116,.25);transition:background .4s}
+  .tableau td:last-child{text-align:right;font-weight:500;color:var(--noir)}
+  .tableau tr.aujourdhui td{background:rgba(176,141,87,.14);color:var(--noir);font-weight:500}
+  .tableau tr.aujourdhui td:first-child::after{content:"Aujourd'hui";margin-left:.7rem;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;background:var(--noir);color:var(--laiton-clair);padding:.15rem .5rem;border-radius:999px;font-weight:500}
+  .infos .statut{display:none;color:var(--texte-sombre);font-size:.95rem;margin-bottom:1rem}
+  .infos .statut.pret{display:inline-flex}
+  .infos .statut i::after{color:currentColor}
+  .contact{margin-top:1.8rem;display:grid;gap:.9rem}
+  .contact div{display:flex;gap:.8rem;align-items:flex-start}
+  .contact .ico{width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:var(--sauge-fonce);color:var(--creme);display:flex;align-items:center;justify-content:center;font-size:.85rem}
+  .contact a{display:inline-flex;align-items:center;min-height:44px;margin:-.6rem 0;text-decoration:none;color:var(--noir);background:linear-gradient(var(--laiton),var(--laiton)) 0 calc(50% + 12px)/100% 1px no-repeat}
+  .infos-btns{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+  .infos .btn-ghost{color:var(--noir);border-color:rgba(13,15,14,.4)}
+  .infos .btn-ghost:hover{color:var(--laiton-texte);border-color:var(--laiton-texte)}
+  .map{position:relative;border-radius:2px;overflow:hidden;min-height:340px;background:var(--noir)}
+  .map iframe{position:absolute;inset:0;width:100%;height:100%;min-height:340px;border:0;filter:grayscale(.35) contrast(1.02)}
+  .map-pre{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;text-align:center;color:var(--creme);padding:1.5rem}
+  .map-pre img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45;filter:blur(2px)}
+  .map-pre>*:not(img){position:relative}
+  .map-pre p{font-family:var(--serif);font-size:1.2rem}
+
+  /* CTA final */
+  .cta-final{background:linear-gradient(135deg,var(--sauge-fonce) 0%,var(--sauge-nuit) 100%);color:var(--creme);text-align:center;padding:clamp(4rem,8vw,6rem) 0;position:relative;overflow:hidden}
+  .cta-final .eyebrow{color:var(--laiton-clair);justify-content:center}
+  .cta-final h2{color:var(--creme);max-width:18ch;margin:0 auto 1rem}
+  .cta-final p{color:#eef0ea;max-width:52ch;margin:0 auto 2rem}
+  .cta-final .actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+  .cta-final .btn-sombre{background:var(--noir)}
+  .cta-final .btn-ghost{border-color:rgba(244,239,230,.6);color:var(--creme)}
+
+  /* Pied */
+  footer{background:var(--noir);color:#a69f8e;padding:3.5rem 0 5.5rem;font-size:.9rem}
+  footer .wrap{display:grid;gap:2rem;grid-template-columns:1fr}
+  footer .logo{min-height:44px}
+  footer .logo span{color:var(--creme);font-family:var(--serif);font-size:1.15rem;letter-spacing:.12em;text-transform:uppercase}
+  footer .liens{display:flex;flex-wrap:wrap;gap:1.2rem}
+  footer .liens a{color:var(--laiton-clair);text-decoration:none;border-bottom:1px solid transparent;padding:.5rem 0}
+  footer .liens a:hover{border-color:var(--laiton-clair)}
+  footer .legal{border-top:1px solid rgba(244,239,230,.1);margin-top:2rem;padding-top:1.5rem;font-size:.8rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem}
+  footer .legal a{color:#b9b2a3}
+
+  /* Barre mobile Réserver / Appeler */
+  .barre-mobile{position:fixed;left:0;right:0;bottom:0;z-index:90;display:flex;gap:.6rem;padding:.6rem 4% calc(.6rem + env(safe-area-inset-bottom));background:rgba(13,15,14,.94);backdrop-filter:blur(10px);border-top:1px solid rgba(210,178,124,.3);transform:translateY(110%);transition:transform .5s var(--ease)}
+  .barre-mobile.on{transform:none}
+  .barre-mobile .btn{flex:1}
+  .barre-mobile .btn-ghost{flex:0 0 auto}
+  .remonter{position:fixed;right:1rem;bottom:5.2rem;z-index:80;width:44px;height:44px;border-radius:50%;border:1px solid var(--laiton);background:rgba(13,15,14,.9);color:var(--laiton-clair);cursor:pointer;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .4s,transform .5s var(--ressort)}
+  .remonter.on{opacity:1;transform:none;pointer-events:auto}
+
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+    .js .reveal,.js .anim-hero,.js .ligne>span,.js .mot>span{opacity:1;transform:none}
+    .js .hero .filet{transform:none}
+    .js .initiale circle{stroke-dashoffset:0}
+    .js .etoiles.anim{clip-path:none}
+    .barre span{width:98%}
+    .eyebrow::before,.eyebrow::after{transform:none}
+  }
+
+  /* Responsive */
+  @media (min-width:640px){
+    .grille{grid-template-columns:repeat(3,1fr)}
+    .membres{grid-template-columns:repeat(4,1fr)}
+  }
+  @media (min-width:860px){
+    .hdr-cta{display:inline-flex}
+    .hdr-statut{display:none}
+    .burger{display:none}
+    nav.menu{display:flex}
+    .mobile-menu{display:none!important}
+    .cartes{grid-template-columns:repeat(3,1fr)}
+    .headspa .wrap{grid-template-columns:1.1fr .9fr}
+    .avis-top{grid-template-columns:.8fr 1.2fr}
+    .infos-grid{grid-template-columns:1fr 1fr}
+    .hero-foot{display:block}
+    .grille{grid-template-columns:repeat(4,1fr)}
+    .grille:not(.filtre-actif) .tuile:first-child{grid-column:span 2;grid-row:span 2}
+    .grille:not(.filtre-actif) .tuile:last-child{grid-column:span 2;aspect-ratio:auto}
+    footer .wrap{grid-template-columns:1.4fr 1fr}
+    .barre-mobile{display:none}
+    .remonter{bottom:1.5rem}
+    footer{padding-bottom:2rem}
+    .toast{bottom:2rem}
+  }
+  @media (min-width:1100px){ .hdr-statut{display:inline-flex!important} .hdr-statut:not(.pret){display:none!important} }
+  @media (max-width:859px){
+    .hero .actions .btn{flex:1 1 100%}
+    .remonter{display:none}
+    .rituel{bottom:4.6rem}
+    body.rituel-seul .rituel{bottom:.7rem}
+    body.rituel-seul .toast{bottom:6.5rem}
+    .rituel-chiffres{margin-left:0}
+    .rituel .btn{flex:1}
+  }
+  @media (hover:none),(pointer:coarse){ .anneau{display:none} }
+</style>
+</head>
+<body class="grain">
+
+<div class="progres" id="progres" aria-hidden="true"></div>
+<div class="anneau" id="anneau" aria-hidden="true"></div>
+
+<div class="bandeau">Aperçu préparé par <strong>il4n Studio</strong> — sans engagement</div>
+
+<header class="top" id="haut">
+  <div class="container wrap">
+    <a class="logo" href="#haut" aria-label="La Fabrique, retour en haut">
+      <img src="images/12-logo-la-fabrique.jpg" width="773" height="460" alt="Logo La Fabrique, Lifestyle for gentlemen">
+    </a>
+    <nav class="menu" aria-label="Navigation principale">
+      <a href="#univers">L'univers</a>
+      <a href="#prestations">Prestations</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#equipe">Équipe</a>
+      <a href="#avis">Avis</a>
+      <a href="#infos">Infos</a>
+    </nav>
+    <div class="hdr-droite">
+      <span class="statut hdr-statut" data-statut aria-live="off"><i></i><span class="statut-txt"></span></span>
+      <a class="btn btn-or hdr-cta" href="https://www.planity.com/la-fabrique-69002-lyon" target="_blank" rel="noopener">Prendre RDV</a>
+      <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile"><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="menu-mobile"><div>
+    <a href="#univers">L'univers</a>
+    <a href="#prestations">Prestations</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#equipe">Équipe</a>
+    <a href="#avis">Avis</a>
+    <a href="#infos">Infos</a>
+    <a class="btn btn-or" href="https://www.planity.com/la-fabrique-69002-lyon" target="_blank" rel="noopener">Prendre RDV</a>
+  </div></div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="accueil" aria-label="Présentation">
+  <div class="hero-img" data-par="0.18"><img src="images/01-interieur-salon-miroir-dore.webp" width="773" height="460" fetchpriority="high" alt="Intérieur de La Fabrique : grand miroir doré, fauteuil de barbier et étagères"></div>
+  <canvas class="poussiere" id="poussiere" aria-hidden="true"></canvas>
+  <div class="container hero-content">
+    <div class="badge anim-hero" style="--a:.2s"><span class="etoiles">★★★★★</span> <span><span data-nb="4.9" data-dec="1">4,9</span>/5 · <span data-nb="1426">1 426</span> avis Planity</span></div>
+    <h1><span class="ligne"><span style="--a:.35s">La Fabrique</span></span><span class="ligne"><span style="--a:.5s"><em>pour les hommes</em></span></span></h1>
+    <span class="filet" aria-hidden="true"></span>
+    <p class="sub anim-hero" style="--a:.8s">Barbier · Coiffeur · Tatoueur · Concept store — Lyon 2e, à deux pas de Bellecour</p>
+    <span class="statut anim-hero" data-statut style="--a:.95s"><i></i><span class="statut-txt"></span></span>
+    <div class="actions anim-hero" style="--a:1.05s">
+      <a class="btn btn-or" data-magnet href="https://www.planity.com/la-fabrique-69002-lyon" target="_blank" rel="noopener">Réserver sur Planity</a>
+      <a class="btn btn-ghost" data-magnet href="tel:+33437573357">Appeler le 04 37 57 33 57</a>
+    </div>
+  </div>
+  <span class="hero-foot">13 rue de la Charité · Lyon 2e</span>
+</section>
+
+<!-- BANDE DÉFILANTE -->
+<div class="bande" aria-hidden="true">
+  <div class="bande-piste">
+    <ul><li>Barbier</li><li>Coiffeur homme</li><li>Tatoueur</li><li>Concept store</li><li>Coffee shop</li><li>Babyfoot</li><li>Head Spa</li><li>Lifestyle for gentlemen</li></ul>
+    <ul><li>Barbier</li><li>Coiffeur homme</li><li>Tatoueur</li><li>Concept store</li><li>Coffee shop</li><li>Babyfoot</li><li>Head Spa</li><li>Lifestyle for gentlemen</li></ul>
+  </div>
+</div>
+
+<!-- L'UNIVERS -->
+<section class="section univers" id="univers">
+  <div class="container">
+    <div class="univers-intro reveal">
+      <span class="eyebrow">L'univers</span>
+      <h2 data-mots>Un havre de paix dans l'univers de l'homme</h2>
+      <p class="lead">Un salon qui réunit coiffeur pour homme, barbier et tatoueur, avec un coin babyfoot, un coffee shop qui sert des boissons sans alcool et une boutique d'objets pour hommes.</p>
+    </div>
+    <div class="cartes">
+      <article class="carte reveal" data-tilt>
+        <div class="carte-in">
+          <img src="images/08-poste-coupe-miroir-dore.webp" width="773" height="460" alt="Poste de coupe avec miroir doré baroque" loading="lazy">
+          <div class="carte-txt">
+            <span class="num">01</span>
+            <h3>Coiffure &amp; barbe</h3>
+            <p>Coupes homme, taille de barbe et rasage à l'ancienne dans un cadre baroque et soigné.</p>
+          </div>
+        </div>
+      </article>
+      <article class="carte reveal" style="--d:.12s" data-tilt>
+        <div class="carte-in">
+          <img src="images/06-espace-tatouage-fauteuil.webp" width="773" height="460" alt="Espace tatouage avec fauteuil et toile" loading="lazy">
+          <div class="carte-txt">
+            <span class="num">02</span>
+            <h3>Tatouage</h3>
+            <p>Un espace dédié au tatouage, où le tatoueur travaille sur place, au calme.</p>
+          </div>
+        </div>
+      </article>
+      <article class="carte reveal" style="--d:.24s" data-tilt>
+        <div class="carte-in">
+          <img src="images/15-boutique-etageres-objets.webp" width="773" height="460" alt="Boutique avec étagères d'objets" loading="lazy">
+          <div class="carte-txt">
+            <span class="num">03</span>
+            <h3>Concept store &amp; coffee shop</h3>
+            <p>Bijoux « La Fabrique » en pierres naturelles made in Lyon, couteaux, déco, cosmétiques, et un babyfoot pour la pause.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PRESTATIONS -->
+<section class="section prestations" id="prestations">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Prestations &amp; tarifs</span>
+      <h2 data-mots>Choisissez votre rituel</h2>
+      <p class="lead">Tarifs affichés, sans surprise. Composez votre rituel, puis réservez le créneau de votre choix en ligne.</p>
+    </div>
+
+    <div class="quiz reveal" id="quiz" hidden>
+      <h3>Pas sûr de votre choix ?</h3>
+      <p class="quiz-sous">Deux questions, une suggestion tirée des prestations ci-dessous. Indicatif, le salon reste le meilleur conseil.</p>
+      <div class="quiz-etape on" data-etape="1">
+        <p class="quiz-q">1 · Qu'est-ce qui vous ferait du bien ?</p>
+        <div class="puces">
+          <button class="puce" data-v="cheveux">Les cheveux</button>
+          <button class="puce" data-v="barbe">La barbe</button>
+          <button class="puce" data-v="les-deux">Cheveux + barbe</button>
+          <button class="puce" data-v="detente">Un moment de détente</button>
+        </div>
+      </div>
+      <div class="quiz-etape" data-etape="2">
+        <p class="quiz-q">2 · Plutôt…</p>
+        <div class="puces">
+          <button class="puce" data-v="rapide">Rapide et efficace</button>
+          <button class="puce" data-v="temps">Je prends mon temps</button>
+        </div>
+      </div>
+      <div class="quiz-etape" data-etape="3">
+        <div class="quiz-res">
+          <p id="quiz-txt"></p>
+          <div class="btns">
+            <button class="btn btn-or" id="quiz-ajout" type="button">Ajouter à mon rituel</button>
+            <button class="lien-discret" id="quiz-refaire" type="button">Recommencer</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="astuce reveal" id="astuce" hidden><b>+</b> Touchez le + à côté d'une prestation pour composer votre rituel.</p>
+
+    <div class="tabs" role="tablist" aria-label="Catégories de prestations" id="tabs">
+      <span class="tab-ind" id="tab-ind" aria-hidden="true"></span>
+      <button class="tab" role="tab" aria-selected="true" aria-controls="p-coupe" id="t-coupe">Coupe</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-barbe" id="t-barbe" tabindex="-1">Barbe</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-rasage" id="t-rasage" tabindex="-1">Rasage</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-couleur" id="t-couleur" tabindex="-1">Couleur</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-soins" id="t-soins" tabindex="-1">Soins</button>
+    </div>
+
+    <div class="panel actif" role="tabpanel" id="p-coupe" aria-labelledby="t-coupe">
+      <ul class="liste-tarifs">
+        <li><div><span class="nom">Coupe homme</span><span class="detail">30 min</span></div><span class="prix">33 €</span></li>
+        <li><div><span class="nom">Coupe homme avec soin du cheveu</span><span class="detail">30 min</span></div><span class="prix">39 €</span></li>
+        <li><div><span class="nom">Coupe transformation</span><span class="detail">Cheveux longs à courts · 30 min</span></div><span class="prix">44 €</span></li>
+        <li><div><span class="nom">Coupe et soin du visage</span><span class="detail">1 h</span></div><span class="prix">61 €</span></li>
+        <li><div><span class="nom">Cheveux et barbe</span><span class="detail">1 h</span></div><span class="prix">58 €</span></li>
+      </ul>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-barbe" aria-labelledby="t-barbe" hidden>
+      <ul class="liste-tarifs">
+        <li><div><span class="nom">Taille de barbe + soin de la barbe</span><span class="detail">20 min</span></div><span class="prix">30 €</span></li>
+        <li><div><span class="nom">Taille de barbe avec contour à la cire</span><span class="detail">Soin naturel, cire, serviette chaude · 30 min</span></div><span class="prix">34 €</span></li>
+        <li><div><span class="nom">Taille de barbe avec coloration</span><span class="detail">30 min</span></div><span class="prix">58 €</span></li>
+        <li><div><span class="nom">Taille de barbe + soin du visage</span><span class="detail">1 h</span></div><span class="prix">61 €</span></li>
+      </ul>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-rasage" aria-labelledby="t-rasage" hidden>
+      <ul class="liste-tarifs">
+        <li><div><span class="nom">Rasage à l'ancienne et son rituel</span><span class="detail">Mousse naturelle bio, vapeur d'ozone, serviette chaude · 30 min</span></div><span class="prix">33 €</span></li>
+      </ul>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-couleur" aria-labelledby="t-couleur" hidden>
+      <ul class="liste-tarifs">
+        <li><div><span class="nom">Couleur naturelle REDKEN</span><span class="detail">15 min</span></div><span class="prix">35 €</span></li>
+        <li><div><span class="nom">Coloration de la barbe</span><span class="detail">30 min</span></div><span class="prix">35 €</span></li>
+        <li><div><span class="nom">Décoloration</span><span class="detail">1 h · sur devis, par téléphone</span></div><span class="prix">Sur devis</span></li>
+        <li><div><span class="nom">Patine</span><span class="detail">20 min · sur devis</span></div><span class="prix">Sur devis</span></li>
+        <li><div><span class="nom">Prothèse capillaire</span><span class="detail">1 h 30</span></div><span class="prix">À partir de 480 €</span></li>
+      </ul>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-soins" aria-labelledby="t-soins" hidden>
+      <ul class="liste-tarifs">
+        <li><div><span class="nom">Soin du visage</span><span class="detail">30 min</span></div><span class="prix">45 €</span></li>
+        <li><div><span class="nom">Épilations</span><span class="detail">Sur devis</span></div><span class="prix">Sur devis</span></li>
+        <li><div><span class="nom">Prestation extérieure</span><span class="detail">Sur devis</span></div><span class="prix">Sur devis</span></li>
+      </ul>
+    </div>
+
+    <p class="note-tarifs">Les tarifs ci-dessus sont ceux affichés sur Planity.</p>
+
+    <div class="rituel" id="rituel" role="region" aria-label="Mon rituel">
+      <div class="rituel-detail"><div>
+        <div class="rituel-corps">
+          <ul id="r-liste"></ul>
+          <p class="rituel-note" id="r-note"></p>
+          <div class="rituel-actions">
+            <button class="lien-discret" id="r-copier" type="button">Copier ma sélection</button>
+            <button class="lien-discret" id="r-vider" type="button">Tout retirer</button>
+          </div>
+        </div>
+      </div></div>
+      <div class="rituel-barre">
+        <button class="rituel-toggle" id="r-toggle" type="button" aria-expanded="false" aria-controls="r-liste">Mon rituel <span class="rituel-nb" id="r-nb">0</span><i class="chev"></i></button>
+        <div class="rituel-chiffres" aria-live="polite"><b id="r-prix">0 €</b><span id="r-duree"></span></div>
+        <a class="btn btn-or" href="https://www.planity.com/la-fabrique-69002-lyon" target="_blank" rel="noopener">Réserver sur Planity</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HEAD SPA -->
+<section class="section headspa" aria-labelledby="headspa-titre">
+  <div class="ondes" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i></div>
+  <div class="container wrap">
+    <div class="reveal">
+      <span class="eyebrow">Mis en avant</span>
+      <h2 id="headspa-titre" data-mots>Head Spa, le rituel japonais</h2>
+      <p class="lead">Massages profonds du cuir chevelu et arche d'eau relaxante. Un moment pour lâcher prise, au milieu de la journée ou après le travail.</p>
+      <div class="headspa-offres">
+        <div class="offre">
+          <h3>Soin de relaxation</h3>
+          <p>30 minutes</p>
+          <span class="prix">55 €</span>
+        </div>
+        <div class="offre">
+          <h3>Relaxation + soin du visage</h3>
+          <p>1 heure</p>
+          <span class="prix">95 €</span>
+        </div>
+      </div>
+      <a class="btn btn-sombre" data-magnet href="tel:+33437573357">Réserver par téléphone</a>
+      <p class="note">Le Head Spa se réserve par téléphone au 04 37 57 33 57.</p>
+    </div>
+    <div class="headspa-img reveal">
+      <img src="images/07-salon-vue-ensemble.webp" width="773" height="460" data-par="0.1" alt="Vue d'ensemble du salon, escalier et coin canapé" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- GALERIE -->
+<section class="section galerie" id="galerie">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Galerie</span>
+      <h2 data-mots>Le lieu en images</h2>
+      <p class="lead">Touchez une photo pour l'agrandir, puis glissez pour parcourir.</p>
+    </div>
+    <div class="filtres reveal" id="filtres" role="group" aria-label="Filtrer les photos" hidden>
+      <button class="filtre" data-f="tout" aria-pressed="true">Tout</button>
+      <button class="filtre" data-f="salon" aria-pressed="false">Le salon</button>
+      <button class="filtre" data-f="tatouage" aria-pressed="false">Tatouage</button>
+      <button class="filtre" data-f="boutique" aria-pressed="false">Concept store</button>
+      <button class="filtre" data-f="facade" aria-pressed="false">La façade</button>
+    </div>
+    <div class="grille" id="grille">
+      <a class="tuile" data-cat="salon" data-voir href="images/01-interieur-salon-miroir-dore.webp"><img src="images/01-interieur-salon-miroir-dore.webp" width="773" height="460" alt="Intérieur avec grand miroir doré" loading="lazy"><span class="leg">Intérieur avec grand miroir doré</span></a>
+      <a class="tuile" data-cat="salon" data-voir href="images/02-bar-coffee-shop-babyfoot.webp"><img src="images/02-bar-coffee-shop-babyfoot.webp" width="773" height="460" alt="Bar coffee shop avec tabourets et babyfoot" loading="lazy"><span class="leg">Bar coffee shop avec tabourets et babyfoot</span></a>
+      <a class="tuile" data-cat="salon" data-voir href="images/03-salon-postes-coupe.webp"><img src="images/03-salon-postes-coupe.webp" width="773" height="460" alt="Postes de coupe et fauteuils verts" loading="lazy"><span class="leg">Postes de coupe et fauteuils verts</span></a>
+      <a class="tuile" data-cat="facade" data-voir href="images/04-facade-rue-charite.webp"><img src="images/04-facade-rue-charite.webp" width="773" height="460" alt="Façade vert-de-gris rue de la Charité" loading="lazy"><span class="leg">Façade vert-de-gris rue de la Charité</span></a>
+      <a class="tuile" data-cat="facade" data-voir href="images/05-devanture-enseigne.webp"><img src="images/05-devanture-enseigne.webp" width="773" height="460" alt="Devanture avec l'enseigne La Fabrique" loading="lazy"><span class="leg">Devanture avec l'enseigne La Fabrique</span></a>
+      <a class="tuile" data-cat="tatouage" data-voir href="images/06-espace-tatouage-fauteuil.webp"><img src="images/06-espace-tatouage-fauteuil.webp" width="773" height="460" alt="Espace tatouage, fauteuil et toile" loading="lazy"><span class="leg">Espace tatouage, fauteuil et toile</span></a>
+      <a class="tuile" data-cat="salon" data-voir href="images/07-salon-vue-ensemble.webp"><img src="images/07-salon-vue-ensemble.webp" width="773" height="460" alt="Vue d'ensemble du salon" loading="lazy"><span class="leg">Vue d'ensemble du salon</span></a>
+      <a class="tuile" data-cat="salon" data-voir href="images/08-poste-coupe-miroir-dore.webp"><img src="images/08-poste-coupe-miroir-dore.webp" width="773" height="460" alt="Poste de coupe avec miroir doré" loading="lazy"><span class="leg">Poste de coupe avec miroir doré</span></a>
+      <a class="tuile" data-cat="tatouage" data-voir href="images/09-espace-tatouage-tableau.webp"><img src="images/09-espace-tatouage-tableau.webp" width="773" height="460" alt="Espace tatouage avec tableau" loading="lazy"><span class="leg">Espace tatouage avec tableau</span></a>
+      <a class="tuile" data-cat="boutique" data-voir href="images/10-concept-store-vitrine.webp"><img src="images/10-concept-store-vitrine.webp" width="773" height="460" alt="Vitrine du concept store, couteaux et bijoux" loading="lazy"><span class="leg">Vitrine du concept store, couteaux et bijoux</span></a>
+      <a class="tuile" data-cat="salon" data-voir href="images/11-salon-canape-cuir.webp"><img src="images/11-salon-canape-cuir.webp" width="773" height="460" alt="Coin canapé en cuir" loading="lazy"><span class="leg">Coin canapé en cuir</span></a>
+      <a class="tuile" data-cat="boutique" data-voir href="images/13-produits-ca-va-barber.webp"><img src="images/13-produits-ca-va-barber.webp" width="773" height="460" alt="Produits Ça Va Barber" loading="lazy"><span class="leg">Produits Ça Va Barber</span></a>
+      <a class="tuile" data-cat="boutique" data-voir href="images/14-bouteilles-deco-crane.webp"><img src="images/14-bouteilles-deco-crane.webp" width="773" height="460" alt="Bouteilles déco et crâne rouge dans la boutique" loading="lazy"><span class="leg">Bouteilles déco et crâne rouge dans la boutique</span></a>
+      <a class="tuile" data-cat="boutique" data-voir href="images/15-boutique-etageres-objets.webp"><img src="images/15-boutique-etageres-objets.webp" width="773" height="460" alt="Étagères d'objets de la boutique" loading="lazy"><span class="leg">Étagères d'objets de la boutique</span></a>
+      <a class="tuile" data-cat="salon" data-voir href="images/16-poste-barbier-miroir.webp"><img src="images/16-poste-barbier-miroir.webp" width="773" height="460" alt="Poste barbier et miroir doré" loading="lazy"><span class="leg">Poste barbier et miroir doré</span></a>
+      <a class="tuile" data-cat="tatouage" data-voir href="images/17-tatoueur-en-action.webp"><img src="images/17-tatoueur-en-action.webp" width="773" height="460" alt="Tatoueur au travail" loading="lazy"><span class="leg">Tatoueur au travail</span></a>
+    </div>
+  </div>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo agrandie">
+    <button class="lb-close" aria-label="Fermer">×</button>
+    <button class="lb-prev" aria-label="Photo précédente">‹</button>
+    <div class="lb-scene"><img id="lb-img" src="" alt="" width="773" height="460"></div>
+    <button class="lb-next" aria-label="Photo suivante">›</button>
+    <div class="lb-info"><b id="lb-n"></b><span id="lb-cap"></span></div>
+  </div>
+</section>
+
+<!-- ÉQUIPE -->
+<section class="section equipe" id="equipe">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Équipe</span>
+      <h2 data-mots>Les barbiers et tatoueurs</h2>
+      <p class="lead">Quatre professionnels à votre écoute.</p>
+    </div>
+    <div class="membres">
+      <div class="membre reveal"><div class="initiale" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" pathLength="1"/></svg><span>W</span></div><h3>Werner</h3><p>Coiffeur &amp; barbier</p></div>
+      <div class="membre reveal" style="--d:.1s"><div class="initiale" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" pathLength="1"/></svg><span>P</span></div><h3>Pedro</h3><p>Coiffeur &amp; barbier</p></div>
+      <div class="membre reveal" style="--d:.2s"><div class="initiale" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" pathLength="1"/></svg><span>T</span></div><h3>Tom</h3><p>Coiffeur &amp; barbier</p></div>
+      <div class="membre reveal" style="--d:.3s"><div class="initiale" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" pathLength="1"/></svg><span>R</span></div><h3>Roméo</h3><p>Coiffeur &amp; barbier</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- AVIS -->
+<section class="section avis" id="avis">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Avis clients</span>
+      <h2 data-mots>Ils nous recommandent</h2>
+    </div>
+    <div class="avis-top">
+      <div class="note-globale reveal">
+        <div class="note-grosse"><span data-nb="4.9" data-dec="1">4,9</span><small>/5</small></div>
+        <div class="etoiles anim" aria-label="5 étoiles sur 5">★★★★★</div>
+        <p class="lead" style="margin:0 auto;color:#b9b2a3"><span data-nb="1426">1 426</span> avis sur Planity<br>100 % de recommandations sur Facebook (12 avis)</p>
+      </div>
+      <div class="sous-notes reveal">
+        <div class="sous-note"><div class="label">Accueil</div><div class="val">4,9</div><div class="barre"><span data-w="98"></span></div></div>
+        <div class="sous-note"><div class="label">Propreté</div><div class="val">4,9</div><div class="barre"><span data-w="98"></span></div></div>
+        <div class="sous-note"><div class="label">Cadre &amp; ambiance</div><div class="val">4,9</div><div class="barre"><span data-w="98"></span></div></div>
+        <div class="sous-note"><div class="label">Qualité de la prestation</div><div class="val">4,9</div><div class="barre"><span data-w="98"></span></div></div>
+      </div>
+    </div>
+    <div class="car reveal" id="car" role="region" aria-roledescription="carrousel" aria-label="Extraits d'avis">
+      <div class="car-slides">
+        <blockquote class="car-slide actif"><q>Excellent comme toujours !</q><span class="meta">★★★★★ · Avis Planity, 13/12/2026</span></blockquote>
+        <blockquote class="car-slide"><q>Salon à recommander sans hésitation</q><span class="meta">★★★★★ · Avis Planity, 11/12/2026</span></blockquote>
+        <blockquote class="car-slide"><q>Toujours aussi bien, merci beaucoup !</q><span class="meta">★★★★★ · Avis Planity, 05/12/2026</span></blockquote>
+        <blockquote class="car-slide"><q>Pedro est un magicien</q><span class="meta">★★★★★ · Avis Planity, 28/11/2026</span></blockquote>
+      </div>
+      <div class="car-ctrl" id="car-ctrl">
+        <button type="button" data-dir="-1" aria-label="Avis précédent">‹</button>
+        <button type="button" class="pt" aria-label="Avis 1" aria-current="true">1</button>
+        <button type="button" class="pt" aria-label="Avis 2">2</button>
+        <button type="button" class="pt" aria-label="Avis 3">3</button>
+        <button type="button" class="pt" aria-label="Avis 4">4</button>
+        <button type="button" data-dir="1" aria-label="Avis suivant">›</button>
+      </div>
+      <div class="car-barre" aria-hidden="true"><span id="car-barre"></span></div>
+    </div>
+    <div class="avis-cta">
+      <a class="btn btn-or" data-magnet href="https://www.planity.com/la-fabrique-69002-lyon" target="_blank" rel="noopener">Lire tous les avis sur Planity</a>
+    </div>
+  </div>
+</section>
+
+<!-- INFOS -->
+<section class="section infos" id="infos">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Horaires &amp; accès</span>
+      <h2 data-mots>Venez nous voir</h2>
+    </div>
+    <div class="infos-grid">
+      <div class="reveal">
+        <span class="statut" data-statut><i></i><span class="statut-txt"></span></span>
+        <table class="tableau" aria-label="Horaires d'ouverture">
+          <tr data-j="1"><td>Lundi</td><td>10:00 – 19:00</td></tr>
+          <tr data-j="2 3 4 5"><td>Mardi à vendredi</td><td>10:00 – 20:00</td></tr>
+          <tr data-j="6"><td>Samedi</td><td>09:00 – 18:00</td></tr>
+          <tr data-j="0"><td>Dimanche</td><td>10:00 – 14:30</td></tr>
+        </table>
+        <div class="contact">
+          <div><span class="ico" aria-hidden="true">⌖</span><span>13 rue de la Charité<br>69002 Lyon, à deux pas de la place Bellecour</span></div>
+          <div><span class="ico" aria-hidden="true">☏</span><a href="tel:+33437573357">04 37 57 33 57</a></div>
+          <div><span class="ico" aria-hidden="true">✉</span><a href="mailto:lafabriquelyon2@gmail.com">lafabriquelyon2@gmail.com</a></div>
+        </div>
+        <div class="infos-btns">
+          <a class="btn btn-sombre" href="https://www.google.com/maps/dir/?api=1&amp;destination=13+rue+de+la+Charit%C3%A9+69002+Lyon" target="_blank" rel="noopener">Itinéraire</a>
+          <button class="btn btn-ghost" id="copier-adr" type="button">Copier l'adresse</button>
+        </div>
+      </div>
+      <div class="map reveal" id="map">
+        <div class="map-pre" id="map-pre">
+          <img src="images/04-facade-rue-charite.webp" width="773" height="460" alt="" loading="lazy">
+          <p>13 rue de la Charité, Lyon 2e</p>
+          <button class="btn btn-or" id="map-go" type="button">Afficher la carte</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final" id="reserver">
+  <div class="container reveal">
+    <span class="eyebrow">Réservation</span>
+    <h2 data-mots>Votre prochain rendez-vous est à un clic</h2>
+    <p>Réservez 24h/24 sur Planity, paiement sur place, confirmation immédiate.</p>
+    <div class="actions">
+      <a class="btn btn-sombre" data-magnet href="https://www.planity.com/la-fabrique-69002-lyon" target="_blank" rel="noopener">Prendre RDV sur Planity</a>
+      <a class="btn btn-ghost" data-magnet href="tel:+33437573357">Appeler</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container wrap">
+    <div>
+      <a class="logo" href="#haut" aria-label="La Fabrique, retour en haut"><span>La Fabrique</span></a>
+      <p style="margin-top:.8rem;max-width:40ch">Lifestyle for gentlemen. Barbier, coiffeur homme, tatoueur et concept store à Lyon 2e.</p>
+    </div>
+    <div class="liens">
+      <a href="https://www.facebook.com/conceptlafabrique/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.planity.com/la-fabrique-69002-lyon" target="_blank" rel="noopener">Planity</a>
+      <a href="https://maps.google.com/?q=13+rue+de+la+Charit%C3%A9+69002+Lyon" target="_blank" rel="noopener">Google Maps</a>
+    </div>
+  </div>
+  <div class="container legal">
+    <span>© La Fabrique SAS · 13 rue de la Charité, 69002 Lyon</span>
+    <span>Maquette réalisée par il4n Studio</span>
+  </div>
+</footer>
+
+<div class="barre-mobile" id="barre-mobile">
+  <a class="btn btn-or" href="https://www.planity.com/la-fabrique-69002-lyon" target="_blank" rel="noopener">Réserver</a>
+  <a class="btn btn-ghost" href="tel:+33437573357" aria-label="Appeler le 04 37 57 33 57">Appeler</a>
+</div>
+<button class="remonter" id="remonter" type="button" aria-label="Retour en haut">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+  var RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var FINE = window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var $ = function(s,c){return (c||document).querySelector(s)};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+  var ease = function(t){return 1-Math.pow(1-t,3)};
+
+  /* ---------- Toast ---------- */
+  var toastEl=$('#toast'), toastT;
+  function toast(msg){toastEl.textContent=msg;toastEl.classList.add('on');clearTimeout(toastT);toastT=setTimeout(function(){toastEl.classList.remove('on')},2400)}
+
+  /* ---------- Menu mobile ---------- */
+  var burger=$('.burger'), menuM=$('#menu-mobile');
+  burger.addEventListener('click',function(){
+    var o=menuM.classList.toggle('open');
+    burger.setAttribute('aria-expanded',o);
+    burger.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');
+  });
+  $$('a',menuM).forEach(function(a){a.addEventListener('click',function(){menuM.classList.remove('open');burger.setAttribute('aria-expanded','false')})});
+
+  /* ---------- Titres mot par mot ---------- */
+  $$('[data-mots]').forEach(function(h){
+    var txt=h.textContent.trim().split(/\s+/);
+    h.setAttribute('aria-label',h.textContent.trim());
+    h.innerHTML=txt.map(function(m,i){return '<span class="mot" aria-hidden="true"><span style="--i:'+i+'">'+m.replace(/&/g,'&amp;')+'</span></span>'}).join(' ');
+  });
+
+  /* ---------- Apparition au défilement + barres + compteurs ---------- */
+  function format(n,dec){var t=n.toFixed(dec).split('.');t[0]=t[0].replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');return t.join(',')}
+  function compter(el){
+    var to=parseFloat(el.dataset.nb),dec=parseInt(el.dataset.dec||'0',10);
+    if(RM){return}
+    var t0=null,dur=1600;
+    function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/dur,1);el.textContent=format(to*ease(p),dec);if(p<1)requestAnimationFrame(step);else el.textContent=format(to,dec)}
+    el.textContent=format(0,dec);requestAnimationFrame(step);
+  }
+  var vuCompte=new WeakSet();
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      var el=e.target;el.classList.add('visible');
+      $$('[data-w]',el).forEach(function(b){b.style.width=b.dataset.w+'%'});
+      $$('[data-nb]',el).forEach(function(c){if(!vuCompte.has(c)){vuCompte.add(c);compter(c)}});
+      io.unobserve(el);
+    });
+  },{threshold:.15});
+  $$('.reveal,h2[data-mots]').forEach(function(el){io.observe(el)});
+  // compteurs du hero (visibles tout de suite)
+  setTimeout(function(){$$('.hero [data-nb]').forEach(function(c){if(!vuCompte.has(c)){vuCompte.add(c);compter(c)}})},900);
+
+  /* ---------- Défilement : progression, parallaxe, en-tête, bouton retour ---------- */
+  var progres=$('#progres'),header=$('header.top'),remonter=$('#remonter'),pars=$$('[data-par]'),ticking=false;
+  function onScroll(){
+    var y=window.scrollY,h=document.documentElement.scrollHeight-window.innerHeight;
+    progres.style.transform='scaleX('+(h>0?y/h:0)+')';
+    header.classList.toggle('compact',y>40);
+    remonter.classList.toggle('on',y>900);
+    if(!RM){
+      pars.forEach(function(el){
+        var r=el.getBoundingClientRect();if(r.bottom<-100||r.top>window.innerHeight+100)return;
+        var k=parseFloat(el.dataset.par),c=r.top+r.height/2-window.innerHeight/2;
+        var isHero=el.classList.contains('hero-img');
+        el.style.transform='translate3d(0,'+(isHero?y*k:-c*k)+'px,0)';
+      });
+    }
+    ticking=false;
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  window.addEventListener('resize',onScroll);onScroll();
+  remonter.addEventListener('click',function(){window.scrollTo({top:0,behavior:RM?'auto':'smooth'})});
+
+  /* ---------- Scroll-spy du menu ---------- */
+  var liens=$$('nav.menu a'),secs=liens.map(function(a){return $(a.getAttribute('href'))}).filter(Boolean);
+  var spy=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){liens.forEach(function(a){a.setAttribute('aria-current',a.getAttribute('href')==='#'+e.target.id)})}});
+  },{rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(function(s){spy.observe(s)});
+
+  /* ---------- Barre mobile Réserver/Appeler (après le hero, cachée près de la fin) ---------- */
+  var bm=$('#barre-mobile'),heroV=true,finV=false,ritVu=false;
+  function majBarre(){
+    var rs=ritVu&&$('#rituel').classList.contains('on');
+    document.body.classList.toggle('rituel-seul',rs);
+    bm.classList.toggle('on',!heroV&&!finV&&!rs);
+  }
+  new IntersectionObserver(function(es){ritVu=es[0].isIntersecting;majBarre()},{threshold:.05}).observe($('#rituel'));
+  new IntersectionObserver(function(es){heroV=es[0].isIntersecting;majBarre()},{threshold:.35}).observe($('.hero'));
+  new IntersectionObserver(function(es){finV=es[0].isIntersecting;majBarre()},{threshold:.2}).observe($('#reserver'));
+
+  /* ---------- Boutons : onde au clic + effet magnétique ---------- */
+  $$('.btn').forEach(function(b){
+    b.addEventListener('pointerdown',function(e){
+      if(RM)return;var r=b.getBoundingClientRect(),d=Math.max(r.width,r.height)*2;
+      var o=document.createElement('span');o.className='onde';
+      o.style.cssText='width:'+d+'px;height:'+d+'px;left:'+(e.clientX-r.left-d/2)+'px;top:'+(e.clientY-r.top-d/2)+'px';
+      b.appendChild(o);setTimeout(function(){o.remove()},700);
+    });
+  });
+  if(FINE&&!RM){
+    $$('[data-magnet]').forEach(function(b){
+      b.addEventListener('pointermove',function(e){
+        var r=b.getBoundingClientRect(),x=(e.clientX-r.left-r.width/2)/r.width,y=(e.clientY-r.top-r.height/2)/r.height;
+        b.style.transform='translate('+(x*10).toFixed(1)+'px,'+(y*8).toFixed(1)+'px)';
+      });
+      b.addEventListener('pointerleave',function(){b.style.transform=''});
+    });
+  }
+
+  /* ---------- Anneau de curseur (souris uniquement) ---------- */
+  if(FINE&&!RM){
+    var an=$('#anneau'),ax=0,ay=0,tx=0,ty=0,run=false;
+    window.addEventListener('pointermove',function(e){
+      tx=e.clientX;ty=e.clientY;an.classList.add('vu');
+      var t=e.target.closest?e.target.closest('[data-voir],a,button,input'):null;
+      an.classList.toggle('voir',!!(t&&t.hasAttribute&&t.hasAttribute('data-voir')));
+      an.classList.toggle('gros',!!t&&!(t.hasAttribute&&t.hasAttribute('data-voir')));
+      an.textContent=(t&&t.hasAttribute&&t.hasAttribute('data-voir'))?'Voir':'';
+      if(!run){run=true;requestAnimationFrame(boucle)}
+    },{passive:true});
+    document.addEventListener('pointerleave',function(){an.classList.remove('vu')});
+    function boucle(){ax+=(tx-ax)*.2;ay+=(ty-ay)*.2;an.style.transform='translate('+ax+'px,'+ay+'px)';
+      if(Math.abs(tx-ax)>.1||Math.abs(ty-ay)>.1)requestAnimationFrame(boucle);else run=false}
+  }
+
+  /* ---------- Cartes « univers » : inclinaison 3D + halo ---------- */
+  if(FINE&&!RM){
+    $$('[data-tilt]').forEach(function(c){
+      var inn=$('.carte-in',c);
+      c.addEventListener('pointermove',function(e){
+        var r=c.getBoundingClientRect(),px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;
+        c.classList.add('tilt');
+        inn.style.setProperty('--ry',((px-.5)*10).toFixed(2)+'deg');
+        inn.style.setProperty('--rx',((.5-py)*8).toFixed(2)+'deg');
+        inn.style.setProperty('--gx',(px*100)+'%');inn.style.setProperty('--gy',(py*100)+'%');
+      });
+      c.addEventListener('pointerleave',function(){c.classList.remove('tilt');inn.style.setProperty('--ry','0deg');inn.style.setProperty('--rx','0deg')});
+    });
+  }
+
+  /* ---------- Poussière dorée dans le hero ---------- */
+  (function(){
+    var cv=$('#poussiere');if(!cv||RM)return;
+    var ctx=cv.getContext('2d'),W,H,P=[],vis=true,dpr=Math.min(window.devicePixelRatio||1,2);
+    function taille(){var r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+    taille();window.addEventListener('resize',taille);
+    var n=window.innerWidth<700?22:46;
+    for(var i=0;i<n;i++)P.push({x:Math.random(),y:Math.random(),r:.5+Math.random()*1.6,v:.00006+Math.random()*.00012,p:Math.random()*6.3,d:(Math.random()-.5)*.00005});
+    new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis)requestAnimationFrame(dessin)}).observe(cv);
+    function dessin(t){
+      if(!vis)return;ctx.clearRect(0,0,W,H);
+      P.forEach(function(q){
+        q.y-=q.v*16;q.x+=q.d*16+Math.sin(t/3000+q.p)*.0002;
+        if(q.y<-.02){q.y=1.02;q.x=Math.random()}
+        var a=.25+.45*(.5+.5*Math.sin(t/900+q.p));
+        ctx.beginPath();ctx.arc(q.x*W,q.y*H,q.r,0,6.283);ctx.fillStyle='rgba(222,190,132,'+a.toFixed(2)+')';ctx.fill();
+      });
+      requestAnimationFrame(dessin);
+    }
+    requestAnimationFrame(dessin);
+  })();
+
+  /* ---------- Ouvert / fermé en direct (heure de Paris, d'après les horaires affichés) ---------- */
+  var HOR={0:[600,870],1:[600,1140],2:[600,1200],3:[600,1200],4:[600,1200],5:[600,1200],6:[540,1080]};
+  var JOURS=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
+  function hh(m){return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0')}
+  function paris(){
+    var p=new Intl.DateTimeFormat('en-US',{timeZone:'Europe/Paris',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()),o={};
+    p.forEach(function(x){o[x.type]=x.value});
+    var j={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[o.weekday];
+    return {j:j,m:parseInt(o.hour,10)*60+parseInt(o.minute,10)};
+  }
+  function majStatut(){
+    var n=paris(),h=HOR[n.j],etat,txt;
+    if(n.m>=h[0]&&n.m<h[1]){
+      if(h[1]-n.m<=60){etat='bientot';txt='Ferme bientôt · à '+hh(h[1])}else{etat='';txt='Ouvert · jusqu’à '+hh(h[1])}
+    }else{
+      etat='ferme';
+      if(n.m<h[0])txt='Fermé · ouvre à '+hh(h[0]);
+      else{var d=(n.j+1)%7;txt='Fermé · ouvre demain à '+hh(HOR[d][0])}
+    }
+    $$('[data-statut]').forEach(function(s){
+      s.classList.add('pret');s.classList.remove('bientot','ferme');if(etat)s.classList.add(etat);
+      $('.statut-txt',s).textContent=txt;
+    });
+    $$('.tableau tr').forEach(function(tr){tr.classList.toggle('aujourdhui',tr.dataset.j.split(' ').indexOf(String(n.j))>-1)});
+  }
+  majStatut();setInterval(majStatut,60000);
+
+  /* ---------- Onglets : indicateur qui glisse + flèches clavier ---------- */
+  var tabs=$$('.tab'),ind=$('#tab-ind'),tabsBox=$('#tabs');
+  function placerInd(){
+    var t=tabs.filter(function(x){return x.getAttribute('aria-selected')==='true'})[0];if(!t)return;
+    ind.style.width=t.offsetWidth+'px';
+    ind.style.transform='translate('+t.offsetLeft+'px,'+(t.offsetTop+t.offsetHeight-3)+'px)';ind.classList.add('pret');
+  }
+  function choisirTab(t,focus){
+    tabs.forEach(function(x){x.setAttribute('aria-selected','false');x.tabIndex=-1});
+    $$('.panel').forEach(function(p){p.classList.remove('actif');p.hidden=true});
+    t.setAttribute('aria-selected','true');t.tabIndex=0;if(focus)t.focus();
+    var p=document.getElementById(t.getAttribute('aria-controls'));p.hidden=false;p.classList.add('actif');
+    $$('li',p).forEach(function(li,i){li.style.setProperty('--k',i)});
+    placerInd();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){choisirTab(t)});
+    t.addEventListener('keydown',function(e){
+      var k={ArrowRight:1,ArrowLeft:-1}[e.key];if(!k)return;e.preventDefault();
+      choisirTab(tabs[(i+k+tabs.length)%tabs.length],true);
+    });
+  });
+  $$('.panel.actif li').forEach(function(li,i){li.style.setProperty('--k',i)});
+  placerInd();window.addEventListener('resize',placerInd);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(placerInd);
+
+  /* ---------- Composer mon rituel ---------- */
+  var CAT=[],rituel=$('#rituel'),rNb=$('#r-nb'),rPrix=$('#r-prix'),rDuree=$('#r-duree'),rListe=$('#r-liste'),rNote=$('#r-note');
+  function minutes(s){
+    var m=s.match(/(\d+)\s*h(?:eures?)?\s*(\d+)?/i);if(m)return parseInt(m[1],10)*60+(m[2]?parseInt(m[2],10):0);
+    m=s.match(/(\d+)\s*min/i);return m?parseInt(m[1],10):0;
+  }
+  function entree(el,nom,prixTxt,detailTxt,tel){
+    var devis=/sur devis/i.test(prixTxt),aPartir=/à partir/i.test(prixTxt),mm=prixTxt.match(/(\d+)\s*€/);
+    return {el:el,nom:nom,prix:mm?parseInt(mm[1],10):0,devis:devis,aPartir:aPartir,min:minutes(detailTxt),tel:!!tel,on:false,prixTxt:prixTxt,btn:null};
+  }
+  $$('.panel li').forEach(function(li){
+    CAT.push(entree(li,$('.nom',li).textContent,$('.prix',li).textContent,$('.detail',li).textContent,false));
+  });
+  $$('.offre').forEach(function(o){
+    CAT.push(entree(o,'Head Spa · '+$('h3',o).textContent,$('.prix',o).textContent,$('p',o).textContent,true));
+  });
+  CAT.forEach(function(c,i){
+    var b=document.createElement('button');b.type='button';b.className='ajout';b.setAttribute('aria-pressed','false');
+    b.setAttribute('aria-label','Ajouter « '+c.nom+' » à mon rituel');b.innerHTML='<span aria-hidden="true">+</span>';
+    c.el.appendChild(b);c.btn=b;
+    b.addEventListener('click',function(){basculer(c)});
+  });
+  $('#quiz').hidden=false;$('#astuce').hidden=false;$('#filtres').hidden=false;
+  function fmtMin(m){if(!m)return '';var h=Math.floor(m/60),r=m%60;return h?(h+' h'+(r?' '+String(r).padStart(2,'0'):'')):r+' min'}
+  function fmtPrix(n){return format(n,0)+'\u00a0€'}
+  var affPrix=0,tween=null;
+  function animPrix(to){
+    if(tween)cancelAnimationFrame(tween);
+    if(RM){affPrix=to;rPrix.textContent=fmtPrix(to);return}
+    var from=affPrix,t0=null;
+    function s(t){if(!t0)t0=t;var p=Math.min((t-t0)/450,1);affPrix=Math.round(from+(to-from)*ease(p));rPrix.textContent=fmtPrix(affPrix);if(p<1)tween=requestAnimationFrame(s)}
+    tween=requestAnimationFrame(s);
+  }
+  function basculer(c,force){
+    c.on=force===undefined?!c.on:force;
+    c.btn.setAttribute('aria-pressed',c.on);c.el.classList.toggle('choisi',c.on);
+    maj();
+  }
+  function maj(){
+    var sel=CAT.filter(function(c){return c.on}),total=0,min=0,aP=false,devis=[],tel=false;
+    sel.forEach(function(c){if(c.devis)devis.push(c.nom);else{total+=c.prix;if(c.aPartir)aP=true}min+=c.min;if(c.tel)tel=true});
+    rNb.textContent=sel.length;
+    animPrix(total);
+    if(aP)rPrix.dataset.pre='À partir de ';else delete rPrix.dataset.pre;
+    rDuree.textContent=(min?'≈ '+fmtMin(min):'')+(devis.length?(min?' · ':'')+'+ sur devis':'');
+    rListe.innerHTML='';
+    sel.forEach(function(c){
+      var li=document.createElement('li');
+      li.innerHTML='<span></span><span></span>';
+      li.firstChild.textContent=c.nom;
+      li.lastChild.textContent=c.devis?'Sur devis':(c.aPartir?'À partir de ':'')+fmtPrix(c.prix);
+      var x=document.createElement('button');x.type='button';x.textContent='retirer';x.addEventListener('click',function(){basculer(c,false)});
+      li.lastChild.appendChild(x);rListe.appendChild(li);
+    });
+    var notes=['Récapitulatif indicatif : les prestations se réservent sur Planity.'];
+    if(tel)notes.push('Le Head Spa se réserve par téléphone : <a href="tel:+33437573357">04 37 57 33 57</a>.');
+    if(devis.length)notes.push('Sur devis, à demander au salon : '+devis.join(', ')+'.');
+    rNote.innerHTML=notes.join(' ');
+    rituel.classList.toggle('on',sel.length>0);
+    majBarre();
+    if(!sel.length)rituel.classList.remove('ouvert'),$('#r-toggle').setAttribute('aria-expanded','false');
+  }
+  // le préfixe « À partir de » s'affiche via CSS
+  var st=document.createElement('style');st.textContent='#r-prix[data-pre]::before{content:attr(data-pre);font-family:var(--sans);font-size:.7rem;font-weight:400;color:#b9b2a3;margin-right:.35rem}';document.head.appendChild(st);
+  $('#r-toggle').addEventListener('click',function(){var o=rituel.classList.toggle('ouvert');this.setAttribute('aria-expanded',o)});
+  $('#r-vider').addEventListener('click',function(){CAT.forEach(function(c){if(c.on)basculer(c,false)})});
+  function copier(txt,msg){
+    function repli(){var t=document.createElement('textarea');t.value=txt;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy');toast(msg)}catch(e){toast('Copie impossible')}t.remove()}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){toast(msg)},repli)}else repli();
+  }
+  $('#r-copier').addEventListener('click',function(){
+    var sel=CAT.filter(function(c){return c.on}),total=0,min=0,l=['Mon rituel · La Fabrique, Lyon 2e'];
+    sel.forEach(function(c){l.push('- '+c.nom+(c.min?' ('+fmtMin(c.min)+')':'')+' · '+c.prixTxt.replace(/\s+/g,' ').trim());if(!c.devis)total+=c.prix;min+=c.min});
+    l.push('Total indicatif : '+fmtPrix(total)+(min?' · ≈ '+fmtMin(min):''));
+    copier(l.join('\n'),'Sélection copiée');
+  });
+  $('#copier-adr').addEventListener('click',function(){copier('La Fabrique, 13 rue de la Charité, 69002 Lyon','Adresse copiée')});
+
+  /* ---------- Quiz « que choisir ? » ---------- */
+  var rep={},quizItems=[];
+  var REC={
+    'cheveux|rapide':['Coupe homme'],
+    'cheveux|temps':['Coupe et soin du visage'],
+    'barbe|rapide':['Taille de barbe + soin de la barbe'],
+    'barbe|temps':['Taille de barbe avec contour à la cire'],
+    'les-deux|rapide':['Cheveux et barbe'],
+    'les-deux|temps':['Cheveux et barbe','Soin du visage'],
+    'detente|rapide':['Head Spa · Soin de relaxation'],
+    'detente|temps':['Head Spa · Relaxation + soin du visage']
+  };
+  function etapeQ(n){$$('.quiz-etape').forEach(function(e){e.classList.toggle('on',e.dataset.etape===String(n))})}
+  $$('#quiz .puce').forEach(function(p){
+    p.addEventListener('click',function(){
+      var e=p.closest('.quiz-etape').dataset.etape;
+      if(e==='1'){rep.a=p.dataset.v;etapeQ(2)}
+      else{
+        rep.b=p.dataset.v;
+        quizItems=(REC[rep.a+'|'+rep.b]||[]).map(function(n){return CAT.filter(function(c){return c.nom===n})[0]}).filter(Boolean);
+        var tot=0,min=0;quizItems.forEach(function(c){tot+=c.prix;min+=c.min});
+        $('#quiz-txt').innerHTML='Suggestion : <strong>'+quizItems.map(function(c){return c.nom.replace(/&/g,'&amp;')}).join(' + ')+'</strong> · '+fmtPrix(tot)+(min?' · ≈ '+fmtMin(min):'');
+        etapeQ(3);
+      }
+    });
+  });
+  $('#quiz-ajout').addEventListener('click',function(){
+    quizItems.forEach(function(c){basculer(c,true)});
+    toast('Ajouté à mon rituel');
+    if(quizItems[0]&&!quizItems[0].tel){var p=quizItems[0].el.closest('.panel');if(p){var t=document.getElementById(p.getAttribute('aria-labelledby'));if(t)choisirTab(t)}}
+  });
+  $('#quiz-refaire').addEventListener('click',function(){rep={};etapeQ(1)});
+
+  /* ---------- Galerie : filtres + lightbox ---------- */
+  var tuiles=$$('#grille .tuile'),grille=$('#grille');
+  var cnt={tout:tuiles.length};tuiles.forEach(function(t){cnt[t.dataset.cat]=(cnt[t.dataset.cat]||0)+1});
+  $$('.filtre').forEach(function(f){
+    f.insertAdjacentHTML('beforeend','<small>'+cnt[f.dataset.f]+'</small>');
+    f.addEventListener('click',function(){
+      $$('.filtre').forEach(function(x){x.setAttribute('aria-pressed',x===f)});
+      var k=0;grille.classList.toggle('filtre-actif',f.dataset.f!=='tout');
+      tuiles.forEach(function(t){
+        var ok=f.dataset.f==='tout'||t.dataset.cat===f.dataset.f;
+        t.classList.toggle('cache',!ok);t.classList.remove('pop');
+        if(ok){void t.offsetWidth;t.style.setProperty('--k',k++);t.classList.add('pop')}
+      });
+    });
+  });
+  var lb=$('#lightbox'),lbImg=$('#lb-img'),idx=0,liste=[],retour=null;
+  function visibles(){return tuiles.filter(function(t){return !t.classList.contains('cache')})}
+  function afficher(i,dir){
+    idx=(i+liste.length)%liste.length;var t=liste[idx];
+    function poser(){
+      lbImg.src=t.getAttribute('href');lbImg.alt=$('img',t).alt;
+      $('#lb-n').textContent=(idx+1)+' / '+liste.length;$('#lb-cap').textContent=$('img',t).alt;
+      lbImg.classList.remove('sort');
+      [1,-1].forEach(function(d){var u=liste[(idx+d+liste.length)%liste.length];(new Image()).src=u.getAttribute('href')});
+    }
+    if(RM||!lb.classList.contains('open')||dir===undefined){poser();return}
+    lbImg.classList.add('sort');setTimeout(poser,200);
+  }
+  function ouvrir(t){retour=t;liste=visibles();lb.classList.add('open');document.body.classList.add('lb-ouvert');document.body.style.overflow='hidden';afficher(liste.indexOf(t));$('.lb-close',lb).focus()}
+  function fermer(){lb.classList.remove('open');document.body.classList.remove('lb-ouvert');document.body.style.overflow='';if(retour)retour.focus()}
+  tuiles.forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();ouvrir(a)})});
+  $('.lb-close',lb).onclick=fermer;
+  $('.lb-prev',lb).onclick=function(){afficher(idx-1,-1)};
+  $('.lb-next',lb).onclick=function(){afficher(idx+1,1)};
+  lb.addEventListener('click',function(e){if(e.target===lb||e.target.classList.contains('lb-scene'))fermer()});
+  document.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('open'))return;
+    if(e.key==='Escape')fermer();
+    if(e.key==='ArrowLeft')afficher(idx-1,-1);
+    if(e.key==='ArrowRight')afficher(idx+1,1);
+    if(e.key==='Tab'){var f=$$('button',lb);var i=f.indexOf(document.activeElement);e.preventDefault();f[(i+(e.shiftKey?-1:1)+f.length)%f.length].focus()}
+  });
+  var sx=null;
+  lb.addEventListener('pointerdown',function(e){sx=e.clientX});
+  lb.addEventListener('pointerup',function(e){if(sx===null)return;var d=e.clientX-sx;sx=null;if(Math.abs(d)>50)afficher(idx+(d<0?1:-1),d<0?1:-1)});
+
+  /* ---------- Carrousel d'avis ---------- */
+  (function(){
+    var car=$('#car'),sl=$$('.car-slide',car),pts=$$('.pt',car),barre=$('#car-barre'),cur=0,timer=null,t0=0,DUR=5500,pause=false,vis=false;
+    function aller(i){
+      cur=(i+sl.length)%sl.length;
+      sl.forEach(function(s,k){s.classList.toggle('actif',k===cur);s.setAttribute('aria-hidden',k!==cur)});
+      pts.forEach(function(p,k){p.setAttribute('aria-current',k===cur)});
+      t0=performance.now();
+    }
+    pts.forEach(function(p,k){p.addEventListener('click',function(){aller(k)})});
+    $$('[data-dir]',car).forEach(function(b){b.addEventListener('click',function(){aller(cur+parseInt(b.dataset.dir,10))})});
+    car.addEventListener('pointerenter',function(){pause=true});car.addEventListener('pointerleave',function(){pause=false;t0=performance.now()});
+    car.addEventListener('focusin',function(){pause=true});car.addEventListener('focusout',function(){pause=false;t0=performance.now()});
+    var sx2=null;car.addEventListener('pointerdown',function(e){sx2=e.clientX});
+    car.addEventListener('pointerup',function(e){if(sx2===null)return;var d=e.clientX-sx2;sx2=null;if(Math.abs(d)>50)aller(cur+(d<0?1:-1))});
+    aller(0);
+    if(RM)return;
+    new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis){t0=performance.now();requestAnimationFrame(tick)}}).observe(car);
+    function tick(t){
+      if(!vis)return;
+      if(!pause){var p=(t-t0)/DUR;barre.style.transform='scaleX('+Math.min(p,1)+')';if(p>=1)aller(cur+1)}
+      requestAnimationFrame(tick);
+    }
+  })();
+
+  /* ---------- Carte : chargée au clic ---------- */
+  $('#map-go').addEventListener('click',function(){
+    var f=document.createElement('iframe');f.title='Plan de La Fabrique, 13 rue de la Charité, Lyon';f.referrerPolicy='no-referrer-when-downgrade';
+    f.src='https://www.google.com/maps?q=13+rue+de+la+Charit%C3%A9+69002+Lyon&output=embed';
+    $('#map').appendChild(f);$('#map-pre').remove();
+  });
+})();
+</script>
+</body>
+</html>
