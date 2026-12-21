@@ -7,9 +7,9 @@ Avec ta vraie voix, la vidéo sera plus humaine. En attendant, le clone (version
 4. Renvoie-le dans la conversation (ou dépose `voix_ilan.m4a` dans ce dossier).
 
 Texte :
-> POV : ta carte de réveillon sur Word.
+> POV : carte de réveillon, sur Word.
 > Quatre polices, et des prix qui dansent.
-> Une seule écriture, et des prix bien alignés.
+> Une seule écriture, des prix bien alignés.
 > Votre menu, trente-neuf euros.
 > Vous validez avant de payer.
-> Écrivez-moi en privé !
+> Écrivez CARTE en commentaire !
