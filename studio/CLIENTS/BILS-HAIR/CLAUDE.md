@@ -15,7 +15,11 @@ Non retrouvé sur Planity, donc **retiré de la maquette** : téléphone 04 90 8
 `SITE/v1/index.html` : 4 blocs (présentation, Réserver en 3 questions, Tarifs, Accès), identité rouge devanture / noir. Créneaux **de démonstration** (localStorage), rien n'est envoyé. Pas de photo réelle : illustration à remplacer. `noindex`.
 Tests : 320 / 390 / 1440 px, 0 débordement, 0 erreur JS, parcours réservation jusqu'à confirmation + annulation OK.
 
+## Photos (v2)
+3 images de la fiche Planity du salon (intérieur ×2 + logo « Bil's Hair · coiffure masculine », jamais modifié, affiché en entier). **Accord de Bilal à confirmer** avant tout envoi / mise en ligne. Source : planity.com/bilhair-84000-avignon (ids ybg6aijl9efna91jnruf, swarjlisr7k16iezxtga, ptdomzhjejskkofr18u6).
+
 ## Historique
 | Date | Version | Statut |
 |---|---|---|
-| 21/12/2026 | v1 maquette privée | non montrée au salon |
+| 21/12/2026 | v1 maquette privée (4 blocs, sans photos) | non montrée au salon |
+| 21/12/2026 | v2 : + photos du salon, navigation, galerie + lightbox, équipe, horaires du jour | `SITE/v2/` · 320/390/1440 px : 0 débordement, 0 erreur · non montrée au salon |
