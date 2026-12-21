@@ -1,0 +1,5 @@
+# Cloudflare Pages : déploiement en ligne de commande (facultatif, le glisser-déposer du zip suffit)
+# npx wrangler pages deploy . --project-name page-blanche-il4n
+name = "page-blanche-il4n"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-01"

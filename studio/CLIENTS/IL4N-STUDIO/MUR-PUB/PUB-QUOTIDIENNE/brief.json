@@ -1,0 +1,139 @@
+{
+ "client": "IL4N STUDIO",
+ "source": "Décisions d'Ilan du 20/12/2026 (prix, 12 mois, post quotidien, aperçu avant paiement) et page PAGE-BLANCHE-WEB/index.html",
+ "fictif": false,
+ "activite": "Graphiste",
+ "theme": "nuit",
+ "logo": "../../LOGO/il4n_logo_blanc.png",
+ "contact": {
+  "insta": "@il4n_Studio"
+ },
+ "formats": [
+  "post",
+  "story",
+  "carre"
+ ],
+ "posts": [
+  {
+   "modele": "choc",
+   "sur_titre": "La Page Blanche",
+   "titre": "Votre logo *ici*",
+   "texte": "Un clic sur votre logo ouvre votre site ou votre Instagram.",
+   "cta": "Dès 10 € par an · lien en bio"
+  },
+  {
+   "modele": "choc",
+   "sur_titre": "La Page Blanche",
+   "titre": "41 cases, *4* tailles",
+   "texte": "Bandeau, Grand, Moyen, Petit. Laquelle serait la vôtre ?",
+   "cta": "Lien en bio"
+  },
+  {
+   "modele": "offre",
+   "offre": "190 €",
+   "offre_sous": "par an",
+   "titre": "Le *Bandeau*",
+   "conditions": "La plus grande case, en haut de la page. Un seul annonceur.",
+   "cta": "Lien en bio"
+  },
+  {
+   "modele": "choc",
+   "sur_titre": "Pas de logo ?",
+   "titre": "Je le *crée*",
+   "texte": "il4n Studio, graphiste à Sarrians. Sur devis.",
+   "cta": "Message en privé"
+  },
+  {
+   "modele": "offre",
+   "offre": "10 €",
+   "offre_sous": "par an",
+   "titre": "Le *Petit*",
+   "conditions": "Moins d’1 € par mois pour votre logo sur la page.",
+   "cta": "Lien en bio"
+  },
+  {
+   "modele": "choc",
+   "sur_titre": "Commerçants de Sarrians",
+   "titre": "Où mettriez-vous *votre* logo ?",
+   "texte": "Répondez en commentaire.",
+   "cta": ""
+  },
+  {
+   "modele": "liste",
+   "titre": "Comment ça *marche*",
+   "items": [
+    {
+     "nom": "1. Vous choisissez",
+     "detail": "Une case libre sur la page"
+    },
+    {
+     "nom": "2. Vous validez",
+     "detail": "Je prépare l’aperçu de votre logo"
+    },
+    {
+     "nom": "3. Vous payez",
+     "detail": "Seulement après votre accord"
+    }
+   ],
+   "note": "12 mois d’affichage · prix nets, TVA non applicable"
+  },
+  {
+   "modele": "offre",
+   "offre": "40 €",
+   "offre_sous": "par an",
+   "titre": "Le *Moyen*",
+   "conditions": "Soit 3,33 € par mois. 8 cases disponibles à l’origine.",
+   "cta": "Lien en bio"
+  },
+  {
+   "modele": "offre",
+   "offre": "100 €",
+   "offre_sous": "par an",
+   "titre": "Le *Grand*",
+   "conditions": "Soit 8,33 € par mois. Seulement 2 Grands sur la page.",
+   "cta": "Lien en bio"
+  },
+  {
+   "modele": "choc",
+   "sur_titre": "Zéro risque",
+   "titre": "D’abord *voir*",
+   "texte": "Vous ne payez qu’après avoir validé l’aperçu de votre logo.",
+   "cta": "Lien en bio"
+  },
+  {
+   "modele": "info",
+   "icone": "calendrier",
+   "sur_titre": "Un seul paiement par an",
+   "titre": "12 mois d’*affichage*",
+   "texte": "Pas d’abonnement caché. Prix de lancement garanti à votre premier renouvellement."
+  },
+  {
+   "modele": "choc",
+   "sur_titre": "La Page Blanche",
+   "titre": "Un clic, *chez vous*",
+   "texte": "Votre logo ouvre votre site ou votre Instagram.",
+   "cta": "Lien en bio"
+  },
+  {
+   "modele": "choc",
+   "sur_titre": "Promis, sans blabla",
+   "titre": "Zéro *promesse* en l’air",
+   "texte": "Pas de nombre de visites promis. Un post chaque jour, votre logo visible 12 mois.",
+   "cta": "Lien en bio"
+  },
+  {
+   "modele": "choc",
+   "sur_titre": "La Page Blanche",
+   "titre": "Commerces de *Sarrians*",
+   "texte": "Restauration, beauté, artisans, boutiques : votre logo a sa place.",
+   "cta": "Lien en bio"
+  }
+ ],
+ "ville": "Sarrians",
+ "hashtags": [
+  "#Sarrians",
+  "#CommerceLocal",
+  "#Vaucluse",
+  "#il4nStudio"
+ ]
+}
