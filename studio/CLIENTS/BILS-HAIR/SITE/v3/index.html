@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bil's Hair, barbier à Avignon</title>
+<meta name="description" content="Bil's Hair, coiffure masculine et barbe au 36 rue des Fourbisseurs à Avignon. Du lundi au samedi, 9 h à 19 h. Tarifs et réservation en ligne.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#08080b">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HairSalon","name":"Bil's Hair","address":{"@type":"PostalAddress","streetAddress":"36 rue des Fourbisseurs","postalCode":"84000","addressLocality":"Avignon","addressCountry":"FR"},"openingHours":"Mo-Sa 09:00-19:00","url":"https://www.planity.com/bilhair-84000-avignon"}
+</script>
+<style>
+@font-face{font-family:Antonio;font-weight:700;font-display:swap;src:url(fonts/antonio-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-weight:400;font-display:swap;src:url(fonts/figtree-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-weight:600;font-display:swap;src:url(fonts/figtree-latin-600-normal.woff2) format("woff2")}
+:root{color-scheme:light;--noir:#08080b;--mur:#d9d1c8;--blanc:#fbfaf8;--noyer:#5d3723;--ivoire:#f1ece8;--gris:#5b534d;
+--g:max(5vw,18px,(100vw - 1240px)/2,env(safe-area-inset-left,0px));--d:max(5vw,18px,(100vw - 1240px)/2,env(safe-area-inset-right,0px))}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--blanc);color:var(--noir);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Antonio,"Arial Narrow",sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(36px,5vw,60px)}
+p{margin:0}a{color:inherit}
+:focus-visible{outline:3px solid #b9784f;outline-offset:3px}
+.band{padding:clamp(56px,8vw,112px) var(--d) clamp(56px,8vw,112px) var(--g)}
+.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:4px;background:var(--noir);color:var(--ivoire);font-weight:600;text-decoration:none;transition:background .15s,color .15s}
+.btn:hover{background:var(--noyer)}
+.btn.clair{background:var(--ivoire);color:var(--noir)}.btn.clair:hover{background:#fff}
+.btn.vide{background:none;color:var(--ivoire);box-shadow:inset 0 0 0 1.5px #ffffff70}.btn.vide:hover{background:#ffffff1c}
+
+header{position:sticky;top:0;z-index:5;background:var(--noir);color:var(--ivoire);display:flex;align-items:center;gap:28px;padding:10px var(--d) 10px var(--g)}
+header>a:first-child{font:700 26px/1 Antonio,sans-serif;text-decoration:none;margin-right:auto;text-transform:uppercase;padding-block:9px;white-space:nowrap}
+nav{display:flex;gap:4px}
+nav a{padding:10px 14px;text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+header .btn{min-height:44px;padding:0 20px}
+
+.hero{background:var(--noir);color:var(--ivoire);display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);min-height:min(780px,calc(100svh - 64px))}
+.hero>div{padding:16px 4vw 48px var(--g);display:flex;flex-direction:column;justify-content:center}
+.logo{width:min(100%,470px);margin:0 0 8px -3%;-webkit-mask:radial-gradient(closest-side,#000 72%,#0000);mask:radial-gradient(closest-side,#000 72%,#0000)}
+h1{font-size:clamp(34px,3.7vw,52px)}
+.hero p{margin-top:14px;max-width:40ch;color:#cfc8c2}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero>img{width:100%;height:100%;object-fit:cover;object-position:46% 50%}
+#etat{font-weight:600;color:var(--ivoire)}
+#etat::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:10px;background:#8b827b}
+#etat.o::before{background:#58c27d}
+
+#tarifs .tete{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:40px}
+.tete p{max-width:44ch;color:var(--gris)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(32px,6vw,88px)}
+h3{font-size:27px;margin-bottom:6px}
+ul{list-style:none;margin:0;padding:0}
+.prix li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;align-items:center;padding:16px 0;border-top:1px solid #cfc6bd}
+.prix b{font-weight:600;font-size:18px}.prix small{grid-column:1;font-size:15px;color:var(--gris)}
+.prix span{grid-area:1/2/span 2;font:700 34px/1 Antonio,sans-serif;color:var(--noyer);white-space:nowrap}
+.prix .mot{font:600 16px/1.3 Figtree,sans-serif}
+.fin{margin-top:40px}
+
+.lieu{background:var(--mur);display:grid;grid-template-columns:minmax(0,58fr) minmax(0,42fr)}
+.lieu>img{width:100%;height:100%;min-height:560px;object-fit:cover}
+.lieu>div{padding:clamp(48px,6vw,96px) var(--d) clamp(48px,6vw,96px) clamp(24px,5vw,80px);display:flex;flex-direction:column;justify-content:center;gap:20px}
+.lieu p{max-width:44ch}
+.equipe{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;border-top:1.5px solid #a89a8d;padding-top:22px;margin-top:8px}
+.equipe b{display:block;font:700 34px/1.15 Antonio,sans-serif}
+
+.avis{background:var(--noyer);color:var(--ivoire)}
+.avis .in{display:flex;flex-wrap:wrap;align-items:center;gap:20px 48px}
+.avis strong{font:700 clamp(84px,12vw,150px)/1 Antonio,sans-serif}
+.avis p{flex:1 1 280px;font-size:20px;max-width:34ch}
+
+.acces{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px clamp(32px,6vw,88px)}
+address{font:700 clamp(28px,3.2vw,42px)/1.2 Antonio,sans-serif;margin:22px 0 28px}
+.h li{display:flex;justify-content:space-between;padding:11px 14px;border-bottom:1px solid #ded7cf}
+.h .j{background:var(--noir);color:var(--ivoire);font-weight:600;border-radius:4px;border-color:#0000}
+.note{font-size:15px;color:var(--gris);margin-top:14px}
+
+footer{background:var(--noir);color:#b9b1ab;font-size:15px;padding:36px var(--d) 40px var(--g)}
+footer .in{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between}
+.bas{display:none}
+@media(max-width:820px){
+ nav{display:none}
+ .hero,.lieu,.cols,.acces{grid-template-columns:minmax(0,1fr)}
+ .hero{min-height:0}.hero>div{padding:0 var(--d) 32px var(--g)}
+ .logo{width:min(82%,340px);margin:0 auto}
+ .hero .act{display:none}
+ .hero>img{aspect-ratio:4/3;height:auto}
+ .lieu>img{min-height:0;aspect-ratio:4/3}.lieu>div{padding-left:var(--g)}
+ header .btn{display:none}header{padding-block:6px}
+ .bas{display:grid;grid-template-columns:3fr 2fr;gap:10px;position:fixed;inset:auto 0 0;z-index:6;background:var(--noir);padding:10px var(--d) calc(10px + env(safe-area-inset-bottom,0px)) var(--g)}
+ .bas .btn{padding:0 10px}
+ footer{padding-bottom:calc(110px + env(safe-area-inset-bottom,0px))}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header>
+ <a href="#haut">Bil’s Hair</a>
+ <nav aria-label="Menu"><a href="#tarifs">Tarifs</a><a href="#salon">Le salon</a><a href="#acces">Horaires et accès</a></nav>
+ <a class="btn clair" href="https://www.planity.com/bilhair-84000-avignon" target="_blank" rel="noopener">Réserver</a>
+</header>
+<main id="haut">
+<section class="hero">
+ <div>
+  <img class="logo" src="images/logo-800.webp" width="800" height="533" alt="Logo Bil's Hair, coiffure masculine">
+  <h1>Coupe et barbe, rue des Fourbisseurs à Avignon</h1>
+  <p>Coupe, coiffage et shampooing : 25 €. Vous réservez en ligne et vous payez sur place.</p>
+  <p id="etat">Lundi au samedi, 9 h à 19 h</p>
+  <div class="act"><a class="btn clair" href="https://www.planity.com/bilhair-84000-avignon" target="_blank" rel="noopener">Réserver sur Planity</a><a class="btn vide" href="#tarifs">Voir les tarifs</a></div>
+ </div>
+ <img src="images/salon-1-1600.webp" srcset="images/salon-1-800.webp 800w,images/salon-1-1600.webp 1600w" sizes="(max-width:820px) 100vw,54vw" width="1600" height="1200" alt="Le salon : deux fauteuils de barbier en cuir noir, le comptoir en bois et l'enseigne Bil's Hair au mur" fetchpriority="high">
+</section>
+
+<section class="band" id="tarifs"><div class="in">
+ <div class="tete"><h2>Tarifs</h2><p>Choisissez votre prestation, puis votre créneau sur Planity, de jour comme de nuit. La confirmation est immédiate.</p></div>
+ <div class="cols">
+  <div><h3>Coupe</h3><ul class="prix">
+   <li><b>Coupe, coiffage et shampooing</b><small>30 min</small><span>25 €</span></li>
+   <li><b>Coupe, coiffage et barbe</b><small>1 h</small><span>30 €</span></li>
+   <li><b>Coupe homme</b><small>45 min</small><span>20 €</span></li>
+   <li><b>Offre étudiant</b><small>30 min, 1 mois de repousse maximum</small><span>20 €</span></li>
+   <li><b>Enfant de moins de 10 ans</b><small>30 min</small><span>17 €</span></li>
+  </ul></div>
+  <div><h3>Barbe, rasage et couleur</h3><ul class="prix">
+   <li><b>Taille de barbe et traçage</b><span>15 €</span></li>
+   <li><b>Rasage à l’ancienne</b><span>20 €</span></li>
+   <li><b>Rasage de tête et taille de barbe</b><small>1 h</small><span>20 €</span></li>
+   <li><b>Teinture de barbe</b><span class="mot">Prix au salon</span></li>
+   <li><b>Coloration ou permanente</b><span class="mot">Sur devis</span></li>
+  </ul></div>
+ </div>
+ <a class="btn fin" href="https://www.planity.com/bilhair-84000-avignon" target="_blank" rel="noopener">Choisir mon créneau</a>
+</div></section>
+
+<section class="lieu" id="salon">
+ <img src="images/salon-2-1600.webp" srcset="images/salon-2-800.webp 800w,images/salon-2-1600.webp 1600w" sizes="(max-width:820px) 100vw,58vw" width="1600" height="1200" loading="lazy" alt="Vue du salon vers la rue : coin d'attente, plans de travail en bois et fauteuils de barbier">
+ <div>
+  <h2>Un salon ouvert sur la rue</h2>
+  <p>Des fauteuils de barbier Belmont, des plans de travail en bois sombre et un coin pour patienter, au cœur du centre d’Avignon.</p>
+  <div class="equipe"><p><b>Bilal</b>Barbier</p><p><b>Sasha</b>Apprenti coiffeur</p></div>
+ </div>
+</section>
+
+<section class="band avis"><div class="in">
+ <strong>4,9/5</strong><p>La note de Bil’s Hair sur Planity, pour 100 avis relevés le 21 décembre 2026.</p>
+ <a class="btn clair" href="https://www.planity.com/bilhair-84000-avignon" target="_blank" rel="noopener">Lire les avis</a>
+</div></section>
+
+<section class="band" id="acces"><div class="in acces">
+ <div><h2>Venir au salon</h2><address>36 rue des Fourbisseurs<br>84000 Avignon</address>
+ <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Bil%27s+Hair+36+rue+des+Fourbisseurs+84000+Avignon" target="_blank" rel="noopener">Ouvrir l’itinéraire</a></div>
+ <div><h3>Horaires</h3><ul class="h" id="h">
+  <li data-j="1"><span>Lundi</span><span>9 h à 19 h</span></li><li data-j="2"><span>Mardi</span><span>9 h à 19 h</span></li><li data-j="3"><span>Mercredi</span><span>9 h à 19 h</span></li><li data-j="4"><span>Jeudi</span><span>9 h à 19 h</span></li><li data-j="5"><span>Vendredi</span><span>9 h à 19 h</span></li><li data-j="6"><span>Samedi</span><span>9 h à 19 h</span></li><li data-j="0"><span>Dimanche</span><span>Fermé</span></li>
+ </ul><p class="note">Jours fériés : vérifiez les créneaux sur Planity.</p></div>
+</div></section>
+</main>
+<footer><div class="in"><span>Bil’s Hair, coiffure masculine, 36 rue des Fourbisseurs, 84000 Avignon</span><span>Maquette il4n Studio, non publiée</span></div></footer>
+<div class="bas"><a class="btn clair" href="https://www.planity.com/bilhair-84000-avignon" target="_blank" rel="noopener">Réserver</a><a class="btn vide" href="#acces">Accès</a></div>
+<script>
+{
+ // Jour et heure à Avignon, quel que soit le fuseau du visiteur. Hors ligne ou sans JS, les horaires restent affichés.
+ const maj = () => {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',weekday:'short',hour:'2-digit',day:'2-digit',month:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+  const j = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), h = +p.hour, e = document.getElementById('etat');
+  document.querySelectorAll('#h li').forEach(l => l.classList.toggle('j', +l.dataset.j === j));
+  const ferie = ['01/01','01/05','08/05','14/07','15/08','01/11','11/11','25/12'].includes(p.day + '/' + p.month);
+  const o = !ferie && j && h >= 9 && h < 19;
+  e.classList.toggle('o', !!o);
+  e.textContent = ferie ? 'Jour férié : voir les créneaux sur Planity' : o ? 'Ouvert jusqu’à 19 h' : j && h < 9 ? 'Ouvre à 9 h' : j === 6 || !j ? (j ? 'Fermé, ouvre lundi à 9 h' : 'Fermé, ouvre demain à 9 h') : 'Fermé, ouvre demain à 9 h';
+ };
+ maj(); setInterval(maj, 60000);
+}
+</script>
+</body>
+</html>
