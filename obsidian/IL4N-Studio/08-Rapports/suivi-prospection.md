@@ -21,6 +21,7 @@ Ton tableau de bord envoie déjà tout seul : **mail 1** → **relance J+7** («
 | **Le terrassier** (RDV) | Gestion du site | RDV à fixer à partir du 17/12 | Envoyer le SMS de `dossiers/rdv-site-prospect/05-message-fixer-rdv.md` |
 
 ## 🚫 Ne plus jamais contacter (refus ou « stop »)
+- Mo's Carrosserie (Belley) : « Je ne suis pas intéressé » le 21/12 (mail).
 Pink Rabbit Event · Amarigot Traiteur · The Square Studio · Pâtisserie Peyrerol (Vaison) · Camille Créart · Au P'tit Sorgues · Back Bay (Nantes) · La Rôtisserie de la Mer · Bourgeon · Le Bœuf d'Argent · Les Nuances de Céline · Selva · Mont-Saint-Michel Shop (Aux 3 Croissants) · Restaurant Moon · La Komu.
 > À recopier dans le tableau de bord (statut « stop ») si ce n'est pas déjà fait.
 
@@ -71,3 +72,8 @@ Pink Rabbit Event · Amarigot Traiteur · The Square Studio · Pâtisserie Peyre
 - Mails partis 17/12 (Gmail, pas la routine) : relances J+3 à 5 prospects (maisonprovencio, mydogcarpentras, belkasadoui, audroledoiseau, christophevalentin1) ; **belkasadoui, audroledoiseau et christophevalentin1 ont reçu la relance en double**. Réponses de prospects : aucune. Stop : aucun.
 - Buffer : aujourd'hui 8h24 affiche 39 € (Facebook) ; 10h deux posts « fiche Google + kit 17 € » (Facebook + LinkedIn, vidéo), créés le 17/12 à 21h55, non validés dans nos notes. Pas de nouveau brouillon (déjà 3 posts aujourd'hui). Instagram toujours déconnecté.
 - Appels : jour-06 = Buxerolles (86), hors Vaucluse.
+
+## Machine du matin — 2026-12-22
+- Mails partis 21/12 (par Ilan) : ~22 prospects, dont des carrosseries/artisans de l'Ain et du Rhône (Belley, Lyon) : hors Vaucluse. **Refus :** Mo's Carrosserie (ajouté à « Ne plus jamais contacter »). **Piste chaude : La Fabrique (barbier, Lyon)** : OK pour l'aperçu le 21/12, Ilan a déjà répondu à 21h55 avec l'aperçu, 290 € et option 100 €/an. Relance à la main possible à partir du 26/12 (une seule fois). Échec de livraison : afrex@free.fr → appel seulement.
+- Buffer : aujourd'hui 3 posts programmés (8h LinkedIn + Facebook « Facebook/site 290 € », 9h checklist fiche Google, 17h30 menu 39 €), tous créés les 17 et 21/12, non validés dans nos notes. Pas de nouveau brouillon. Brouillons du 02/12 « Pack Artisan 129 € » : prix absent du site, à ne pas publier sans accord. Instagram toujours déconnecté. Crédits Buffer : 0.
+- Appels (mardi, boulangeries/boutiques) : liste du jour = `jour-extra-2026-12-19-vaucluse.md` n°6 à 10 (jour-07 du carnet = Brest/Toulouse, hors Vaucluse).

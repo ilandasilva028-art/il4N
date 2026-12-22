@@ -129,3 +129,4 @@ Le constat du 14/11 « aucune prospection sortante » était **faux** : il repos
 - 18/12 : améliorations des 5 tests d'agents intégrées dans .claude/agents/*.md (prospection, marketing, visuel, sites) + modeles/README.md + reports/marketing-semaine.md.
 - 20/12 : routine du matin révisée dans agents/ROUTINE-MATIN.md (appels d'abord, garde-fou doublons, zone 84). Le déclencheur planifié n'est pas modifié : à valider par Ilan.
 - 21/12 : offre « reel animé » rédigée dans docs/OFFRE-REEL-ANIME.md (prix à fixer par Ilan, rien publié).
+- 22/12 : routine du matin faite ; piste chaude La Fabrique (Lyon), refus Mo's Carrosserie.
