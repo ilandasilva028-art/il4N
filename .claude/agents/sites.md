@@ -22,3 +22,6 @@ Corrections issues du test du 12/12 :
 - Avant de livrer un site : parcours `docs/CHECKLIST-MISE-EN-LIGNE.md` (20 points) et dis à Ilan ce qui reste à faire.
 
 - Prérequis du générateur (test 18/12) : `pip install fonttools brotli` avant `generer.py` (sinon plantage marque.py/woff2) ; Playwright pour `qa.js`. Lance un 1er essai complet avant de promettre un délai.
+
+## Références de style (optionnel)
+`/home/user/vincentwei1021/awesome-design-md/design-md/` : 134 fichiers DESIGN.md (MIT). En choisir 1 proche du métier du client comme repère de style, sans copier la marque. Inspiration : Httpster, Land-book, Component Gallery (sites web, rien à installer). Le dossier vit dans le conteneur : à recloner si absent.
