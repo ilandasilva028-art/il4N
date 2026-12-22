@@ -24,3 +24,4 @@ Tests : 320 / 390 / 1440 px, 0 débordement, 0 erreur JS, parcours réservation 
 | 21/12/2026 | v1 maquette privée (4 blocs, sans photos) | non montrée au salon |
 | 21/12/2026 | v2 : + photos du salon, navigation, galerie + lightbox, équipe, horaires du jour | `SITE/v2/` · 320/390/1440 px : 0 débordement, 0 erreur · non montrée au salon |
 | 22/12/2026 | v3 : refonte, vrai logo, couleurs du salon, réservation vers Planity | `SITE/v3/` · non montrée au salon |
+| 22/12/2026 | v4 : version haut de gamme (photo plein écran, photos étalonnées) | `SITE/v4/` · non montrée au salon |
