@@ -7,3 +7,6 @@ Dossier **complet** : à déposer en entier sur Netlify (Deploys > glisser-dépo
 - Retour arrière : Netlify > Deploys > ancien déploiement > Publish deploy.
 - Couleurs : ajouter `&encre=2` ou `&encre=3` au lien. Chaque demande de devis contient le lien de l'aperçu du client (`apercu`).
 - La rue (`#rue`) : les étiquettes ajoutent à la commande ; leurs prix sont dans `index.html` (`data-prix`, `data-promo`).
+- Identité : noir #111018, crème #fffdf8, doré #d6a96a (couleurs du logo), violet #674acc pour les boutons. Le point doré du logo termine les grands titres (`<i class="pt">`).
+- Partie `#ilan` : pas de photo pour l'instant (à fournir par Ilan). L'avis LuZo Head Spa vient de sa capture Google ; vérifier qu'il est toujours en ligne avant la mise en ligne.
+- `il4n.vcf` : fiche contact à enregistrer. `404.html` : page introuvable. La rue passe toute seule en version soir de 18 h à 7 h.

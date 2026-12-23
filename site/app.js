@@ -101,7 +101,7 @@ $$('button[data-nom]').forEach(b=>{b.dataset.txt=b.textContent;
    bon.set(n,b.dataset.prix?+(promo&&b.dataset.promo||b.dataset.prix):null)}
   compter()})});
 function compter(){
- $$('.etiq').forEach(b=>b.setAttribute('aria-pressed',bon.has(b.dataset.nom)));
+ $$('button.etiq').forEach(b=>b.setAttribute('aria-pressed',bon.has(b.dataset.nom)));
  $$('.add').forEach(b=>{const o=bon.has(b.dataset.nom);b.setAttribute('aria-pressed',o);b.textContent=o?'Retirer':b.dataset.txt;b.setAttribute('aria-label',b.textContent+' : '+b.dataset.nom)});
  const t=[...bon.values()].reduce((a,p)=>a+(p||0),0),dv=[...bon.values()].includes(null);
  const total=euros(t)+(dv?' + devis':'');
@@ -117,6 +117,11 @@ compter();
 
 /* Le bouton flottant s'efface quand le bon ou le formulaire est à l'écran */
 const vus=new Set(),guet=new IntersectionObserver(v=>{v.forEach(e=>e.isIntersecting?vus.add(e.target):vus.delete(e.target));$('.flot').style.visibility=vus.size?'hidden':''});guet.observe($('.bon'));guet.observe($('#contact'));
+/* Le point du logo tombe à sa place */
+const geant=$('.geant');geant.classList.add('arme');new IntersectionObserver((v,o)=>v.forEach(e=>{if(e.isIntersecting){geant.classList.add('tombe');o.disconnect()}}),{threshold:.45}).observe(geant);
+/* Le soir, la rue s'allume toute seule */
+{const h=new Date().getHours();if(h>=18||h<7)$('[data-h=soir]').click()}
+
 /* Le tampon frappe quand on arrive dessus */
 const tampon=$('.tampon');new IntersectionObserver((v,o)=>v.forEach(e=>{if(e.isIntersecting){tampon.classList.add('frappe');o.disconnect()}}),{threshold:.6}).observe(tampon);
 

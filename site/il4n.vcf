@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Da Silva;Ilan;;;
+FN:Ilan Da Silva
+ORG:il4n Studio
+TITLE:Graphiste et sites internet
+TEL;TYPE=CELL,VOICE:+33610557125
+EMAIL;TYPE=INTERNET:ilandasilva028@gmail.com
+URL:https://il4nstudio.netlify.app/
+ADR;TYPE=WORK:;;;Sarrians;;84260;France
+END:VCARD
