@@ -1,0 +1,41 @@
+# TikTok « Toi contre toi » : la niche et la méthode
+
+Niche : bonshommes animés, en français, sans voix, sur nos choix et nos émotions. Deux personnages à nous : **BLEU** et **ORANGE** (avec des yeux).
+Tout est calculé par le code : 0 €, aucune image, musique originale.
+
+## Ce que disent les données (relevé vidIQ du 23/12/2026)
+| Compte | Ce qui a marché | Ce qui a raté |
+|---|---|---|
+| @roadmillionaire_ (FR, 19,5 k) **= modèle principal** | 2,4 M et 1,2 M : 15-17 s, muet, émotion, « identifie-le en commentaire », « Partie 2 » | ses vidéos de 62 s : 1,5 k à 5 k |
+| @drleonkessel (106 k) | 5,6 M, 3,8 M, 1,6 M (FR) : une métaphore, 2 phrases courtes, 22-26 s | |
+| @neuronvisuals (166 k) | 16,4 M (procrastination, 14 s), 3,7 M (12 s) | 6 vidéos/jour + même son + même hashtag depuis le 22/12 : ~200 vues |
+| @velarren (1,1 k) | 1,4 M et 715 k : réveil, le 6 ou le 9 | sujets sans enjeu (thé, poubelle, cinéma) : 1 k à 11 k |
+| @footballvintage49 (FR, 20 k) | 721 k : talentueux contre travailleur, « t'es lequel ? » | |
+
+Ce sont des corrélations, pas des preuves : on teste, on mesure.
+
+## Règles d'une vidéo
+1. **13 à 17 s**, muette, compréhensible sans le son. Action dès l'image 0, titre lisible tout de suite.
+2. **Une seule métaphore physique** (feu, sac, batterie, escalier), sur un sujet qui touche tout le monde : effort, amitié, famille, amour, regard des autres, temps.
+3. Un compteur qui avance (date, heure, %, distance) : il donne envie d'attendre la fin.
+4. Retournement ou réconfort vers 70 %, puis phrase de fin ≤ 8 mots et **une** question facile (« Bleu ou orange ? », « Écris son prénom »).
+5. Zones sûres : rien d'utile au-dessus de y=140 ni sous y=1440 ; texte entre x=50 et x=1030, plutôt < 930 sous y=850.
+6. **1 vidéo par jour, pas plus.** 3 à 4 hashtags liés au sujet, jamais le même bloc partout.
+7. On reprend la **mécanique**, jamais l'idée, le dessin, le texte ou le nom d'un autre. Pas de statistique inventée, pas de sujet santé/suicide.
+8. Une vidéo qui dépasse 5× la médiane du compte → sa « Partie 2 » dans les 48 h.
+
+## Fabriquer
+`tiktok/videos/NN-nom/scene.js` (partir de la plus proche), puis depuis `tiktok/moteur/`, avec `NODE_PATH=$(npm root -g)` :
+- `node rendre.cjs ../videos/NN-nom --planche` → 15 images à regarder (4 s) ;
+- `node rendre.cjs ../videos/NN-nom` → `final.mp4` 1080×1920 60 i/s, −14 LUFS + `couverture.png` (~1 min).
+Musique : `ambiance.style:'piano'` pour l'émotion, sinon électro. `final.mp4` n'est pas versionné : le relancer s'il manque.
+Contrôle : personnage coupé ? texte superposé ? yeux du bon côté ? 1re image forte ? fin lisible ≥ 2 s ?
+Ne jamais utiliser `ctx.filter='blur'` par objet (rendu 7× plus lent) : utiliser `E.doux`.
+
+## Publier
+Outil : vidIQ (gratuit pour TikTok). `vidiq_social_account_list` → `vidiq_video_upload` (localFile) → `vidiq_social_post_draft_create` → **OK d'Ilan sur la vidéo du jour** → `vidiq_social_post_publish`.
+Visibilité, commentaires et accord musique : choix d'Ilan, à noter ici → `(à confirmer)`.
+Heure de départ à tester : 18 h 30. Crédits vidIQ : 150/mois, lire ses propres stats d'abord ; veille concurrents 1 fois par semaine (≤ 30 crédits).
+
+## Argent
+Programme de récompenses TikTok : vidéos **> 1 min**, 10 000 abonnés, 100 000 vues sur 30 jours (selon des guides tiers, à vérifier dans TikTok Studio). Donc : d'abord grandir avec du 15 s, tester la minute seulement ensuite.
