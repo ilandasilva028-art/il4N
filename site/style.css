@@ -229,6 +229,21 @@ footer .pause{border:2px solid #ffffff59}
 .flot{position:fixed;right:24px;bottom:24px;z-index:25;background:var(--jaune);color:var(--ink);font-weight:800;text-decoration:none;padding:16px 24px;border-radius:6px;box-shadow:0 6px 24px #11101859}
 @media(max-width:860px){.flot{display:none}.rue .tete{grid-template-columns:1fr}.etiq{font-size:14px;padding:4px 10px 4px 22px;gap:5px}.etiq::before{left:8px}}
 
+/* petits dessins aux couleurs du visiteur */
+.dessin,.pile{display:block;height:auto;overflow:visible}.om{fill:#11101826}
+.dessin{width:92px;transition:transform .3s var(--out)}
+.pile{width:min(100%,104px);margin-bottom:12px;transition:transform .3s var(--out)}
+@media(hover:hover){.unites li:hover .dessin,th:hover .pile{transform:rotate(-3deg) scale(1.1)}}
+.et{width:74px;height:74px}
+.bat li{display:grid;grid-template-columns:74px minmax(0,1fr);column-gap:22px}.bat li .et{grid-row:1/3}.bat li h3{align-self:end}
+.ventoux{display:block;width:100%;height:clamp(150px,19vw,330px);background:var(--cb,var(--ink));transition:background-color .5s}
+.v0{fill:color-mix(in srgb,var(--cb,#111018),#fff 78%)}.v1{fill:color-mix(in srgb,var(--cb,#111018),#111018 26%)}.v2{fill:color-mix(in srgb,var(--cb,#111018),#111018 48%)}.v3{fill:color-mix(in srgb,var(--cb,#111018),#111018 74%)}.v4{fill:#111018}
+.lum{fill:#ffc42e}.rangs{fill:none;stroke:#d6a96a;stroke-width:2;opacity:.55}
+.lame{transform-origin:0 0}.vivant .lame{animation:couper 2.6s ease-in-out infinite}.vivant .lame.b{animation-name:couperb}@keyframes couper{0%,60%,100%{transform:rotate(-15deg)}70%,88%{transform:none}79%{transform:rotate(-15deg)}}@keyframes couperb{0%,60%,100%{transform:rotate(15deg)}70%,88%{transform:none}79%{transform:rotate(15deg)}}
+.lame{transform:rotate(-15deg)}.lame.b{transform:rotate(15deg)}
+.titulaire{color:var(--gris);font-size:16px;margin:-8px 0 14px;padding-bottom:12px;border-bottom:2px dashed #cfc3ad;overflow-wrap:anywhere}
+.impr-tete{display:none}
+
 /* prix */
 .prix{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:clamp(28px,4vw,60px);align-items:start}
 .bloc{margin-bottom:64px}.bloc:last-child{margin-bottom:0}
@@ -254,7 +269,7 @@ tbody th{font-weight:500;color:var(--gris)}
 tbody td{font-weight:650}
 .conseil{background:var(--lilas)}
 .conseil small{display:block;font-weight:650;font-size:14px;color:var(--deep)}
-.unites li{display:grid;grid-template-columns:minmax(0,1fr) auto 118px;gap:20px;align-items:center;padding-block:14px;border-bottom:1px solid var(--trait)}
+.unites li{display:grid;grid-template-columns:92px minmax(0,1fr) auto 118px;gap:20px;align-items:center;padding-block:14px;border-bottom:1px solid var(--trait)}
 .unites li:first-child{border-top:3px solid var(--ink)}
 .unites b{font-weight:750;font-size:1.12rem;display:block}.unites span{color:var(--gris);font-size:16px;line-height:1.35}
 .unites .montant{font-size:1.8rem;color:var(--ink)}
@@ -399,10 +414,20 @@ footer a{padding:8px 0;text-underline-offset:4px}footer p{width:100%;color:#bdb6
  th,td{padding:10px 7px;font-size:14.5px;hyphens:auto}
  table th:first-child{padding-left:0}thead .montant{font-size:1.6rem}thead .montant s{display:block;margin:0 0 4px;font-size:.6em}
  thead .add{padding:6px 4px;width:100%;font-size:14.5px}
- .unites li{grid-template-columns:minmax(0,1fr) auto 88px;gap:12px}.unites .add{padding:6px 4px;font-size:15px}.unites .montant{font-size:1.5rem}.unites .dv{font-size:1rem}
+ .unites li{grid-template-columns:58px minmax(0,1fr) auto;gap:6px 14px}.dessin{width:58px;grid-row:1/3}.unites .add{grid-column:2/-1;justify-self:start;width:auto;padding-inline:18px}.unites .add{padding:6px 18px;font-size:15px}.unites .montant{font-size:1.5rem}.unites .dv{font-size:1rem}
  .exemples{grid-template-columns:minmax(0,1fr);gap:40px}.exemples figure:first-child{grid-column:auto}
  .exemples figure:last-child>button{overflow-x:auto;scrollbar-width:none}.exemples figure:last-child img{width:250%;max-width:none}
  .contact form>.demi{grid-column:1/-1}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media(max-width:350px){.duo .kit{grid-template-columns:1fr}.duo .montant{font-size:1.5rem}}
+
+/* sur papier : la feuille de prix, ou seulement le bon */
+@media print{
+ @page{margin:16mm}
+ body{background:#fff;color:#111}body>*:not(main),main>*:not(#offres),#offres .debut,#offres .btn,#offres .preuve,#offres .add,.imprimer,.pile,.voyageur{display:none!important}
+ #offres{padding:0;background:#fff}.prix{display:block}.site,.site>div+div,.bon{background:none;border:1px solid #111}.bon{position:static;mask:none;-webkit-mask:none;margin-top:24px;break-inside:avoid}.bloc{margin-bottom:24px}.unites li,tr{break-inside:avoid}.unites li{grid-template-columns:92px minmax(0,1fr) auto}
+ *{print-color-adjust:exact;-webkit-print-color-adjust:exact;animation:none!important}
+ .impr-tete{display:block;font-weight:700;margin-bottom:14px}
+ .que-bon .tete,.que-bon .prix>div{display:none}.que-bon .bon{margin:0;border:0;padding:0;font-size:14pt}
+}

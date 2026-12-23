@@ -36,6 +36,20 @@ const ENCRES={
 /* ---------- L'affiche géante : un grand dessin par métier, le nom d'un bord à l'autre ---------- */
 const poisson=(x,y,k,r,s=1)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${k*s} ${k})"><path d="M190 14l28-22 28 26zM200 104l22 20 18-24z" fill="#ffc42e"/><path d="M0 58C46 8 220-6 338 48L416 8c-14 30-16 62 4 98L336 70C230 116 60 112 0 58z" fill="#fff3dc"/><path d="M0 58C46 8 220-6 338 48l78-40c-7 15-11 32-10 48L330 58C230 46 110 44 0 58z" fill="#ffc42e"/>${rond(7,i=>`<circle cx="${112+i*31}" cy="${29+Math.abs(i-2)*1.8}" r="4.6" fill="#3a1009"/>`)}<g fill="none" stroke="#3a1009" stroke-width="3.4" stroke-linecap="round">${rond(6,i=>`<path d="M${110+i*34} ${64-(i%2)*4}q13 13 0 26"/>`)}<path d="M82 27c18 20 18 46 2 68M4 62q16 8 30 6"/></g><circle cx="44" cy="50" r="13" fill="#fff"/><circle class="oeil" cx="45" cy="50" r="7" fill="#3a1009"/></g>`;
 const rondelle=(x,y,r)=>`<g transform="translate(${x} ${y})"><g class="tourne"><circle r="${r}" fill="#ffc42e"/><circle r="${r*.88}" fill="#fff3dc"/>${rond(8,i=>`<path transform="rotate(${i*45})" d="M0-${r*.1}L${r*.28}-${r*.7}Q0-${r*.88}-${r*.28}-${r*.7}z" fill="#ffc42e"/>`)}</g></g>`;
+/* Les petits détails posés autour du grand dessin */
+const sel=(n,f)=>rond(n,i=>{const a=Math.abs(Math.sin(i*12.9)*43758.5)%1,b=Math.abs(Math.sin(i*78.2)*12543.1)%1;return f(a,b,i)});
+const olive=(x,y,r)=>`<g transform="translate(${x} ${y}) rotate(${r})"><ellipse rx="40" ry="31" fill="#8fb35c"/><ellipse cx="-9" cy="-10" rx="16" ry="8" fill="#fff3dc" opacity=".45"/><circle cx="29" cy="2" r="11" fill="#e8432d" stroke="#3a1009" stroke-width="4"/></g>`;
+const ciseaux=(x,y,k,r)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${k})"><g class="lame"><path d="M-9 0L-26-190Q4-150 11 0z" fill="#fff"/><path d="M0 0L-32 74" stroke="#3b0d2e" stroke-width="17"/><ellipse cx="-48" cy="106" rx="30" ry="38" fill="none" stroke="#3b0d2e" stroke-width="17"/></g><g class="lame b"><path d="M9 0L26-190Q-4-150-11 0z" fill="#ffe3ea"/><path d="M0 0L32 74" stroke="#d8284f" stroke-width="17"/><ellipse cx="48" cy="106" rx="30" ry="38" fill="none" stroke="#d8284f" stroke-width="17"/></g><circle r="9" fill="#3b0d2e"/></g>`;
+const truelle=(x,y,k,r)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${k})"><path d="M0-170L78-10Q0 26-78-10z" fill="#fff"/><path d="M0-170L78-10Q40 8 0 8z" fill="#c9d3dd"/><path d="M-60-20Q-30-62 4-48T62-24Q0 14-60-20z" fill="#ff7a1a"/><path d="M0 6v34q0 18 22 18" fill="none" stroke="#c9d3dd" stroke-width="13"/><rect x="18" y="42" width="120" height="33" rx="16" fill="#ff7a1a" stroke="#13202f" stroke-width="7"/></g>`;
+const abeille=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})"><path d="M-250 96C-190 20-150 130-96 66S-60-10-40 6" fill="none" stroke="#1d4637" stroke-width="5" stroke-dasharray="3 15" stroke-linecap="round"/><ellipse cx="-4" cy="-34" rx="19" ry="33" fill="#f6faf3" transform="rotate(-24)"/><ellipse cx="17" cy="-33" rx="19" ry="33" fill="#f6faf3" transform="rotate(16)"/><ellipse rx="45" ry="30" fill="#ffc42e"/><path d="M-19-27v54M2-30v60M22-26v52" stroke="#1d4637" stroke-width="10"/><circle cx="34" cy="-6" r="4.500" fill="#1d4637"/><path d="M38-20q8-18 20-20" fill="none" stroke="#1d4637" stroke-width="4"/></g>`;
+const DETAILS={
+ restaurant:h=>(h?olive(590,300,20)+olive(690,250,-30):olive(1190,120,18)+olive(1290,80,-28)+olive(560,250,40))+sel(26,(a,b,i)=>`<rect x="${a*(h?900:1600)}" y="${200+b*(h?800:520)}" width="7" height="7" transform="rotate(${i*31} ${a*(h?900:1600)} ${200+b*(h?800:520)})" fill="#fff3dc"/>`),
+ coiffure:h=>h?ciseaux(230,420,1.05,-32):ciseaux(1450,330,1.250,24),
+ artisan:h=>h?truelle(640,330,1.150,34):truelle(1290,350,1.200,38),
+ boutique:h=>`<g transform="translate(${h?450:1130} ${h?560:500}) scale(${h?2.3:2.15})"><g class="balance"><path d="M-52-188L-4-6M52-188L4-6M62 206h26M-88 206h26" fill="none" stroke="#fff" stroke-width="2.400" stroke-dasharray="7 6"/><g class="etiquette"><path d="M108-140Q128-104 122-76" fill="none" stroke="#12285c" stroke-width="3"/><path d="M106-78l16-13 16 13v58h-32z" fill="#ffc42e"/><circle cx="122" cy="-77" r="4" fill="#12285c"/><path d="M113-58h18M113-48h18M113-38h11" stroke="#12285c" stroke-width="3.600"/></g></g></g>`,
+ bienetre:h=>(h?abeille(700,300,1):abeille(1400,170,1.200)+abeille(1500,600,.8))+sel(7,(a,b)=>{const x=h?120+a*660:640+a*820,y=h?270+b*560:130+b*560;return`<path d="M${x} ${y}q15 22 0 34q-15-12 0-34z" fill="#f6faf3"/>`}),
+ evenement:h=>sel(46,(a,b,i)=>{const x=a*(h?900:1600),y=b*(h?1000:640);return`<path transform="translate(${x} ${y}) rotate(${i*47})" d="${i%3?'M-12-7h24v14h-24z':'M0-12a12 12 0 1 0 .1 0z'}" fill="${['#ffc42e','#fff','#ff4f7b','#5536e0'][i%4]}" stroke="#1b0f45" stroke-width="3"/>`})
+};
 const AFFICHES={
  restaurant:{n:'Pampille',c:'#fff3dc',o:'#3a1009',d:(L,H,h)=>h?rondelle(90,470,150)+rondelle(800,1010,190)+`<g class="nage">${poisson(850,210,2.6,-30,-1)}</g>`:rondelle(840,-10,190)+rondelle(60,760,230)+`<g class="nage">${poisson(1525,10,3.75,-17,-1)}</g>`},
  coiffure:{n:'Ondine',c:'#3b0d2e',o:'#ffe3ea',d:(L,H,h)=>rond(9,i=>{const y=(h?250:130)+i*(h?68:66),c=['#d8284f','#ff7f5c','#ffe3ea','#3b0d2e'][i%4];return`<path class="meche" style="--n:${i}" d="M${L+60} ${y}H${L*.7}C${L*.5} ${y} ${L*.52} ${y-190} ${L*.32} ${y-150}S${L*.12} ${y+170} -80 ${y+60}" fill="none" stroke="${c}" stroke-width="${h?52:50}" pathLength="1"/>`})+`<g class="peigne"><path d="M${L*.74} ${h?170:50}h${h?70:90}v${h?760:760}h-${h?70:90}z" fill="#3b0d2e"/>${rond(10,i=>`<rect x="${L*.74-150}" y="${(h?170:50)+8+i*(h?81:81)}" width="160" height="17" rx="8" fill="#3b0d2e"/>`)}</g>`},
@@ -64,7 +78,7 @@ function affiche(nom,m,i,frappe,x,y){
  choc.style.setProperty('--nc',teindre(A.c,m,i));choc.style.setProperty('--no',teindre(A.o,m,i));
  if(cle!=vu){vu=cle;
   const f=document.createElement('div');f.className='fond';f.style.background=teindre(METIERS[m].v['--b'],m,i);
-  f.innerHTML=`<svg viewBox="0 0 ${L} ${H}" preserveAspectRatio="xMidYMin slice">${teindre(A.d(L,H,h),m,i)}</svg>`;
+  f.innerHTML=`<svg viewBox="0 0 ${L} ${H}" preserveAspectRatio="xMidYMin slice">${teindre(A.d(L,H,h)+DETAILS[m](h),m,i)}</svg>`;
   const vieux=[...fonds.children];fonds.append(f);
   if(vieux.length&&!calme&&f.animate){const r=choc.getBoundingClientRect(),X=(x??r.left+r.width/2)-r.left,Y=(y??r.top+r.height*.55)-r.top,R=Math.hypot(Math.max(X,r.width-X),Math.max(Y,r.height-Y));
    f.animate([{clipPath:`circle(0px at ${X}px ${Y}px)`},{clipPath:`circle(${R}px at ${X}px ${Y}px)`}],{duration:560,easing:'cubic-bezier(.6,0,.2,1)'}).finished.finally(()=>vieux.forEach(v=>v.remove()))}
@@ -106,20 +120,22 @@ function conseiller(){
 /* Le même message, prêt à partir par SMS ou par e-mail */
 const bref=()=>{const n=champ.value.trim(),c=$('#commande').value;return`Bonjour Ilan,${n?` je suis ${n}`+($('#metier').value?` (${$('#metier').value.toLowerCase()})`:'')+'.':''} J’aimerais un devis${c?` pour : ${c}. Total : ${$('#total').value}`:''}.`};
 const parSms=t=>'sms:+33610557125?&body='+encodeURIComponent(t);
+const TITRE=document.title;
 let intro=null,clic=null;
 function dessiner(anime){
  const m=METIERS[metier],nom=champ.value.trim()||'Votre nom',dessin=teindre(m.m);
- for(const e of [feuille,scene,$('.contact')]){[...e.style].forEach(k=>e.style.removeProperty(k));for(const k in m.v)e.style.setProperty(k,teindre(m.v[k]))}
+ for(const e of [feuille,scene,$('.contact'),$('.unites'),$('table'),$('footer')]){[...e.style].forEach(k=>e.style.removeProperty(k));for(const k in m.v)e.style.setProperty(k,teindre(m.v[k]))}
  $('.fl').dataset.l=m.l;
  $$('.nom',feuille).forEach(e=>e.textContent=nom);
- $('.fl .motif').innerHTML=$('.si .motif').innerHTML=$('.motif-rue').innerHTML=dessin;
+ $('.fl .motif').innerHTML=$('.si .motif').innerHTML=$('.motif-rue').innerHTML=$('#mm').innerHTML=$('#mr g').innerHTML=dessin;
+ {const v=champ.value.trim();document.title=v?v+', vu par il4n Studio':TITRE;$('.titulaire').textContent=(v||'Votre commerce')+', '+new Date().toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'})}
  $$('.enseigne').forEach(e=>e.textContent=nom);$('.petite').setAttribute('y',m.l=='bas'?212:52);
  $('.palettes').innerHTML=ENCRES[metier].map((p,i)=>`<button type="button" data-e="${i}" aria-pressed="${i==encre}" aria-label="Couleurs ${i+1}" style="--1:${p.split(' ')[0]};--2:${p.split(' ')[1]};--3:${p.split(' ')[2]||'#fff'}"></button>`).join('');
  $('#lien').value=lien();$('.epreuve').textContent=`Épreuve 1, ${nom}, ${new Date().toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'})}`;
  $('.si .motif').setAttribute('viewBox',m.l=='bas'?'0 -24 200 150':'0 100 200 150');
  $('.fl p').textContent=m.p;$('.si em').textContent=m.b;
  $('.si header b').textContent=nom.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.fr';
- {const v=champ.value.trim();$('.quand').textContent=v?v+', ':'';$('.on').textContent=(v?'on':'On')+' s’y met\u00a0?';if(metier=='boutique'&&!encre)$('.contact').style.setProperty('--cb','#d2263f')}
+ {const v=champ.value.trim();$('.quand').textContent=v?v+', ':'';$('.on').textContent=(v?'on':'On')+' s’y met\u00a0?';if(metier=='boutique'&&!encre)[$('.contact'),$('footer')].forEach(e=>e.style.setProperty('--cb','#d2263f'))}
  {const v=champ.value.trim();$('.devis').textContent=v&&v.length<19?'Un devis pour '+v:'Demander un devis gratuit'}
  conseiller();
  $('.tampon span').textContent=champ.value.trim()||'Votre nom, votre accord';
@@ -194,6 +210,10 @@ compter();
 $('.debut button').addEventListener('click',()=>boutons().forEach(b=>bon.has(b.dataset.nom)||b.click()));
 champ.addEventListener('input',()=>$('.sms').href=parSms(bref()));
 $('.vouloir').addEventListener('click',()=>{const m=$('#message'),n=champ.value.trim();if(!m.value)m.value=`J’ai essayé l’aperçu sur votre site. J’aimerais la vraie version${n?' pour '+n:''}.`});
+
+/* Imprimer seulement le bon ; Ctrl+P seul imprime la feuille de prix */
+$('.imprimer').addEventListener('click',()=>{document.documentElement.classList.add('que-bon');print()});
+addEventListener('afterprint',()=>document.documentElement.classList.remove('que-bon'));
 
 /* Le bouton flottant s'efface quand le bon ou le formulaire est à l'écran */
 const vus=new Set(),guet=new IntersectionObserver(v=>{v.forEach(e=>e.isIntersecting?vus.add(e.target):vus.delete(e.target));$('.flot').style.visibility=vus.size?'hidden':''});guet.observe($('.bon'));guet.observe($('#contact'));
