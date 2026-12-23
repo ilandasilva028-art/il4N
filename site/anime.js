@@ -6,6 +6,10 @@ const borne=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),mix=(a,b,t)=>a+(b-a)*t,doux=t
 const racine=document.documentElement,sheet=un('.feuille'),decor=un('.decor'),rue=un('.rue');
 racine.classList.add('vivant');
 
+/* ---------- Pause : un bouton arrête tout ce qui bouge en continu (règle d'accessibilité WCAG 2.2.2) */
+{const mettre=()=>{const f=racine.classList.toggle('fige');tous('.pause').forEach(b=>{b.setAttribute('aria-label',f?'Relancer les animations':'Mettre les animations en pause');b.lastElementChild.textContent=f?'Animer':'Pause'})};
+ [un('.choc'),un('footer .w')].forEach((z,i)=>{const b=document.createElement('button');b.type='button';b.className='pause';b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path class="p" d="M6 4h4v16H6zM14 4h4v16h-4z"/><path class="l" d="M7 4l13 8-13 8z"/></svg><span></span>';b.setAttribute('aria-label','Mettre les animations en pause');b.lastElementChild.textContent='Pause';b.addEventListener('click',mettre);i?z.insertBefore(b,un('footer p')):z.append(b)})}
+
 /* ---------- 1. Le point du logo traverse la page : il finit les titres, devient le soleil, puis rentre dans le logo */
 const point=document.createElement('div');point.className='voyageur';point.setAttribute('aria-hidden','true');document.body.append(point);
 const astre=un('.astre');let ancres=[],vols=[],H=0,V=0,L=0,fini=-1;

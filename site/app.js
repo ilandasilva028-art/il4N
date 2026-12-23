@@ -85,6 +85,27 @@ function caler(el,max,min,haut){
  el.style.overflowWrap=n<=min?'anywhere':'';
 }
 function calerTout(){caler($('.fl .nom'),17,3.6,23);caler($('.si .nom'),6.4,1.9,9.5);caler($('.ca .nom'),6.2,1.9,10);[[$('.enseigne'),44,410],[$('.petite'),46,178]].forEach(([e,n,l])=>{do e.style.fontSize=n+'px';while(e.getComputedTextLength()>l&&(n-=1)>8)})}
+/* Par quoi commencer, selon le métier : une seule idée, avec les prix de la page */
+const CONSEILS={
+ restaurant:['un restaurant',['Menu de restaurant','Site internet'],'La carte en main à table, et en ligne avant de venir.'],
+ coiffure:['un salon de coiffure',['Flyer Pro','Carte de visite'],'Le flyer comprend sa story Instagram. La carte part avec chaque rendez-vous.'],
+ artisan:['un artisan',['Pack Artisan'],'Logo, cartes et plaquette d’un coup : de quoi laisser une trace après chaque chantier.'],
+ boutique:['une boutique',['Pack Lancement 360°'],'Le flyer, trois visuels, une story et la bannière, dans le même style.'],
+ bienetre:['un lieu de bien-être',['Site internet','Carte de visite'],'Vos soins et vos coordonnées en ligne, une carte à donner après la séance.'],
+ evenement:['un événement',['Flyer Prestige'],'L’affiche A3 et la story sont comprises : inutile de les prendre à part.']
+};
+const enPromo=Date.now()<=Date.parse('2026-12-31T23:59:59+01:00');
+const boutons=()=>CONSEILS[metier][1].map(n=>$$('.add[data-nom]').find(b=>b.dataset.nom==n));
+function conseiller(){
+ const [qui,noms,pourquoi]=CONSEILS[metier],c=$('.debut'),nom=champ.value.trim();
+ const t=boutons().reduce((a,b)=>a+ +(enPromo&&b.dataset.promo||b.dataset.prix),0),pris=noms.every(n=>bon.has(n));
+ $('.pour',c).textContent=(nom?nom+', pour ':'Pour ')+qui+', je commencerais par';
+ $('.quoi',c).textContent=noms.join(' + ');$('.raison',c).textContent=pourquoi;
+ $('button',c).textContent=pris?'C’est dans votre commande':`Ajouter, ${euros(t)}`;$('button',c).disabled=pris;
+}
+/* Le même message, prêt à partir par SMS ou par e-mail */
+const bref=()=>{const n=champ.value.trim(),c=$('#commande').value;return`Bonjour Ilan,${n?` je suis ${n}`+($('#metier').value?` (${$('#metier').value.toLowerCase()})`:'')+'.':''} J’aimerais un devis${c?` pour : ${c}. Total : ${$('#total').value}`:''}.`};
+const parSms=t=>'sms:+33610557125?&body='+encodeURIComponent(t);
 let intro=null,clic=null;
 function dessiner(anime){
  const m=METIERS[metier],nom=champ.value.trim()||'Votre nom',dessin=teindre(m.m);
@@ -99,6 +120,8 @@ function dessiner(anime){
  $('.fl p').textContent=m.p;$('.si em').textContent=m.b;
  $('.si header b').textContent=nom.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.fr';
  {const v=champ.value.trim();$('.quand').textContent=v?v+', ':'';$('.on').textContent=(v?'on':'On')+' s’y met\u00a0?';if(metier=='boutique'&&!encre)$('.contact').style.setProperty('--cb','#d2263f')}
+ {const v=champ.value.trim();$('.devis').textContent=v&&v.length<19?'Un devis pour '+v:'Demander un devis gratuit'}
+ conseiller();
  $('.tampon span').textContent=champ.value.trim()||'Votre nom, votre accord';
  $('.encre').setAttribute('aria-label',`Aperçu pour « ${nom} », style ${m.t} : flyer, site internet et carte de visite`);
  $$('button',chips).forEach(b=>b.setAttribute('aria-pressed',b.dataset.m==metier));
@@ -128,6 +151,7 @@ if(!calme&&!champ.value&&!q.get('metier')&&!scrollY){let k=1;intro=1;
  intro=setInterval(()=>{if(document.hidden)return;if(k>=suite.length)return finir();const m=suite[k++];$$('button',chips).forEach(b=>b.setAttribute('aria-pressed',b.dataset.m==m));const r=choc.getBoundingClientRect();affiche(AFFICHES[m].n,m,0,'tout',r.left+r.width*(k%2?.2:.8),r.top+r.height*(k%3?.3:.7))},720);
  ['pointerdown','keydown','wheel','touchstart'].forEach(t=>addEventListener(t,finir,{passive:true}));
 }
+const bon=new Map();
 dessiner(true);
 let formeChoc=choc.clientWidth+'x'+choc.clientHeight;
 new ResizeObserver(()=>{const f=choc.clientWidth+'x'+choc.clientHeight;if(f!=formeChoc){formeChoc=f;if(!intro)affiche(champ.value.trim()||'Votre nom',metier,encre)}}).observe(choc);
@@ -144,7 +168,7 @@ if(promo){
 }
 
 /* ---------- Bon de commande ---------- */
-const bon=new Map(),SEUL=['Flyer Start','Flyer Pro','Flyer Prestige'];
+const SEUL=['Flyer Start','Flyer Pro','Flyer Prestige'];
 $$('.etiq[data-promo] span').forEach(s=>{if(promo)s.textContent=euros(s.parentNode.dataset.promo)});
 $$('button[data-nom]').forEach(b=>{b.dataset.txt=b.textContent;
  b.addEventListener('click',()=>{const n=b.dataset.nom;
@@ -162,10 +186,14 @@ function compter(){
  $('.bon .montant').textContent=euros(t);$('.bon .plus').hidden=!dv;
  const texte=[...bon].map(([n,p])=>n+(p==null?' (sur devis)':` (${euros(p)})`)).join(', ');
  $('#commande').value=texte;$('#total').value=bon.size?total:'';
+ conseiller();$('#message').required=!bon.size;$('.libre').hidden=!bon.size;$('.sms').href=parSms(bref());
  $('.recap').hidden=!bon.size;$('.recap span').textContent=texte+'. Total : '+total+'.';
  $('.flot').hidden=!bon.size;$('.flot').textContent=$('.pouce a+a').textContent=bon.size?`Ma commande, ${euros(t)}`:'Demander un devis';
 }
 compter();
+$('.debut button').addEventListener('click',()=>boutons().forEach(b=>bon.has(b.dataset.nom)||b.click()));
+champ.addEventListener('input',()=>$('.sms').href=parSms(bref()));
+$('.vouloir').addEventListener('click',()=>{const m=$('#message'),n=champ.value.trim();if(!m.value)m.value=`J’ai essayé l’aperçu sur votre site. J’aimerais la vraie version${n?' pour '+n:''}.`});
 
 /* Le bouton flottant s'efface quand le bon ou le formulaire est à l'écran */
 const vus=new Set(),guet=new IntersectionObserver(v=>{v.forEach(e=>e.isIntersecting?vus.add(e.target):vus.delete(e.target));$('.flot').style.visibility=vus.size?'hidden':''});guet.observe($('.bon'));guet.observe($('#contact'));
@@ -193,8 +221,10 @@ f.addEventListener('submit',async e=>{
  try{
   const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()});
   if(!r.ok)throw 0;
-  f.reset();bon.clear();compter();etat.className='etat oui';etat.textContent='C’est envoyé. Je vous réponds par e-mail.';
- }catch{etat.className='etat non';etat.textContent='L’envoi n’a pas marché. Appelez-moi au 06 10 55 71 25 ou réessayez.'}
+  const p=$('#nom').value.trim();f.reset();bon.clear();compter();etat.className='etat oui';etat.textContent=`C’est envoyé, merci ${p}. Je lis votre demande et je vous réponds par e-mail. C’est pressé ? Appelez-moi au 06 10 55 71 25.`;
+ }catch{etat.className='etat non';const v=i=>$('#'+i).value.trim(),t=`${v('message')||bref()}\n${v('commande')?'Commande : '+v('commande')+'\n':''}${v('nom')}${v('commerce')?', '+v('commerce'):''}\n${v('email')} ${v('telephone')}`;
+  const a=(h,x)=>{const e=document.createElement('a');e.href=h;e.textContent=x;return e};
+  etat.replaceChildren('L’envoi n’a pas marché, mais votre message n’est pas perdu. Envoyez-le ',a('mailto:ilandasilva028@gmail.com?subject='+encodeURIComponent('Demande de devis')+'&body='+encodeURIComponent(t),'par e-mail'),' ou ',a(parSms(t),'par SMS'),', ou appelez-moi au 06 10 55 71 25.')}
  b.disabled=false;
 });
 }
