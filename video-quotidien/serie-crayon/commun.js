@@ -38,7 +38,7 @@ export function fin(ctx, t, a, im, ligne) {
   ctx.strokeStyle = C.craie; ctx.lineWidth = 5; ctx.lineJoin = 'round'; if (f < 1) { ctx.setLineDash([1500 * k, 3000]); ctx.strokeText('il4n', x, y); ctx.setLineDash([]); } ctx.globalAlpha = f; ctx.fillStyle = C.creme; ctx.fillText('il4n', x, y); ctx.restore();
   const z = spring(t - a - 0.6, SPRING.snappy); if (z > 0.01) { ctx.fillStyle = C.or; ctx.beginPath(); ctx.arc(x + w + 46, y - 31, 31 * z, 0, TAU); ctx.fill(); }
   up(ctx, 'Graphiste et sites internet', 480, 770, 54, C.creme, t, a + 0.6, { align: 'center', track: -1.5 }); up(ctx, 'Sarrians, Vaucluse', 480, 842, 46, C.or, t, a + 0.7, { align: 'center', fam: S, w: 600 });
-  const b = E.outQuint(prog(t, a + 0.8, a + 1.2)); if (b > 0) { const q = 1 + 0.03 * bump(t, a + 1.9, 0.4); ctx.save(); ctx.globalAlpha = b; ctx.translate(480, 1030 + (1 - b) * 60); ctx.scale(q, q); rrect(ctx, -385, -76, 770, 152, 76); ctx.fillStyle = C.or; ctx.fill(); text(ctx, 'Écrivez-moi en privé', 0, 22, font(64, 900, TI), C.encre, 'center', -2.6); ctx.restore(); }
+  const b = E.outQuint(prog(t, a + 0.8, a + 1.2)); if (b > 0) { const q = 1 + 0.035 * (bump(t, a + 1.75, 0.35) + bump(t, a + 2.55, 0.4)); ctx.save(); ctx.globalAlpha = b; ctx.translate(480, 1030 + (1 - b) * 60); ctx.scale(q, q); rrect(ctx, -385, -76, 770, 152, 76); ctx.fillStyle = C.or; ctx.fill(); text(ctx, 'Écrivez-moi en privé', 0, 22, font(64, 900, TI), C.encre, 'center', -2.6); ctx.restore(); }
   ctx.save(); ctx.globalAlpha = E.outCubic(prog(t, a + 1.1, a + 1.4)); text(ctx, ligne, 480, 1190, font(38, 600, S), 'rgba(255,253,248,.8)', 'center'); ctx.restore();
 }
 export const FONTS = [font(100, 900, TI), font(100, 600, S), font(100, 400, MA)];
