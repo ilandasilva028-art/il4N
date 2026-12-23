@@ -18,7 +18,7 @@ Objectif : repartir avec un **« oui » écrit sur un devis** (ou une date préc
 Téléphone + site ouvert · carnet · devis vierge (modèle) · carte de visite · mes réalisations en images · piste : tablette/PC pour montrer une maquette.
 
 ## Après le RDV (même jour)
-- Compte rendu 5 lignes dans `reports/suivi-contacts.md`.
+- Compte rendu 5 lignes dans `reports/suivi-prospection.md`.
 - Devis envoyé **en brouillon Gmail pour validation** (rien ne part sans mon accord).
 - Si accord : suivre `03-checklist-apres-accord.md`.
 

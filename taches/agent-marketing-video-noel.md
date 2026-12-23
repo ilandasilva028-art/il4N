@@ -1,7 +1,7 @@
 # Tâche — Agent artistique / marketing : vidéos Noël −20 % (15/11/2026)
 
 **Objectif** : 2 vidéos verticales 9:16 (Reels / TikTok / Facebook) qui amènent des messages privés pendant l'offre Noël : flash 10 jours du 16 au 25/11, puis offre de décembre du 1er au 31/12.
-**Mesure** : nombre de messages entrants et de maquettes demandées, noté dans `reports/suivi-contacts.md`.
+**Mesure** : nombre de messages entrants et de maquettes demandées, noté dans `reports/suivi-prospection.md`.
 
 ## Vidéo 1 — « Noël −20 % sur les flyers : 10 jours » (15-17 s, à publier avant le 25/11)
 - Accroche (0-1,5 s, mot qui claque sur le beat 0) : « Noël approche. Votre flyer, lui ? »

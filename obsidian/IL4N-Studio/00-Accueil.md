@@ -5,14 +5,12 @@
 
 ---
 
-> [!warning] ⚡ Aujourd'hui · vendredi 11/12/2026
-> - [ ] **Décider des 10 posts Buffer « Kit Visibilité » (17 €)** — le 1er part à **10h**. Garder ou repasser en brouillon.
-> - [ ] **Appeler** : [[14-Dossiers/appels-prets/jour-02-2026-12-11|📞 liste du jour (10 fiches)]]
-> - [ ] **Mme Akpa** : un mail sans le prix est parti ce matin. Le brouillon « logo 20 € » n'est **pas** envoyé. À toi.
-
-> [!success] ✅ Déjà fait par la machine
-> - Gmail lu. Brouillons seulement, rien envoyé par la machine.
-> - Suivi et journal à jour : [[08-Rapports/suivi-prospection|📊 Suivi]] · [[05-Journal/2026-12-11|📓 Journal]]
+> [!warning] ⚡ À jour au 23/12/2026
+> - [ ] **ACRE** : déposer la demande avant le 30/12 (délai à confirmer URSSAF)
+> - [ ] **La Fabrique** : appeler le 28 ou 29/12
+> - [ ] **Appels du 29/12** : [[08-Rapports/appels|📞 la liste et le script]]
+>
+> Tout le reste : [[08-Rapports/direction|🧭 État du studio]] · [[08-Rapports/suivi-prospection|📊 Suivi]]
 
 ---
 
@@ -20,7 +18,7 @@
 
 | | Je veux… | Je vais dans… |
 |:-:|---|---|
-| 📞 | Savoir qui appeler, avec le script | [[14-Dossiers/appels-prets/00-LISEZ-MOI\|Mode d'emploi]] → note du jour |
+| 📞 | Savoir qui appeler, avec le script | [[08-Rapports/appels\|Liste + script]] |
 | 🧑‍🤝‍🧑 | Les 2 dossiers à donner aux appelants | [[02-Prospects/Listes appelants]] |
 | 🔥 | Les prospects et pistes chaudes | [[08-Rapports/suivi-prospection]] |
 | 📋 | La liste des commerces classés | [[02-Prospects/Leads classés 2026-12-10]] |

@@ -1,5 +1,5 @@
 # Consignes permanentes : agent artistique, création de sites pour de VRAIS clients
-À coller en début de session de l'agent (ou à lui faire lire). Elles complètent `taches/prompt-agent-artistique-demos-sites.md`.
+À coller en début de session de l'agent (ou à lui faire lire). Elles complètent `archives/simplification-2026-12-23/taches/prompt-agent-artistique-demos-sites.md`.
 
 ## 0. Principe
 Une démo sert à donner envie. Un site client doit **rapporter des contacts au commerçant**. Chaque choix se juge à une question : « est-ce que ça fait appeler, réserver ou demander un devis ? »
@@ -56,14 +56,14 @@ Faux avis, faux chiffres, faux client, texte copié d'un concurrent, photos sous
 Après chaque projet, ajouter dans `docs/ENSEIGNEMENTS-SITES.md` : ce qui a plu au client, ce qu'il a fallu corriger, le temps passé. Réutiliser les composants qui marchent (réservation, devis guidé, panier) au lieu de les réécrire.
 
 ## 10. Mises à jour à lire
-`docs/CONVERSION-SITES.md` (conversion) · `docs/ENSEIGNEMENTS-SITES.md` (preuve réelle, carte, avis, garanties) · `docs/PROCEDURE-CLIENT.md` · `docs/CHECKLIST-GOOGLE-BUSINESS-SEO.md` · `docs/blocs/README.md` · `taches/AGENT-ARTISTIQUE-MISE-A-JOUR-2026-12-09.md`.
+`docs/CONVERSION-SITES.md` (conversion) · `docs/ENSEIGNEMENTS-SITES.md` (preuve réelle, carte, avis, garanties) · `docs/PROCEDURE-CLIENT.md` · `docs/CHECKLIST-GOOGLE-BUSINESS-SEO.md` · `docs/blocs/README.md` · `archives/simplification-2026-12-23/taches/AGENT-ARTISTIQUE-MISE-A-JOUR-2026-12-09.md`.
 
 ## Unicité (chaque client = un site à lui) — 12/12/2026
 Avant livraison, les 5 points suivants sont vrais, sinon le site n'est pas livré :
 1. **Photos réelles du client** (accueil + 3 réalisations minimum), jamais une image IA présentée comme son travail.
 2. **Accroche** tirée de ses mots (appel, fiche Google, avis réels), pas une phrase générique.
 3. **Couleurs** prises de son logo, enseigne ou devanture (`couleurs`), contraste vérifié par le générateur.
-4. **Variante d'accueil** différente des autres sites livrés dans la même ville (voir `reports/suivi-contacts.md`).
+4. **Variante d'accueil** différente des autres sites livrés dans la même ville (voir `reports/suivi-prospection.md`).
 5. **Fonctionnel** : `node modeles/qa.js` sans problème, Lighthouse mobile ≥ 90, formulaire testé en vrai après dépôt, téléphone cliquable testé.
 Les effets visuels sont inclus dans tous les sites, **sans supplément** (décision d'Ilan, 12/12/2026).
 6. **Identité de marque** : le dossier `<sortie>-marque/` (logo en 6 versions, palette, charte PDF) est relu à l'œil, validé par le client, puis remis avec le site. Inclus, sans supplément.

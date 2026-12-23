@@ -1,4 +1,5 @@
-# Carnet d'appels — 100 commerces, tout est prêt
+# Carnet d'appels — fiches détaillées
+> **La liste à suivre est `reports/appels.md`** (Vaucluse, dates à jour). Ici : les fiches détaillées des jours 1 à 3. Les dates ci-dessous sont passées. Jour 3 : garder seulement Mentz et Doum Pizz'As pour le 84. Jours 4 à 10 (hors Vaucluse) : `archives/simplification-2026-12-23/appels-hors-vaucluse/`.
 Tu n'as **rien à préparer** : ouvre le fichier du jour, appelle dans l'ordre, coche le résultat. Chaque commerce a sa fiche : téléphone, créneau conseillé, erreur détectée, script personnalisé, réponses prêtes.
 
 ## Le rythme
@@ -36,10 +37,3 @@ Les « erreurs » viennent de ta liste (vérifiée le 08/12/2026) : pas de site 
 - Jour 1 · jeudi 10 décembre 2026 → `jour-01-2026-12-10.md` (Boucherie La Ruche, Boulangerie Le Bell, Boucherie D'Or, La Porte Fleurie, Boulangerie Pâtisserie Coulais, Boulangerie Patisserie Caracteres de Pain, Cosy Déco, Café des amis, Pizza Angelo, Carré Rock)
 - Jour 2 · vendredi 11 décembre 2026 → `jour-02-2026-12-11.md` (PlayOff, Casa Di Nonna, Bar Tabac Le Ventoux, Bad Ass Vintage Store, Au Café des Meeples, 17 Place aux Vins, Cafe de Paris, A Fleur De Peau, Le Jean Jaurès, Bello canto)
 - Jour 3 · mardi 15 décembre 2026 → `jour-03-2026-12-15.md` (Etablissement Mentz, Doum Pizz'As, Glacier artisanal, Coiffeur Bk, Le Yaka, Black and Blue, Retro mais pas trop, Boucherie Madelaine Desert, Atelier des fleurs, Boucherie Chez Michael)
-- Jour 4 · mercredi 16 décembre 2026 → `jour-04-2026-12-16.md` (Boulangerie Biologique, La Mi Fa Si La Do Re, Boucherie Des Vignes, Fleuriste L'Atelier de Jeanne, Boucherie El Nacim, Atelier des Anges - fleuriste spécialiste de Compositions Funéraires, Boucherie acem, Boucherie Moussaoui, Le fleuriste Olivet, Boulangerie Pâtisserie Beulque Alain)
-- Jour 5 · jeudi 17 décembre 2026 → `jour-05-2026-12-17.md` (Le Jardin des Parliers, Coralie Orme Fleurs, Boulangerie Patisserie Janny, Boucherie de Montigny, Boucherie du Boulevard Helbert Jean-Luc, Boulangerie Pâtisserie Maison Vacher, Boucherie Tazi, Boucherie Charcuterie Traiteur Herrmann, Boulangerie le Voltaire, Fleurs et Ambiance)
-- Jour 6 · vendredi 18 décembre 2026 → `jour-06-2026-12-18.md` (Boucherie Charcuterie Traiteur Chez Kevin, Boucherie de l'Abbaye, Le COTTAGE boutique, Dici, Chick'N Pizza, M TACOS, Moutarde Gem, Presse Sainte-Chantal, Dropout café, Les Enfants de Dialogues)
-- Jour 7 · mardi 22 décembre 2026 → `jour-07-2026-12-22.md` (Bella Mamma, Coiffeur & Barbier - Pierre Bachelot, De FIL En TROC, Coiffure istanbul, Coiffeur Zine, Boutique cd, Bo Quartier, Café de France, Café des Délices, Becotte et Vous)
-- Jour 8 · mercredi 23 décembre 2026 → `jour-08-2026-12-23.md` (Librairie ancienne Lis Tes Ratures, Aubineau Dominique, Coiffeur énergéticien/Headspa/Trichotérapy, Colin, L'Ilot 4, Big Boss Coiffeur et Barbier, Deloys, Antiquites Brocante, La Piazzetta, Au Pastel)
-- Jour 9 · mardi 29 décembre 2026 → `jour-09-2026-12-29.md` (Bar & Fast-Food Pizza Universelle, La Moulerie, Le Bistronome, Le temple du hobby, Café POM POM, Outremer'Blue, Alber, D&D Mariage, CaFé Félix, Boutique Colibri Le Mans)
-- Jour 10 · mercredi 30 décembre 2026 → `jour-10-2026-12-30.md` (Tendance, Ma chouette boutique, Annecy Hostel, Cesar pizzaria, Coiffeur barber shop, Croq Select St Sever Rouen, Blonde Platine, Librairie Aléatoire, La Jolie Fragrance, Atelier 34)

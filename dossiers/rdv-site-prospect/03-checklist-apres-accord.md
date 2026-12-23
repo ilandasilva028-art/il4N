@@ -4,4 +4,4 @@
 3. Maquette → validation du client → mise en ligne (dossier COMPLET si Netlify).
 4. Facture (n° suivant le registre) + date d'encaissement notée (URSSAF).
 5. Demander un avis Google **sans l'inciter** (pas de contrepartie).
-6. Noter le client dans `reports/direction.md` et `reports/suivi-contacts.md` le jour même.
+6. Noter le client dans `reports/direction.md` et `reports/suivi-prospection.md` le jour même.

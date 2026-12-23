@@ -1,28 +1,12 @@
-# Routine du matin IL4N — version améliorée (20/12/2026)
-Basée sur les 5 matins du 12 au 18/12 (constats réels : 0 réponse de prospect sur ~30 mails, relances en double, listes d'appels hors Vaucluse, posts créés sans accord).
+# Routine du matin (simplifiée le 23/12/2026)
+Trois choses : lire les réponses, préparer les appels, dire quoi faire. **La routine ne crée plus de post** : le marketing est géré par la tâche « Vidéo du jour il4n Studio ».
 
-## 1. Gmail (lecture seule, 2 min)
-- Réponses reçues depuis hier hors pubs/newsletters (`in:inbox -category:promotions -category:social -category:updates`). Réponse positive : brouillon de réponse (vouvoiement) + piste chaude. « Stop »/refus : liste « Ne plus jamais contacter », aucun brouillon.
-- Échecs de livraison (mailer-daemon) : noter l'adresse et basculer le prospect en « appel seulement ».
-- **Garde-fou doublons :** avant de signaler une relance, chercher si le prospect a déjà reçu 2 messages dans la même journée ; si oui, le dire à Ilan (le double envoi vient de l'outil d'envoi, pas de la routine).
+1. **Gmail** (lecture ; suivre toutes les pages de résultats) : réponses `in:inbox -category:promotions -category:social`, échecs `from:mailer-daemon`, envois de la veille `in:sent`. Lire le fil entier avant de conclure.
+   - Positif → brouillon de réponse (vouvoiement) + piste chaude. Stop/refus → liste « Ne plus jamais contacter ». Échec → adresse morte.
+   - Signaler les doublons, les envois hors Vaucluse et les contacts de la liste stop.
+2. **Appels** : prendre dans `reports/appels.md` les lignes du jour et celles en retard sans résultat (5 max), après les pistes chaudes dues. Aucun appel les 24, 25, 31/12 et 1er/01.
+3. **Buffer** (lecture seule) : posts partis la veille (portée), posts programmés du jour. Alerter si plus d'un post par jour et par réseau, prix différent du site, ou promesse périmée.
+4. **Trace** : une ligne dans le journal de `reports/suivi-prospection.md` + copie dans `obsidian/IL4N-Studio/08-Rapports/`. Vendredi : bilan + une idée à tester. Commit + push.
+5. **Message à Ilan, 5 lignes max** : ce qui est arrivé, ce qui attend son accord, ses actions (appels d'abord).
 
-## 2. Appels du jour (le canal qui compte : 0 réponse par mail)
-- Une seule liste : `dossiers/appels-prets/` du jour **si et seulement si** les communes sont dans le 84. Sinon utiliser `jour-extra-*-vaucluse.md` ou en préparer une (code postal 84 dans `documents/liste-100-commerces.xlsx`).
-- Jour de la semaine : boulangerie/boutique mardi–vendredi hors pointe ; bars/cafés 14h30–16h ; samedi = bars et cafés d'abord.
-- Numéros relevés le 08/12 : à revérifier sur Google Maps. Aucun e-mail sourcé = appel seulement.
-- Les 3 appels à fort levier du jour = pistes chaudes d'abord, puis prospects ayant reçu une maquette.
-
-## 3. Buffer (brouillons seulement)
-- Un seul brouillon par jour, max 3 posts/jour au total tous canaux ; angle différent des derniers (lire `reports/marketing-semaine.md`).
-- Prix : uniquement ceux de CLAUDE.md. Le kit 17 € n'est pas sur le site : ne le citer que si Ilan l'a validé.
-- Rien programmé ni publié sans accord. Vérifier les posts partis la veille et le signaler (Instagram déconnecté ? crédits ?).
-
-## 4. Trace
-- 1 ligne dans `reports/suivi-prospection.md` (+ copie Obsidian), 1 ligne `APPRENTISSAGE.md` (action → résultat réel), journal du jour avec 3 actions max.
-- Vendredi : bilan de semaine + 1 idée à tester.
-
-## 5. Message à Ilan
-5 lignes max : ce qui est arrivé, ce qui attend son accord, ses 3 actions (appels d'abord).
-
-## Contrôle qualité avant de répondre
-☐ aucune info inventée (prix, horaires, avis) ☐ rien envoyé/publié/programmé ☐ communes du 84 ☐ pas de contact aux refus/stop ☐ chaque fait marqué vérifié ou à vérifier ☐ commit + push.
+Contrôle : rien inventé · rien envoyé, publié ni programmé · vérifié / à vérifier indiqué · recherche incomplète = le dire.

@@ -14,3 +14,4 @@ Bilan du vendredi (à faire le 11/12 et chaque vendredi) : 1 idée à tester la 
 | 18/12 | Relances J+3 envoyées en double à 3 prospects | 0 réponse ; vérifier l'outil d'envoi |
 | 22/12 | Routine révisée appliquée (appels n°6-10 du Vaucluse, garde-fou zone 84) | 1 refus, 1 piste chaude (La Fabrique Lyon) ; mails 21/12 partis hors Vaucluse |
 | 23/12 | Routine matin (Gmail, Buffer, liste Vaucluse n°1-5) | 1 refus (a déjà un site) ; 4 posts partis le 22/12, résultats non mesurés |
+| 23/12 | Audit complet : 13 fichiers de suivi/appels/prompts et 7 carnets archivés | 3 refus/stop jamais notés retrouvés dans Gmail ; vidéos Facebook nettement plus vues que les images ; kit à 17 € (posts) contre 24 € (site) |

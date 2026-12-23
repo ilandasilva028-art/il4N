@@ -17,7 +17,7 @@ Flyers Start/Pro/Prestige 21/35/49 € (offre −20 % : 16/28/39 jusqu'au 31/12/
 7. Ne pas contacter les refus ni les « stop ». Google interdit les avis incités.
 
 ## Où est quoi
-`README.md` (plan) · `reports/direction.md` (ÉTAT + priorités, le lire en premier) · `reports/` (prospects, script d'appel, suivi) · `site-noel/` (site à déployer) · `docs/AGENT-ARTISTIQUE-SITES.md` + `taches/AGENT-ARTISTIQUE-TOUT-EN-UN.md` (agent artistique) · `docs/GUIDE-OUTILS-SKILLS.md` (quel outil quand) · `obsidian/` (copie des notes) · `comptabilite/` (privé).
+`README.md` (plan) · `reports/direction.md` (ÉTAT + priorités, le lire en premier) · `reports/appels.md` (seule liste d'appels + script) · `reports/suivi-prospection.md` (seul suivi : pistes, relances, « ne plus contacter ») · `site-noel/` (site à déployer) · `docs/AGENT-ARTISTIQUE-SITES.md` + `taches/AGENT-ARTISTIQUE-TOUT-EN-UN.md` (agent artistique) · `docs/GUIDE-OUTILS-SKILLS.md` (quel outil quand) · `obsidian/` (copie des notes) · `comptabilite/` (privé).
 
 ## Agents (voir `agents/README.md`)
 Tu es l'agent **direction** : tu vois tout, tu répartis aux 4 agents (`prospection`, `visuel`, `sites`, `marketing` dans `.claude/agents/`) quand Ilan le demande ou pour une tâche longue, tu vérifies leur travail et tu améliores leurs consignes. Les sous-agents ne lancent pas d'autres sous-agents : c'est toi qui les enchaînes.
@@ -29,4 +29,4 @@ Prospection + marketing = Hermes Agent (`hermes/`, skills il4n-*). Claude = site
 Lire seulement le nécessaire (offset/limit), regrouper les appels, ne pas relire un fichier qu'on vient d'écrire, réponses courtes, pas de sous-agents sauf demande. En fin de session : mettre à jour `reports/direction.md` (3-5 lignes) et le journal Obsidian.
 
 ## Tenue à jour
-Quand un fait change (client, paiement, prix, déploiement), le noter dans `reports/direction.md` et `reports/suivi-contacts.md` le jour même. Commit sur la branche en cours après `git pull --rebase`.
+Quand un fait change (client, paiement, prix, déploiement), le noter dans `reports/direction.md` et `reports/suivi-prospection.md` le jour même. Commit sur la branche en cours après `git pull --rebase`.

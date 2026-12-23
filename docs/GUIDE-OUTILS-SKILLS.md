@@ -5,7 +5,7 @@ Principe : **moins d'outils actifs = moins de tokens**. Utilise surtout ceux de 
 |---|---|---|
 | Chaque matin | `/anthropic-skills:brief-du-matin` | Mails, agenda, tâches : le point du jour |
 | Tu trouves des commerces | `small-business:lead-finder` puis `outreach-composer` / `call-list` | Liste de prospects + messages (envoi toujours validé par toi) |
-| Avant un appel ou RDV | `anthropic-skills:preparer-rdv` · `reports/script-appel.md` | Préparer l'échange |
+| Avant un appel ou RDV | `anthropic-skills:preparer-rdv` · `reports/appels.md` | Préparer l'échange |
 | Un client demande un prix | `anthropic-skills:devis` | Devis propre aux tarifs du site |
 | Pas de réponse d'un prospect/client | `anthropic-skills:relance-client` · `small-business:invoice-chase` | Relances polies, factures impayées |
 | Poster sur Facebook (groupes) | `anthropic-skills:posts-groupes-facebook` · `social-media-skills:caption-writer` / `hook-writer` | Textes qui respectent les règles des groupes |

@@ -36,7 +36,7 @@ Commerce à moins de 30 km de Sarrians : ajouter « ou je peux passer vous voir 
 **Niveau 1 — enregistrement (5 min)** : enregistre-toi avec ton téléphone, réécoute. Garde la meilleure prise comme repère.
 **Niveau 2 — jeu de rôle (10 min)** : ton frère ou ton ami joue le commerçant, avec les cartes de la section 6. Pas de pression, on peut recommencer.
 **Niveau 3 — un seul vrai appel** : choisis le commerce le plus facile (ex. Carpentras ou Aubignan, jour 1 du planning). Un seul. Après, note le résultat et arrête-toi si tu veux.
-**Niveau 4 — rythme normal** : 5 appels par jour maximum (voir `reports/planning-appels.md`). Pause de 5 minutes entre deux.
+**Niveau 4 — rythme normal** : 5 appels par jour maximum (voir `reports/appels.md`). Pause de 5 minutes entre deux.
 **Règle** : pas de niveau suivant tant que le précédent n'est pas confortable.
 
 ## 5. Alternatives écrites (si l'appel est trop difficile ce jour-là)

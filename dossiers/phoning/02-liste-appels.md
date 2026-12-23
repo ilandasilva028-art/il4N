@@ -15,5 +15,5 @@ Répartition conseillée (modifiable) : **Appelant A = 1 à 4 · Appelant B = 5 
 | 9 | Élodie (CrossFit) | ? | **à trouver** | séance d'essai | flyer dès 21 € | | | à trouver le n° | | |
 | 10 | SE Dalmas | ? | **à trouver** | contrat d'entretien | flyer | | | à trouver le n° | | |
 
-Ne pas appeler : refus déjà notés dans `reports/suivi-contacts.md`.
+Ne pas appeler : refus déjà notés dans `reports/suivi-prospection.md`.
 Objectif : 7 appels aboutis, 2 « oui » maquette.

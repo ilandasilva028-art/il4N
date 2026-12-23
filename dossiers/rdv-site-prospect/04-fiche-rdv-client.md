@@ -50,4 +50,4 @@ Réaction : ____ · Objections : ____
 - Ses mots exacts qui m'ont marqué : ____
 
 ## 9. Après RDV
-☐ Compte rendu dans `reports/suivi-contacts.md` ☐ Devis en brouillon Gmail ☐ Rappel agenda
+☐ Compte rendu dans `reports/suivi-prospection.md` ☐ Devis en brouillon Gmail ☐ Rappel agenda

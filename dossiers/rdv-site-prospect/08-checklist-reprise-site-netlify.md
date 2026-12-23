@@ -25,7 +25,7 @@ Rien n'est touché chez le client avant son accord écrit (devis signé).
 
 ## 3. Après
 ☐ Fiche Google Business + bouton avis (réels, sans incitation) · vraies photos · e-mail affiché.
-☐ Noter dans `reports/suivi-contacts.md` : date, accès reçus, échéance du domaine.
+☐ Noter dans `reports/suivi-prospection.md` : date, accès reçus, échéance du domaine.
 ☐ Rappel agenda : renouvellement du domaine J-30.
 
 ## Points qui ne sont pas vérifiés

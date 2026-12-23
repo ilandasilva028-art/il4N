@@ -1,5 +1,5 @@
 # Procédure client — du premier contact à l'avis
-1. **Contact** (appel, message, rendez-vous) : noter dans `reports/suivi-contacts.md`. Ne jamais recontacter un refus.
+1. **Contact** (appel, message, rendez-vous) : noter dans `reports/suivi-prospection.md`. Ne jamais recontacter un refus.
 2. **Brief** : questions de `docs/AGENT-ARTISTIQUE-SITES.md` §1 et `dossiers/rdv-site-prospect/04-fiche-rdv-client.md`. Info manquante = « à compléter ».
 3. **Maquette / exemple** : gratuite, uniquement si le prospect dit oui. Filigrane « maquette ». ≤ 30 min, un seul agent.
 4. **Devis** (`DEV-AAAA-NNN`) : prix de la grille seulement, périmètre précis (pages, modifications incluses, délai), validité 30 jours, mention « TVA non applicable, art. 293 B du CGI ». Brouillon Gmail, validé par Ilan.

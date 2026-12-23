@@ -65,7 +65,7 @@ Qu'il comprenne que la Tranquillité = **« je m'occupe de ton site toute l'ann�
 - Rien ne part sans accord : devis en brouillon Gmail.
 
 ## Après le RDV
-☐ Compte rendu 5 lignes dans `reports/suivi-contacts.md` · ☐ Devis en brouillon Gmail · ☐ Rappel agenda J+2.
+☐ Compte rendu 5 lignes dans `reports/suivi-prospection.md` · ☐ Devis en brouillon Gmail · ☐ Rappel agenda J+2.
 
 ## Contrôle des promesses (11/12/2026) — ce que tu peux dire, et ce qui n'est pas prouvé
 | Promesse | Source | Statut |

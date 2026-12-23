@@ -1,8 +1,8 @@
-# IL4N STUDIO — plan du dépôt (mis à jour le 08/12/2026)
+# IL4N STUDIO — plan du dépôt (mis à jour le 23/12/2026)
 
 | Dossier | Contenu |
 |---|---|
-| `reports/` | **Direction** (`direction.md` = état et priorités), prospects, script d'appel, suivi des contacts |
+| `reports/` | **Direction** (`direction.md` = état et priorités), `appels.md` (liste + script), `suivi-prospection.md` (pistes, refus), finances |
 | `site-noel/` | Site il4nstudio.netlify.app prêt à déployer (SEO, mentions légales, llms.txt). Déposer le dossier COMPLET sur Netlify |
 | `sites/` | Sites clients (maquette Alex Pellegrino) |
 | `demos/`, `reels/` | Faux sites de démonstration, posts, vidéos de promotion |
