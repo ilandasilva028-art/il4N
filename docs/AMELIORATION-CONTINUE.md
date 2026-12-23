@@ -131,3 +131,23 @@ Demande d'Ilan : plus de qualité et de détails. Essai sur l'accroche du 23/12 
 - Qwen à `TEMP=1.15`, 4 prises par phrase, ponctuation expressive (« ?! », « ! », « : »). Garder la prise juste, ressemblante (≥ 0,92) et la plus variée.
 - `docs/voix_expression.py entrée.wav sortie.wav facteur montée [question]` (`pip install praat-parselmouth`) : élargit l'intonation. Facteur 1,1 à 1,8 ; `question` = 2,5 pour faire monter la fin d'une vraie question. Au-delà, ça devient artificiel.
 - Résultat : accroche 0,6 → 10,8 demi-tons ; voix entière 4,5 → 6,2.
+
+## 10. Nouvelle exigence visuelle (23/12/2026), d'après la vidéo LUZO Head Spa
+Demande d'Ilan : « améliorer ces vidéos encore plus et m'en faire une par jour ». Modèle : `video-quotidien/luzo-head-spa/`.
+
+**Ce que disent les chiffres Facebook (16 au 22/12, petit échantillon, à confirmer)**
+- Les vidéos touchent beaucoup plus de monde que les images et textes (souvent 80 à 250 personnes, contre 2 à 23).
+- Meilleures portées : « Google dit Fermé » (246 et 212), « demander un avis Google » (211), « 20 minutes pour ta fiche Google » (184), « une couleur change tout » (141).
+- Plus faibles : carte de réveillon (36), « ce que je ferais pour un restaurant » (76).
+- Donc : partir d'un **problème vécu par le commerçant** (être trouvé, fermé par erreur, mal noté), et ne montrer l'offre qu'ensuite.
+- 21/12 : quatre vidéos sur la même page le même jour, dont une en double. Viser une seule vidéo par jour.
+
+**Les 6 exigences de chaque vidéo**
+1. **Une vraie matière** au centre : photo ou plan d'Ilan, vrai travail (accord du client), vraie capture. À défaut, un décor 3D Blender (§8). Jamais uniquement des cartes et du texte.
+2. **La photo vit** : eau, vapeur, lumière, reflet animés (`luzo-head-spa/assets/eau.py` : deux phases fondues, boucle parfaite). On n'anime que le décor, jamais une personne.
+3. **Une direction par sujet** : couleurs, polices et formes viennent du métier montré. Pas le même fond noir et or tous les jours ; jamais deux jours de suite la même mise en page.
+4. **Un fil visuel** du début à la fin (un trait, une forme, un objet qui devient le suivant) au lieu de diapositives.
+5. **Une idée par écran**, prix séparé du reste, accroche lisible dès la toute première image.
+6. **Son assorti** : `luzo-head-spa/audio/score.py` compose une musique et des sons propres au sujet. Rythmé pour une offre, doux pour le bien-être.
+
+**Contrôle avant envoi** : comparer la planche contact à celle des deux jours précédents. Si on dirait la même vidéo, changer la mise en scène.
