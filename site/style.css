@@ -358,3 +358,4 @@ footer a{padding:8px 0;text-underline-offset:4px}footer p{width:100%;color:#bdb6
  .contact form>.demi{grid-column:1/-1}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(max-width:350px){.duo .kit{grid-template-columns:1fr}.duo .montant{font-size:1.5rem}}
