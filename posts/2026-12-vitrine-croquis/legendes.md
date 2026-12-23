@@ -1,5 +1,5 @@
 # il4n Studio — « Votre vitrine ne le dit pas » (17 s, 9:16)
-Statut : à valider par Ilan. Rien n'est publié.
+Statut : validée par Ilan le 23/12. **Programmée sur Facebook le samedi 26/12 à 18 h 30** (Buffer 6b2c52b419ced2050a79151e). Pas programmée ailleurs.
 Commerce « Pois Chiche » : **imaginaire**, étiqueté à l'écran. Décor en images de synthèse. Tarifs lus sur le site le 23/12/2026 : affiche 39 €, menu 39 €, carte de visite 25 €. Fichiers livrés prêts à imprimer (impression et enseigne non comprises).
 Sans voix : musique et bruitages créés pour ce film.
 
