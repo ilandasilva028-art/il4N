@@ -1,0 +1,15 @@
+# Enregistrer ta voix pour la vidéo du 24/12 (2 minutes)
+Avec ta vraie voix, la vidéo sera plus humaine. En attendant, le clone (version dynamique) fait la voix provisoire.
+
+1. Téléphone, Dictaphone / Mémos vocaux. Pièce calme, téléphone à 20 cm.
+2. **Debout, avec le sourire, énergique**, un peu plus vite que d'habitude.
+3. Lis le texte **2 fois en entier**, 1 seconde entre chaque phrase.
+4. Renvoie-le dans la conversation (ou dépose `voix_ilan.m4a` dans ce dossier).
+
+Texte :
+> Vos horaires de fêtes sont en ligne ?
+> Un client regarde avant de venir.
+> Avec un site géré, c'est simple.
+> Vous m'envoyez un message.
+> Et je mets vos horaires à jour.
+> Écrivez-moi en privé !
