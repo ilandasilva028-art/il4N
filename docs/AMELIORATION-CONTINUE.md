@@ -167,3 +167,9 @@ Source : vidIQ, deux recherches (France, 3 derniers mois ; monde, 2 derniers moi
 **Repris** : `video-quotidien/il4n-croquis/`. `assets/scene.py` rend la boutique imaginaire en 3D (avant, après, plans serrés, table), `assets/traces.py` transforme les visuels en traits posés exactement sur l'image, `film.js` les dessine au crayon.
 **À décliner** : changer le métier (fleuriste, garage, boulangerie) en gardant le crayon comme signature.
 
+
+## 12. Série « crayon » (24/12) : ce qui est réutilisable
+- `video-quotidien/serie-crayon/` : `commun.js` (crayon, tracés, bandeau offre + prix, écran de fin), `assets/scenes.py` (camion, boulangerie, téléphone + fleurs, papeterie, galette et fleur en 3D), `score.py` (musique et bruitages par film). Un nouveau métier = un décor avant/après + un `film.js` d'environ 40 lignes.
+- Chaque film ouvre sur **un objet du métier en très grand ou en mouvement** dès l'image 0 (galette, feu rouge, fleurs qui tombent). Un début sombre et fixe est à refaire.
+- Un texte clair sur un objet clair est illisible : le mettre dans une étiquette pleine.
+- Envoi vers Buffer : passer par l'adresse GitHub de la vidéo (`upload_asset` avec `url`), l'envoi direct du fichier est bloqué ici.
