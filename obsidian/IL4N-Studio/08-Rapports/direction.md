@@ -16,14 +16,15 @@ Registre au 09/12 : 121 € encaissés, objectif 300 €/mois. À facturer : Ale
 1. **ACRE : déposer avant le 30/12** (prudence : FA-001 est datée du 31/10 ; délai à confirmer avec l'URSSAF).
 2. **La Fabrique** : appel le 28 ou 29/12. C'est la seule réponse positive.
 3. **Appels du 29/12** : 5 commerces dans `reports/appels.md`.
-4. **1er janvier** : retirer du site l'offre de Noël (−20 % flyers, 261 €, 90 €).
+4. **1er janvier** : l'offre de Noël s'éteint seule sur l'ancien site comme sur le nouveau ; vérifier.
 
 ## Décisions d'Ilan en attente
-- Kit Visibilité : **17 € dans les posts, 24 € sur le site** (« Kit Visibilité Locale Premium » ; même produit ou non : à confirmer). 8 posts à 17 € programmés du 23 au 31/12.
-- Brouillons Buffer du 02/12 (images, Facebook + Instagram) : à supprimer ?
-- Logo 20 € : à ajouter au site ? Reel animé : 25 € ?
-- Arrêter l'envoi de mails hors Vaucluse.
-- 3 tâches planifiées en attente de l'ordinateur (veille web, apprentissage prospection, apprentissage design) : les arrêter ?
+- **Nouveau site** (`site/`) : à valider puis mettre en ligne.
+- Kit Visibilité : **17 € dans les posts, 24 € sur le site** : quel est le bon prix ? 7 posts Facebook repassés en brouillon ; celui de LinkedIn est parti le 23/12 à 18h avec 17 €.
+- Brouillons Buffer du 02/12 : à supprimer ? · Logo 20 € au site ? · Reel animé 25 € ? · Mails hors Vaucluse de l'outil : arrêter ?
+
+## Décidé le 23/12 (« Oui à tout »)
+Vidéo du jour publiée seule sur Facebook (**réglage pas encore fait** : la tâche ne se modifie que depuis la conversation « Agent marketing », Ilan doit y écrire l'accord) · réponses et une seule relance envoyées par la direction (84) · 8 posts du kit en brouillon (7 faits) · 3 tâches en pause arrêtées.
 
 ## Vérifié le 23/12
 - Site en ligne : `mentions-legales.html` et `sitemap.xml` présents, `llms.txt` absent. Prix affichés : grille habituelle + 5 visuels 59 €, plaquette 45 €, Pack Artisan 129 €, Pack Canva 39 €, Kit Premium 24 €.
@@ -31,3 +32,4 @@ Registre au 09/12 : 121 € encaissés, objectif 300 €/mois. À facturer : Ale
 
 ## Journal
 - 23/12 : simplification. 8 fichiers d’appels et de suivi fusionnés en 2, 4 anciens prompts et 7 carnets hors Vaucluse archivés, 5 contacts ajoutés à la liste « ne plus contacter ».
+- 23/12 (soir) : site refait dans `site/` : aperçu au nom du prospect (`/?nom=…&metier=…`), bon de commande avec total, 6 styles. Pas encore en ligne.

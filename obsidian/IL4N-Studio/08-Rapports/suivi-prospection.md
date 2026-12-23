@@ -19,7 +19,7 @@ Mise à jour : 23/12/2026. Historique complet : `archives/simplification-2026-12
 > À recopier dans l'outil qui envoie les mails.
 
 ## Règles des mails
-1. Vaucluse et communes voisines seulement. 2. Un mail, **une** relance à J+7, un dernier message à J+14, puis stop. 3. Jamais deux messages le même jour ni deux jours de suite. 4. Mettre l'adresse en texte simple, sans lien copié depuis Gmail (il devient « google.com/url »). 5. Vérifier la liste ci-dessus avant chaque envoi.
+1. Vaucluse et communes voisines seulement. 2. Un mail, **une seule** relance à J+7, puis stop (accord d'Ilan du 23/12 : envoyée par la direction). 3. Jamais deux messages le même jour ni deux jours de suite. 4. Mettre l'adresse en texte simple, sans lien copié depuis Gmail (il devient « google.com/url »). 5. Vérifier la liste ci-dessus avant chaque envoi.
 
 ## Ce que disent les chiffres
 ~200 mails entre le 1er et le 10/12 : 0 réponse positive. Depuis : 1 réponse positive (La Fabrique). Aucun résultat d'appel noté sur la liste de 22, sauf les notes du 11/12.

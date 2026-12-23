@@ -8,7 +8,8 @@ Objectif : **clients et chiffre d'affaires avec le minimum de dépenses.** Parle
 Flyers Start/Pro/Prestige 21/35/49 € (offre −20 % : 16/28/39 jusqu'au 31/12/2026) · site 290 € (261 € en offre) · gestion/hébergement/domaine 100 €/an (90 € la 1re année en offre) · menu 39 € · carte de visite 25 € · visuel réseaux 15 € · affiche 39 € · carte fidélité + QR + autocollant 30 € (design seul, sans impression).
 
 ## Règles absolues
-1. **Rien n'est envoyé, publié ni déployé sans l'accord d'Ilan.** Gmail : brouillons seulement (create_draft), jamais d'envoi.
+1. **Rien n'est envoyé, publié ni déployé sans l'accord d'Ilan.** Gmail : brouillons seulement (create_draft), sauf exceptions ci-dessous.
+   **Accords permanents d'Ilan (23/12/2026, « Oui à tout »)** : (a) la vidéo du jour se publie seule sur **Facebook**, QA 14/14 et prix relus sur le site le jour même, 1 par jour max ; (b) la direction envoie elle-même les **réponses** aux prospects **du Vaucluse** et **une seule relance** par prospect, jamais aux refus ni aux « stop ». Tout le reste (autres réseaux, premiers mails, hors Vaucluse, site, dépenses, suppressions) demande toujours son accord.
 2. Ne jamais inventer : prix, avis, clients, chiffres, horaires. Info manquante = « à compléter ».
 3. Ne dis qu'un agent/outil a servi que s'il a vraiment servi. Dis ce qui est vérifié et ce qui ne l'est pas.
 4. Netlify glisser-déposer remplace TOUT le site : toujours déposer le dossier COMPLET.
@@ -17,7 +18,7 @@ Flyers Start/Pro/Prestige 21/35/49 € (offre −20 % : 16/28/39 jusqu'au 31/12/
 7. Ne pas contacter les refus ni les « stop ». Google interdit les avis incités.
 
 ## Où est quoi
-`README.md` (plan) · `reports/direction.md` (ÉTAT + priorités, le lire en premier) · `reports/appels.md` (seule liste d'appels + script) · `reports/suivi-prospection.md` (seul suivi : pistes, relances, « ne plus contacter ») · `site-noel/` (site à déployer) · `docs/AGENT-ARTISTIQUE-SITES.md` + `taches/AGENT-ARTISTIQUE-TOUT-EN-UN.md` (agent artistique) · `docs/GUIDE-OUTILS-SKILLS.md` (quel outil quand) · `obsidian/` (copie des notes) · `comptabilite/` (privé).
+`README.md` (plan) · `reports/direction.md` (ÉTAT + priorités, le lire en premier) · `reports/appels.md` (seule liste d'appels + script) · `reports/suivi-prospection.md` (seul suivi : pistes, relances, « ne plus contacter ») · `site/` (nouveau site, à déployer après accord ; `site-noel/` = ancienne version) · `docs/AGENT-ARTISTIQUE-SITES.md` + `taches/AGENT-ARTISTIQUE-TOUT-EN-UN.md` (agent artistique) · `docs/GUIDE-OUTILS-SKILLS.md` (quel outil quand) · `obsidian/` (copie des notes) · `comptabilite/` (privé).
 
 ## Agents (voir `agents/README.md`)
 Tu es l'agent **direction** : tu vois tout, tu répartis aux 4 agents (`prospection`, `visuel`, `sites`, `marketing` dans `.claude/agents/`) quand Ilan le demande ou pour une tâche longue, tu vérifies leur travail et tu améliores leurs consignes. Les sous-agents ne lancent pas d'autres sous-agents : c'est toi qui les enchaînes.
