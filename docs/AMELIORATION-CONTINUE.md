@@ -116,3 +116,12 @@ Dépôts examinés (lus, aucun exécuté, aucun copié dans ce dépôt) : `fahni
 - **claude-shorts-skills (3D cartoon, Minecraft)** : hors sujet pour il4n Studio. Sa skill « captions » livre des sous-titres sur fond vert pour After Effects : pas notre flux.
 
 **À tester ensuite (idées notées, pas faites) :** barre de progression fine en bas (editor-pro-max) ; compteur de rétention par segment avec les chiffres Buffer/Metricool ; découpe automatique des silences si on utilise la vraie voix d'Ilan (`detect-silence.ts`, même principe que `ffmpeg silencedetect`).
+
+## 8. Décors 3D avec Blender (23/12/2026)
+Demande d'Ilan : plus de qualité et de détails. Essai sur l'accroche du 23/12 : porte de magasin rendue en 3D au lieu d'un dessin à plat (`posts/quotidien/2026-12-23/avant-apres-3d.png`).
+- **Installation** (Python 3.13, environ 400 Mo) : `python3 -m venv /tmp/bl && /tmp/bl/bin/pip install bpy`
+- **Modèle** : `video-quotidien/2026-12-23-3d/assets/porte_blender.py LARGEUR HAUTEUR ÉCHANTILLONS SORTIE.png decor|panneau`
+- **Méthode** : ne pas rendre chaque image en 3D (2 à 3 min par image). Rendre le **décor** une fois et l'**objet qui bouge** à part (fond transparent), puis animer dans `film.js` avec une ombre douce. Le script affiche `PIVOT` : c'est le point de rotation.
+- **Temps** : environ 3 min pour les deux rendus. Brouillon en 540×960 d'abord.
+- **Pièges** : deux murs qui se superposent donnent des bandes noires ; renforcer la lumière pour l'objet clair, sinon il sort gris.
+- L'étiquette « Exemple · commerce imaginaire » reste obligatoire, encore plus quand le rendu est réaliste.
