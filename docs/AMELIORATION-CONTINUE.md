@@ -151,3 +151,19 @@ Demande d'Ilan : « améliorer ces vidéos encore plus et m'en faire une par jou
 6. **Son assorti** : `luzo-head-spa/audio/score.py` compose une musique et des sons propres au sujet. Rythmé pour une offre, doux pour le bien-être.
 
 **Contrôle avant envoi** : comparer la planche contact à celle des deux jours précédents. Si on dirait la même vidéo, changer la mise en scène.
+
+## 11. Veille du 23/12/2026 et format « croquis → réel »
+Source : vidIQ, deux recherches (France, 3 derniers mois ; monde, 2 derniers mois). « × » = vues comparées à la médiane du compte. Un seul relevé : ce sont des pistes, pas des preuves.
+
+| Compte | Ce qu'on voit | Vues |
+|---|---|---|
+| @zalabadesign (cuisines) | un croquis blanc se dessine sur la photo, puis le résultat fini, en boucle | 3,2 M (99×) |
+| @spice.up.studio (France) | dessin à la main sur une vitrine, « Le meilleur moyen pour attirer les regards sur ton commerce » | 178 k (58×) |
+| @oneloop.in | « Si je gérais l'Instagram de votre café » : page vide, puis page finie | 273 k (158×) |
+| @refine_social | quatre avant/après de pages Instagram | 92 k (50×) |
+| @fideleflow (France) | dessin animé : « si moi j'ouvrais un barbershop » | 160 k (19×) |
+
+**Points communs** : on voit la transformation, le métier du client est nommé, texte court, presque toujours musique seule pour les avant/après, 9 à 15 s en monde.
+**Repris** : `video-quotidien/il4n-croquis/`. `assets/scene.py` rend la boutique imaginaire en 3D (avant, après, plans serrés, table), `assets/traces.py` transforme les visuels en traits posés exactement sur l'image, `film.js` les dessine au crayon.
+**À décliner** : changer le métier (fleuriste, garage, boulangerie) en gardant le crayon comme signature.
+
