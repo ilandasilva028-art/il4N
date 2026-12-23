@@ -117,8 +117,6 @@ compter();
 
 /* Le bouton flottant s'efface quand le bon ou le formulaire est à l'écran */
 const vus=new Set(),guet=new IntersectionObserver(v=>{v.forEach(e=>e.isIntersecting?vus.add(e.target):vus.delete(e.target));$('.flot').style.visibility=vus.size?'hidden':''});guet.observe($('.bon'));guet.observe($('#contact'));
-/* Le point du logo tombe à sa place */
-const geant=$('.geant');geant.classList.add('arme');new IntersectionObserver((v,o)=>v.forEach(e=>{if(e.isIntersecting){geant.classList.add('tombe');o.disconnect()}}),{threshold:.45}).observe(geant);
 /* Le soir, la rue s'allume toute seule */
 {const h=new Date().getHours();if(h>=18||h<7)$('[data-h=soir]').click()}
 

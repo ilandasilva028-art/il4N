@@ -35,3 +35,4 @@ Vidéo du jour publiée seule sur Facebook (**réglage pas encore fait** : la t�
 - 23/12 (soir) : site refait dans `site/` : aperçu au nom du prospect (`/?nom=…&metier=…`), bon de commande avec total, 6 styles. Pas encore en ligne.
 - 23/12 (soir, 2) : site enrichi : rue provençale avec enseigne au nom du client et étiquettes à commander, version de nuit, 3 couleurs par métier, rouleau d'imprimerie, lien d'aperçu à copier.
 - 23/12 (soir, 3) : site remis à l'image d'Ilan : vrai logo vectorisé, noir/crème/doré, point doré sur les titres, partie « Ilan, avec un 4 » + avis LuZo, panneau Sarrians, fiche contact, page 404. Manque : photo d'Ilan. Toujours PAS en ligne (accord attendu).
+- 23/12 (soir, 4) : mouvement propre à il4n (`site/anime.js`) : le point du logo traverse la page et finit les titres, le flyer se découpe et vole jusqu'à la vitrine, la rue se déplie. 60 images/s sur ordinateur simulé, Lighthouse 98/100/100/100. Pas en ligne.

@@ -10,3 +10,4 @@ Dossier **complet** : à déposer en entier sur Netlify (Deploys > glisser-dépo
 - Identité : noir #111018, crème #fffdf8, doré #d6a96a (couleurs du logo), violet #674acc pour les boutons. Le point doré du logo termine les grands titres (`<i class="pt">`).
 - Partie `#ilan` : pas de photo pour l'instant (à fournir par Ilan). L'avis LuZo Head Spa vient de sa capture Google ; vérifier qu'il est toujours en ligne avant la mise en ligne.
 - `il4n.vcf` : fiche contact à enregistrer. `404.html` : page introuvable. La rue passe toute seule en version soir de 18 h à 7 h.
+- `anime.js` : tout le mouvement (point doré qui traverse la page, flyer et site qui volent jusqu'à la rue, rue qui se déplie, feuille qui suit la souris, point qui file vers la commande). Sans ce fichier, ou si le visiteur demande moins d'animations, le site reste complet et fixe.
