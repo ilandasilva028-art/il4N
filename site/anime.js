@@ -109,7 +109,7 @@ quand(dep,()=>touche||plier(false));quand(carte,()=>touche||(carte.classList.add
 /* ---------- 7. Le compte-fils : la loupe des imprimeurs, pour regarder les détails */
 if(matchMedia('(hover:hover) and (pointer:fine)').matches){
  const l=document.createElement('div');l.className='comptefils';l.setAttribute('aria-hidden','true');document.body.append(l);
- tous('#realisations figure button').forEach(b=>{const i=b.querySelector('img');
+ tous('#realisations figure>button').forEach(b=>{const i=b.querySelector('img');
   b.addEventListener('pointermove',e=>{if(e.pointerType=='touch')return;const r=i.getBoundingClientRect(),z=2.1,x=e.clientX-r.left,y=e.clientY-r.top,c=l.clientWidth/2;l.style.backgroundImage=`url("${i.currentSrc}")`;l.style.backgroundSize=`${r.width*z}px ${r.height*z}px`;l.style.backgroundPosition=`${c-x*z}px ${c-y*z}px`;l.style.translate=`${e.clientX}px ${e.clientY}px`;l.classList.add('la')});
   b.addEventListener('pointerleave',()=>l.classList.remove('la'));b.addEventListener('click',()=>l.classList.remove('la'))});
  addEventListener('scroll',()=>l.classList.remove('la'),{passive:true});

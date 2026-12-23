@@ -12,3 +12,4 @@ Dossier **complet** : à déposer en entier sur Netlify (Deploys > glisser-dépo
 - `il4n.vcf` : fiche contact à enregistrer. `404.html` : page introuvable. La rue passe toute seule en version soir de 18 h à 7 h.
 - `anime.js` : tout le mouvement (point doré qui traverse la page, flyer et site qui volent jusqu'à la rue, rue qui se déplie, feuille qui suit la souris, point qui file vers la commande). Sans ce fichier, ou si le visiteur demande moins d'animations, le site reste complet et fixe.
 - Réalisations : dépliant LUZO en 3D (découpé dans les deux images `depliant-head-spa-*`), carte recto/verso, loupe « compte-fils » à la souris. Chat, lampadaire, hirondelles et lavande sont dans le dessin de la rue.
+- Exemples (commerces imaginaires) : images `realisations/exemple-*.webp`, dessinées par `visuel/exemples-site/dessiner.py` puis `capturer.js`. Les anciennes sont dans `visuel/exemples-site/anciens/`.

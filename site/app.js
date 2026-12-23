@@ -131,7 +131,7 @@ const dep=$('.depliant'),plie=$('[data-plie]'),carte=$('.carte3d');
 const plier=f=>{dep.classList.toggle('ferme',f);plie.textContent=f?'Ouvrir':'Refermer'};
 plie.addEventListener('click',()=>plier(!dep.classList.contains('ferme')));
 $('[data-retourne]').addEventListener('click',()=>carte.classList.toggle('verso'));
-$$('figure button').forEach(b=>b.addEventListener('click',()=>{const i=$('img',b);$('img',dlg).src=i.src;$('img',dlg).alt=i.alt;dlg.showModal()}));
+$$('figure>button').forEach(b=>b.addEventListener('click',()=>{const i=$('img',b);$('img',dlg).src=i.src;$('img',dlg).alt=i.alt;dlg.showModal()}));
 dlg.addEventListener('click',()=>dlg.close());
 
 /* ---------- Envoi (Netlify Forms) ---------- */
