@@ -14,7 +14,7 @@ function draw(ctx, u, t, I) {
       crayon(ctx, D, t, T1, T2);
     });
     if (t > R && t < P) for (let i = 0; i < 9; i++) { const a = i * 0.7 + 0.3, k = E.outCubic(prog(t, R + 0.05, R + 1.5)), d = 150 + k * (620 + 190 * Math.sin(i * 2.3)), s = 0.13 + 0.05 * Math.sin(i * 1.9); ctx.save(); ctx.globalAlpha = Math.min(1, prog(t, R, R + 0.12) * 1.2) * (1 - prog(t, R + 0.8, R + 1.4)); ctx.translate(540 + Math.cos(a) * d, 930 + Math.sin(a) * d * 1.3 + 160 * k * k); ctx.rotate(a + k * 3); ctx.scale(s, s); ctx.drawImage(I.fleur, -450, -450); ctx.restore(); }
-    const o = 2.4; up(ctx, '18 h.', X0, 290, 150, '#ffd08a', t, -1, { out: o }); up(ctx, 'Il faut des fleurs', X0, 388, 88, C.creme, t, 0.35, { out: o }); up(ctx, 'pour ce soir.', X0, 478, 88, C.creme, t, 0.5, { out: o }); hand(ctx, 'Et vous, on vous voit ?', X0, 1452, 112, t, 1.25, o);
+    const o = 2.4; up(ctx, '18 h.', X0, 290, 150, '#ffd08a', t, -1, { out: o }); up(ctx, 'Il faut des fleurs', X0, 388, 88, C.creme, t, 0.35, { out: o }); up(ctx, 'pour ce soir.', X0, 478, 88, C.creme, t, 0.5, { out: o }); hand(ctx, 'Et vous, on vous voit ?', X0, 1440, 108, t, 1.25, o);
     hand(ctx, 'Je prends', X0, 310, 150, t, T1 - 0.3, R - 0.15); hand(ctx, 'mon crayon.', X0, 440, 150, t, T1 + 0.1, R - 0.15);
     if (t > R) { ctx.save(); ctx.globalAlpha = prog(t, R + 0.2, R + 0.5); const g = ctx.createLinearGradient(0, 0, 0, 560); g.addColorStop(0, 'rgba(32,18,18,.92)'); g.addColorStop(0.72, 'rgba(32,18,18,.72)'); g.addColorStop(1, 'rgba(32,18,18,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, 560); ctx.restore(); }
     up(ctx, 'Là, on voit', X0, 300, 118, C.creme, t, R + 0.4); up(ctx, 'vos fleurs.', X0, 420, 118, C.creme, t, R + 0.52); if (t > 2.7) pill(ctx, 76, 1404);
