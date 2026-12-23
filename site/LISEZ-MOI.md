@@ -5,3 +5,5 @@ Dossier **complet** : à déposer en entier sur Netlify (Deploys > glisser-dépo
 - Changer un prix : dans `index.html`, `data-prix` ET le chiffre affiché, puis `llms.txt`.
 - Formulaire : Netlify Forms `demande-flyer` (même nom qu'avant). Faire un envoi d'essai après la mise en ligne.
 - Retour arrière : Netlify > Deploys > ancien déploiement > Publish deploy.
+- Couleurs : ajouter `&encre=2` ou `&encre=3` au lien. Chaque demande de devis contient le lien de l'aperçu du client (`apercu`).
+- La rue (`#rue`) : les étiquettes ajoutent à la commande ; leurs prix sont dans `index.html` (`data-prix`, `data-promo`).

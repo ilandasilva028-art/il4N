@@ -24,8 +24,20 @@ const METIERS={
   p:'Une date, un lieu, on vous attend.',b:'Je viens',
   m:rond(24,i=>`<path d="M100 74 ${100+260*Math.cos(i*Math.PI/12)} ${74+260*Math.sin(i*Math.PI/12)} ${100+260*Math.cos((i+.5)*Math.PI/12)} ${74+260*Math.sin((i+.5)*Math.PI/12)}z" fill="${i%2?'#ff4f7b':'#5536e0'}"/>`)+`<circle cx="100" cy="74" r="50" fill="#ffc42e"/><path d="M0 112q100-22 200 0v172H0z" fill="#1b0f45"/>`}
 };
-const feuille=$('.feuille'),champ=$('#nom-essai'),chips=$('.metiers');
+/* Trois jeux d'encres par métier : le 1er est celui du dessin, les autres remplacent couleur par couleur */
+const ENCRES={
+ restaurant:['#e8432d #fff3dc #ffc42e #3a1009 #23402f #8fb35c','#1f6f63 #fff6e0 #ff9d5c #10302b #b8321f #ffd97a','#2b3fbf #f1f5ff #ffb3a0 #0f1a5c #c23a24 #ffe08a'],
+ coiffure:['#f7b5c8 #3b0d2e #ffe3ea #ffd3de #d8284f #ff7f5c','#bfe3dc #0e3a3f #e4f7f3 #cdeee7 #e8652e #f5b82e','#ffd24a #2a1a5e #fff3cf #ffe79e #7a4be8 #ff6b4a'],
+ artisan:['#ff7a1a #13202f','#ffd02e #1c1c24','#7cc7f2 #14294d'],
+ boutique:['#b9dcff #12285c #e0304a #ffc42e','#ffd3c2 #4a1230 #b5285a #ff9a3d','#cfeccb #123d33 #c0401e #ffd24a'],
+ bienetre:['#d9ead0 #1d4637 #eef6e9 #f6faf3 #7fb08c #f2a58b','#e7ddf5 #3b2460 #f3edfb #faf7fd #a98bd6 #f3b06f','#fbd9c6 #6b2a1c #fdeee5 #fff8f4 #e08a63 #8fb8a0'],
+ evenement:['#1b0f45 #ffc42e #ff4f7b #5536e0','#05302b #ff8a3d #ffd95c #0f8a6a','#3a0a1e #ffb6d0 #ff5a2e #b3154f']
+};
+let encre=0;
+const teindre=(s,k=metier,i=encre)=>{const a=ENCRES[k][0].split(' '),b=ENCRES[k][i].split(' ');return String(s).replace(/#[0-9a-f]{6}/g,c=>b[a.indexOf(c)]||c)};
+const feuille=$('.feuille'),champ=$('#nom-essai'),scene=$('.scene'),chips=$('.metiers');
 let metier='restaurant';
+const lien=()=>{const q=new URLSearchParams({nom:champ.value.trim(),metier});if(encre)q.set('encre',encre+1);return champ.value.trim()?'https://il4nstudio.netlify.app/?'+q:''};
 chips.innerHTML=Object.entries(METIERS).map(([k,m])=>`<button type="button" data-m="${k}" aria-pressed="false">${m.t}</button>`).join('');
 
 /* Le nom prend toute la place disponible, sans jamais couper un mot */
@@ -34,27 +46,31 @@ function caler(el,max,min,haut){
  for(;n>min;n-=.35){el.style.fontSize=n*u+'px'; if(el.scrollWidth<=el.clientWidth+1&&el.offsetHeight<=haut*u)break}
  el.style.overflowWrap=n<=min?'anywhere':'';
 }
-function calerTout(){caler($('.fl .nom'),17,3.6,23);caler($('.si .nom'),6.4,1.9,9.5);caler($('.ca .nom'),6.2,1.9,10)}
+function calerTout(){caler($('.fl .nom'),17,3.6,23);caler($('.si .nom'),6.4,1.9,9.5);caler($('.ca .nom'),6.2,1.9,10);[[$('.enseigne'),44,410],[$('.petite'),46,178]].forEach(([e,n,l])=>{do e.style.fontSize=n+'px';while(e.getComputedTextLength()>l&&(n-=1)>8)})}
 function dessiner(anime){
- const m=METIERS[metier],nom=champ.value.trim()||'Votre nom';
- feuille.removeAttribute('style');
- for(const k in m.v)feuille.style.setProperty(k,m.v[k]);
+ const m=METIERS[metier],nom=champ.value.trim()||'Votre nom',dessin=teindre(m.m);
+ for(const e of [feuille,scene]){[...e.style].forEach(k=>e.style.removeProperty(k));for(const k in m.v)e.style.setProperty(k,teindre(m.v[k]))}
  $('.fl').dataset.l=m.l;
  $$('.nom',feuille).forEach(e=>e.textContent=nom);
- $('.fl .motif').innerHTML=m.m;
- $('.si .motif').innerHTML=m.m;
+ $('.fl .motif').innerHTML=$('.si .motif').innerHTML=$('.motif-rue').innerHTML=dessin;
+ $$('.enseigne').forEach(e=>e.textContent=nom);$('.petite').setAttribute('y',m.l=='bas'?212:52);
+ $('.palettes').innerHTML=ENCRES[metier].map((p,i)=>`<button type="button" data-e="${i}" aria-pressed="${i==encre}" aria-label="Couleurs ${i+1}" style="--1:${p.split(' ')[0]};--2:${p.split(' ')[1]};--3:${p.split(' ')[2]||'#fff'}"></button>`).join('');
+ $('#lien').value=lien();
  $('.si .motif').setAttribute('viewBox',m.l=='bas'?'0 -24 200 150':'0 100 200 150');
  $('.fl p').textContent=m.p;$('.si em').textContent=m.b;
  $('.si header b').textContent=nom.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.fr';
  $('.tampon span').textContent=champ.value.trim()||'Votre nom, votre accord';
- feuille.setAttribute('aria-label',`Aperçu pour « ${nom} », style ${m.t} : flyer, site internet et carte de visite`);
+ $('.encre').setAttribute('aria-label',`Aperçu pour « ${nom} », style ${m.t} : flyer, site internet et carte de visite`);
  $$('button',chips).forEach(b=>b.setAttribute('aria-pressed',b.dataset.m==metier));
  const c=$('#commerce');if(!c.dataset.main)c.value=champ.value.trim();
  $('#metier').value=champ.value.trim()?m.t:'';
  calerTout();
  if(anime){feuille.classList.remove('tire');void feuille.offsetWidth;feuille.classList.add('tire')}
 }
-chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b){metier=b.dataset.m;dessiner(true)}});
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b){metier=b.dataset.m;encre=0;dessiner(true)}});
+$('.palettes').addEventListener('click',e=>{const b=e.target.closest('button');if(b){encre=+b.dataset.e;dessiner(true);$(`[data-e="${encre}"]`).focus({preventScroll:true})}});
+$('.copier').addEventListener('click',async e=>{const b=e.currentTarget,t='Copier le lien de mon aperçu';if(!lien()){b.textContent='Écrivez d’abord votre nom';champ.focus()}else try{await navigator.clipboard.writeText(lien());b.textContent='Lien copié'}catch{b.textContent=lien()}setTimeout(()=>b.textContent=t,2600)});
+$$('.heure button').forEach(b=>b.addEventListener('click',()=>{$('.rue').classList.toggle('soir',b.dataset.h=='soir');$$('.heure button').forEach(x=>x.setAttribute('aria-pressed',x==b))}));
 champ.addEventListener('input',()=>dessiner(false));
 $('.essai').addEventListener('submit',e=>{e.preventDefault();champ.blur();dessiner(true);$('#apercu').scrollIntoView({block:'center'})});
 $('#commerce').addEventListener('input',e=>e.target.dataset.main=1);
@@ -62,6 +78,7 @@ $('#commerce').addEventListener('input',e=>e.target.dataset.main=1);
 const q=new URLSearchParams(location.search);
 if(q.get('nom'))champ.value=q.get('nom').slice(0,40);
 if(Object.hasOwn(METIERS,q.get('metier')||''))metier=q.get('metier');
+if(/^[23]$/.test(q.get('encre')))encre=q.get('encre')-1;
 dessiner(true);
 document.fonts?.ready.then(calerTout);document.fonts?.addEventListener?.('loadingdone',calerTout);
 let large=feuille.clientWidth;
@@ -76,13 +93,15 @@ if(promo){
 
 /* ---------- Bon de commande ---------- */
 const bon=new Map(),SEUL=['Flyer Start','Flyer Pro','Flyer Prestige'];
-$$('.add').forEach(b=>{b.dataset.txt=b.textContent;b.setAttribute('aria-pressed','false');b.setAttribute('aria-label',b.textContent+' : '+b.dataset.nom);
+$$('.etiq[data-promo] span').forEach(s=>{if(promo)s.textContent=euros(s.parentNode.dataset.promo)});
+$$('button[data-nom]').forEach(b=>{b.dataset.txt=b.textContent;
  b.addEventListener('click',()=>{const n=b.dataset.nom;
   if(bon.has(n))bon.delete(n);else{
    if(SEUL.includes(n))SEUL.forEach(x=>bon.delete(x));
    bon.set(n,b.dataset.prix?+(promo&&b.dataset.promo||b.dataset.prix):null)}
   compter()})});
 function compter(){
+ $$('.etiq').forEach(b=>b.setAttribute('aria-pressed',bon.has(b.dataset.nom)));
  $$('.add').forEach(b=>{const o=bon.has(b.dataset.nom);b.setAttribute('aria-pressed',o);b.textContent=o?'Retirer':b.dataset.txt;b.setAttribute('aria-label',b.textContent+' : '+b.dataset.nom)});
  const t=[...bon.values()].reduce((a,p)=>a+(p||0),0),dv=[...bon.values()].includes(null);
  const total=euros(t)+(dv?' + devis':'');
@@ -92,9 +111,14 @@ function compter(){
  const texte=[...bon].map(([n,p])=>n+(p==null?' (sur devis)':` (${euros(p)})`)).join(', ');
  $('#commande').value=texte;$('#total').value=bon.size?total:'';
  $('.recap').hidden=!bon.size;$('.recap span').textContent=texte+'. Total : '+total+'.';
- $('.pouce a+a').textContent=bon.size?`Ma commande, ${euros(t)}`:'Demander un devis';
+ $('.flot').hidden=!bon.size;$('.flot').textContent=$('.pouce a+a').textContent=bon.size?`Ma commande, ${euros(t)}`:'Demander un devis';
 }
 compter();
+
+/* Le bouton flottant s'efface quand le bon ou le formulaire est à l'écran */
+const vus=new Set(),guet=new IntersectionObserver(v=>{v.forEach(e=>e.isIntersecting?vus.add(e.target):vus.delete(e.target));$('.flot').style.visibility=vus.size?'hidden':''});guet.observe($('.bon'));guet.observe($('#contact'));
+/* Le tampon frappe quand on arrive dessus */
+const tampon=$('.tampon');new IntersectionObserver((v,o)=>v.forEach(e=>{if(e.isIntersecting){tampon.classList.add('frappe');o.disconnect()}}),{threshold:.6}).observe(tampon);
 
 /* ---------- Agrandir une création ---------- */
 const dlg=$('dialog');

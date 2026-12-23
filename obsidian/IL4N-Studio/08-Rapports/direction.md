@@ -33,3 +33,4 @@ Vidéo du jour publiée seule sur Facebook (**réglage pas encore fait** : la t�
 ## Journal
 - 23/12 : simplification. 8 fichiers d’appels et de suivi fusionnés en 2, 4 anciens prompts et 7 carnets hors Vaucluse archivés, 5 contacts ajoutés à la liste « ne plus contacter ».
 - 23/12 (soir) : site refait dans `site/` : aperçu au nom du prospect (`/?nom=…&metier=…`), bon de commande avec total, 6 styles. Pas encore en ligne.
+- 23/12 (soir, 2) : site enrichi : rue provençale avec enseigne au nom du client et étiquettes à commander, version de nuit, 3 couleurs par métier, rouleau d'imprimerie, lien d'aperçu à copier.
