@@ -1,6 +1,13 @@
 # TikTok « Toi contre toi » : la niche et la méthode
 
-Niche : bonshommes animés, en français, sans voix, sur nos choix et nos émotions. Deux personnages à nous : **BLEU** et **ORANGE** (avec des yeux).
+**Promesse (23/12/2026) : « Ce que tu vis sans jamais le dire, en 15 secondes. »** Bonshommes animés, en français, sans voix. Deux personnages à nous : **BLEU** et **ORANGE** (avec des yeux).
+Public : ceux qui donnent beaucoup, portent beaucoup et n'en parlent pas. Test avant de fabriquer : **« à qui on l'enverrait ? »** Pas de réponse claire = on change d'idée.
+
+Test en cours sur 10 vidéos, une seule niche mais deux séries :
+- **A · Les silencieux** (amitié, famille, amour, fatigue) : question « Écris son prénom » / « Envoie-la-lui ».
+- **B · Toi contre toi** (motivation contre discipline) : question « Bleu ou orange ? ».
+Décision au bilan, sur 3 chiffres par vidéo : % de gens qui regardent en entier, partages pour 1 000 vues, vues (médiane de la série). La série qui gagne sur 2 chiffres sur 3 prend 4 vidéos sur 5. Si aucune ne décolle : changer l'accroche et le sujet avant le style. 5 vidéos par série = une indication, pas une preuve.
+
 Tout est calculé par le code : 0 €, aucune image, musique originale.
 
 ## Ce que disent les données (relevé vidIQ du 23/12/2026)
