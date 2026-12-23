@@ -42,3 +42,11 @@ export function fin(ctx, t, a, im, ligne) {
   ctx.save(); ctx.globalAlpha = E.outCubic(prog(t, a + 1.1, a + 1.4)); text(ctx, ligne, 480, 1190, font(38, 600, S), 'rgba(255,253,248,.8)', 'center'); ctx.restore();
 }
 export const FONTS = [font(100, 900, TI), font(100, 600, S), font(100, 400, MA)];
+// ---- lettres animées une par une ; fn(i, n) -> { x, y, r, s, sx, a }
+export function lettres(ctx, str, x, y, size, col, fn, { fam = TI, w = 900, track, align = 'left' } = {}) {
+  ctx.save(); ctx.font = font(size, w, fam); ctx.letterSpacing = `${track ?? (fam === TI ? -size * 0.045 : 0)}px`; ctx.textAlign = 'left'; ctx.fillStyle = col; const W0 = ctx.measureText(str).width, ox = align === 'center' ? x - W0 / 2 : align === 'right' ? x - W0 : x, n = str.length;
+  for (let i = 0; i < n; i++) { const c = str[i]; if (c === ' ') continue; const l = ctx.measureText(c).width, px = ox + ctx.measureText(str.slice(0, i + 1)).width - l, q = { x: 0, y: 0, r: 0, s: 1, sx: 1, a: 1, ...fn(i, n) }; if (q.a <= 0 || q.s <= 0) continue; ctx.save(); ctx.globalAlpha *= Math.min(1, q.a); ctx.translate(px + l / 2 + q.x, y - size * 0.36 + q.y); ctx.rotate(q.r); ctx.scale(q.s * q.sx, q.s); ctx.fillText(c, -l / 2, size * 0.36); ctx.restore(); }
+  ctx.restore(); return W0;
+}
+export const alea = (i) => { const v = Math.sin(i * 127.1 + 11.7) * 43758.5453; return v - Math.floor(v); };
+export const saut = (t, t0, cfg = { stiffness: 260, damping: 15 }) => (t <= t0 ? 0 : M.spring(t - t0, cfg));

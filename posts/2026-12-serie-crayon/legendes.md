@@ -6,8 +6,10 @@ Tarifs lus sur le site le 23/12/2026 : Pack Artisan 129 € (logo, cartes, plaqu
 **Dates conseillées (Facebook 18 h 30)** : galette le 2 janvier, camion le 5 janvier, fleurs le 8 janvier.
 La vidéo « fleurs » affiche 290 € : la sortir après le 31/12, quand l'offre de Noël du site (261 €) sera finie.
 
+**Version 2 (24/12)** : chaque film a ses propres animations. Galette = le crayon découpe, la couronne sort comme une fève. Camion = la peinture coule, les portes s'ouvrent, le pack sort. Fleurs = le crayon se plante, les fleurs s'ouvrent, le site pousse.
+
 ---
-# 1. Vos galettes sont prêtes (`galette.mp4`, 13,5 s)
+# 1. Vos galettes sont prêtes (`galette.mp4`, 15 s)
 ## Facebook
 Vos galettes sont prêtes. Votre affiche ?
 
@@ -40,7 +42,7 @@ Titre : Je dessine l'affiche d'une boulangerie (exemple)
 Description : Affiche A3 ou A2 à 39 €, fichier prêt à imprimer. Boulangerie imaginaire. https://il4nstudio.netlify.app
 
 ---
-# 2. Feu rouge (`camion.mp4`, 14 s)
+# 2. Feu rouge (`camion.mp4`, 15 s)
 ## Facebook
 Feu rouge. Vous êtes derrière un camion blanc. Vous lisez quoi ? Rien.
 
@@ -73,7 +75,7 @@ Titre : J'habille un camion blanc au feu rouge (exemple)
 Description : Pack Artisan : logo, cartes de visite et plaquette, 129 €. Pose sur véhicule non comprise. Entreprise imaginaire. https://il4nstudio.netlify.app
 
 ---
-# 3. 18 h, il faut des fleurs (`fleurs.mp4`, 14 s)
+# 3. 18 h, il faut des fleurs (`fleurs.mp4`, 15 s)
 ## Facebook
 18 h. Quelqu'un cherche des fleurs pour ce soir. Il sort son téléphone. Et vous, on vous voit ?
 

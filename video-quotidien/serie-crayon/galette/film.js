@@ -1,24 +1,74 @@
-// « Vos galettes sont prêtes » : la galette se pose sur la vitrine, le crayon dessine l'affiche autour. Boulangerie IMAGINAIRE. Affiche 39 € lue sur le site le 23/12/2026.
-import { M, C, W, H, E, prog, lerp, homo, prep, trace, kk, crayon, up, hand, pill, cam, pic, balai, offre, fin, FONTS, X0, bump, rrect, font, text, TI } from '../commun.js';
-import { T } from '../assets/traces.js'; import { G } from '../assets/geo.js';
-const h = homo(G.rois), D = prep(T.rois.map((l) => l.map(h))), CT = h([0.5, 916 / 1414]), LG = h([0.86, 916 / 1414])[0] - h([0.14, 916 / 1414])[0];
-const S0 = 2.2, S1 = 3.0, T1 = 3.2, T2 = 5.5, R = 5.7, P = 7.7, F = 10.6;
-function draw(ctx, u, t, I) {
-  if (t < P) {
-    const k = E.inOutCubic(prog(t, S0, S1)), z = t < R ? 1 + 0.05 * E.inOutSine(prog(t, S1, R)) : lerp(1.08, 1.0, E.outCubic(prog(t, R, P + 0.3)));
-    cam(ctx, z, 540, 1000, () => {
-      pic(ctx, I.avant); ctx.fillStyle = `rgba(17,16,24,${0.42 * prog(t, S1 - 0.3, S1)})`; ctx.fillRect(-60, -60, W + 120, H + 120); trace(ctx, D, kk(t, T1, T2), 4, C.craie);
-      if (t < S1) { ctx.globalAlpha = 1 - E.inOutSine(prog(t, S0 + 0.1, S1 - 0.1)); const g = ctx.createRadialGradient(480, 1000, 100, 480, 1000, 1200); g.addColorStop(0, '#C62A4C'); g.addColorStop(1, '#7A1230'); ctx.fillStyle = g; ctx.fillRect(-60, -60, W + 120, H + 120); ctx.globalAlpha = 1; }
-      if (t < R + 0.6) { const x = lerp(500, CT[0], k), y = lerp(1010, CT[1], k), s = lerp(lerp(1130, 1010, E.outCubic(prog(t, -0.5, 1.6))), LG, k) * (1 + 0.05 * bump(t, 1.1, 0.35)) / I.gal.width; ctx.save(); ctx.translate(x, y); ctx.rotate(lerp(-0.55, 0, E.outCubic(prog(t, -0.4, S1)))); ctx.scale(s, s); ctx.shadowColor = 'rgba(30,0,10,.55)'; ctx.shadowBlur = 60 * s; ctx.shadowOffsetY = 40 * s; ctx.drawImage(I.gal, -I.gal.width / 2, -I.gal.height / 2); ctx.restore(); }
-      balai(ctx, I.apres, E.inOutCubic(prog(t, R - 0.1, R + 0.5))); crayon(ctx, D, t, T1, T2);
-    });
-    up(ctx, 'Vos galettes', X0, 270, 124, C.creme, t, -1, { out: S0 }); up(ctx, 'sont prêtes.', X0, 392, 124, C.creme, t, -1, { out: S0 }); const ba = E.outBack(prog(t, 1.0, 1.35)) * (1 - E.inCubic(prog(t, S0, S0 + 0.2))); if (ba > 0) { ctx.save(); ctx.translate(500, 1300); ctx.rotate(-0.05); ctx.scale(ba, ba); rrect(ctx, -440, -104, 880, 208, 104); ctx.fillStyle = '#fffdf8'; ctx.fill(); text(ctx, 'Votre affiche ?', 0, 40, font(112, 900, TI), '#7A1230', 'center', -5); ctx.restore(); }
-    hand(ctx, 'Je prends', X0, 270, 150, t, S1, R - 0.15); hand(ctx, 'mon crayon.', X0, 400, 150, t, S1 + 0.35, R - 0.15);
-    up(ctx, 'Là, on pousse', X0, 270, 112, C.creme, t, R + 0.35); up(ctx, 'la porte.', X0, 388, 112, C.creme, t, R + 0.47);
-    if (t > S1) pill(ctx, 76, 1404);
-  } else if (t < F) {
-    cam(ctx, lerp(1.10, 1.0, E.outQuint(prog(t, P, P + 0.7))) + 0.05 * prog(t, P, F), 560, 900, () => pic(ctx, I.gros), -20, 330);
-    offre(ctx, t, P, { fond: '#5E1024', h: 510, nom: 'Affiche A3 ou A2', prix: '39 €', detail: ['Fichier prêt', 'à imprimer'], taille: 100 }); pill(ctx, 76, 1404);
-  } else fin(ctx, t, F, I.apres, 'Affiches, menus, flyers');
+// « Vos galettes sont prêtes » : tout tourne et se partage. Le crayon coupe la galette, la couronne sort comme une fève, l'affiche se déroule comme un store.
+// Boulangerie IMAGINAIRE. Affiche A3 ou A2 39 € lue sur le site le 23/12/2026.
+import { M, C, W, H, E, prog, lerp, homo, font, text, pill, cam, pic, off, pencil, rrect, bump, lettres, alea, saut, FONTS, TI, S, X0, TAU } from '../commun.js';
+import { G } from '../assets/geo.js';
+const hm = homo(G.rois), CT = hm([0.5, 916 / 1414]), LG = hm([0.86, 916 / 1414])[0] - hm([0.14, 916 / 1414])[0], CX = 490, CY = 1010, R0 = 372;
+const CUT = [2.4, 2.8, 3.2], FEVE = 3.6, VOL = 5.5, POSE = 6.2, COUR = 6.95, VRAI = 7.3, OFF = 9.1, FIN = 11.6, ANG = [Math.PI / 2, Math.PI / 6, Math.PI * 5 / 6];
+function fond(ctx, t) { const g = ctx.createRadialGradient(CX, CY, 60, CX, CY, 1250); g.addColorStop(0, '#D13558'); g.addColorStop(0.5, '#A71E40'); g.addColorStop(1, '#6B0F2A'); ctx.fillStyle = g; ctx.fillRect(-80, -80, W + 160, H + 160); ctx.save(); ctx.translate(CX, CY); ctx.rotate(t * 0.12); ctx.fillStyle = 'rgba(255,225,170,.05)'; for (let i = 0; i < 14; i++) { ctx.rotate(TAU / 14); ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(1900, -150); ctx.lineTo(1900, 150); ctx.fill(); } ctx.restore(); }
+function feston(ctx, r, n, d) { ctx.beginPath(); for (let i = 0; i <= 360; i++) { const a = i / 360 * TAU, q = r * (1 + d * Math.abs(Math.sin(a * n / 2))); ctx.lineTo(Math.cos(a) * q, Math.sin(a) * q); } ctx.closePath(); }
+function miettes(ctx, t, t0, x, y, n, v, g = 1500, dure = 1.2) { const d = t - t0; if (d < 0 || d > dure) return; for (let i = 0; i < n; i++) { const a = TAU * alea(i + t0 * 7), s = v * (0.35 + alea(i + 50)), k = d; ctx.save(); ctx.globalAlpha = 1 - prog(d, dure * 0.6, dure); ctx.translate(x + Math.cos(a) * s * k, y + Math.sin(a) * s * k + g * k * k * 0.5); ctx.rotate(a + d * 9 * (alea(i) - 0.5)); ctx.fillStyle = ['#F3C468', '#E09A3A', '#FFE3A3', '#B9651D'][i % 4]; const q = 7 + 15 * alea(i + 90); ctx.fillRect(-q / 2, -q / 3, q, q * 0.66); ctx.restore(); } }
+function vapeur(ctx, t, x, y, a, s = 1) { ctx.save(); ctx.lineCap = 'round'; for (let i = 0; i < 3; i++) { const p = ((t * 0.55 + i / 3) % 1); ctx.strokeStyle = `rgba(255,246,232,${a * Math.sin(p * Math.PI)})`; ctx.lineWidth = 15 * s; ctx.filter = 'blur(7px)'; ctx.beginPath(); for (let j = 0; j <= 14; j++) { const q = j / 14; ctx.lineTo(x + (i - 1) * 105 * s + 24 * s * Math.sin(q * 6 + t * 3 + i * 2), y - (p * 150 + q * 130) * s); } ctx.stroke(); } ctx.filter = 'none'; ctx.restore(); }
+function parts(ctx, I, x, y, r, rot, ecart, t) { // six parts, chacune vit sa vie
+  const q = 2 * r * 1.06, n = 6; if (ecart < 0.5) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.shadowColor = 'rgba(40,0,10,.5)'; ctx.shadowBlur = 50; ctx.shadowOffsetY = 32; ctx.drawImage(I.gal, -q / 2, -q / 2, q, q); ctx.restore(); return; }
+  for (let i = 0; i < n; i++) { const a0 = Math.PI / 6 + i * TAU / n, m = a0 + TAU / n / 2, e = ecart * (1 + 0.10 * Math.sin(t * 5 + i * 1.7)); ctx.save(); ctx.translate(x + Math.cos(m) * e, y + Math.sin(m) * e); ctx.rotate(0.05 * Math.sin(t * 4 + i * 2) * Math.min(1, ecart / 60)); ctx.shadowColor = 'rgba(40,0,10,.5)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 22; const [c, g] = off('part'); g.save(); g.translate(540, 960); g.beginPath(); g.moveTo(0, 0); g.arc(0, 0, r * 1.2, a0, a0 + TAU / n); g.closePath(); g.clip(); g.rotate(rot); g.drawImage(I.gal, -q / 2, -q / 2, q, q); g.restore(); ctx.drawImage(c, -540, -960); ctx.restore(); }
 }
-M.film({ fonts: FONTS, images: { avant: '../assets/boul_avant.jpg', apres: '../assets/boul_apres.jpg', gros: '../assets/gros_apres.jpg', gal: '../assets/galette_hd.png' }, hits: [], samples: () => 2, draw });
+function arc(ctx, str, t) { // le titre tourne autour de la galette
+  const r = R0 + 74, sz = 80; ctx.save(); ctx.font = font(sz, 900, TI); ctx.letterSpacing = '0px'; ctx.fillStyle = C.creme; const w = ctx.measureText(str).width, tot = Math.min(2.45, w / r), out = E.inCubic(prog(t, 2.0, 2.4)); let x = 0;
+  for (let i = 0; i < str.length; i++) { const l = ctx.measureText(str[i]).width, a = -Math.PI / 2 - tot / 2 + (x + l / 2) / w * tot + out * 2.6 + 0.02 * Math.sin(t * 3); x += l; const b = 26 * Math.max(0, Math.sin(t * 8 - i * 0.42)) * prog(t, 0.15, 0.5) * (1 - out); ctx.save(); ctx.globalAlpha = 1 - out; ctx.translate(CX + Math.cos(a) * (r + b), CY + Math.sin(a) * (r + b)); ctx.rotate(a + Math.PI / 2); ctx.fillText(str[i], -l / 2, 0); ctx.restore(); } ctx.restore();
+}
+function couteau(ctx, t) { // le crayon tranche
+  if (t < 2.1 || t > 3.75) return; const L = R0 + 70, P = (i, s) => [CX + Math.cos(ANG[i]) * L * s, CY + Math.sin(ANG[i]) * L * s]; let p;
+  if (t < CUT[0]) { const a = P(0, -1), k = E.outCubic(prog(t, 2.1, CUT[0])); p = [lerp(1300, a[0], k), lerp(-100, a[1], k)]; }
+  for (let i = 0; i < 3; i++) { const s = i % 2 ? 1 : -1, a = P(i, s), b = P(i, -s), k = E.inOutCubic(prog(t, CUT[i], CUT[i] + 0.2)); if (t >= CUT[i]) { p = [lerp(a[0], b[0], k), lerp(a[1], b[1], k)]; if (i < 2 && t > CUT[i] + 0.2) { const c = P(i + 1, (i + 1) % 2 ? 1 : -1), q = E.inOutCubic(prog(t, CUT[i] + 0.2, CUT[i + 1])); p = [lerp(b[0], c[0], q), lerp(b[1], c[1], q)]; } } }
+  for (let i = 0; i < 3; i++) { const k = prog(t, CUT[i], CUT[i] + 0.2), o = 1 - prog(t, CUT[i] + 0.15, CUT[i] + 0.5), s = i % 2 ? 1 : -1, a = P(i, s), b = P(i, -s); if (k <= 0 || o <= 0) continue; ctx.save(); ctx.globalAlpha = o; ctx.strokeStyle = '#FFF4D2'; ctx.lineWidth = 12 * o; ctx.lineCap = 'round'; ctx.shadowColor = '#FFD070'; ctx.shadowBlur = 30; ctx.beginPath(); ctx.moveTo(...a); ctx.lineTo(lerp(a[0], b[0], k), lerp(a[1], b[1], k)); ctx.stroke(); ctx.restore(); }
+  const f = E.inCubic(prog(t, 3.45, 3.75)); pencil(ctx, p[0] + f * 900, p[1] - f * 900, '#FFE3A3');
+}
+function couronnes(ctx, I, t, t0, n, a = 1, v = 330) { const d = t - t0; if (d < 0) return; for (let i = 0; i < n; i++) { const y = -140 + ((d * v * (0.7 + 0.6 * alea(i)) + alea(i + 20) * 2300) % 2300), s = 0.09 + 0.11 * alea(i + 5); if (d * v * (0.7 + 0.6 * alea(i)) + alea(i + 20) * 2300 < 2300 && d < 1 && y > 1300 * d + 200) continue; ctx.save(); ctx.globalAlpha = a; ctx.translate(1000 * alea(i + 70) + 40 * Math.sin(d * 2 + i), y); ctx.rotate(Math.sin(d * 2.4 + i * 2) * 0.9); ctx.scale(s * Math.cos(d * 3 + i), s); ctx.drawImage(I.cour, -380, -215); ctx.restore(); } }
+function vitrine(ctx, t, I) {
+  const z = lerp(1.18, 1.0, E.outCubic(prog(t, VOL, POSE + 0.3))) + 0.07 * E.inOutSine(prog(t, POSE, OFF)) - 0.03 * bump(t, COUR + 0.18, 0.2), r = prog(t, VRAI - 0.05, VRAI + 0.2);
+  cam(ctx, z, 537, 975, () => {
+    pic(ctx, I.avant); for (const x of [185, 807]) { const g = ctx.createRadialGradient(x, 680, 10, x, 680, 330); g.addColorStop(0, `rgba(255,220,150,${0.34 + 0.12 * Math.sin(t * 5 + x)})`); g.addColorStop(1, 'rgba(255,220,150,0)'); ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.fillStyle = g; ctx.fillRect(x - 330, 350, 660, 660); ctx.restore(); }
+    const k = E.outBounce(prog(t, POSE, POSE + 0.75)); if (k > 0 && r < 1) { const x = 271, y = 600, w = 532, h = 753 * k; ctx.save(); ctx.shadowColor = 'rgba(40,0,10,.45)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 14; ctx.fillStyle = '#B51F3E'; ctx.fillRect(x, y, w, h); ctx.shadowColor = 'transparent'; ctx.drawImage(I.fond, 0, 0, 1000, 1414 * k, x, y, w, h); const e = 1 - prog(t, POSE + 0.6, POSE + 0.85); if (e > 0) { const g = ctx.createLinearGradient(0, y + h - 44 * e, 0, y + h + 6); g.addColorStop(0, '#7d1029'); g.addColorStop(0.4, '#ea4a6b'); g.addColorStop(1, '#5e0a1e'); ctx.fillStyle = g; ctx.fillRect(x - 8, y + h - 44 * e, w + 16, 50 * e); } ctx.restore(); }
+    if (r > 0) { ctx.save(); ctx.globalAlpha = r; pic(ctx, I.apres); ctx.restore(); }
+    for (const [x, d] of [[180, 0], [540, 0.4], [885, 0.8]]) vapeur(ctx, t + d, x, 1360, 0.4, 0.5);
+  });
+  return z;
+}
+function draw(ctx, u, t, I) {
+  if (t >= FIN) return fin(ctx, t, I);
+  if (t < OFF + 0.7) {
+    const iris = E.inOutCubic(prog(t, VOL, VOL + 0.65)); if (iris < 1) fond(ctx, t); let z = 1;
+    if (iris > 0) { ctx.save(); if (iris < 1) { ctx.translate(CT[0], CT[1]); feston(ctx, 1500 * iris, 18, 0.06); ctx.translate(-CT[0], -CT[1]); ctx.clip(); } z = vitrine(ctx, t, I); ctx.restore(); }
+    const k = E.inOutCubic(prog(t, VOL, POSE)), att = E.outCubic(prog(t, -0.25, 1.0)), x = lerp(lerp(-300, CX, E.outCubic(prog(t, -0.6, 0.45))), CT[0], k), y = lerp(CY, CT[1], k), pouls = 1 + 0.045 * bump(t, 1.6, 0.18) - CUT.reduce((q, c) => q + 0.035 * bump(t, c + 0.12, 0.12), 0), r = lerp(R0, LG / 2 / 1.06 * z, k) * pouls * lerp(1.0, 1, att), rot = lerp(-3.4, 0, E.outCubic(prog(t, -0.6, 2.1))) + TAU * k;
+    const ec = CUT.reduce((q, c) => q + 9 * saut(t, c + 0.14), 0) + 128 * saut(t, FEVE, { stiffness: 210, damping: 12 }); const ecart = ec * (1 - E.inOutCubic(prog(t, VOL - 0.35, VOL + 0.15)));
+    if (t < VRAI + 0.2) { ctx.save(); ctx.globalAlpha = 1 - prog(t, VRAI, VRAI + 0.2); if (t < VOL + 0.4) { ctx.save(); ctx.globalAlpha = 1 - prog(t, VOL, VOL + 0.35); ctx.translate(x, y + 8); ctx.fillStyle = '#E8B94F'; ctx.shadowColor = 'rgba(40,0,10,.5)'; ctx.shadowBlur = 70; ctx.shadowOffsetY = 40; ctx.beginPath(); ctx.arc(0, 0, r * 1.09, 0, TAU); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.strokeStyle = '#FFE29A'; ctx.lineWidth = 7; ctx.beginPath(); ctx.arc(0, 0, r * 1.05, 0, TAU); ctx.stroke(); ctx.restore(); }
+      parts(ctx, I, x, y, r, rot, ecart, t); if (t < 2.2) vapeur(ctx, t, CX, CY - 120, 0.5 * (1 - prog(t, 1.9, 2.2))); ctx.restore(); }
+    CUT.forEach((c) => miettes(ctx, t, c + 0.1, CX, CY, 26, 760)); miettes(ctx, t, FEVE, CX, CY, 60, 1300, 1300, 1.4);
+    // la couronne : fève, puis chapeau de l'affiche
+    if (t > FEVE && t < VRAI + 0.2) { const c = saut(t, FEVE, { stiffness: 230, damping: 11 }), v = E.inOutCubic(prog(t, VOL - 0.2, VOL + 0.45)), d = E.outBounce(prog(t, COUR - 0.35, COUR + 0.3)), cx = lerp(CX, 537, v), cy = t < COUR - 0.35 ? lerp(CY - 10, -340, v) : lerp(-340, 814, d), w = t < COUR - 0.35 ? 560 * c : 404 * z; ctx.save(); ctx.globalAlpha = 1 - prog(t, VRAI, VRAI + 0.2); ctx.translate(cx, cy + (t < VOL - 0.2 ? 14 * Math.sin(t * 6) : 0)); ctx.rotate((1 - Math.min(1, c)) * 2 + (t < VOL ? 0.07 * Math.sin(t * 5) : 0.25 * (1 - d))); ctx.shadowColor = 'rgba(50,0,10,.45)'; ctx.shadowBlur = 34; ctx.shadowOffsetY = 20; ctx.drawImage(I.cour, -w / 2, -w * 0.283, w, w * 0.566); ctx.restore(); }
+    miettes(ctx, t, COUR + 0.02, 537, 900, 34, 900, 1500, 1.1); if (t > COUR + 0.2) couronnes(ctx, I, t, COUR + 0.1, 12, 1 - prog(t, COUR + 0.9, COUR + 1.4), 900);
+    couteau(ctx, t); if (t < 2.45) arc(ctx, 'Vos galettes sont prêtes.', t);
+    const bond = (a, o, h = 260) => (i) => { const s = saut(t, a + i * 0.022, { stiffness: 330, damping: 14 }), q = E.inBack(prog(t, o + i * 0.012, o + 0.28 + i * 0.012)); return { y: -(1 - s) * h - q * 500, r: (1 - s) * (i % 2 ? 0.5 : -0.5), a: s > 0 && q < 1 ? 1 : 0 }; };
+    if (t > 0.8 && t < 3.0) lettres(ctx, 'Et votre affiche ?', CX, 330, 104, '#FFD98A', bond(0.85, 2.3), { align: 'center' });
+    if (t > FEVE && t < VOL + 0.4) { lettres(ctx, 'La fève,', CX, 290, 120, C.creme, bond(FEVE + 0.1, VOL - 0.25), { align: 'center' }); lettres(ctx, 'c’est l’affiche.', CX, 414, 120, '#FFD98A', bond(FEVE + 0.3, VOL - 0.2), { align: 'center' }); }
+    if (t > VRAI - 0.2 && t < OFF + 0.4) { lettres(ctx, 'Là, on pousse', X0, 270, 114, C.creme, bond(VRAI - 0.1, OFF - 0.1)); lettres(ctx, 'la porte.', X0, 392, 114, C.creme, bond(VRAI + 0.2, OFF - 0.05)); }
+  }
+  if (t > OFF) offre(ctx, t, I); if (t > VOL + 0.5) pill(ctx, 76, 1404);
+}
+function offre(ctx, t, I) {
+  const k = E.inOutCubic(prog(t, OFF, OFF + 0.6)); ctx.save(); if (k < 1) { ctx.translate(CT[0], CT[1]); ctx.rotate(k); feston(ctx, 1550 * k, 18, 0.06); ctx.rotate(-k); ctx.translate(-CT[0], -CT[1]); ctx.clip(); }
+  cam(ctx, lerp(1.16, 1.03, E.outCubic(prog(t, OFF, OFF + 1))) + 0.06 * prog(t, OFF + 1, FIN), 540, 900, () => pic(ctx, I.gros), lerp(30, -40, prog(t, OFF, FIN)), 395); vapeur(ctx, t, 330, 1880, 0.4, 0.8); ctx.restore();
+  // le store de la boulangerie descend
+  const d = saut(t, OFF + 0.15, { stiffness: 150, damping: 13 }), y = lerp(-620, 0, d), n = 9, l = 1160 / n; ctx.save(); ctx.translate(0, y); ctx.shadowColor = 'rgba(40,0,10,.55)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 20; ctx.fillStyle = '#6B0F2A'; ctx.fillRect(-20, -700, W + 40, 1130); ctx.shadowColor = 'transparent'; for (let i = 0; i < n; i++) { const b = 12 * Math.sin(t * 3.2 + i * 0.7) * (0.35 + 1.6 * (1 - Math.min(1, prog(t, OFF, OFF + 1.6)))), x = -40 + i * l; ctx.fillStyle = i % 2 ? '#FFF1D8' : '#C32B4B'; ctx.beginPath(); ctx.moveTo(x, 425); ctx.lineTo(x + l, 425); ctx.lineTo(x + l, 478 + b); ctx.arc(x + l / 2, 478 + b, l / 2, 0, Math.PI); ctx.fill(); } ctx.fillStyle = '#E8B94F'; ctx.fillRect(-20, 418, W + 40, 10); ctx.restore();
+  const v = (a) => (i) => { const s = saut(t, a + i * 0.025, { stiffness: 300, damping: 15 }); return { y: (1 - s) * 170, a: s > 0 ? Math.min(1, s * 2) : 0 }; }; lettres(ctx, 'Affiche A3 ou A2', X0, 278, 104, C.creme, v(OFF + 0.45)); lettres(ctx, 'Fichier prêt à imprimer', X0, 358, 54, '#FFD98A', v(OFF + 0.75), { fam: S, w: 600 });
+  const z = saut(t, OFF + 0.95, { stiffness: 280, damping: 11 }); if (z > 0) { const q = z * (1 + 0.05 * bump(t, OFF + 1.9, 0.2)); ctx.save(); ctx.translate(722, 1190); ctx.scale(q, q); ctx.shadowColor = 'rgba(40,0,10,.5)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 24; ctx.save(); ctx.rotate(t * 0.5); feston(ctx, 182, 22, 0.07); ctx.fillStyle = '#F2B632'; ctx.fill(); ctx.shadowColor = 'transparent'; feston(ctx, 158, 22, 0); ctx.strokeStyle = '#B51F3E'; ctx.lineWidth = 5; ctx.setLineDash([3, 15]); ctx.lineCap = 'round'; ctx.stroke(); ctx.restore(); ctx.shadowColor = 'transparent'; ctx.rotate(-0.1 + 0.03 * Math.sin(t * 3)); text(ctx, '39 €', 0, 48, font(136, 900, TI), '#7A1230', 'center', -6); ctx.restore(); }
+}
+function fin(ctx, t, I) {
+  const d = t - FIN; fond(ctx, t); couronnes(ctx, I, t, FIN - 4, 14, 0.28, 200); const m = E.outCubic(prog(d, 0, 0.7)); ctx.save(); ctx.translate(CX, lerp(2700, 1880, m)); ctx.rotate(t * 0.35); ctx.shadowColor = 'rgba(40,0,10,.6)'; ctx.shadowBlur = 80; ctx.drawImage(I.gal, -790, -790, 1580, 1580); ctx.restore(); vapeur(ctx, t, CX, 1240, 0.35, 1);
+  ctx.save(); ctx.font = font(300, 900, TI); ctx.letterSpacing = '-24px'; const w = ctx.measureText('il4n').width, x = CX - (w + 90) / 2; ctx.restore(); lettres(ctx, 'il4n', x, 520, 300, C.creme, (i) => { const s = saut(d, 0.12 + i * 0.1, { stiffness: 250, damping: 12 }), h = bump(d, 0.75 + i * 0.12, 0.13); return { y: -(1 - s) * 700 - 46 * h, a: s > 0 ? 1 : 0, r: (1 - s) * 0.4 }; }, { track: -24 });
+  const k = E.outCubic(prog(d, 0.55, 1.35)), px = lerp(-120, x + w + 40, k), py = 520 - 42 - 60 * Math.abs(Math.sin(k * Math.PI * 3)) * (1 - k); if (d > 0.55) { ctx.save(); ctx.translate(px, py); ctx.rotate(px / 42); ctx.drawImage(I.gal, -45, -45, 90, 90); ctx.restore(); }
+  const v = (a) => (i) => { const s = saut(d, a + i * 0.012, { stiffness: 300, damping: 16 }); return { y: (1 - s) * 80, a: s > 0 ? Math.min(1, s * 1.5) : 0 }; }; lettres(ctx, 'Graphiste et sites internet', CX, 650, 56, C.creme, v(1.0), { align: 'center' }); lettres(ctx, 'Sarrians, Vaucluse', CX, 724, 46, '#FFD98A', v(1.25), { align: 'center', fam: S, w: 600 });
+  const b = saut(d, 1.3, { stiffness: 220, damping: 12 }); if (b > 0) { const q = b * (1 + 0.035 * (bump(d, 2.2, 0.25) + bump(d, 2.95, 0.25))); ctx.save(); ctx.translate(CX, 878); ctx.scale(q, q); ctx.rotate(0.02 * Math.sin(t * 4)); rrect(ctx, -395, -80, 790, 160, 80); ctx.fillStyle = '#F2B632'; ctx.shadowColor = 'rgba(40,0,10,.4)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 16; ctx.fill(); ctx.shadowColor = 'transparent'; text(ctx, 'Écrivez-moi en privé', 0, 24, font(68, 900, TI), '#5E1024', 'center', -2.8); ctx.restore(); }
+  lettres(ctx, 'Affiches, menus, flyers', CX, 1034, 42, 'rgba(255,253,248,.92)', v(1.7), { align: 'center', fam: S, w: 600 });
+}
+M.film({ fonts: FONTS, images: { avant: '../assets/boul_avant.jpg', apres: '../assets/boul_apres.jpg', gros: '../assets/gros_apres.jpg', gal: '../assets/galette_hd.png', fond: '../assets/rois_fond.png', cour: '../assets/couronne.png' }, hits: [], samples: () => 3, draw });

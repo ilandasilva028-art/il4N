@@ -173,3 +173,15 @@ Source : vidIQ, deux recherches (France, 3 derniers mois ; monde, 2 derniers moi
 - Chaque film ouvre sur **un objet du métier en très grand ou en mouvement** dès l'image 0 (galette, feu rouge, fleurs qui tombent). Un début sombre et fixe est à refaire.
 - Un texte clair sur un objet clair est illisible : le mettre dans une étiquette pleine.
 - Envoi vers Buffer : passer par l'adresse GitHub de la vidéo (`upload_asset` avec `url`), l'envoi direct du fichier est bloqué ici.
+
+## 13. Un film = un geste (retour d'Ilan du 24/12)
+Les trois premiers films « crayon » se ressemblaient : même phrase, même balayage, même bandeau de prix, même fin. **Avant d'écrire un film, choisir le geste du métier et tout en tirer** : transitions, arrivée des lettres, objet qui porte le prix, écran de fin et bruitages.
+| Film | Geste | Lettres | Prix | Fin |
+|---|---|---|---|---|
+| Galette | tourner, couper, partager | en arc autour de la galette, rebonds | pastille dentelée qui tourne | la galette roule et devient le point du logo |
+| Camion | freiner, couler, ouvrir | arrivent étirées, comme une voiture | plaque d'immatriculation | panneaux routiers, le camion repart |
+| Fleurs | pousser, éclore, se balancer | éclosent une à une | étiquette de bouquet sur sa ficelle | une fleur s'ouvre et devient le point |
+
+- Partagés : la police, le crayon, « Écrivez-moi en privé », la mention « Exemple ». Rien d'autre.
+- Aucun plan fixe : même quand on lit, un élément secondaire bouge (vapeur, balancement, mascotte).
+- `commun.js` : `lettres()` anime un texte lettre par lettre ; `assets/eclosion.png` : éclosion en 22 images ; calques `van_rue` / `van_seul_*` pour déplacer le camion dans la rue. Anciennes versions dans `serie-crayon/v1/`.

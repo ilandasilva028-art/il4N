@@ -39,6 +39,9 @@ def feuille(x,y,z,L,rz,ry,m):
 bg.inputs[0].default_value=(.6,.7,.95,1)
 if PLAN=='galette':
     galette(); TRANSP=True; bg.inputs[1].default_value=.35; area((-1.6,1.7,1.5),(0,0,0),.7,70,(1,.88,.72)); area((1.8,-1.2,1.8),(0,0,0),1.5,16,(.85,.9,1)); vise((0,-.001,6),(0,0,0),1.12); EXPO=.3
+elif PLAN in('eclosion','feuille'):   # la fleur s'ouvre, image par image ; ou une feuille seule
+    TRANSP=True; bg.inputs[1].default_value=.5; area((-1.5,-1.2,2.2),(0,0,.2),.8,55,(1,.93,.86)); area((1.6,1,1.2),(0,0,.2),1.2,20,(1,.75,.8)); vise((.0,-1.3,3.2),(0,-.02,.12),1.28); EXPO=.2
+    if PLAN=='feuille': feuille(0,-.55,0,1.1,0,.05,mat('fv','#3F7048',.5,0,.2,(40,40,40),0,.25))
 elif PLAN=='fleur':
     fleur(0,0,0,.5,('#C2264F','#F7A6B8'),3); TRANSP=True; bg.inputs[1].default_value=.5; area((-1.5,-1.2,2.2),(0,0,.2),.8,55,(1,.93,.86)); area((1.6,1,1.2),(0,0,.2),1.2,20,(1,.75,.8)); vise((.0,-1.3,3.2),(0,-.02,.12),1.28); EXPO=.2
 elif PLAN.startswith('van'):
@@ -46,7 +49,7 @@ elif PLAN.startswith('van'):
     rouge=mat('ro','#C01010',.15,0,0,(1,1,1),.5,0,1); orange=mat('or','#E88312',.2,0,0,(1,1,1),.25,0,1); clair=mat('cl','#E8E8E4',.15,0,0,(1,1,1),.2,0,1)
     asph=mat('as','#4B4C52',.62,0,.9,(26,26,26),0,.3); box(0,4,-.02,26,30,.04,asph,0)
     for y in(-1.2,2.2,5.6): box(-2.0,y,.004,.13,1.9,.006,mat('li%f'%y,'#DEDCD4',.7,0,.3,(20,20,20),0,.12),0)
-    c=box(0,2.2,1.38,2.0,4.4,2.02,blanc,.13); c.modifiers['b'].segments=8
+    sol=[o for o in bpy.data.objects if o.type=='MESH']; c=box(0,2.2,1.38,2.0,4.4,2.02,blanc,.13); c.modifiers['b'].segments=8
     for x in(-.965,.965): pass
     # portes : joints, charnières, poignée
     box(0,-.012,1.44,.012,.03,1.66,joint,0); box(0,-.012,2.285,1.76,.03,.012,joint,.0); box(0,-.012,.60,1.76,.03,.012,joint,0)
@@ -60,6 +63,7 @@ elif PLAN.startswith('van'):
     if AP:
         for i,(cx,n) in enumerate(((-.4425,'porte_g'),(.4425,'porte_d'))): plan(n,(cx,-.0035,1.4425),.873,1.67,mat(n,'#ffffff',.32,0,0,(1,1,1),0,0,.5,n+'.png'))
         cyl(.085,-.03,1.17,.001,.001,noir)
+    auto=[o for o in bpy.data.objects if o.type=='MESH' and o not in sol]
     # rue au loin : immeubles et feu
     for i,(x,y,w_,h_,cc) in enumerate([(-4.6,9,3.6,7,'#C98F62'),(-3.9,15,3.4,9,'#B9A184'),(4.4,8,3.2,7.5,'#D8B583'),(4.2,14,3.4,10,'#A7755A'),(0,26,9,8,'#C7A98B')]):
         mm=mat('im%d'%i,cc,.9,0,.5,(2,2,2),0,.12); box(x,y,h_/2,w_,5,h_,mm,0)
@@ -67,7 +71,14 @@ elif PLAN.startswith('van'):
             for b_ in range(min(5,int((h_-2.4)/1.6)+1)): box(x-w_*.3+a_*w_*.3,y-2.52,1.7+b_*1.6,.55,.06,.95,mat('fe%d%d%d'%(i,a_,b_),random.choice(['#FFC77A','#3E4A5A','#4D5B6C','#FFD9A0']),.3,0,0,(1,1,1),random.choice([0,0,2.4])),0)
     for x in(-3.1,3.1): box(x,6,.07,1.2,26,.14,mat('tr%f'%x,'#8D8A84',.85,0,.6,(6,6,6),0,.15),.01)
     cyl(1.62,3.2,1.9,.045,3.8,noir); box(1.62,3.05,3.35,.26,.22,.72,noir,.03)
-    for k,(cc,e) in enumerate((('#FF1408',0 if AP else 2.6),('#6B4A10',0),('#08C957',2.6 if AP else 0))): ball(1.62,2.95,3.58-k*.225,.082,mat('fx%d'%k,cc if e else '#1c1c1c',.4,0,0,(1,1,1),e))
+    for k,(cc,e) in enumerate((('#FF1408',0 if AP or PLAN=='van_rue' else 2.6),('#6B4A10',0),('#08C957',2.6 if AP else 0))): ball(1.62,2.95,3.58-k*.225,.082,mat('fx%d'%k,cc if e else '#1c1c1c',.4,0,0,(1,1,1),e))
+    if PLAN=='van_rue':
+        for o in auto: o.hide_render=True
+    elif 'seul' in PLAN:      # camion détouré, avec son ombre au sol
+        TRANSP=True
+        for o in bpy.data.objects:
+            if o.type=='MESH' and o not in auto: o.visible_camera=False
+        sol[0].visible_camera=True; sol[0].is_shadow_catcher=True
     bg.inputs[0].default_value=(.50,.60,.95,1); bg.inputs[1].default_value=.75
     area((-3.4,-4.5,4.6),(0,0,1.4),1.4,330,(1,.80,.60)); area((3.5,-4,2.6),(0,0,1.2),2.4,95,(.78,.86,1)); area((0,9,8),(0,16,1),5,900,(1,.72,.5))
     vise((-.02,-7.2,1.55),(0,0,1.62),2.52,1.6); EXPO=.45
@@ -121,4 +132,9 @@ if len(sys.argv)>6:
     from bpy_extras.object_utils import world_to_camera_view as wv
     bpy.context.view_layer.update(); pj=lambda p:(lambda v:(round(v.x*1080,2),round((1-v.y)*1920,2)))(wv(sc,co,Vector(p)))
     json.dump({k:[pj(p) for p in v] for k,v in GEO.items()},open(sys.argv[6],'w'))
-bpy.ops.render.render(write_still=True)
+if PLAN=='eclosion':
+    N=22
+    for i in range(N):
+        for o in [o for o in bpy.data.objects if o.type in('MESH','EMPTY')]: bpy.data.objects.remove(o)
+        k=i/(N-1); k=k*k*(3-2*k); fleur(0,0,0,.5*(.62+.38*k),('#C2264F','#F7A6B8'),3,ouv=.16+.84*k,rz=-.7*(1-k)); r.filepath=OUT+'%02d.png'%i; bpy.ops.render.render(write_still=True)
+else: bpy.ops.render.render(write_still=True)
