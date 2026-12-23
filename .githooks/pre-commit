@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# IL4N · contrôles automatiques avant chaque commit (activés par : git config core.hooksPath .githooks)
+cd "$(git rev-parse --show-toplevel)" || exit 1
+bash studio/OUTILS/scan_secrets.sh || exit 1
+bash studio/OUTILS/verifier_sites.sh || { echo; echo "Commit refusé : corrige les erreurs ci-dessus (ou git commit --no-verify si Ilan le décide)."; exit 1; }

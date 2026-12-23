@@ -30,6 +30,9 @@ visuels réseaux, identités, sites vitrines. Site : il4nstudio.netlify.app. Bud
 3. Livrable important : demander l'avis de l'agent `directeur-artistique` (`.claude/agents/`), relecteur indépendant.
 4. Avant de créer : remplir `BRIEF.md` (modèle dans `studio/CLIENTS/_MODELE/`) et lire/créer `STYLE.md` du client.
 
+## Contrôles automatiques (GitHub)
+Crochet avant commit + workflow GitHub : secrets + faits sourcés + `verif_site.cjs` sur les maquettes de site modifiées. Détails : `docs/GITHUB.md`. Sur un nouveau clone : `git config core.hooksPath .githooks`. Ne jamais contourner sans l'accord d'Ilan.
+
 ## Commandes (skills)
 - `/flyer-il4n` : brief → maquette → contrôle → dossier final (flyer, invitation, affiche, post).
 - `/dossier-imprimeur` : contrôle d'un PDF et dossier final imprimeur + réseaux.

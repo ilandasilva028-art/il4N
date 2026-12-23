@@ -1,0 +1,40 @@
+name: Contrôle IL4N
+# À chaque envoi : cherche les secrets, puis contrôle les maquettes de site modifiées
+# (faits sourcés + verif_site.cjs). Croix rouge = à corriger avant de montrer au client.
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan des secrets (tous les fichiers texte)
+        run: bash studio/OUTILS/scan_secrets.sh $(git ls-files)
+  sites:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Maquettes de site modifiées
+        id: liste
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then BASE="${{ github.event.pull_request.base.sha }}"; else BASE="${{ github.event.before }}"; fi
+          if [ -z "$BASE" ] || [ "$BASE" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$BASE" 2>/dev/null; then BASE="$(git rev-list --max-parents=0 HEAD | tail -1)"; fi
+          git diff --name-only --diff-filter=ACM "$BASE" HEAD | grep -E '^studio/CLIENTS/[^/]+/SITE/.*index\.html$' > sites.txt || true
+          echo "Maquettes à contrôler :"; cat sites.txt
+          echo "n=$(wc -l < sites.txt)" >> "$GITHUB_OUTPUT"
+      - name: Installer Playwright
+        if: steps.liste.outputs.n != '0'
+        run: |
+          npm install -g playwright
+          npx playwright install --with-deps chromium
+      - name: Contrôler (faits + verif_site)
+        if: steps.liste.outputs.n != '0'
+        run: bash studio/OUTILS/verifier_sites.sh $(cat sites.txt)

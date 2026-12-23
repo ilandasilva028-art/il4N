@@ -7,6 +7,9 @@
 <meta name="description" content="Bil's Hair, barbier au 36 rue des Fourbisseurs à Avignon. Coupe 25 €, du lundi au samedi de 9 h à 19 h.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0e0b0b">
+<meta property="og:title" content="Bil's Hair — Barbier à Avignon">
+<meta property="og:description" content="Bil's Hair, barbier au 36 rue des Fourbisseurs à Avignon. Coupe 25 €, du lundi au samedi de 9 h à 19 h.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0b0b'/%3E%3Crect x='12' y='12' width='8' height='8' fill='%23ee4b52'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -208,7 +211,7 @@ h2 .p{color:var(--rouge)}
 /* navigation */
 .nav{border-bottom:1px solid var(--trait)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px}
-.nav .marque{font:400 1.5rem/1 var(--f-display);text-transform:uppercase;text-decoration:none;letter-spacing:.02em}
+.nav .marque{display:inline-flex;align-items:center;min-height:44px;font:400 1.5rem/1 var(--f-display);text-transform:uppercase;text-decoration:none;letter-spacing:.02em}
 .nav .marque b{color:var(--rouge);font-weight:400}
 .nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
 .nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;font-weight:700;font-size:.9375rem;text-decoration:none;position:relative}
@@ -330,7 +333,7 @@ dialog.lb button{display:block;margin:12px auto 0;min-height:48px;padding:0 28px
     <div class="actions"><button class="cta" type="button" id="n2" disabled>Continuer</button><button class="lien" type="button" data-retour="1">Retour</button></div>
    </div>
 
-   <form class="step" id="s3" aria-labelledby="q3" novalidate>
+   <form class="step" id="s3" name="reservation-demo" data-maquette aria-labelledby="q3" novalidate>
     <h3 id="q3" tabindex="-1">Votre nom et téléphone</h3>
     <div class="champ"><label for="nom">Prénom et nom</label><input id="nom" autocomplete="name" required><div class="err" id="e-nom" role="alert"></div></div>
     <div class="champ"><label for="tel">Téléphone</label><input id="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="06 12 34 56 78" required><div class="err" id="e-tel" role="alert"></div><span class="aide">Pour vous prévenir en cas de changement.</span></div>

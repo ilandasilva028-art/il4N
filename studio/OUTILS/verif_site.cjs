@@ -82,7 +82,7 @@ const ko = (n, x) => `${x} ${n > 1 ? 'éléments' : 'élément'}`;
       formulaires: qa('form').map(f => ({ nom: f.getAttribute('name'), netlify: f.hasAttribute('data-netlify') || f.hasAttribute('netlify'), traite: !!f.querySelector('input[type=hidden][name=form-name]'), miel: f.getAttribute('netlify-honeypot') || (f.querySelector('[name=bot-field]') && !f.hasAttribute('data-netlify') ? 'bot-field' : null), maquette: f.hasAttribute('data-maquette'), action: f.getAttribute('action'),
         sansLib: [...f.elements].filter(e => /^(INPUT|SELECT|TEXTAREA)$/.test(e.tagName) && !/^(hidden|submit|button)$/.test(e.type) && !e.classList.contains('cache-robot') && !e.closest('.cache-robot') && !(e.labels && e.labels.length) && !e.getAttribute('aria-label')).map(e => e.name || e.type),
         fichiers: [...f.querySelectorAll('input[type=file]')].map(i => i.name), tel: !!f.querySelector('input[type=tel]') })),
-      boutonsSansNom: qa('button,[role=button]').filter(b => !(b.textContent.trim() || b.getAttribute('aria-label') || b.title)).length,
+      boutonsSansNom: qa('button,[role=button]').filter(b => !(b.textContent.trim() || b.getAttribute('aria-label') || b.title || (b.querySelector('img[alt]:not([alt=""])')))).length,
       contrastes, debord: document.documentElement.scrollWidth - innerWidth,
       polices: [...document.fonts].map(f => f.display), fontsOK: document.fonts.status,
       lcp: window.__lcp, cls: window.__cls,
@@ -153,7 +153,7 @@ const ko = (n, x) => `${x} ${n > 1 ? 'éléments' : 'élément'}`;
   const F = 'Formulaires';
   d.formulaires.forEach((f, i) => {
     const n = f.nom || `n°${i + 1}`;
-    f.netlify ? ok(F, `« ${n} » branché à Netlify Forms`) : f.traite ? att(F, `« ${n} » : page téléchargée depuis Netlify (attribut data-netlify retiré au déploiement) → le remettre dans la source avant de redéployer`) : err(F, `« ${n} » n'est relié à rien (ajouter name + data-netlify="true")`);
+    f.netlify ? ok(F, `« ${n} » branché à Netlify Forms`) : f.maquette ? 0 : f.traite ? att(F, `« ${n} » : page téléchargée depuis Netlify (attribut data-netlify retiré au déploiement) → le remettre dans la source avant de redéployer`) : err(F, `« ${n} » n'est relié à rien (ajouter name + data-netlify="true")`);
     if (f.netlify && !f.nom) err(F, 'formulaire Netlify sans attribut name');
     f.miel ? ok(F, `« ${n} » anti-spam (champ piège)`) : att(F, `« ${n} » sans champ anti-spam (netlify-honeypot)`);
     if (f.maquette) (enLigne ? err : info)(F, `« ${n} » en mode maquette (data-maquette) : envoi simulé` + (enLigne ? ' → à retirer' : ''));
