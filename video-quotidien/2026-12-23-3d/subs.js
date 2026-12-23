@@ -1,7 +1,7 @@
 export const SUBS = [
 {
 "t0": -0.05,
-"t1": 1.39,
+"t1": 1.31,
 "words": [
 {
 "w": "Vos",
@@ -11,76 +11,76 @@ export const SUBS = [
 {
 "w": "clients",
 "key": false,
-"a": 0.66
+"a": 0.46
 },
 {
 "w": "savent",
 "key": false,
-"a": 0.92
+"a": 0.82
 }
 ]
 },
 {
-"t0": 1.39,
-"t1": 2.2,
+"t0": 1.31,
+"t1": 2.18,
 "words": [
 {
 "w": "que",
 "key": false,
-"a": 1.4
+"a": 1.32
 },
 {
 "w": "vous",
 "key": false,
-"a": 1.54
+"a": 1.46
 },
 {
 "w": "fermez ?",
 "key": false,
-"a": 1.68
+"a": 1.6
 }
 ]
 },
 {
-"t0": 2.25,
-"t1": 3.04,
+"t0": 2.29,
+"t1": 3.3,
 "words": [
 {
 "w": "Fermé",
 "key": true,
-"a": 2.26
+"a": 2.3
 },
 {
 "w": "le",
 "key": false,
-"a": 2.56
+"a": 2.72
 },
 {
 "w": "25",
 "key": true,
-"a": 2.64
+"a": 2.78
 }
 ]
 },
 {
-"t0": 3.47,
-"t1": 4.28,
+"t0": 3.53,
+"t1": 4.2,
 "words": [
 {
 "w": "dites-le",
 "key": false,
-"a": 3.48
+"a": 3.54
 },
 {
 "w": "avant",
 "key": false,
-"a": 3.8
+"a": 3.76
 }
 ]
 },
 {
 "t0": 4.41,
-"t1": 5.35,
+"t1": 5.58,
 "words": [
 {
 "w": "Un",
@@ -90,7 +90,7 @@ export const SUBS = [
 {
 "w": "visuel",
 "key": false,
-"a": 4.6
+"a": 4.62
 },
 {
 "w": "d’horaires",
@@ -100,34 +100,34 @@ export const SUBS = [
 ]
 },
 {
-"t0": 5.35,
-"t1": 6.26,
+"t0": 5.63,
+"t1": 6.3,
 "words": [
 {
 "w": "et",
 "key": false,
-"a": 5.36
+"a": 5.64
 },
 {
 "w": "c’est",
 "key": false,
-"a": 5.72
+"a": 5.76
 },
 {
 "w": "clair",
 "key": false,
-"a": 5.86
+"a": 5.92
 }
 ]
 },
 {
-"t0": 6.67,
-"t1": 7.51,
+"t0": 6.83,
+"t1": 7.53,
 "words": [
 {
 "w": "Un",
 "key": false,
-"a": 6.68
+"a": 6.84
 },
 {
 "w": "visuel",
@@ -137,13 +137,13 @@ export const SUBS = [
 ]
 },
 {
-"t0": 7.51,
+"t0": 7.53,
 "t1": 8.56,
 "words": [
 {
 "w": "pour",
 "key": false,
-"a": 7.52
+"a": 7.54
 },
 {
 "w": "vos",
@@ -158,13 +158,13 @@ export const SUBS = [
 ]
 },
 {
-"t0": 8.61,
+"t0": 8.59,
 "t1": 9.4,
 "words": [
 {
 "w": "15",
 "key": true,
-"a": 8.62
+"a": 8.6
 },
 {
 "w": "euros",
@@ -174,13 +174,13 @@ export const SUBS = [
 ]
 },
 {
-"t0": 9.59,
+"t0": 9.67,
 "t1": 10.15,
 "words": [
 {
 "w": "Vous",
 "key": false,
-"a": 9.6
+"a": 9.68
 },
 {
 "w": "validez",
@@ -201,7 +201,7 @@ export const SUBS = [
 {
 "w": "de",
 "key": false,
-"a": 10.32
+"a": 10.34
 },
 {
 "w": "payer",
@@ -211,13 +211,13 @@ export const SUBS = [
 ]
 },
 {
-"t0": 11.25,
+"t0": 11.35,
 "t1": 12.07,
 "words": [
 {
 "w": "Écrivez",
 "key": false,
-"a": 11.26
+"a": 11.36
 },
 {
 "w": "HORAIRES",
@@ -228,7 +228,7 @@ export const SUBS = [
 },
 {
 "t0": 12.07,
-"t1": 13.02,
+"t1": 13.0,
 "words": [
 {
 "w": "en",
@@ -238,7 +238,7 @@ export const SUBS = [
 {
 "w": "commentaire",
 "key": false,
-"a": 12.22
+"a": 12.24
 }
 ]
 }

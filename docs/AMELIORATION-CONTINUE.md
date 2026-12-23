@@ -125,3 +125,9 @@ Demande d'Ilan : plus de qualité et de détails. Essai sur l'accroche du 23/12 
 - **Temps** : environ 3 min pour les deux rendus. Brouillon en 540×960 d'abord.
 - **Pièges** : deux murs qui se superposent donnent des bandes noires ; renforcer la lumière pour l'objet clair, sinon il sort gris.
 - L'étiquette « Exemple · commerce imaginaire » reste obligatoire, encore plus quand le rendu est réaliste.
+
+## 9. Voix plus vivante (23/12/2026)
+- Mesurer **chaque phrase**, pas seulement l'ensemble : l'accroche du 23/12 ne variait que de 0,6 demi-ton (plate).
+- Qwen à `TEMP=1.15`, 4 prises par phrase, ponctuation expressive (« ?! », « ! », « : »). Garder la prise juste, ressemblante (≥ 0,92) et la plus variée.
+- `docs/voix_expression.py entrée.wav sortie.wav facteur montée [question]` (`pip install praat-parselmouth`) : élargit l'intonation. Facteur 1,1 à 1,8 ; `question` = 2,5 pour faire monter la fin d'une vraie question. Au-delà, ça devient artificiel.
+- Résultat : accroche 0,6 → 10,8 demi-tons ; voix entière 4,5 → 6,2.
