@@ -1,4 +1,4 @@
-# Fiche client · Bil's Hair (PROSPECT, rien envoyé au salon)
+# Fiche client · Bil's Hair (PROSPECT, maquette envoyée par mail les 18 et 22/12, pas de réponse vue au 23/12)
 
 ## Infos VÉRIFIÉES (fiche Planity lue le 21/12/2026 : https://www.planity.com/bilhair-84000-avignon)
 - Bil's Hair, barbier · 36 rue des Fourbisseurs, 84000 Avignon
@@ -25,3 +25,4 @@ Tests : 320 / 390 / 1440 px, 0 débordement, 0 erreur JS, parcours réservation 
 | 21/12/2026 | v2 : + photos du salon, navigation, galerie + lightbox, équipe, horaires du jour | `SITE/v2/` · 320/390/1440 px : 0 débordement, 0 erreur · non montrée au salon |
 | 22/12/2026 | v3 : refonte, vrai logo, couleurs du salon, réservation vers Planity | `SITE/v3/` · non montrée au salon |
 | 22/12/2026 | v4 : version haut de gamme (photo plein écran, photos étalonnées) | `SITE/v4/` · non montrée au salon |
+| 23/12/2026 | Vidéo « Ce fauteuil vous attend » (14 s) | `VIDEO/` · proposition, non montrée au salon |
