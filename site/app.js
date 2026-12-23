@@ -33,10 +33,48 @@ const ENCRES={
  bienetre:['#d9ead0 #1d4637 #eef6e9 #f6faf3 #7fb08c #f2a58b','#e7ddf5 #3b2460 #f3edfb #faf7fd #a98bd6 #f3b06f','#fbd9c6 #6b2a1c #fdeee5 #fff8f4 #e08a63 #8fb8a0'],
  evenement:['#1b0f45 #ffc42e #ff4f7b #5536e0','#05302b #ff8a3d #ffd95c #0f8a6a','#3a0a1e #ffb6d0 #ff5a2e #b3154f']
 };
+/* ---------- L'affiche géante : un grand dessin par métier, le nom d'un bord à l'autre ---------- */
+const poisson=(x,y,k,r,s=1)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${k*s} ${k})"><path d="M190 14l28-22 28 26zM200 104l22 20 18-24z" fill="#ffc42e"/><path d="M0 58C46 8 220-6 338 48L416 8c-14 30-16 62 4 98L336 70C230 116 60 112 0 58z" fill="#fff3dc"/><path d="M0 58C46 8 220-6 338 48l78-40c-7 15-11 32-10 48L330 58C230 46 110 44 0 58z" fill="#ffc42e"/>${rond(7,i=>`<circle cx="${112+i*31}" cy="${29+Math.abs(i-2)*1.8}" r="4.6" fill="#3a1009"/>`)}<g fill="none" stroke="#3a1009" stroke-width="3.4" stroke-linecap="round">${rond(6,i=>`<path d="M${110+i*34} ${64-(i%2)*4}q13 13 0 26"/>`)}<path d="M82 27c18 20 18 46 2 68M4 62q16 8 30 6"/></g><circle cx="44" cy="50" r="13" fill="#fff"/><circle class="oeil" cx="45" cy="50" r="7" fill="#3a1009"/></g>`;
+const rondelle=(x,y,r)=>`<g transform="translate(${x} ${y})"><g class="tourne"><circle r="${r}" fill="#ffc42e"/><circle r="${r*.88}" fill="#fff3dc"/>${rond(8,i=>`<path transform="rotate(${i*45})" d="M0-${r*.1}L${r*.28}-${r*.7}Q0-${r*.88}-${r*.28}-${r*.7}z" fill="#ffc42e"/>`)}</g></g>`;
+const AFFICHES={
+ restaurant:{n:'Pampille',c:'#fff3dc',o:'#3a1009',d:(L,H,h)=>h?rondelle(90,470,150)+rondelle(800,1010,190)+`<g class="nage">${poisson(850,210,2.6,-30,-1)}</g>`:rondelle(840,-10,190)+rondelle(60,760,230)+`<g class="nage">${poisson(1525,10,3.75,-17,-1)}</g>`},
+ coiffure:{n:'Ondine',c:'#3b0d2e',o:'#ffe3ea',d:(L,H,h)=>rond(9,i=>{const y=(h?250:130)+i*(h?68:66),c=['#d8284f','#ff7f5c','#ffe3ea','#3b0d2e'][i%4];return`<path class="meche" style="--n:${i}" d="M${L+60} ${y}H${L*.7}C${L*.5} ${y} ${L*.52} ${y-190} ${L*.32} ${y-150}S${L*.12} ${y+170} -80 ${y+60}" fill="none" stroke="${c}" stroke-width="${h?52:50}" pathLength="1"/>`})+`<g class="peigne"><path d="M${L*.74} ${h?170:50}h${h?70:90}v${h?760:760}h-${h?70:90}z" fill="#3b0d2e"/>${rond(10,i=>`<rect x="${L*.74-150}" y="${(h?170:50)+8+i*(h?81:81)}" width="160" height="17" rx="8" fill="#3b0d2e"/>`)}</g>`},
+ artisan:{n:'Rocher',c:'#fff',o:'#13202f',d:(L,H,h)=>rond(9,r=>rond(h?7:11,c=>{const w=h?170:176,x=c*w-(r%2)*w/2,y=H-100-r*92;return`<rect class="brique" style="--n:${r*2+c%4}" x="${x}" y="${y}" width="${w-12}" height="80" fill="${(r*5+c*3)%11==1?'#fff':'#13202f'}"/>`}))},
+ boutique:{n:'Céleste',c:'#fff',o:'#12285c',d:(L,H,h)=>`<g transform="translate(${h?450:1130} ${h?560:500}) scale(${h?2.3:2.15})"><g class="balance"><path d="M0-250v-18a16 16 0 1 0-16-16M-92-196L0-250 92-196" fill="none" stroke="#12285c" stroke-width="9" stroke-linecap="round"/><path d="M-60-210h120l72 40 44 270-52 12-30-120 34 300h-256l34-300-30 120-52-12 44-270z" fill="#e0304a"/><path d="M-60-210L0-70 60-210l40 22L0 30-100-188z" fill="#12285c"/><path d="M0 30v262" stroke="#12285c" stroke-width="7"/>${rond(6,i=>`<circle cx="${i%2?26:-26}" cy="${62+(i>>1)*58}" r="12" fill="#ffc42e"/>`)}<path d="M-96 196h54v16h-54zM42 196h54v16H42z" fill="#12285c"/></g></g>`+(h?'':rond(9,i=>`<rect x="0" y="${i*104}" width="560" height="52" fill="#fff"/>`))},
+ bienetre:{n:'Camomille',c:'#1d4637',o:'#f6faf3',d:(L,H,h)=>`<g transform="translate(${h?450:1010} ${h?560:450})"><g class="tourne lent">${rond(14,i=>`<ellipse class="petale" style="--n:${i}" cy="-${h?390:420}" rx="${h?96:104}" ry="${h?290:310}" transform="rotate(${i*360/14})" fill="${i%2?'#7fb08c':'#f2a58b'}"/>`)}</g><circle r="${h?150:165}" fill="#1d4637"/>${rond(16,i=>`<circle cx="${Math.cos(i*2.4)*Math.sqrt(i)*30}" cy="${Math.sin(i*2.4)*Math.sqrt(i)*30}" r="9" fill="#f2a58b"/>`)}</g>`},
+ evenement:{n:'Le Grand Bal',c:'#ffc42e',o:'#1b0f45',d:(L,H,h)=>{const x=h?450:1130,y=h?500:330;return`<g transform="translate(${x} ${y})"><g class="tourne lent">${rond(16,i=>`<path transform="rotate(${i*22.5})" d="M0 0L-270-1500H270z" fill="${i%2?'#ff4f7b':'#5536e0'}"/>`)}</g><g class="balance"><circle r="${h?330:350}" fill="#ffc42e"/><g fill="#1b0f45"><ellipse class="oeil" cx="-110" cy="-110" rx="38" ry="54"/><ellipse class="oeil" cx="110" cy="-110" rx="38" ry="54"/><path d="M-210 20a210 210 0 0 0 420 0z"/></g><path d="M-92 184a130 90 0 0 1 184 0 210 210 0 0 1-184 0z" fill="#ff4f7b"/></g></g>`}}
+};
 let encre=0;
 const teindre=(s,k=metier,i=encre)=>{const a=ENCRES[k][0].split(' '),b=ENCRES[k][i].split(' ');return String(s).replace(/#[0-9a-f]{6}/g,c=>b[a.indexOf(c)]||c)};
 const feuille=$('.feuille'),champ=$('#nom-essai'),scene=$('.scene'),chips=$('.metiers');
 let metier='restaurant';
+const choc=$('.choc'),fonds=$('.fonds'),boite=$('.geants'),calme=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let vu='';
+/* Plus grande taille de lettre qui tient dans la boîte */
+function calerGeant(){
+ const e=$$('.nomg',boite)[1],h=boite.clientHeight;let a=20,z=h*1.15;
+ for(let i=0;i<11;i++){const m=(a+z)/2;e.style.fontSize=m+'px';(e.scrollWidth<=e.clientWidth+1&&e.offsetHeight<=h+1)?a=m:z=m}
+ $$('.nomg',boite).forEach(x=>x.style.fontSize=a+'px');
+}
+function affiche(nom,m,i,frappe,x,y){
+ choc.style.setProperty('--ph',$('.pupitre').offsetHeight+'px');
+ const A=AFFICHES[m],h=fonds.clientWidth<fonds.clientHeight*1.05,L=h?900:1600,H=h?1100:900,cle=m+i+h;
+ for(const k of [...choc.style])if(!['--x','--y','--ph'].includes(k))choc.style.removeProperty(k);
+ for(const k in METIERS[m].v)choc.style.setProperty(k,teindre(METIERS[m].v[k],m,i));
+ choc.style.setProperty('--nc',teindre(A.c,m,i));choc.style.setProperty('--no',teindre(A.o,m,i));
+ if(cle!=vu){vu=cle;
+  const f=document.createElement('div');f.className='fond';f.style.background=teindre(METIERS[m].v['--b'],m,i);
+  f.innerHTML=`<svg viewBox="0 0 ${L} ${H}" preserveAspectRatio="xMidYMin slice">${teindre(A.d(L,H,h),m,i)}</svg>`;
+  const vieux=[...fonds.children];fonds.append(f);
+  if(vieux.length&&!calme&&f.animate){const r=choc.getBoundingClientRect(),X=(x??r.left+r.width/2)-r.left,Y=(y??r.top+r.height*.55)-r.top,R=Math.hypot(Math.max(X,r.width-X),Math.max(Y,r.height-Y));
+   f.animate([{clipPath:`circle(0px at ${X}px ${Y}px)`},{clipPath:`circle(${R}px at ${X}px ${Y}px)`}],{duration:560,easing:'cubic-bezier(.6,0,.2,1)'}).finished.finally(()=>vieux.forEach(v=>v.remove()))}
+  else vieux.forEach(v=>v.remove());
+ }
+ let n=0;const total=[...nom].length;
+ for(const e of $$('.nomg',boite)){n=0;e.replaceChildren(...nom.split(/\s+/).flatMap((mot,j)=>{const w=document.createElement('span');w.className='mot';for(const c of mot){const s=document.createElement('span');s.textContent=c;s.style.setProperty('--n',n++);if(frappe=='tout')s.className='tape';w.append(s)}if(frappe=='fin')w.lastChild&&j==nom.split(/\s+/).length-1&&(w.lastChild.className='tape',w.lastChild.style.setProperty('--n',0));return j?[' ',w]:[w]}))}
+ boite.classList.toggle('jambe',/[gjpqyç,;]/.test(nom)&&!METIERS[m].v['--tt']);
+ calerGeant();
+}
 const lien=()=>{const q=new URLSearchParams({nom:champ.value.trim(),metier});if(encre)q.set('encre',encre+1);return champ.value.trim()?'https://il4nstudio.netlify.app/?'+q:''};
 chips.innerHTML=Object.entries(METIERS).map(([k,m])=>`<button type="button" data-m="${k}" aria-pressed="false">${m.t}</button>`).join('');
 
@@ -47,9 +85,10 @@ function caler(el,max,min,haut){
  el.style.overflowWrap=n<=min?'anywhere':'';
 }
 function calerTout(){caler($('.fl .nom'),17,3.6,23);caler($('.si .nom'),6.4,1.9,9.5);caler($('.ca .nom'),6.2,1.9,10);[[$('.enseigne'),44,410],[$('.petite'),46,178]].forEach(([e,n,l])=>{do e.style.fontSize=n+'px';while(e.getComputedTextLength()>l&&(n-=1)>8)})}
+let intro=null,clic=null;
 function dessiner(anime){
  const m=METIERS[metier],nom=champ.value.trim()||'Votre nom',dessin=teindre(m.m);
- for(const e of [feuille,scene]){[...e.style].forEach(k=>e.style.removeProperty(k));for(const k in m.v)e.style.setProperty(k,teindre(m.v[k]))}
+ for(const e of [feuille,scene,$('.contact')]){[...e.style].forEach(k=>e.style.removeProperty(k));for(const k in m.v)e.style.setProperty(k,teindre(m.v[k]))}
  $('.fl').dataset.l=m.l;
  $$('.nom',feuille).forEach(e=>e.textContent=nom);
  $('.fl .motif').innerHTML=$('.si .motif').innerHTML=$('.motif-rue').innerHTML=dessin;
@@ -59,15 +98,17 @@ function dessiner(anime){
  $('.si .motif').setAttribute('viewBox',m.l=='bas'?'0 -24 200 150':'0 100 200 150');
  $('.fl p').textContent=m.p;$('.si em').textContent=m.b;
  $('.si header b').textContent=nom.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.fr';
+ {const v=champ.value.trim();$('.quand').textContent=v?v+', ':'';$('.on').textContent=(v?'on':'On')+' s’y met\u00a0?';if(metier=='boutique'&&!encre)$('.contact').style.setProperty('--cb','#d2263f')}
  $('.tampon span').textContent=champ.value.trim()||'Votre nom, votre accord';
  $('.encre').setAttribute('aria-label',`Aperçu pour « ${nom} », style ${m.t} : flyer, site internet et carte de visite`);
  $$('button',chips).forEach(b=>b.setAttribute('aria-pressed',b.dataset.m==metier));
  const c=$('#commerce');if(!c.dataset.main)c.value=champ.value.trim();
  $('#metier').value=champ.value.trim()?m.t:'';
  calerTout();
+ if(!intro)affiche(nom,metier,encre,anime?'tout':'fin',...(clic||[]));clic=null;
  if(anime){feuille.classList.remove('tire');void feuille.offsetWidth;feuille.classList.add('tire')}
 }
-chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b){metier=b.dataset.m;encre=0;dessiner(true)}});
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b){clic=e.detail?[e.clientX,e.clientY]:null;metier=b.dataset.m;encre=0;dessiner(true)}});
 $('.palettes').addEventListener('click',e=>{const b=e.target.closest('button');if(b){encre=+b.dataset.e;dessiner(true);$(`[data-e="${encre}"]`).focus({preventScroll:true})}});
 $('.copier').addEventListener('click',async e=>{const b=e.currentTarget,t='Copier le lien de mon aperçu';if(!lien()){b.textContent='Écrivez d’abord votre nom';champ.focus()}else try{await navigator.clipboard.writeText(lien());b.textContent='Lien copié'}catch{b.textContent=lien()}setTimeout(()=>b.textContent=t,2600)});
 $$('.heure button').forEach(b=>b.addEventListener('click',()=>{$('.rue').classList.toggle('soir',b.dataset.h=='soir');$$('.heure button').forEach(x=>x.setAttribute('aria-pressed',x==b))}));
@@ -79,7 +120,18 @@ const q=new URLSearchParams(location.search);
 if(q.get('nom'))champ.value=q.get('nom').slice(0,40);
 if(Object.hasOwn(METIERS,q.get('metier')||''))metier=q.get('metier');
 if(/^[23]$/.test(q.get('encre')))encre=q.get('encre')-1;
+/* À l'arrivée, sans nom dans le lien : six métiers défilent en quatre secondes, puis c'est à vous. Un geste suffit à l'arrêter. */
+const suite=Object.keys(AFFICHES);
+const finir=()=>{if(!intro)return;clearInterval(intro);intro=null;['pointerdown','keydown','wheel','touchstart'].forEach(t=>removeEventListener(t,finir));dessiner(true)};
+if(!calme&&!champ.value&&!q.get('metier')&&!scrollY){let k=1;intro=1;
+ affiche(AFFICHES.restaurant.n,'restaurant',0,'tout');
+ intro=setInterval(()=>{if(document.hidden)return;if(k>=suite.length)return finir();const m=suite[k++];$$('button',chips).forEach(b=>b.setAttribute('aria-pressed',b.dataset.m==m));const r=choc.getBoundingClientRect();affiche(AFFICHES[m].n,m,0,'tout',r.left+r.width*(k%2?.2:.8),r.top+r.height*(k%3?.3:.7))},720);
+ ['pointerdown','keydown','wheel','touchstart'].forEach(t=>addEventListener(t,finir,{passive:true}));
+}
 dessiner(true);
+let formeChoc=choc.clientWidth+'x'+choc.clientHeight;
+new ResizeObserver(()=>{const f=choc.clientWidth+'x'+choc.clientHeight;if(f!=formeChoc){formeChoc=f;if(!intro)affiche(champ.value.trim()||'Votre nom',metier,encre)}}).observe(choc);
+document.fonts?.ready.then(calerGeant);document.fonts?.addEventListener?.('loadingdone',calerGeant);
 document.fonts?.ready.then(calerTout);document.fonts?.addEventListener?.('loadingdone',calerTout);
 let large=feuille.clientWidth;
 new ResizeObserver(()=>{if(feuille.clientWidth!=large){large=feuille.clientWidth;calerTout()}}).observe(feuille);

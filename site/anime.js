@@ -14,7 +14,7 @@ const dansRue=(x,y,w=0)=>{const r=decor.getBoundingClientRect(),k=r.width/1200;r
 function mesurer(){
  V=innerHeight;L=racine.clientWidth;H=racine.scrollHeight;
  const A=[],titre=s=>{const e=un(s+' .pt');if(e)A.push({...place(e),e})};
- titre('.accueil');titre('#rue');A.push({...dansRue(905,92,42),e:un('.astre')});
+ titre('.choc');titre('.accueil');titre('#rue');A.push({...dansRue(905,92,42),e:un('.astre')});
  titre('#offres');titre('#realisations');
  {const e=un('.geant'),r=e.getBoundingClientRect(),k=r.width/1935;A.push({x:r.left+(1874-60)*k,y:r.top+scrollY+(722-8)*k,r:117*k,e:un('.geant .point')})}
  titre('#ilan');titre('.bat');titre('#faq');
@@ -84,10 +84,15 @@ new IntersectionObserver((v,o)=>v.forEach(e=>{if(e.isIntersecting){rue.classList
 /* ---------- 4. La feuille suit la main : elle s'incline, les papiers se décollent */
 if(matchMedia('(hover:hover) and (pointer:fine)').matches){
  const zone=un('.accueil');
- zone.addEventListener('pointermove',e=>{const r=sheet.getBoundingClientRect(),x=borne((e.clientX-r.left)/r.width-.5,-.9,.9),y=borne((e.clientY-r.top)/r.height-.5,-.9,.9),k=borne(1-scrollY/160);sheet.style.setProperty('--px',x*k);sheet.style.setProperty('--py',y*k)});
+ zone.addEventListener('pointermove',e=>{const r=sheet.getBoundingClientRect(),x=borne((e.clientX-r.left)/r.width-.5,-.9,.9),y=borne((e.clientY-r.top)/r.height-.5,-.9,.9),k=borne(1-(scrollY-vols[0].s0)/160);sheet.style.setProperty('--px',x*k);sheet.style.setProperty('--py',y*k)});
  const plat=()=>{sheet.style.setProperty('--px',0);sheet.style.setProperty('--py',0)};
- zone.addEventListener('pointerleave',plat);addEventListener('scroll',()=>{if(scrollY>40)plat()},{passive:true});
+ zone.addEventListener('pointerleave',plat);addEventListener('scroll',()=>{if(scrollY>vols[0].s0+40)plat()},{passive:true});
 }
+
+/* ---------- L'affiche géante a de la profondeur : le dessin et les lettres glissent à des vitesses différentes */
+{const z=un('.choc');
+ if(matchMedia('(hover:hover) and (pointer:fine)').matches)z.addEventListener('pointermove',e=>{z.style.setProperty('--x',(e.clientX/innerWidth-.5).toFixed(3));z.style.setProperty('--y',(e.clientY/innerHeight-.5).toFixed(3))});
+ new IntersectionObserver(v=>v.forEach(e=>z.classList.toggle('dort',!e.isIntersecting))).observe(z)}
 
 /* ---------- 5. Un point doré file du bouton jusqu'à la commande */
 document.addEventListener('click',e=>{
