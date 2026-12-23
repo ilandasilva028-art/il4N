@@ -44,7 +44,7 @@ function boutique(ctx, u, I) {
   up(ctx, 'Là, on a envie', X0, 350, 112, C.encre, u, TL.c + 0.6); up(ctx, 'd’entrer.', X0, 468, 112, C.encre, u, TL.c + 0.85);
 }
 function prix(ctx, nom, p, u, a) { up(ctx, nom, X0, 372, 118, C.creme, u, a + 0.05, { d: 0.6 }); const z = springU(u, a + 0.45, SPRING.snappy); if (z > 0.01) { ctx.save(); ctx.translate(904, 372); ctx.scale(z, z); text(ctx, p, 0, 0, font(150, 900, TI), C.or, 'right', -7); ctx.restore(); } }
-function gros(ctx, u, a, b, im, nom, p, m) { const q = prog(u, a, b), k = E.outQuint(prog(u, a, a + 0.8)); cam(ctx, lerp(1.13, 1.05, k) + 0.05 * q, m[0], m[1], () => pic(ctx, im)); shade(ctx, 0, 760, 0.9, 0); prix(ctx, nom, p, u, a); }
+function gros(ctx, u, a, b, im, nom, p, m) { const q = prog(u, a, b), k = E.outQuint(prog(u, a, a + 0.8)); cam(ctx, lerp(1.13, 1.06, k) + 0.05 * q, m[0], m[1], () => { ctx.translate(0, 44); pic(ctx, im); }); shade(ctx, 0, 760, 0.9, 0); prix(ctx, nom, p, u, a); }
 function table(ctx, u, I) {
   const r = E.inOutCubic(prog(u, TL.e2 - 0.1, TL.e2 + 0.7)), z = lerp(1.09, 1.0, E.outCubic(prog(u, TL.e, TL.f)));
   cam(ctx, z, 480, 900, () => { pic(ctx, I.vide); ctx.fillStyle = `rgba(17,16,24,${0.4 * E.outCubic(prog(u, TL.e, TL.e + 0.4))})`; ctx.fillRect(-60, -60, W + 120, H + 120); B2.forEach((b) => draw1(ctx, EL[b[0]], kk(b, u), b[3]));
@@ -63,6 +63,6 @@ function fin(ctx, u, I) {
 }
 function draw(ctx, u, t, I) {
   if (u < TL.d) boutique(ctx, u, I); else if (u < TL.d2) gros(ctx, u, TL.d, TL.d2, I.affiche, 'Affiche', '39 €', [420, 1000]); else if (u < TL.e) gros(ctx, u, TL.d2, TL.e, I.menu, 'Menu', '39 €', [480, 1000]); else if (u < TL.f) table(ctx, u, I); else return fin(ctx, u, I);
-  u < TL.d ? pill(ctx, 400, 1352) : pill(ctx, 76, 176);
+  u < TL.d ? pill(ctx, 400, 1352) : u < TL.e ? pill(ctx, 76, 176) : pill(ctx, 440, 1376);
 }
 M.film({ fonts: [font(100, 900, TI), font(100, 600, S), font(100, 400, MA)], images: { avant: 'assets/avant.jpg', apres: 'assets/apres.jpg', affiche: 'assets/plan_affiche.jpg', menu: 'assets/plan_menu.jpg', table: 'assets/table.jpg', vide: 'assets/tablevide.jpg' }, hits: [], samples: () => 2, draw });
