@@ -98,4 +98,20 @@ document.addEventListener('click',e=>{
  const pas=[];for(let i=0;i<=12;i++){const t=i/12;pas.push({transform:`translate(${mix(x,X,t)-9}px,${mix(y,Y,t)-Math.sin(Math.PI*t)*Math.min(150,innerHeight*.18)-9}px) scale(${1+Math.sin(Math.PI*t)*.7})`})}
  g.animate(pas,{duration:620,easing:'cubic-bezier(.4,0,.5,1)'}).finished.finally(()=>{g.remove();cible.animate([{scale:1},{scale:1.13},{scale:1}],{duration:260,easing:'ease-out'})});
 });
+
+/* ---------- 6. Les vrais travaux se manipulent : le dépliant s'ouvre, la carte se retourne */
+const dep=un('.depliant'),plie=un('[data-plie]'),carte=un('.carte3d'),plier=f=>{if(dep.classList.contains('ferme')!==f)plie.click()};
+plier(true);
+const quand=(e,f)=>new IntersectionObserver((v,o)=>v.forEach(x=>{if(x.isIntersecting){o.disconnect();setTimeout(f,450)}}),{threshold:.6}).observe(e);
+let touche=false;un('#realisations').addEventListener('click',e=>{if(e.isTrusted)touche=true});
+quand(dep,()=>touche||plier(false));quand(carte,()=>touche||(carte.classList.add('verso'),setTimeout(()=>touche||carte.classList.remove('verso'),1900)));
+
+/* ---------- 7. Le compte-fils : la loupe des imprimeurs, pour regarder les détails */
+if(matchMedia('(hover:hover) and (pointer:fine)').matches){
+ const l=document.createElement('div');l.className='comptefils';l.setAttribute('aria-hidden','true');document.body.append(l);
+ tous('#realisations figure button').forEach(b=>{const i=b.querySelector('img');
+  b.addEventListener('pointermove',e=>{if(e.pointerType=='touch')return;const r=i.getBoundingClientRect(),z=2.1,x=e.clientX-r.left,y=e.clientY-r.top,c=l.clientWidth/2;l.style.backgroundImage=`url("${i.currentSrc}")`;l.style.backgroundSize=`${r.width*z}px ${r.height*z}px`;l.style.backgroundPosition=`${c-x*z}px ${c-y*z}px`;l.style.translate=`${e.clientX}px ${e.clientY}px`;l.classList.add('la')});
+  b.addEventListener('pointerleave',()=>l.classList.remove('la'));b.addEventListener('click',()=>l.classList.remove('la'))});
+ addEventListener('scroll',()=>l.classList.remove('la'),{passive:true});
+}
 })();

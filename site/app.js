@@ -55,7 +55,7 @@ function dessiner(anime){
  $('.fl .motif').innerHTML=$('.si .motif').innerHTML=$('.motif-rue').innerHTML=dessin;
  $$('.enseigne').forEach(e=>e.textContent=nom);$('.petite').setAttribute('y',m.l=='bas'?212:52);
  $('.palettes').innerHTML=ENCRES[metier].map((p,i)=>`<button type="button" data-e="${i}" aria-pressed="${i==encre}" aria-label="Couleurs ${i+1}" style="--1:${p.split(' ')[0]};--2:${p.split(' ')[1]};--3:${p.split(' ')[2]||'#fff'}"></button>`).join('');
- $('#lien').value=lien();
+ $('#lien').value=lien();$('.epreuve').textContent=`Épreuve 1, ${nom}, ${new Date().toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'})}`;
  $('.si .motif').setAttribute('viewBox',m.l=='bas'?'0 -24 200 150':'0 100 200 150');
  $('.fl p').textContent=m.p;$('.si em').textContent=m.b;
  $('.si header b').textContent=nom.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.fr';
@@ -102,7 +102,7 @@ $$('button[data-nom]').forEach(b=>{b.dataset.txt=b.textContent;
   compter()})});
 function compter(){
  $$('button.etiq').forEach(b=>b.setAttribute('aria-pressed',bon.has(b.dataset.nom)));
- $$('.add').forEach(b=>{const o=bon.has(b.dataset.nom);b.setAttribute('aria-pressed',o);b.textContent=o?'Retirer':b.dataset.txt;b.setAttribute('aria-label',b.textContent+' : '+b.dataset.nom)});
+ $$('.add[data-nom]').forEach(b=>{const o=bon.has(b.dataset.nom);b.setAttribute('aria-pressed',o);b.textContent=o?'Retirer':b.dataset.txt;b.setAttribute('aria-label',b.textContent+' : '+b.dataset.nom)});
  const t=[...bon.values()].reduce((a,p)=>a+(p||0),0),dv=[...bon.values()].includes(null);
  const total=euros(t)+(dv?' + devis':'');
  $('.bon ul').replaceChildren(...[...bon].map(([n,p])=>{const l=document.createElement('li'),b=document.createElement('b');b.textContent=p==null?'devis':euros(p);l.append(n,b);return l}));
@@ -125,6 +125,12 @@ const tampon=$('.tampon');new IntersectionObserver((v,o)=>v.forEach(e=>{if(e.isI
 
 /* ---------- Agrandir une création ---------- */
 const dlg=$('dialog');
+const grand=(s,a)=>{$('img',dlg).src=s;$('img',dlg).alt=a;dlg.showModal()};
+$$('[data-grand]').forEach(b=>b.addEventListener('click',()=>grand(b.dataset.grand,b.dataset.alt)));
+const dep=$('.depliant'),plie=$('[data-plie]'),carte=$('.carte3d');
+const plier=f=>{dep.classList.toggle('ferme',f);plie.textContent=f?'Ouvrir':'Refermer'};
+plie.addEventListener('click',()=>plier(!dep.classList.contains('ferme')));
+$('[data-retourne]').addEventListener('click',()=>carte.classList.toggle('verso'));
 $$('figure button').forEach(b=>b.addEventListener('click',()=>{const i=$('img',b);$('img',dlg).src=i.src;$('img',dlg).alt=i.alt;dlg.showModal()}));
 dlg.addEventListener('click',()=>dlg.close());
 
