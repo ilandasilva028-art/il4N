@@ -25,6 +25,7 @@ SFX={
  'feu':lambda:(lambda t:lp(bruit(1.2),900)*np.sin(np.pi*t/1.2)**.6*np.exp(-t/.5)*1.1)(T(1.2)),
  'eteint':lambda:(lambda t:hp(bruit(1.1),3000)*np.exp(-t/.35)*np.minimum(t/.03,1)*.35)(T(1.1)),
  'cloche':lambda:(lambda t:sum(np.sin(2*np.pi*f*t)*np.exp(-t/r)/k for k,(f,r) in enumerate([(880,.7),(1318.5,.6),(1760,.4)],1))*.45)(T(1.6)),
+ 'pluie':lambda:(lambda t:(lp(hp(bruit(2),700),5200)*.30+lp(bruit(2),420)*.35)*np.sin(np.pi*t/2)**2)(T(2)),  # à poser toutes les 1 s
  'pas':lambda:(lambda t:lp(bruit(.07),900)*np.exp(-t/.014)*.6)(T(.07)),
 }
 B=60/F.get('bpm',112);a=F.get('ambiance') or {};drop=a.get('drop',2*B);calme=a.get('calme',[]);rac=a.get('racine',55.0)
