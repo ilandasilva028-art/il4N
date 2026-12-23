@@ -21,6 +21,7 @@ Ton tableau de bord envoie déjà tout seul : **mail 1** → **relance J+7** («
 | **Le terrassier** (RDV) | Gestion du site | RDV à fixer à partir du 17/12 | Envoyer le SMS de `dossiers/rdv-site-prospect/05-message-fixer-rdv.md` |
 
 ## 🚫 Ne plus jamais contacter (refus ou « stop »)
+- Les carreaux du Ventoux (Sarrians/Carpentras) : « J'ai bien un site internet » le 22/12 (refus poli).
 - Mo's Carrosserie (Belley) : « Je ne suis pas intéressé » le 21/12 (mail).
 Pink Rabbit Event · Amarigot Traiteur · The Square Studio · Pâtisserie Peyrerol (Vaison) · Camille Créart · Au P'tit Sorgues · Back Bay (Nantes) · La Rôtisserie de la Mer · Bourgeon · Le Bœuf d'Argent · Les Nuances de Céline · Selva · Mont-Saint-Michel Shop (Aux 3 Croissants) · Restaurant Moon · La Komu.
 > À recopier dans le tableau de bord (statut « stop ») si ce n'est pas déjà fait.
@@ -77,3 +78,8 @@ Pink Rabbit Event · Amarigot Traiteur · The Square Studio · Pâtisserie Peyre
 - Mails partis 21/12 (par Ilan) : ~22 prospects, dont des carrosseries/artisans de l'Ain et du Rhône (Belley, Lyon) : hors Vaucluse. **Refus :** Mo's Carrosserie (ajouté à « Ne plus jamais contacter »). **Piste chaude : La Fabrique (barbier, Lyon)** : OK pour l'aperçu le 21/12, Ilan a déjà répondu à 21h55 avec l'aperçu, 290 € et option 100 €/an. Relance à la main possible à partir du 26/12 (une seule fois). Échec de livraison : afrex@free.fr → appel seulement.
 - Buffer : aujourd'hui 3 posts programmés (8h LinkedIn + Facebook « Facebook/site 290 € », 9h checklist fiche Google, 17h30 menu 39 €), tous créés les 17 et 21/12, non validés dans nos notes. Pas de nouveau brouillon. Brouillons du 02/12 « Pack Artisan 129 € » : prix absent du site, à ne pas publier sans accord. Instagram toujours déconnecté. Crédits Buffer : 0.
 - Appels (mardi, boulangeries/boutiques) : liste du jour = `jour-extra-2026-12-19-vaucluse.md` n°6 à 10 (jour-07 du carnet = Brest/Toulouse, hors Vaucluse).
+
+## Machine du matin — 2026-12-23
+- Mails 22/12 (par Ilan, 8h–10h) : relances finales (Hôtel de France, La Scierie, GA Garage, Un Brun d'Elégance), relances Bella Ciao / Anthony Blanc / Durandelle, mail refait à Bil's Hair, ~7 nouveaux mails Vaucluse. **Réponse : 1 refus** (Les carreaux du Ventoux : a déjà un site). Aucun « stop », aucun échec de livraison nouveau. Pas de réponse de La Fabrique (Lyon) ni de Bil's Hair.
+- Buffer : 4 posts partis le 22/12 (LinkedIn + Facebook 290 €, checklist fiche Google, menu 39 €). Aujourd'hui : Facebook « visuel réseaux 15 € » programmé 12h30 (créé le 21/12) ; brouillons (kit 17 €, Pack Artisan 129 €) non programmés. Pas de nouveau brouillon (assez de contenu en attente). Instagram déconnecté, crédits 0.
+- Appels : jour-08 du carnet = hors Vaucluse ; liste du jour = `jour-extra-2026-12-19-vaucluse.md` n°1 à 5 (bars/cafés, 14h30–16h).
