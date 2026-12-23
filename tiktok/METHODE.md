@@ -32,10 +32,13 @@ Musique : `ambiance.style:'piano'` pour l'émotion, sinon électro. `final.mp4` 
 Contrôle : personnage coupé ? texte superposé ? yeux du bon côté ? 1re image forte ? fin lisible ≥ 2 s ?
 Ne jamais utiliser `ctx.filter='blur'` par objet (rendu 7× plus lent) : utiliser `E.doux`.
 
-## Publier
-Outil : vidIQ (gratuit pour TikTok). `vidiq_social_account_list` → `vidiq_video_upload` (localFile) → `vidiq_social_post_draft_create` → **OK d'Ilan sur la vidéo du jour** → `vidiq_social_post_publish`.
+## Publier (0 €, **sans vidIQ** : refusé par Ilan le 23/12/2026, c'est payant)
+Ne plus utiliser aucun outil vidIQ, même pour la veille ou les statistiques.
+1. Par défaut : envoyer `final.mp4` + légende à Ilan, qui publie ou programme depuis l'appli TikTok.
+2. Si TikTok est connecté à Buffer (offre gratuite, 3 comptes maximum) : préparer le post dans Buffer, puis ne le programmer qu'après **l'OK d'Ilan sur la vidéo du jour**.
 Visibilité, commentaires et accord musique : choix d'Ilan, à noter ici → `(à confirmer)`.
-Heure de départ à tester : 18 h 30. Crédits vidIQ : 150/mois, lire ses propres stats d'abord ; veille concurrents 1 fois par semaine (≤ 30 crédits).
+Heure de départ à tester : 18 h 30.
+Résultats : captures d'écran des statistiques TikTok envoyées par Ilan (ou chiffres Buffer si connecté). Veille concurrents : recherche web gratuite, 1 fois par semaine.
 
 ## Argent
 Programme de récompenses TikTok : vidéos **> 1 min**, 10 000 abonnés, 100 000 vues sur 30 jours (selon des guides tiers, à vérifier dans TikTok Studio). Donc : d'abord grandir avec du 15 s, tester la minute seulement ensuite.
