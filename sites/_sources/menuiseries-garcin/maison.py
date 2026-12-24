@@ -17,12 +17,21 @@ def clip(i, x, y, w, h):
 
 
 def dans(i, x, y, w, h, s): return f'<g clip-path="{clip(i, x, y, w, h)}">{s}</g>'
-def item(k, s): return f'<g class="it" id="it-{k}" data-k="{k}">{s}</g>'
+DEPL = dict(porte=(-163, 0), garage=(188, 0), fenetre=(-36, 12), moustiquaire=(-38, 12))
+SERRE = dict(baie='translate(51.700 0) scale(.94 1)', store='translate(51.700 0) scale(.94 1)')
+
+
+def item(k, s):
+    if k in DEPL:
+        s = G(s, f'translate({DEPL[k][0]} {DEPL[k][1]})')
+    if k in SERRE:
+        s = G(s, SERRE[k])
+    return f'<g class="it" id="it-{k}" data-k="{k}">{s}</g>'
 
 
 def encadre(x, y, w, h):
-    """encadrement en pierre et appui"""
-    return P(f'M{x - 8} {y - 8}h{w + 16}v{h + 8}h-{w + 16}Z', PI) + ''.join(R(x - 11, y + 4 + i * 24, 7, 11, PI) + R(x + w + 4, y + 4 + i * 24, 7, 11, PI) for i in range(int(h // 24))) + R(x - 12, y + h, w + 24, 7, PI2)
+    """appui et tableau, sobres"""
+    return R(x - 5, y - 5, w + 10, h + 5, PI) + R(x - 9, y + h, w + 18, 6, PI2)
 
 
 def piece(i, x, y, w, h, s=''):
@@ -48,10 +57,12 @@ def volets():
     s += encadre(x, y, w, h) + piece('c1', x, y, w, h, P(f'M{x} {y}h18q-2 52-14 96h-4ZM{x + w} {y}h-18q2 52 14 96h4Z', '#fff', opacity='.85') + E(533, 262, 9, 6, BL) + R(532, 240, 2, 18, N)) + battant(x, y, 28, h, 4) + battant(x + 28, y, 28, h, 4)
     v = lambda a: R(a, y, 28, h, RAL) + ''.join(R(a + 4 + i * 7, y + 3, 1.4, h - 6, '#000', opacity='.3') for i in range(4)) + R(a + 1, y + 14, 26, 6, '#000', opacity='.22') + R(a + 1, y + h - 22, 26, 6, '#000', opacity='.22') + P(f'M{a + 2} {y + h - 24}L{a + 22} {y + 21}h5L{a + 7} {y + h - 24}Z', '#000', opacity='.16')
     s += G(v(x), c='vg') + G(v(x + 28), c='vd')
+    s = G(s, 'translate(67 12)') + '|'
     x = 610
     s += encadre(x, y, w, h) + piece('c2', x, y, w, h, R(616, 292, 44, 6, '#a8703f') + R(620, 270, 6, 22, BL) + R(627, 274, 5, 18, '#e2574c') + R(633, 268, 7, 24, '#f3c14b') + R(641, 272, 5, 20, '#4c7d6a') + E(652, 284, 6, 8, '#6f8f3c')) + battant(x, y, w, h, 5)
     s += dans('c3', x, y, w, h, G(R(x, y - 8, w, h + 8, RAL) + lames(x, y - 6, w, h, 7) + R(x, y + h - 6, w, 6, '#000', opacity='.3'), c='vr')) + R(x - 3, y - 7, w + 6, 10, RAL) + R(x - 3, y, w + 6, 3, '#000', opacity='.3')
-    return item('volets', s)
+    a, b = s.split('|')
+    return item('volets', a + G(b, 'translate(-222 12)'))
 
 
 def chat(x, y):
@@ -81,7 +92,7 @@ def porte():
     f = R(x, y, w, h, RAL) + R(x + 7, y + 8, w - 14, h - 14, '#000', opacity='.1') + ''.join(R(x + 9, y + 28 + i * 27, w - 18, 2.6, '#dfe5e9') for i in range(5)) + R(x + w - 14, y + 74, 4, 30, '#dfe5e9', rx=2) + E(x + w - 12, y + 112, 2.6, 2.6, '#dfe5e9')
     s += G(f, c='pt') + P(f'M{x - 5} {y - 5}h{w + 10}v{h + 5}h-5v-{h}h-{w}v{h}h-5Z', RAL)
     s += R(x - 16, 568, w + 32, 9, PI2) + P(f'M{x + 8} 568h{w - 16}l4 6h-{w - 8}Z', '#8a6b45')
-    s += P('M486 398h110l8-12H478Z', TO) + P('M486 398h110v5H486Z', TO2) + R(468, 446, 9, 16, N, rx=2) + E(472, 460, 5, 6, '#ffe19a', **{'class': 'lam'})
+    s += R(480, 390, 122, 8, TO) + R(468, 446, 9, 16, N, rx=2) + E(472, 460, 5, 6, '#ffe19a', **{'class': 'lam'})
     return item('porte', s)
 
 
@@ -163,42 +174,49 @@ def olivier(x, y, k=1):
     return G(s, f'translate({x} {y}) scale({k})')
 
 
-def tuiles(x0, x1, y, X0, X1, Y, pas=13):
-    """pan de toit : (x0,x1,y) en haut, (X0,X1,Y) en bas"""
-    s = P(f'M{x0} {y}H{x1}L{X1} {Y}H{X0}Z', TO)
-    n = round((X1 - X0) / pas)
-    for i in range(1, n):
-        s += T(f'M{x0 + (x1 - x0) * i / n:.1f} {y}L{X0 + (X1 - X0) * i / n:.1f} {Y}', TO2, 1.6)
-    s += ''.join(E(X0 + (X1 - X0) * (i + .5) / n, Y, pas / 2 - .4, 4.6, TO) + E(X0 + (X1 - X0) * (i + .5) / n, Y + 1, pas / 2 - 3, 2.6, TO2) for i in range(n))
-    return s + R(X0 + 8, Y + 4, X1 - X0 - 16, 7, PI2)
+TOIT = ('M279 570V276L506 110L594 174', 'M478 570V272L692 114L900 267')
 
 
 def decor():
-    s = G(E(0, 0, 46, 46, 'var(--astre)') + E(0, 0, 62, 62, 'var(--astre)', opacity='.25') + P('M-14-10a26 26 0 0 0 26 30 30 30 0 0 1-26-30Z', 'var(--ciel)', opacity='var(--lune)'), 'translate(930 92)', 'astre')
-    s += G(P('M40 0q4-22 28-20 10-20 34-12 22-8 30 12 22 0 22 20Z', '#fff', opacity='var(--nu)'), 'translate(560 60)', 'nua')
-    s += G(''.join(E(x, y, r, r, '#fff') for x, y, r in ((470, 60, 1.8), (560, 120, 1.4), (640, 40, 2), (760, 90, 1.6), (850, 30, 1.8), (420, 180, 1.6), (900, 200, 1.4), (1030, 60, 1.8), (1180, 30, 1.6), (1300, 80, 2), (1390, 210, 1.6), (300, 320, 1.6), (60, 350, 1.8))), c='eto')
-    s += P('M840 470L1010 372q40-22 62-20l40 14q60 10 130 50l198 62v90H840Z', 'var(--mt)') + P('M1010 372q40-22 62-20l40 14 30 9-28 10-22-9-28 14-20-12-34 16Z', 'var(--mt2)')
-    s += P('M0 500q90-46 190-28 60-20 130 6v100H0ZM820 520q120-60 260-34 150-44 360 10v80H820Z', ARB, opacity='.45')
-    s += cypres(286, 560, 150) + cypres(20, 566, 190) + cypres(1140, 566, 128) + cypres(1426, 568, 176)
-    s += R(0, 566, 1440, 100, HER) + P('M0 604q380-26 760-6t680-8v76H0Z', HER2) + P('M44 570h204l30 96H-6ZM306 570h148l44 96H300Z', TER) + R(450, 568, 700, 26, TER) + R(1130, 568, 310, 26, TER2) + ''.join(R(462 + i * 60, 568, 2, 26, TER2) for i in range(12)) + ''.join(R(1130 + i * 52, 568, 2, 26, TER) for i in range(6)) + R(450, 592, 990, 3, PI2)
-    # murs
-    s += tuiles(300, 474, 344, 276, 474, 378) + R(290, 385, 182, 185, MUR) + R(290, 385, 182, 12, '#000', opacity='.1')
-    s += R(792, 118, 34, 50, MUR2) + R(787, 112, 44, 9, TO) + tuiles(512, 828, 148, 450, 890, 204) + R(466, 211, 408, 359, MUR) + R(466, 211, 408, 14, '#000', opacity='.1') + R(862, 211, 12, 359, MUR2) + P('M466 556h408v14H466Z', MUR2) + R(466, 372, 408, 3, MUR2)
+    """leur logo en grand : double toit noir, murs blancs"""
+    s = G(E(0, 0, 46, 46, 'var(--astre)') + E(0, 0, 62, 62, 'var(--astre)', opacity='.25'), 'translate(896 72)', 'astre')
+    s += G(P('M40 0q4-22 28-20 10-20 34-12 22-8 30 12 22 0 22 20Z', '#fff', opacity='var(--nu)'), 'translate(712 52) scale(.6)', 'nua')
+    s += G(''.join(E(x, y, r, r, '#fff') for x, y, r in ((470, 60, 1.8), (560, 60, 1.4), (640, 40, 2), (760, 50, 1.6), (850, 130, 1.8), (420, 110, 1.6), (930, 210, 1.4), (1030, 60, 1.8), (1180, 30, 1.6), (1300, 80, 2), (1390, 210, 1.6), (230, 340, 1.6), (60, 350, 1.8))), c='eto')
+    s += P('M0 402q70-34 150-26 90-30 190 10v200H0ZM820 470L1010 340q40-22 62-20l40 14q60 10 130 40l198 34v180H820Z', 'var(--mt)') + P('M1010 340q40-22 62-20l40 14 30 9-28 10-22-9-28 14-20-12-34 16Z', 'var(--mt2)')
+    s += P('M0 500q90-46 190-28 60-20 130 6v100H0ZM820 520q120-60 260-34 150-44 360 10v80H820Z', ARB, opacity='.28')
+    s += cypres(20, 566, 190) + cypres(1140, 566, 128) + cypres(1426, 568, 176)
+    s += R(0, 566, 1440, 100, HER) + P('M0 604q380-26 760-6t680-8v76H0Z', HER2) + P('M44 570h204l30 96H-6ZM486 570h164l44 96H480Z', TER) + R(276, 568, 874, 26, TER) + R(1130, 568, 310, 26, TER2) + ''.join(R(312 + i * 60, 568, 2, 26, TER2) for i in range(14)) + ''.join(R(1130 + i * 52, 568, 2, 26, TER) for i in range(6)) + R(276, 592, 1164, 3, PI2)
+    s += G(P('M279 570V276L506 110L594 174L692 114L874 248V570Z', MUR) + R(862, 240, 12, 330, MUR2) + P('M296 556h165v14H296ZM495 556h379v14H495Z', MUR2), c='murs')
+    s += G(R(673, 170, 38, 38, RAL) + ''.join(R(677 + a * 17, 174 + b * 17, 13, 13, VER) for a in (0, 1) for b in (0, 1)), c='murs')
     return s
 
 
+def toit():
+    return '<g id="toit" class="toit">' + ''.join(f'<path pathLength="1" d="{d}"/>' for d in TOIT) + '</g>'
+
+
 def avant():
-    s = olivier(616, 570, .95) + ''.join(lavande(x, y, k) for x, y, k in ((262, 586, 1), (286, 592, .9), (470, 598, .8), (888, 610, 1.1), (916, 616, 1), (944, 612, 1.15), (1000, 640, 1.2), (560, 650, 1.3), (596, 656, 1.1), (1180, 630, 1.1), (1212, 636, 1), (1420, 612, 1), (14, 610, 1.1)))
-    return s + G(P('M0 0q8-14 20-6 6-10 16-2 8-2 8 8Z', '#fff', opacity='0'), 'translate(0 0)')
+    s = olivier(648, 578, .8) + ''.join(lavande(x, y, k) for x, y, k in ((262, 586, 1), (286, 594, .9), (454, 600, .8), (888, 610, 1.1), (916, 616, 1), (944, 612, 1.15), (1000, 640, 1.2), (380, 650, 1.3), (416, 656, 1.1), (1180, 630, 1.1), (1212, 636, 1), (1420, 612, 1), (14, 610, 1.1)))
+    return s
+
+
+# leurs couleurs : bleu #00a1e4, noir, gris, blanc. Rien d'autre.
+CHARTE = {'a8703f': '5d6b76', '8a5a30': '3a454e', '8a6b45': '3a454e', 'e2574c': '00a1e4', 'f3c14b': 'ffffff', 'ffe19a': 'ffffff', 'ffd84d': 'ffffff', 'd97a50': '3a454e', 'c8623a': '262626', '6f8f3c': '0b5f86', '5f8a3e': '0b5f86', '7da552': '2b8fbc', '4c7d6a': '0b5f86', 'c98a4b': '5d6b76', '7d4f26': '262626', 'e9c9a6': 'ffffff', 'fff3b8': 'ffffff', '2a2622': '0b1016', 'e8909c': '5d6b76', '7f9563': '0b5f86', '97ab78': '2b8fbc', 'adbf8f': '6cc4ea', '7a5c3c': '3a454e', '7b6bd0': '00a1e4', '7d9150': '0b5f86', '294252': '262626'}
+
+
+def charte(s):
+    for a, b in CHARTE.items():
+        s = s.replace('#' + a, '#' + b)
+    return s
 
 
 ORDRE = ['portail', 'garage', 'porte', 'volets', 'fenetre', 'moustiquaire', 'baie', 'store', 'veranda', 'pergola']
-CADRES = dict(portail=(20, 405, 254, 172), garage=(298, 414, 164, 160), porte=(476, 380, 130, 196), volets=(474, 226, 124, 124), fenetre=(686, 226, 84, 124), moustiquaire=(776, 226, 108, 124), baie=(632, 396, 232, 180), store=(610, 372, 276, 110), veranda=(856, 362, 280, 214), pergola=(1142, 392, 276, 184))
-PINS = dict(portail=(146, 420), garage=(380, 414), porte=(541, 492), volets=(533, 222), fenetre=(728, 222), moustiquaire=(818, 222), baie=(748, 508), store=(748, 372), veranda=(998, 392), pergola=(1280, 390))
+CADRES = dict(portail=(20, 405, 254, 172), garage=(486, 414, 164, 160), porte=(313, 380, 130, 196), volets=(541, 238, 124, 124), fenetre=(650, 238, 84, 124), moustiquaire=(738, 238, 108, 124), baie=(632, 396, 232, 180), store=(610, 372, 276, 110), veranda=(856, 362, 280, 214), pergola=(1142, 392, 276, 184))
+PINS = dict(portail=(146, 420), garage=(568, 420), porte=(378, 492), volets=(600, 244), fenetre=(692, 244), moustiquaire=(780, 244), baie=(748, 508), store=(748, 372), veranda=(998, 392), pergola=(1280, 390))
 
 
 def scene():
     m = dict(portail=portail, garage=garage, porte=porte, volets=volets, fenetre=fenetre, moustiquaire=moustiquaire, baie=baie, store=store, veranda=veranda, pergola=pergola)
-    c = decor() + ''.join(m[k]() for k in ORDRE) + avant()
+    c = decor() + toit() + G(''.join(m[k]() for k in ORDRE), c='pose') + avant()
     pins = ''.join(f'<g class="pin" data-k="{k}" transform="translate({x} {y})"><circle r="17" fill="#fff" opacity=".35" class="ond"/><circle r="11" fill="#fff"/><path class="plu" d="M-5 0H5M0-5V5" stroke="#0b1016" stroke-width="2.600" stroke-linecap="round"/><path class="coc" d="M-5 0l3.500 4L5-4" fill="none" stroke="#fff" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round"/></g>' for k, (x, y) in PINS.items())
-    return f'<svg class="maison" viewBox="0 0 1440 660" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs>{"".join(clips)}</defs>{c}{pins}</svg>'
+    return f'<svg class="maison" viewBox="0 0 1440 660" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs>{"".join(clips)}</defs>{charte(c)}{pins}</svg>'

@@ -9,7 +9,7 @@ const it=k=>$('#it-'+k),coul=()=>$('.ral input:checked');
 
 /* la maison s'ouvre pièce par pièce à l'arrivée */
 if(calme)K.forEach(k=>it(k).classList.add('ouv'));
-else K.forEach((k,i)=>setTimeout(()=>{if(!joue)it(k).classList.add('ouv')},500+i*190));
+else K.forEach((k,i)=>setTimeout(()=>{if(!joue)it(k).classList.add('ouv')},1500+i*170));
 
 function centre(k){if(pan.scrollWidth<=pan.clientWidth+4)return;const x=D[k].x/1440*svg.getBoundingClientRect().width;pan.scrollTo({left:x-pan.clientWidth/2,behavior:calme?'auto':'smooth'})}
 function choisit(k,bouge=true){
@@ -28,14 +28,14 @@ $('#f-o').addEventListener('click',()=>choisit(sel));
 $('#f-a').addEventListener('click',()=>{if(envoye)nouveau();if(!P[sel])P[sel]=1;else return $('#projet').scrollIntoView();$('#dit').textContent=D[sel].n+' ajouté au projet.';projet()});
 function nuit(){const n=scene.classList.toggle('nuit');$('.jn').textContent=n?'Voir de jour':'Voir de nuit';$('.jn').setAttribute('aria-pressed',n)}
 $('.jn').addEventListener('click',nuit);
-function teinte(){const c=coul();document.documentElement.style.setProperty('--r',c.dataset.c);$('.ral output').textContent=c.value;$('#cc').textContent=c.value;$('#f-c').value=c.value}
+function teinte(){const c=coul();document.documentElement.style.setProperty('--r',c.dataset.c);$('.ral output').textContent=c.dataset.n;$('#cc').textContent=c.value;$('#f-c').value=c.value}
 $$('.ral input').forEach(c=>c.addEventListener('change',teinte));
 
 const FERME=['portail','garage','porte','volets'];
 function vign(k){const c=it(k).cloneNode(true);c.removeAttribute('id');c.removeAttribute('class');c.classList.add(FERME.includes(k)?'v-f':'ouv');return c.outerHTML}
 function projet(){
  const L=K.filter(k=>P[k]),n=L.reduce((s,k)=>s+P[k],0);
- $('.lst').innerHTML=L.length?L.map(k=>`<li><div class="vg0"><svg viewBox="${D[k].v}" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="0" y="0" width="1440" height="660" fill="${/^(portail|pergola|veranda)$/.test(k)?'#7cc4e6':'#fbf3e2'}"/>${vign(k)}</svg></div><div class="d"><b>${D[k].c}</b><div class="q"><button type="button" data-m="${k}" aria-label="Retirer : ${D[k].c}">−</button><output>${P[k]}</output><button type="button" data-p="${k}" aria-label="Ajouter : ${D[k].c}">+</button></div></div></li>`).join(''):'<li class="rien">Rien pour l’instant. Touchez la maison et ajoutez ce que vous voulez changer. <a href="#maison">Retour à la maison</a></li>';
+ $('.lst').innerHTML=L.length?L.map(k=>`<li><div class="vg0"><svg viewBox="${D[k].v}" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="0" y="0" width="1440" height="660" fill="${/^(portail|pergola|veranda)$/.test(k)?'#d3effb':'#eef5f8'}"/>${vign(k)}</svg></div><div class="d"><b>${D[k].c}</b><div class="q"><button type="button" data-m="${k}" aria-label="Retirer : ${D[k].c}">−</button><output>${P[k]}</output><button type="button" data-p="${k}" aria-label="Ajouter : ${D[k].c}">+</button></div></div></li>`).join(''):'<li class="rien">Rien pour l’instant. Touchez la maison et ajoutez ce que vous voulez changer. <a href="#maison">Retour à la maison</a></li>';
  $('.cou').hidden=!L.length;$$('.pin').forEach(p=>p.classList.toggle('mis',!!P[p.dataset.k]));$$('.puces button').forEach(b=>b.classList.toggle('mis',!!P[b.dataset.k]));
  $('#f-l').value=L.map(k=>`${P[k]} x ${D[k].c}`).join(', ');$$('.nb').forEach(x=>x.textContent=n);
  etat();
