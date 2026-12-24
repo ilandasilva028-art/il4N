@@ -247,7 +247,7 @@ elif ST == 'signal':   # espace : sonar et nappe froide, puis disco spatiale qua
     [put(w, cl((880, 1175, 1568)[i % 3], .5), T[4] + .4 + .28 * i, .08, .4 * (-1) ** i) for i in range(6)]; pop(h('trouve', T[4] + 1) - .02, 560, .26)
     put(w, whoosh(.6, 300, 2800), T[5] - .1, .24); [grain(T[5] + .15 + .06 * i, .016, (2200, 6500), .12, .3 * (-1) ** i) for i in range(int((AL - T[5]) / .06) - 3)]; [pop(T[5] + .27 + .1 * i, 480 + 90 * i, .13) for i in range(5)]
     put(w, whoosh(.7, 250, 7000), AL - .62, .34); boum(AL, .95, 58); q = tt(1.1); put(w, filt(r.standard_normal(len(q)), 'hp', 3500) * np.exp(-q * 4), AL, .2); [put(w, cl((1319, 1760, 2093, 2637)[i % 4], 1.0), AL + .1 + .06 * i, .09, r.uniform(-.7, .7)) for i in range(14)]
-    F = T[8] - .2; [(put(w, whoosh(.3, 500, 2600), T[7] - .06 + z * (F - T[7] + .06) / 2, .16), pop(T[7] + .1 + z * (F - T[7] + .06) / 2, 620 + 120 * i, .2)) for i, z in enumerate((.15, .72, 1.28))]
+    F = T[8] - .2; [(put(w, whoosh(.3, 500, 2600), T[7] - .06 + z * (F - T[7] + .06) / 2, .16), pop(T[7] + .1 + z * (F - T[7] + .06) / 2, 620 + 120 * i, .2)) for i, z in enumerate((.08, 1.0))]
     pop(h('écrivez', T[8] + .7), 520, .24); put(w, cl(1760, 1.5), T[8], .13); put(w, whoosh(.6, 240, 5200), D - .6, .34)
 elif ST == 'garcin':   # acoustique tranquille : guitare pincée, piano, cordes ; le mistral se tait quand on change tout
     P = 60 / 84; I = h('change', T[2] + .25); CH = [('C2', ['G3', 'C4', 'E4', 'B4']), ('A2', ['A3', 'C4', 'E4', 'G4']), ('F2', ['A3', 'C4', 'F4', 'G4']), ('G2', ['G3', 'B3', 'D4', 'A4'])]
