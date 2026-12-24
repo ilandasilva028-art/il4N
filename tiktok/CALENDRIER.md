@@ -1,17 +1,17 @@
 # Calendrier (1 par jour)
 | Date | Série | Vidéo | État |
 |---|---|---|---|
-| 23/12 | A | 04 La batterie | prête |
-| 24/12 | B | 01 J'attends janvier (**avant le 31/12**) | prête |
-| 25/12 | A | 03 Le sac | prête |
-| 26/12 | B | 02 Le feu | prête |
-| 27/12 | A | 05 Le parapluie | prête |
-| 28/12 | B | 08 L'ascenseur en panne contre l'escalier | prête |
-| 29/12 | A | 12 Le message « vu » : deux téléphones, un seul écrit | à faire |
-| 30/12 | A | 11 Papa / maman : la main qui tient le vélo, puis qui lâche | à faire |
+| 24/12 | A | 04 La batterie **V2** | prête, envoyée à Ilan le 24/12 |
+| 25/12 | B | 01 J'attends janvier (**avant le 31/12**) | prête |
+| 26/12 | A | 03 Le sac | prête |
+| 27/12 | B | 02 Le feu | prête |
+| 28/12 | A | 05 Le parapluie | prête |
+| 29/12 | B | 08 L'ascenseur en panne contre l'escalier | prête |
+| 30/12 | A | 12 Le message « vu » : deux téléphones, un seul écrit | à faire |
 | 31/12 | B | 09 Minuit : ce que tu laisses de l'autre côté de la porte | à faire |
-| 01/01 | B | 10 Jour 1 : tout le monde court. Jour 20 : qui reste sur la piste ? | à faire |
-| 04/01 | | **bilan A contre B** (règle dans METHODE.md) avec les captures d'Ilan | |
+| 01/01 | A | 11 Papa / maman : la main qui tient le vélo, puis qui lâche | à faire |
+| 02/01 | B | 10 Jour 1 : tout le monde court. Jour 20 : qui reste sur la piste ? | à faire |
+| 05/01 | | **bilan A contre B** (règle dans METHODE.md) avec les captures d'Ilan | |
 
 Abandonné (24/12, « nul ») : 14 L'immeuble.
 
