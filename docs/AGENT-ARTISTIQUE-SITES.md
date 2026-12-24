@@ -76,3 +76,9 @@ Les effets visuels sont inclus dans tous les sites, **sans supplément** (décis
 5. **Le plus important ou le nouveau se voit sans descendre**, sinon personne ne le voit.
 6. **Léger** : viser 2 Mo maximum, animations courtes, à l'arrivée à l'écran, coupées si le visiteur le demande.
 7. **Avant de livrer** : 320, 390, 768 et 1440 px, noms très longs, et une vraie demande envoyée ET reçue par mail. Enregistrée chez l'hébergeur ne suffit pas.
+
+### Trouver l'idée d'un métier (exemples qui marchent : `modeles/idees/index.html`)
+Se poser 3 questions, dans l'ordre : (1) quel est l'objet du métier que tout le monde reconnaît ? (2) quelle question le client pose en premier au téléphone ? (3) quel geste simple répond à cette question avec cet objet ? Le résultat du geste remplit le bouton (« Réserver pour 4 »).
+- Restaurant : la table se dresse. Boulangerie : l'heure remplit la vitrine. Coiffure : longueur et couleur. Menuiserie : le meuble à ses mesures. Plomberie : la pièce qui fuit. Paysagiste : les quatre saisons. Garage : le voyant allumé. Fleuriste : le bouquet.
+- À dessiner : barbier (tailler la barbe), institut (la lumière baisse avec la durée), mode (habiller le mannequin), maçon (avant/après sur un vrai chantier), électricien (l'interrupteur), photographe (la mise au point), association (les fenêtres du village), coach (la semaine).
+- Ne jamais redonner le même écran à deux clients : reprendre l'idée, refaire dessin, couleurs et lettres à partir de SON enseigne et de SES photos. Heures, prix, conseils techniques : ceux du client seulement.

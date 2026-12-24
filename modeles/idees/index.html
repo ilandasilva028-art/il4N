@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>IL4N : une idée par métier</title>
+<link rel="stylesheet" href="idees.css">
+</head>
+<body>
+<header>
+<h1>Une idée par métier<i>.</i></h1>
+<p>Touchez chaque écran : c’est l’ouverture du site, telle que le client la verrait sur son téléphone.</p>
+</header>
+<main>
+
+<article id="resto">
+<div class="ecran">
+<h2>À combien<br>ce soir ?</h2>
+<svg viewBox="0 0 360 340" role="img" aria-label="Une table vue du dessus, avec un couvert par personne"></svg>
+<div class="ctl compte"><button type="button" data-n="-1" aria-label="Une personne de moins">−</button><output aria-live="polite">2</output><button type="button" data-n="1" aria-label="Une personne de plus">+</button></div>
+<button type="button" class="cta"></button>
+</div>
+<h3>Restaurant</h3>
+<p>La table se dresse pendant qu’on choisit. La réservation est déjà à moitié faite.</p>
+<p class="dem"><b>À demander :</b> sa nappe, ses assiettes, ses 3 plats phares.</p>
+</article>
+
+<article id="pain">
+<div class="ecran">
+<h2 aria-live="polite"></h2>
+<svg viewBox="0 0 360 340" role="img" aria-label="La vitrine de la boulangerie, qui se remplit au fil de la journée"></svg>
+<label class="ctl glisse"><span>Faites avancer l’heure</span><input type="range" min="5" max="19" step="1" value="5"></label>
+<button type="button" class="cta"></button>
+</div>
+<h3>Boulangerie</h3>
+<p>On fait tourner l’heure : le jour se lève et la vitrine se remplit avec ce qui sort du four.</p>
+<p class="dem"><b>À demander :</b> ses heures de fournée et sa spécialité.</p>
+</article>
+
+<article id="coif">
+<div class="ecran">
+<h2>Et si vous<br>changiez ?</h2>
+<svg viewBox="0 0 360 340" role="img" aria-label="Un portrait dont la longueur et la couleur des cheveux changent"></svg>
+<label class="ctl glisse"><span>Longueur</span><input type="range" min="0" max="100" value="80"></label>
+<div class="ctl teintes" role="group" aria-label="Couleur"></div>
+<button type="button" class="cta">Réserver cette coupe</button>
+</div>
+<h3>Coiffure</h3>
+<p>On essaie une longueur et une couleur avant de réserver. Le salon reçoit l’envie avec le rendez-vous.</p>
+<p class="dem"><b>À demander :</b> ses vraies teintes et 6 photos de coupes.</p>
+</article>
+
+<article id="bois">
+<div class="ecran">
+<h2>Dessinez votre<br>bibliothèque.</h2>
+<svg viewBox="0 0 360 340" role="img" aria-label="Une bibliothèque en bois à la taille choisie"></svg>
+<label class="ctl glisse"><span>Largeur</span><input type="range" min="80" max="240" step="10" value="120" data-l></label>
+<label class="ctl glisse"><span>Hauteur</span><input type="range" min="80" max="240" step="10" value="120" data-h></label>
+<button type="button" class="cta"></button>
+</div>
+<h3>Menuiserie</h3>
+<p>Le meuble se construit à ses mesures. La demande de devis part avec les vraies dimensions.</p>
+<p class="dem"><b>À demander :</b> ses bois, son meuble le plus demandé.</p>
+</article>
+
+<article id="eau">
+<div class="ecran">
+<h2>Où est<br>la fuite ?</h2>
+<svg viewBox="0 0 360 340" role="img" aria-label="Une maison ouverte en coupe avec quatre pièces"></svg>
+<div class="ctl puces" role="group" aria-label="La pièce"></div>
+<button type="button" class="cta"></button>
+</div>
+<h3>Plomberie</h3>
+<p>On touche la pièce qui fuit et on appelle. Rien à remplir quand on a les pieds dans l’eau.</p>
+<p class="dem"><b>À demander :</b> ses communes, ses horaires d’urgence.</p>
+</article>
+
+<article id="jardin">
+<div class="ecran">
+<h2>Beau toute<br>l’année.</h2>
+<svg viewBox="52 0 256 440" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Un jardin provençal devant le Ventoux, qui change avec les saisons"></svg>
+<div class="ctl puces" role="group" aria-label="La saison"></div>
+<button type="button" class="cta">Parler de mon jardin</button>
+</div>
+<h3>Paysagiste</h3>
+<p>Le même jardin aux quatre saisons, devant le Ventoux. On comprend le métier sans une phrase.</p>
+<p class="dem"><b>À demander :</b> un chantier photographié à deux saisons.</p>
+</article>
+
+<article id="auto">
+<div class="ecran">
+<h2>Un voyant<br>allumé ?</h2>
+<svg viewBox="0 0 360 250" role="img" aria-label="Un tableau de bord avec quatre voyants"></svg>
+<p class="mot" aria-live="polite"></p>
+<div class="ctl voyants" role="group" aria-label="Le voyant allumé"></div>
+<button type="button" class="cta"></button>
+</div>
+<h3>Garage</h3>
+<p>On touche le voyant de sa voiture, on sait si c’est urgent, et le bouton s’adapte.</p>
+<p class="dem"><b>À demander :</b> ses conseils pour chaque voyant, à relire par lui.</p>
+</article>
+
+<article id="fleur">
+<div class="ecran">
+<h2>Composez<br>le bouquet.</h2>
+<svg viewBox="0 0 360 340" role="img" aria-label="Un bouquet qui se compose fleur par fleur"></svg>
+<div class="ctl brins" role="group" aria-label="Ajouter une fleur"></div>
+<button type="button" class="cta"></button>
+</div>
+<h3>Fleuriste</h3>
+<p>Chaque fleur touchée rejoint le bouquet. La commande part avec sa composition exacte.</p>
+<p class="dem"><b>À demander :</b> les fleurs du moment et le prix à la tige.</p>
+</article>
+
+</main>
+<section>
+<h2>Et pour les autres<i>.</i></h2>
+<dl>
+<div><dt>Barbier</dt><dd>On taille la barbe au doigt, puis on réserve.</dd></div>
+<div><dt>Institut, spa</dt><dd>On choisit 30, 60 ou 90 minutes et la lumière baisse avec la durée.</dd></div>
+<div><dt>Boutique de mode</dt><dd>On habille le mannequin avec les vraies pièces du moment.</dd></div>
+<div><dt>Maçon</dt><dd>On fait glisser avant et après sur un vrai chantier.</dd></div>
+<div><dt>Électricien</dt><dd>La page est dans le noir, l’interrupteur allume la maison et le numéro.</dd></div>
+<div><dt>Photographe</dt><dd>On déplace le viseur, la photo devient nette au déclic.</dd></div>
+<div><dt>Association</dt><dd>Chaque geste possible ajoute une fenêtre éclairée au village.</dd></div>
+<div><dt>Coach sportif</dt><dd>On règle ses jours libres, la semaine se remplit.</dd></div>
+</dl>
+</section>
+<p class="note" role="status" aria-live="polite"></p>
+<script src="idees.js"></script>
+</body>
+</html>
