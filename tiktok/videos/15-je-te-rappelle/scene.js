@@ -15,11 +15,11 @@ const fils=(a,b,t,rev,vib)=>{const C=E.C,ord=[0,3,1];C.lineCap='round';for(let i
   if(k>=1)tr(0,1,1,0);else if(k>0){tr(0,k*.5,1,0);tr(1-k*.5,1,1,0)}
   if(c>=0&&t>tc&&k<=0){const d=seg(t,tc,tc+.9),al=1-S(d);if(al>0){tr(0,.48-.12*d,al,260*d*d);tr(.52+.12*d,1,al,260*d*d);const p=pt(.5);E.lueur(p[0],p[1],110*(1-d),'#fff0c0',.9*(1-d))}}
   if(i===2&&k>=1)for(let j=0;j<3;j++){const p=pt((t*.5+j/3)%1);E.lueur(p[0],p[1],26,'#fff0b8',.8*(t>SEUL&&t<ALLO?.25:1))}}};
-window.FILM={duree:17.6,bpm:80,couverture:.9,ambiance:{racine:53,style:'piano',creux:[SEUL,ALLO-.1]},
-sons:[{t:0,type:'choc',g:.7},{t:.35,type:'pop',g:.4},{t:HK,type:'souffle',g:.6},...J.flatMap((j,i)=>[{t:j[0]+.25,type:'pop',g:.5},{t:j[0]+1.05,type:'pop',g:.4},{t:CASSE[i],type:'pose',g:.7},{t:CASSE[i]+.02,type:'tic',g:.7}]),{t:SEUL+.1,type:'eteint',g:.4},{t:SEUL+.35,type:'choc',g:.45},...[APP+.35,APP+.55,APP+1.25,APP+1.45].map(t=>({t,type:'tic',g:.6})),{t:ALLO,type:'pop',g:.7},{t:ALLO+.05,type:'cloche',g:.6},{t:13.9,type:'pop',g:.5},{t:15,type:'choc',g:.5},{t:15.4,type:'pop',g:.4},{t:16.1,type:'pop',g:.4}],
-dessine(t0){const X=E.X,acc=t0<HK,t=acc?lerp(9.35,9.95,t0/HK):t0,ch=S(seg(t,ALLO,ALLO+.9)),nb=CASSE.filter(c=>t>c).length,vie=t<ALLO?1-S(seg(t,SEUL,SEUL+.6))*.9-.0*nb:lerp(.1,1,ch);
+window.FILM={duree:17.6,bpm:80,couverture:.45,ambiance:{racine:53,style:'piano',creux:[SEUL,ALLO-.1]},
+sons:[{t:0,type:'choc',g:.8},{t:0,type:'tic',g:.9},{t:.02,type:'cloche',g:.25},{t:.9,type:'eteint',g:.4},{t:HK,type:'souffle',g:.6},...J.flatMap((j,i)=>[{t:j[0]+.25,type:'pop',g:.5},{t:j[0]+1.05,type:'pop',g:.4},{t:CASSE[i],type:'pose',g:.7},{t:CASSE[i]+.02,type:'tic',g:.7}]),{t:SEUL+.1,type:'eteint',g:.4},{t:SEUL+.35,type:'choc',g:.45},...[APP+.35,APP+.55,APP+1.25,APP+1.45].map(t=>({t,type:'tic',g:.6})),{t:ALLO,type:'pop',g:.7},{t:ALLO+.05,type:'cloche',g:.6},{t:13.9,type:'pop',g:.5},{t:15,type:'choc',g:.5},{t:15.4,type:'pop',g:.4},{t:16.1,type:'pop',g:.4}],
+dessine(t0){const X=E.X,acc=t0<HK,t=acc?lerp(8.03,9.5,t0/HK):t0,ch=S(seg(t,ALLO,ALLO+.9)),nb=CASSE.filter(c=>t>c).length,vie=t<ALLO?1-S(seg(t,SEUL,SEUL+.6))*.9-.0*nb:lerp(.1,1,ch);
  E.fond(E.mix('#121728',ch>0?'#4f3a4b':'#2d3560',vie),E.mix('#070910','#0e1122',vie));X.save();
- const z=acc?1.10+.05*t0/HK:1+.04*S(seg(t,SEUL,11)),px=acc?600:540;X.translate(px,1120);X.scale(z,z);X.translate(-px,-1120);
+ const z=acc?1.36-.10*S(t0/HK):1+.04*S(seg(t,SEUL,11)),px=acc?550:540;X.translate(px,1120);X.scale(z,z);X.translate(-px,-1120);
  E.projecteur(XM+20,-80,SOL+20,700,'#ffd9a0',.20);
  if(ch>0)E.lueur(540,SOL-230,720,'#ffb45c',.30*ch);
  for(let i=0;i<26;i++){const x=XM+(rnd(i)-.5)*620,y=(rnd(i*3.1)*1100+300-t*(10+18*rnd(i*7)))%1100+260;X.globalAlpha=(.1+.35*rnd(i*5))*(.2+vie*.8);X.fillStyle='#ffe6bd';X.beginPath();X.arc(x,y,1.5+2.6*rnd(i*9),0,7);X.fill()}X.globalAlpha=1;
@@ -45,17 +45,17 @@ dessine(t0){const X=E.X,acc=t0<HK,t=acc?lerp(9.35,9.95,t0/HK):t0,ch=S(seg(t,ALLO
   const rm=E.perso(XM,SOL,T*.94,colm,pm,{dir:1,tel:1,humeur:t>4&&t<ALLO?'triste':'',clin:t>SEUL+.9&&t<ALLO-.3&&!acc?.8:Math.sin(t*2)>.985?1:0,dos:chignon(pm)});
   const rf=E.perso(xf,SOL,T,BLEU,pf,{dir,tel:1,clin:Math.sin(t*2.3+1)>.985?1:0});hm=rm.tete;hf=rf.tete;
   const m=[hm[0]+0,hm[1]-82],f=[hf[0],hf[1]-78];
-  J.forEach((j,i)=>{E.bulle(j[2],m[0],m[1],ap(t,j[0]+.25,j[0]+2.25));E.bulle(j[3],f[0],f[1]-0,ap(t,j[0]+1.05,j[0]+2.25),{col:'#cfe3ff'})});
+  J.forEach((j,i)=>{if(!acc)E.bulle(j[2],m[0],m[1],ap(t,j[0]+.25,j[0]+2.25));E.bulle(j[3],f[0]-(acc?58:0),f[1],ap(t,j[0]+1.05,j[0]+2.25),{col:'#cfe3ff'})});
   // notification
-  const kn=acc?1:ap(t,9.5,APP+.1);if(kn>0&&t>9.3){const C=E.C;C.save();C.translate(Math.min(f[0]-25,acc?735:790),f[1]-75);C.scale(kn,kn);C.fillStyle='#f6f3ec';C.beginPath();C.roundRect(-215,-68,430,136,34);C.fill();C.fillStyle='#ff4d4d';C.beginPath();C.roundRect(-190,-42,84,84,24);C.fill();C.fillStyle='#fff';C.font='900 54px Inter';C.textAlign='center';C.textBaseline='middle';C.fillText('3',-148,3);C.textAlign='left';C.fillStyle='#12141f';C.font='900 44px Inter';C.fillText('Maman',-84,-20);C.fillStyle='#6a7088';C.font='700 32px Inter';C.fillText('appels manqués',-84,25);C.restore()}
+  const kn=acc?0:ap(t,9.5,APP+.1);if(kn>0&&t>9.3){const C=E.C;C.save();C.translate(Math.min(f[0]-25,acc?735:790),f[1]-75);C.scale(kn,kn);C.fillStyle='#f6f3ec';C.beginPath();C.roundRect(-215,-68,430,136,34);C.fill();C.fillStyle='#ff4d4d';C.beginPath();C.roundRect(-190,-42,84,84,24);C.fill();C.fillStyle='#fff';C.font='900 54px Inter';C.textAlign='center';C.textBaseline='middle';C.fillText('3',-148,3);C.textAlign='left';C.fillStyle='#12141f';C.font='900 44px Inter';C.fillText('Maman',-84,-20);C.fillStyle='#6a7088';C.font='700 32px Inter';C.fillText('appels manqués',-84,25);C.restore()}
   if(t>APP+.3&&t<ALLO)E.bulle('Ça sonne'+'.'.repeat(1+Math.floor((t-APP)*3)%3),f[0],f[1],ap(t,APP+.3,ALLO-.1),{col:'#cfe3ff'});
   E.bulle('Allô ?',m[0],m[1],ap(t,ALLO,14.9),{sz:64});E.bulle('J’arrive, Maman.',f[0],f[1],ap(t,13.9),{col:'#cfe3ff',sz:50});
  },.24);E.sol(SOL,-60,1140);X.restore();
  const fl=Math.max(0,1-Math.abs(t0-HK)*9);if(fl>0){X.fillStyle=`rgba(255,240,214,${.75*fl})`;X.fillRect(0,0,1080,1920)}
  const b=(a,c,f)=>E.bloc(t0,a,c,f);
- b(0,HK,k=>E.ligne([['3 APPELS ',BLANC],['MANQUÉS.','#ff5f57']],540,235,90,{k}));if(t0>.35)b(.35,HK,k=>E.texte('C’était sa mère.',540,345,68,BLANC,{k}));
- J.forEach((j,i)=>b(j[0],i<2?J[i+1][0]-.02:SEUL,k=>E.texte(j[1],540,235,118,BLANC,{k})));
- b(SEUL+.15,APP,k=>E.texte('Elle n’appelle plus.',540,235,96,BLANC,{k}));
- b(APP+.1,ALLO-.05,k=>E.ligne([['Il ne reste ',BLANC],['qu’un fil.','#ffcf7a']],540,235,92,{k}));
+ b(0,HK,k=>{E.texte('Sa mère',540,215,120,BLANC,{k});E.texte('n’appelle plus.',540,345,120,'#ff5f57',{k})});
+ J.forEach((j,i)=>b(j[0],i<2?J[i+1][0]-.02:SEUL,k=>{E.texte((4-nb)+(4-nb>1?' LIENS.':' LIEN.'),540,225,130*(1+.12*Math.max(0,Math.sin(Math.PI*seg(t0,CASSE[i],CASSE[i]+.3)))),'#ffcf7a',{k});E.texte(j[1],540,340,58,BLANC,{k,poids:700})}));
+ b(SEUL+.15,APP,k=>E.texte('Et puis, plus rien.',540,235,100,BLANC,{k}));
+ b(APP+.1,ALLO-.05,k=>E.ligne([['Il ne reste ',BLANC],['qu’un lien.','#ffcf7a']],540,235,92,{k}));
  b(15,99,k=>E.texte('Quelqu’un attend',540,235,108,BLANC,{k}));b(15.4,99,k=>E.texte('ton appel.',540,360,124,'#ffb35c',{k}));b(16.1,99,k=>E.texte('C’est qui, pour toi ?',540,478,58,BLANC,{poids:700,k}));
  E.signature();E.grain(t0)}}})();

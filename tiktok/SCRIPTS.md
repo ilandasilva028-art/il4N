@@ -5,13 +5,13 @@ Format : **accroche** (0-1,7 s, moment le plus dur) → 3 échanges courts → s
 **16 0 sur 3** (B, faite) · Toi au 31 décembre face à toi au 1er janvier.
 
 **17 La place gardée** (A) · Objet : une chaise vide.
-Accroche « IL GARDE LA PLACE. / Personne ne vient. » → « C'est pris ? » « Oui, il arrive. » ×3, la neige monte sur la chaise → il enlève son manteau de la chaise, se lève → l'autre arrive essoufflé : « Tu m'as attendu ? » « Toujours. » → Fin « Garde ceux qui te gardent une place. » C'est qui ?
+Accroche « Touche pas à cette chaise. » (quelqu'un la tire, il la retient) → « C'est pris ? » « Oui, il arrive. » ×3, la neige monte sur la chaise → il enlève son manteau de la chaise, se lève → l'autre arrive essoufflé : « Tu m'as attendu ? » « Toujours. » → Fin « Garde ceux qui te gardent une place. » C'est qui ?
 
 **18 Demain** (B) · Objet : un caillou qui grossit.
 Accroche « CE MATIN, IL TENAIT DANS SA MAIN. » (énorme rocher) → ORANGE : « Je le fais demain. » ×3, le caillou double à chaque fois ; BLEU porte le sien tout petit et s'en va → ORANGE seul devant le rocher → BLEU revient avec un marteau : « On commence par un bout ? » → Fin « Petit aujourd'hui, ou énorme demain. » Bleu ou orange ?
 
 **19 Ça va** (A) · Objet : un masque souriant.
-Accroche « « ÇA VA. » / Il l'a dit 3 fois aujourd'hui. » → 3 passants « Ça va ? » « Ça va ! », le masque se fissure → seul, il l'enlève → un ami s'assoit : « Et en vrai ? » → « … Pas trop. » « Je reste. » → Fin « Demande deux fois. » À qui tu penses ?
+Accroche « Il ment depuis ce matin. » (le masque se fend) → 3 passants « Ça va ? » « Ça va ! », le masque se fissure → seul, il l'enlève → un ami s'assoit : « Et en vrai ? » → « … Pas trop. » « Je reste. » → Fin « Demande deux fois. » À qui tu penses ?
 
 **20 La critique** (B) · Objet : des briques lancées.
 Accroche « ILS LUI ONT TOUT JETÉ. » → « T'y arriveras pas. » / « Laisse tomber. » / « C'est nul. », chaque phrase est une brique reçue → il les ramasse et les empile → il monte dessus, plus haut que tout le monde → « Merci pour les briques. » → Fin « Construis avec. » C'est quoi la pire phrase qu'on t'a dite ?

@@ -33,7 +33,7 @@ Ce sont des corrélations, pas des preuves : on teste, on mesure.
 7. On reprend la **mécanique**, jamais l'idée, le dessin, le texte ou le nom d'un autre. Pas de statistique inventée, pas de sujet santé/suicide.
 8. Une vidéo qui dépasse 5× la médiane du compte → sa « Partie 2 » dans les 48 h.
 
-9. **Accroche (demande d'Ilan, 24/12)** : ouvrir sur le moment le plus injuste ou le plus fort (≈1,5 s, une phrase courte et concrète), puis rembobiner au début. Ne pas dévoiler la fin.
+9. **Accroche (demandes d'Ilan, 24/12)** : quelque chose casse, tombe ou claque **dès l'image 0**, avec le son au même instant ; titre de 6 mots maximum qui fait se demander « pourquoi ? » ; plan serré puis recul ; ne pas dévoiler la fin ; le titre suivant relance (compte à rebours). Modèles : 15 (« Sa mère n'appelle plus. », un lien casse) et 16 (« Il s'était fait une promesse. », les croix tombent). Les accroches de `SCRIPTS.md` sont à réécrire selon cette règle avant de fabriquer.
 10. **Un détail qui raconte** (lampe qui baisse avec la batterie, objet qui change), pas une foule de détails.
 
 ## Fabriquer
@@ -44,6 +44,9 @@ Prêts dans le moteur : `E.bulle` (dialogue), `E.ap` (apparition), `E.bloc` (tit
 Musique : `ambiance.style:'piano'` pour l'émotion, sinon électro. `final.mp4` n'est pas versionné : le relancer s'il manque.
 Contrôle : personnage coupé ? texte superposé ? yeux du bon côté ? 1re image forte ? fin lisible ≥ 2 s ?
 Ne jamais utiliser `ctx.filter='blur'` par objet (rendu 7× plus lent) : utiliser `E.doux`.
+
+## Livrer chaque jour (Ilan, 24/12)
+Les 2 vidéos + pour chacune **3 descriptions prêtes à copier : TikTok, Instagram, YouTube Shorts (titre + description)**, règles et exemples dans `DESCRIPTIONS.md`.
 
 ## Publier (0 €, **sans vidIQ** : refusé par Ilan le 23/12/2026, c'est payant)
 Ne plus utiliser aucun outil vidIQ, même pour la veille ou les statistiques.

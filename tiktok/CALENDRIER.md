@@ -15,7 +15,7 @@ Scripts complets : `SCRIPTS.md`. A = Les silencieux · B = Toi contre toi.
 Secours si une vidéo du jour n'est pas au niveau (déjà faites) : 02 Le feu · 03 Le sac · 05 Le parapluie · 08 L'ascenseur.
 Abandonné (24/12, « nul ») : 14 L'immeuble. À retravailler : 06, 07, 09, 10, 11, 12, 13.
 
-# Légendes prêtes
+# Légendes TikTok (les 3 réseaux : `DESCRIPTIONS.md`)
 **04** · « Et toi, ça va ? » La question qu'on oublie de poser à celui qui dit toujours oui. Écris son prénom 👇 #amitié #émotion #mentalité #pourtoi
 **01** · Même but. Un seul a commencé ce soir. T'es bleu ou orange ? 👇 #discipline #motivation #nouvelleannée #pourtoi
 **02** · Six bûches chacun. Un seul a encore chaud au matin. Bleu ou orange ? 👇 #motivation #discipline #mentalité #pourtoi
