@@ -1,5 +1,5 @@
 # Suivi de prospection — le seul fichier de suivi
-Mise à jour : 23/12/2026. Historique complet : `archives/simplification-2026-12-23/reports/`. Appels : `reports/appels.md`.
+Mise à jour : 24/12/2026. Historique complet : `archives/simplification-2026-12-23/reports/`. Appels : `reports/appels.md`.
 
 ## 🔥 Pistes chaudes
 | Qui | État vérifié dans Gmail | Prochaine action | Quand |
@@ -14,9 +14,14 @@ Mise à jour : 23/12/2026. Historique complet : `archives/simplification-2026-12
 ## 🚫 Ne plus jamais contacter
 **Stop ou refus** : APEL (Pessat-Villeneuve, stop 19/12) · Mo's Carrosserie (Belley, 21/12) · Court-Bouillon (Caen, stop 11/12) · Sandra Doucet (11/12) · Romande-IA / Médéric Morin (11/12) · Pink Rabbit Event · Amarigot Traiteur · The Square Studio · Pâtisserie Peyrerol (Vaison) · Camille Créart · Camille Bourgues (décors mariage) · Au P'tit Sorgues · Back Bay (Nantes) · La Rôtisserie de la Mer · Bourgeon · Le Bœuf d'Argent · Les Nuances de Céline · Selva · Mont-Saint-Michel Shop (Aux 3 Croissants) · Restaurant Moon · La Komu.
 **A déjà un site** (pas un refus, mais ne pas relancer pour un site) : Les Carreaux du Ventoux (22/12).
-**Dernier message déjà envoyé** (21–22/12, ne plus écrire) : Hôtel de France · La Scierie · Un Brun d'Élégance · L'Atelier de Melodie · Le jardin de lily · GA Garage.
+**Dernier message déjà envoyé** (21–22/12, ne plus écrire) : Hôtel de France · La Scierie · Un Brun d'Élégance · L'Atelier de Melodie · Le jardin de lily · GA Garage · Europauto · Frontoni Automobiles.
 **Adresse morte** : afrex@free.fr · coeurdartichaut69@yahoo.it · bahm_67@yahoo.fr (boîte pleine).
 > À recopier dans l'outil qui envoie les mails.
+
+## Relances possibles (Vaucluse, un seul mail parti, sans réponse vue au 24/12)
+Relire le fil et « Envoyés » avant chaque envoi ; 5 par jour max. Liste tirée des envois des 21 et 22/12 seulement ; ceux du 17 au 20/12 restent à relire.
+- À partir du 28/12 : Colori di Lucca (Cavaillon, pack Canva).
+- À partir du 29/12 : Gauthier Paysagiste (Orange) · Mariesthetique (Morières-lès-Avignon) · MS Plomberie (Le Pontet) · Service Auto (L'Isle-sur-la-Sorgue) · L'art de Val (L'Isle-sur-la-Sorgue) · Garage Auto Moto Saint Ruf (Avignon).
 
 ## Règles des mails
 1. Vaucluse et communes voisines seulement. 2. Un mail, **une seule** relance à J+7, puis stop (accord d'Ilan du 23/12 : envoyée par la direction). 3. Jamais deux messages le même jour ni deux jours de suite. 4. Mettre l'adresse en texte simple, sans lien copié depuis Gmail (il devient « google.com/url »). 5. Vérifier la liste ci-dessus avant chaque envoi.
@@ -30,3 +35,4 @@ Mise à jour : 23/12/2026. Historique complet : `archives/simplification-2026-12
 | 21/12 | La Fabrique OK pour l'aperçu | Mo's Carrosserie | aperçu envoyé | La Fabrique |
 | 22/12 | Carreaux du Ventoux : a un site | — | relances + maquette Bil's Hair | Bil's Hair |
 | 23/12 | aucune vue à 16h | — | 4 relances J+7 (Candidog, Casa Venaissia, Chez Nine, Petit Japon) | reprise des appels le 29/12 |
+| 24/12 | aucune, aucun échec d'envoi (spam non lisible par l'outil) | — | — | aucun mail ni appel (veille de Noël) ; Facebook : 2 posts le 23/12 et 2 programmés le 26/12 (règle : 1 par jour) |
