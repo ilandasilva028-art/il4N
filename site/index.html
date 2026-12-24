@@ -44,12 +44,27 @@
 
 <section class="neuf" id="nouveau"><div class="w">
 <h2>Nouveau : vos vidéos<i class="pt">.</i> Et des kits prêts à l’emploi<i class="pt">.</i></h2>
-<div class="duo">
+<div class="paire">
 <article class="une video"><p class="ruban">Nouveau</p>
-<div class="ecran" aria-hidden="true"><div class="cube"><i class="f1"></i><i class="f2"></i><i class="f3"></i><i class="f4"></i><i class="f5"></i><i class="f6"></i></div><span class="lire"></span><div class="ondes"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-<h3>Vidéo motion design et 3D</h3><p>Votre commerce en mouvement, pour vos réseaux.</p>
-<ul class="choix"><li><div><b>Motion design</b><span>Animée, sans voix ni 3D</span></div><span class="montant">90 €</span><button type="button" class="add" data-nom="Vidéo motion design" data-prix="90">Ajouter</button></li>
-<li><div><b>3D avec voix</b><span>Motion design, 3D et voix off</span></div><span class="montant">140 €</span><button type="button" class="add" data-nom="Vidéo 3D avec voix" data-prix="140">Ajouter</button></li></ul></article>
+<div class="studio">
+<div class="scene-tel"><div class="mobile" data-mode="plat" role="img" aria-label="Aperçu animé d’une vidéo au nom de votre commerce">
+<div class="film">
+<div class="plan p1"><i class="rond"></i><i class="barre-a"></i><i class="barre-b"></i><p class="v-nom">Votre nom</p></div>
+<div class="plan p2"><div class="cube"><i class="f1"></i><i class="f2"></i><i class="f3"></i><i class="f4"></i><i class="f5"></i><i class="f6"></i></div><p class="v-gros">Votre<br>offre ici</p></div>
+<div class="plan p3"><p class="v-nom">Votre nom</p><p class="v-infos">Votre adresse<br>Votre téléphone</p><span class="v-btn">Venez nous voir</span></div>
+</div>
+<div class="voix-off"><span class="ondes"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><p>Voix off : « <span class="v-qui">Votre nom</span>, on vous attend. »</p></div>
+<span class="temps"><i></i></span></div>
+<button type="button" class="stop" aria-pressed="false">Pause</button></div>
+<div class="infos-v"><h3>Vidéo motion design et 3D</h3>
+<p>Votre commerce en mouvement, pour vos réseaux. <b>Écrivez votre nom</b>, l’aperçu le reprend.</p>
+<label class="v-champ">Le nom de votre commerce<input id="nom-video" maxlength="40" placeholder="Votre nom ici" autocomplete="organization"></label>
+<div class="modes" role="group" aria-label="Voir l’aperçu"><button type="button" data-mode="plat" aria-pressed="true">Voir en motion design</button><button type="button" data-mode="trois" aria-pressed="false">Voir en 3D avec voix</button></div>
+<ul class="choix"><li><div><b>Motion design</b><span>Textes, formes et couleurs animés. Sans voix ni 3D.</span></div><span class="montant">90 €</span><button type="button" class="add" data-nom="Vidéo motion design" data-prix="90">Ajouter</button></li>
+<li><div><b>3D avec voix</b><span>Motion design, objets en 3D et voix off.</span></div><span class="montant">140 €</span><button type="button" class="add" data-nom="Vidéo 3D avec voix" data-prix="140">Ajouter</button></li></ul>
+<ol class="etapes"><li><b>Vous racontez</b> votre commerce et ce que vous voulez annoncer.</li><li><b>Je vous montre</b> la vidéo avant tout paiement.</li><li><b>Vous validez</b> et vous publiez la vidéo.</li></ol>
+<p class="petit">L’aperçu est une démonstration animée : votre vidéo sera dessinée pour vous.</p></div>
+</div></article>
 <article class="une kitu"><p class="ruban">À faire vous-même</p>
 <div class="couvs" aria-hidden="true"><img src="kits/guide-5-erreurs-fiche-google.webp" width="640" height="905" alt=""><img src="kits/pack-affichette.webp" alt=""><img src="kits/kit-visibilite-locale.webp" width="640" height="905" alt=""></div>
 <h3>Les kits à télécharger</h3><p>Vos modèles et vos guides, tout de suite.</p>
@@ -227,4 +242,5 @@
 <dialog class="loupe" aria-labelledby="loupe-t"><div class="cadre-loupe" aria-hidden="true"></div><p id="loupe-t"></p><div class="agir"><button type="button" class="ajout"></button><button type="button" class="fermer">Fermer</button></div></dialog>
 <dialog class="photo" aria-label="Création agrandie"><img src="data:," alt=""><button type="button">Fermer</button></dialog>
 <script src="app.js"></script><script src="anime.js"></script>
+<script src="video.js" defer></script>
 </body></html>
