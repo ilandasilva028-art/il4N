@@ -200,6 +200,17 @@ Les trois premiers films « crayon » se ressemblaient : même phrase, même bal
 
 - Montrer chaque nouveau support au moins 0,7 s de face : dans la première version, le site « après » passait trop vite.
 
+### Quatre films 3D du 24/12 (kit `video-quotidien/kit3d/kit.js`, caméra `travel()`)
+| Film | Geste | Décor | Musique originale |
+|---|---|---|---|
+| Dominos | renverser, puis relever | plateau jaune, la file dessine une coche | ska au marimba, coupé net sur « Stop ! » |
+| La corbeille | froisser, défroisser | cuisine turquoise | funk, papier froissé |
+| Le rideau | baisser le rideau | rue violette au crépuscule | synthé doux, grésillement de néon |
+| Paysagiste | dérouler | jardin sec qui devient vert | folk au ukulélé |
+
+- La conversion au timbre d'Ilan brouille parfois un mot net à l'origine (« baisse le rideau »). Remède : isoler la phrase, la ralentir (`atempo=0.82`), convertir, puis `PHRASE=2:phrase.wav` dans `docs/voix_client.py`.
+- Une seule voix en calcul à la fois : 1 à 2 min par prise seule, 9 à 11 min quand un autre calcul tourne. `MAXI` limite la durée d'une prise.
+
 ## 14. Voix « jouée » (24/12) : nouvelle méthode par défaut
 Demande d'Ilan : « la voix la plus dynamique ». Le clone direct copie le ton posé de l'enregistrement de référence. On sépare donc le jeu et le timbre :
 1. `docs/voix_acteur.py` : une voix inventée (Qwen3-TTS VoiceDesign) joue le texte **entier, d'une traite**, avec une consigne de jeu (`JEU=…`). 5 ou 6 prises, environ 1 min chacune.
