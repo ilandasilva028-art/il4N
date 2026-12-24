@@ -183,28 +183,24 @@ elif ST == 'taille':   # bluegrass d'atelier : banjo qui roule, basse qui saute 
     RA = T[6]; boum(RA, .6, 80); put(w, whoosh(.8, 300, 3800), RA + .1, .3); [pop(RA + .5 + .07 * i, 330 + 60 * i, .16) for i in range(7)]; put(w, whoosh(.6, 200, 1500), T[7] - .4, .22)
     S = T[7]; [put(w, cl((784, 988, 1175, 1568)[i % 4], .8), S + .1 + .05 * i, .06, r.uniform(-.6, .6)) for i in range(16)]
     pop(T[8], 520, .24); put(w, cl(1568, 1.4), h('demandez', T[8] + 1.5), .16)
-elif ST == 'garcin':   # rock d'atelier : mistral, marteau, guitare étouffée ; un coup par pièce posée
-    P = 60 / 124; I = h('change', T[2] + .25); CH = [('E2', ['E3', 'B3', 'E4']), ('G2', ['G3', 'D4', 'G4']), ('A2', ['A3', 'E4', 'A4']), ('C2', ['C3', 'G3', 'C4'])]
-    def gt(f, s, st=1): q = tt(s); y = np.tanh(3.2 * sum(np.sin(TAU * f * k * q) / k for k in range(1, 7))); return filt(y, 'lp', 2600) * np.exp(-q * (13 if st else 1.6)) * np.clip(q / .003, 0, 1) * np.clip((s - q) / .04, 0, 1)
+elif ST == 'garcin':   # acoustique tranquille : guitare pincée, piano, cordes ; le mistral se tait quand on change tout
+    P = 60 / 84; I = h('change', T[2] + .25); CH = [('C2', ['G3', 'C4', 'E4', 'B4']), ('A2', ['A3', 'C4', 'E4', 'G4']), ('F2', ['A3', 'C4', 'F4', 'G4']), ('G2', ['G3', 'B3', 'D4', 'A4'])]
     q = tt(I + .3); put(b, filt(r.standard_normal(len(q)), 'bp', (300, 1100)) * (.55 + .45 * np.sin(TAU * .8 * q + 1)) * np.clip((q[-1] - q) / .3, 0, 1), 0, .3); f = 900 + 260 * np.sin(TAU * .7 * q) + 90 * np.sin(TAU * 2.3 * q); put(w, np.sin(TAU * np.cumsum(f) / SR) * (.5 + .5 * np.sin(TAU * .8 * q)) * np.clip((q[-1] - q) / .3, 0, 1), 0, .07)
-    [put(b, gt(hz('E2'), .16), k * P / 2, .22) for k in range(int(I / (P / 2)))]
-    for m in range(0, 9):
+    [put(b, pince(hz(n), 1.8, 3), t, .24) for n, t in (('A3', .1), ('E4', 1.1), ('C4', 2.1), ('G3', 3.1)) if t < I - .4]
+    for m in range(0, 7):
         t0 = I + m * 4 * P; ba, ns = CH[m % 4]
-        if t0 > D - .6: break
-        dx = t0 >= T[7] - .8
-        for k in range(8): put(b, gt(hz(ba), .2), t0 + k * P / 2, .22 if not dx else .12, (-.5, .5)[k % 2])
-        for n in ns: put(b, gt(hz(n), 1.6 * P, 0), t0, .14 if not dx else .07, (-.5, .5)[ns.index(n) % 2]); put(b, gt(hz(n), 1.2 * P, 0), t0 + 2.5 * P, .11 if not dx else .05)
-        if dx: [put(b, piano(hz(n) * 2), t0 + i * P, .3) for i, n in enumerate(ns + [ns[1]])]
-        for k in range(8): put(b, basse(hz(ba) * (.5 if hz(ba) > 95 else 1), P * .45), t0 + k * P / 2, .4)
-        for k in (0, 1.5, 2): put(b, kick(), t0 + k * P, .8)
-        for k in (1, 3): put(b, clap(False), t0 + k * P, .36)
-        for k in range(8): put(b, hat(), t0 + k * P / 2, .11, .3)
+        if t0 > D - .8: break
+        for k, i in enumerate((0, 2, 1, 3, 2, 1, 3, 2)): put(b, pince(hz(ns[i]), 1.5, 3.5), t0 + k * P / 2 + (.018 if k % 2 else 0), .38 if k % 4 == 0 else .27, (-.35, .35)[k % 2])
+        put(b, basse(hz(ba), 1.8 * P), t0, .3); put(b, basse(hz(ba) * 1.5, .9 * P), t0 + 2.5 * P, .2)
+        for j, n in enumerate(ns[:3]): put(b, cordes(hz(n), 4 * P + .5), t0, .11, (j - 1) * .5)
+        for k in (0, 2.5): put(b, piano(hz(ns[2 if k else 3]) * 2), t0 + k * P, .2, .2)
+        if m: [put(b, hat(), t0 + k * P / 2, .05 + .03 * (k % 2), .3) for k in range(8)]; put(b, kick(), t0, .32); put(b, kick(), t0 + 2 * P, .26)
     k = 0
     while k * .302 < I - .1: t = k * .604; k += 1; (boum(t + .1, .28, 170), grain(t + .1, .04, (500, 3500), .3, .4)) if t < I - .1 else None
-    put(w, whoosh(.9, 200, 4500), I - .35, .4); boum(I, .9, 75); [grain(I + .03 * i, .05, (500, 4500), .2, r.uniform(-.6, .6)) for i in range(8)]
+    put(w, whoosh(.9, 200, 4500), I - .35, .4); boum(I, .55, 75); [grain(I + .03 * i, .05, (500, 4500), .2, r.uniform(-.6, .6)) for i in range(8)]
     pf = [t for q_, t in MO if q_.startswith('porte')]; po = (pf[1] if len(pf) > 1 else T[4] + .2) + .12
     def pose(t, g=1): put(w, whoosh(.45, 500, 3400), t - .42, .26 * g); boum(t, .75 * g, 130); q = tt(.16); put(w, (np.sin(TAU * 1850 * q) + .6 * np.sin(TAU * 2790 * q)) * np.exp(-q * 45), t + .01, .34 * g); grain(t, .05, (900, 6000), .4 * g)
-    for t in (T[3] + .22, T[3] + .54, po, T[5] + .25, T[5] + .41, T[6] + .25): pose(t)
+    for t in (T[3] + .22, T[3] + .54, po, T[5] + .25, T[5] + .41, T[6] + .25): pose(t, .6)
     [grain(T[6] + .3 + .035 * i, .035, (1500, 6500), .2, -.5 + .1 * i) for i in range(10)]; put(w, cl(1319, 1.8), T[7] + .3, .14); boum(T[8] - .05, .5); put(w, cl(1568, 1.6), T[8] + .1, .16); pop(T[9], 520, .25)
 else:                 # jardin : guitare pincée, marimba, percussions de bois ; chaque feuille a sa note
     P = 60 / 108; I = T[2]; CH = [('G2', ['G3', 'B3', 'D4', 'F#4']), ('E2', ['G3', 'B3', 'E4', 'F#4']), ('C2', ['G3', 'C4', 'E4', 'B4']), ('D2', ['A3', 'D4', 'F#4', 'E4'])]; n0 = -int(np.ceil(I / (4 * P)))
