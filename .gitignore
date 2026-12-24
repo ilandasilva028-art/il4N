@@ -6,3 +6,7 @@ voix/full/
 voix/fix/
 comptabilite/
 __pycache__/
+# Garcin : photos, logo, avis sans accord du client (dépôt public)
+sites/menuiseries-garcin/
+sites/_sources/menuiseries-garcin/img/
+sites/_sources/menuiseries-garcin/avis.json

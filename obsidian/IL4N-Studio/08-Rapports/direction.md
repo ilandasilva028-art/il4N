@@ -1,5 +1,5 @@
 # Direction — état du studio
-**Mise à jour : 23/12/2026.** Historique : `archives/simplification-2026-12-23/reports/direction-historique.md`.
+**Mise à jour : 24/12/2026.** Historique : `archives/simplification-2026-12-23/reports/direction-historique.md`.
 
 ## Qui fait quoi (un seul responsable par sujet)
 | Sujet | Où | Fichier |
@@ -14,6 +14,10 @@ Registre au 09/12 : 121 € encaissés, objectif 300 €/mois. À facturer : Ale
 
 ## Pellegrino (24/12)
 Nouveau site de commande prêt en maquette (`sites/gourmandises-pellegrino/`), testé en local, pas en ligne. Il manque les gâteaux, prix, allergènes et délais d'Alex : questions dans `sites/_sources/gourmandises-pellegrino/A-LIRE.md`. Site 290 € à confirmer avec Alex.
+
+## Menuiseries Garcin (24/12)
+Maquette prête, testée en local, pas en ligne, rien envoyé : Ilan la propose lui-même. Elle est dans l'archive remise à Ilan, pas dans le dépôt (public). Notes : `sites/_sources/menuiseries-garcin/A-LIRE.md`.
+**Décision d'Ilan attendue : passer le dépôt GitHub en privé** (il contient le suivi des prospects).
 
 ## Priorités
 1. **ACRE : déposer avant le 30/12** (prudence : FA-001 est datée du 31/10 ; délai à confirmer avec l'URSSAF).

@@ -3,3 +3,4 @@
 - `bils-hair/` : maquette privée, pas en ligne.
 - `gourmandises-pellegrino/` : site de commande d'Alex (étal dessiné, boîte qui se remplit), 24/12, pas en ligne. Notes et sources : `_sources/gourmandises-pellegrino/A-LIRE.md`.
 - `alex-pellegrino/` : ancienne maquette, remplacée.
+- `menuiseries-garcin/` : maquette pour Menuiseries Garcin (maison dessinée, devis qui se remplit), 24/12, pas en ligne et pas dans le dépôt (archive remise à Ilan), c'est lui qui la propose. Notes et sources : `_sources/menuiseries-garcin/A-LIRE.md`.
