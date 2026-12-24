@@ -31,7 +31,7 @@ const PLANS = [
   { t: T2, d: 0.75, f: (t) => { const q = E.inOutSine(prog(t, T2, T3)); return { a: 0.62 - 0.35 * q, r: 7.4 - 2.2 * q, y: lerp(1.7, 1.9, q), c: v3(lerp(0.75, 0.45, q), 1.5, lerp(1.2, 0.2, q)), z: 0.03 }; } },
   { t: T3, d: 0.8, f: (t) => { const q = prog(t, T3, T4); return { a: 0.3 + 1.1 * q, r: 8.6 + 1.6 * q, y: 3.6 + 2.2 * q, c: v3(0, 1.35, 0), z: -0.05 + 0.08 * q }; } },
   ...[0, 1, 2].map((i) => ({ t: AG[i], d: 0.5, f: (t) => ({ a: 1.7 + i * 1.25 + (t - AG[i]) * 0.5, r: [8.6, 7.8, 10.4][i], y: [4.4, 5.0, 6.4][i], c: v3(0, [1.7, 1.5, 1.6][i], 0), z: [0.06, -0.06, 0][i] }) })),
-  { t: FIN, d: 0.95, f: (t) => { const q = E.outCubic(prog(t, FIN, FIN + 3)); return { a: TAU + 0.05 * Math.sin(t - FIN), r: lerp(15.2, 14.4, q), y: 3.4, c: v3(0.2, 4.15, 0), z: 0 }; } }];
+  { t: FIN, d: 0.95, f: (t) => { const q = E.outCubic(prog(t, FIN, FIN + 3)); return { a: TAU + 0.05 * Math.sin(t - FIN), r: lerp(15.2, 14.4, q), y: 3.4, c: v3(0, 4.15, 0), z: 0 }; } }];
 
 function init(ctx, IMG) {
   const S = monde({ fond: '#0b1430', brume: ['#101c44', 13, 36], reflets: ['#a9c2ff', '#46558a', '#151d38'], expo: 1.08 });
@@ -65,7 +65,7 @@ function scene(t) {
   // côté caméra, on ouvre le ruban pour voir la ronde
   const ac = Math.atan2(X.cam.position.x, X.cam.position.z); O.vagues.forEach((m) => { const deb = 34; m.rotation.y = ac; m.geometry.setDrawRange(deb * 6, (160 - 2 * deb) * 6); });
   O.pous.forEach((s, i) => { const u = (alea(i) * 9 + t * (0.25 + 0.4 * alea(i + 4) + 0.7 * tous)) % 9, a = alea(i + 2) * TAU + t * 0.1, r = 1.5 + 8 * alea(i + 6); s.position.set(Math.sin(a) * r, u, Math.cos(a) * r); s.material.opacity = (0.15 + 0.75 * tous) * Math.sin((u / 9) * Math.PI); s.scale.setScalar((0.1 + 0.18 * alea(i + 3)) * (1 + 0.6 * tous)); });
-  const q = saut(t, FIN + 0.15, 62, 10); O.logo.visible = t > FIN + 0.1; O.logo.position.set(-0.55, lerp(-1, 7.55, q), 0); O.logo.rotation.y = Math.PI * 2 * (1 - q) + 0.1 * Math.sin((t - FIN) * 1.5); O.auraL.material.opacity = 0.55 * fin;
+  const q = saut(t, FIN + 0.15, 62, 10); O.logo.visible = t > FIN + 0.1; O.logo.position.set(0, lerp(-1, 7.55, q), 0); O.logo.rotation.y = Math.PI * 2 * (1 - q) + 0.1 * Math.sin((t - FIN) * 1.5); O.auraL.material.opacity = 0.55 * fin;
 }
 function draw(ctx, u, t) {
   vol(PLANS, t); scene(t); image(ctx, t, { eclat: lerp(0.12, 0.2, prog(t, UN, T4)), ombre: 'rgba(3,6,22,.6)' });

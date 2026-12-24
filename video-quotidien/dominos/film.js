@@ -15,13 +15,13 @@ const front0 = (t) => { let k = 0; while (k < REP.length - 2 && t > REP[k + 1][1
 const front = (t) => { let s = 0; for (let j = -4; j <= 4; j++) s += front0(t + j * 0.09); return s / 9; };
 const releve = (i) => RE + (N - 1 - i) * 0.038;
 const lieu = (w) => { const i = Math.min(N - 2, Math.floor(w)), k = w - i, a = D[i], b = D[i + 1]; return { p: a.p.clone().lerp(b.p, k), d: a.d.clone().lerp(b.d, k).normalize(), h: lerp(a.h, b.h, k) }; };
-const suit = (t, av, cote, ht, dist) => { const { p, d, h } = lieu(front(t)), s = v3(d.z, 0, -d.x).multiplyScalar(-1); return { p: p.clone().addScaledVector(d, av * h * dist).addScaledVector(s, cote * h * dist).add(v3(0, ht * h * dist, 0)), c: p.clone().addScaledVector(d, 0.55 * h).add(v3(0, 0.72 * h, 0)) }; };
+const suit = (t, av, cote, ht, dist) => { const { p, d, h } = lieu(front(t)), s = v3(d.z, 0, -d.x).multiplyScalar(-1); return { p: p.clone().addScaledVector(d, av * h * dist).addScaledVector(s, cote * h * dist).add(v3(0, ht * h * dist, 0)), c: p.clone().addScaledVector(d, 0.55 * h).add(v3(0, 0.72 * h, 0)), g: p.clone().addScaledVector(d, 0.1 * h).add(v3(0, 0.6 * h, 0)) }; };
 const PLANS = [
   { t: -9, d: 0, f: (t) => ({ ...suit(t, -2.6, 2.3, 1.7, 1 + 0.1 * t), z: -0.06 }) },
   { t: T[1], d: 0.7, f: (t) => ({ ...suit(t, -2.3, 2.9, 1.9, 1.0), z: 0.05 }) },
   { t: T[2], d: 0.5, f: (t) => ({ ...suit(t, -2.7, 1.5, 2.2, 0.95), z: -0.07 }) },
   { t: T[3], d: 0.6, f: (t) => ({ ...suit(t, -2.5, 2.2, 1.5, 1.2), z: 0.04 }) },
-  { t: STOP + 0.1, d: 0.5, f: (t) => { const q = E.inOutSine(prog(t, STOP, T[5])); return { p: v3(lerp(-1, -4.5, q), lerp(5.4, 4.2, q), lerp(8.5, 10.5, q)), c: v3(lerp(2.2, -0.2, q), 1.2, lerp(-3.5, -0.8, q)), z: -0.04 * (1 - q) }; } },
+  { t: STOP + 0.1, d: 0.5, f: (t) => { const q = E.inOutSine(prog(t, STOP, T[5])); return { p: v3(lerp(-1, -4.5, q), lerp(5.4, 4.2, q), lerp(8.5, 10.5, q)), c: v3(lerp(2.2, -0.2, q), 1.2, lerp(-3.5, -0.8, q)), g: v3(lerp(1.4, -0.6, q), 1.2, lerp(-3, -0.8, q)), z: -0.04 * (1 - q) }; } },
   { t: T[5] + 0.1, d: 0.8, f: (t) => { const q = prog(t, T[5], COCHE); return { p: v3(lerp(-0.7, 0.7, q), 4.6, 12.2 - 0.6 * q), c: v3(0, 3.15, 1), z: 0.03 - 0.05 * q }; } },
   { t: COCHE + 0.2, d: 1.1, f: (t) => { const q = prog(t, COCHE, FIN); return { p: v3(0.6, lerp(26, 24.6, q), lerp(5.5, 5.2, q)), c: v3(0.45, 0, -2.4), z: 0.03 * Math.sin(t * 1.4) }; } },
   { t: FIN, d: 1.0, f: (t) => ({ p: v3(0.35 + 0.3 * Math.sin(t), 14.5, 19.5), c: v3(0.3, 6.2, -2.4), z: 0 }) }];

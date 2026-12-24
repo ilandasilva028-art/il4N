@@ -7,9 +7,11 @@ const dit = (m, d) => MOTS.find(([w]) => w.startsWith(m))?.[1] ?? d, L4 = V[4][1
 const NON = dit('non', T[2] + 0.75), SITE = dit('site', T[3] + 1.6) - 0.2, EL = [dit('prix', T[4] + 0.2), dit('horaires', T[4] + L4 * 0.27), dit('adresse', T[4] + L4 * 0.5)], MIN = dit('minuit', T[4] + L4 * 0.86) - 0.15, FIN = T[6] - 0.2;
 const P = 3.7, NOMS = [['BOULANGERIE', '#E8A33D'], ['FLEURS', '#E85D8A'], ['CAFÉ', '#3FA7A0'], ['LE COMPTOIR', '#FFC857'], ['LIBRAIRIE', '#5B7BE8'], ['COIFFEUR', '#C95BE0'], ['PRIMEUR', '#6BB24A']];
 const B0 = T[1] + 0.05, B1 = V[1][1] + 0.05, CHUTE = [0.02, B0 + 0.1, 0, 0, 0, 0, 0].map((x, i) => (i < 1 ? x : i === 3 ? T[2] + 0.12 : lerp(B0, B1, (i < 3 ? i - 1 : i - 2) / 4)));
+// la caméra s'arrête devant chaque boutique au moment où son rideau tombe : le rideau est toujours au milieu
+const RUE = (t) => { const e = [-2, -1, 1, 2, 3].map((x, i) => [lerp(B0, B1, i / 4) + 0.2, x * P]); let i = 0; while (i < 4 && t > e[i + 1][0]) i++; if (i > 3) return e[4][1]; return lerp(e[i][1], e[i + 1][1], E.inOutCubic(prog(t, lerp(e[i][0], e[i + 1][0], 0.4), e[i + 1][0]))); };
 const PLANS = [
-  { t: -9, d: 0, f: (t) => ({ p: v3(-3 * P + 0.9 - 0.25 * t, 1.35, 6.6 - 0.35 * t), c: v3(-3 * P + 0.05, 2.15, 0), z: -0.04 }) },
-  { t: B0 + 0.12, d: 0.6, f: (t) => { const q = E.inOutSine(prog(t, B0, T[2] + 0.1)), x = lerp(-2.4 * P, 2.9 * P, q); return { p: v3(x - 2.2, 1.6 + 0.4 * q, 7.6), c: v3(x + 0.7, 2.2, 0), z: 0.03 + 0.03 * Math.sin(t * 3) }; } },
+  { t: -9, d: 0, f: (t) => ({ p: v3(-3 * P + 0.9 - 0.25 * t, 1.35, 6.6 - 0.35 * t), c: v3(-3 * P, 2.15, 0), z: -0.04 }) },
+  { t: B0 + 0.12, d: 0.6, f: (t) => { const q = E.inOutSine(prog(t, B0, T[2] + 0.1)), x = RUE(t); return { p: v3(x - 1.5, 1.6 + 0.4 * q, 7.6), c: v3(x, 2.2, 0), z: 0.03 + 0.03 * Math.sin(t * 3) }; } },
   { t: T[2] + 0.12, d: 0.55, f: (t) => ({ p: v3(0.7 - 0.6 * (t - T[2]), 1.5, 7.2 - 0.5 * (t - T[2])), c: v3(0, 2.2, 0), z: -0.03 }) },
   { t: SITE, d: 0.9, f: (t) => { const q = prog(t, SITE, MIN); return { p: v3(lerp(-3.8, 3.6, E.inOutSine(q)), 3.6, 16.2 - 0.5 * q), c: v3(0, 6.1, 0), z: lerp(-0.03, 0.03, q) }; } },
   { t: MIN, d: 0.8, f: (t) => ({ p: v3(3.4, 4.6, 16.6), c: v3(0.2, 6.3, 0), z: 0.02 }) },

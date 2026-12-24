@@ -7,12 +7,12 @@ const dit = (m, d) => MOTS.find(([w]) => w.startsWith(m))?.[1] ?? d;
 const ROL = dit('déroule', T[1] + 0.4) - 0.1, TER = T[3] - 0.05, OMB = dit('ombre', T[4] + 0.3) - 0.35, HAI = T[5] + 0.2, HAF = dit('droite', T[5] + 1) + 0.25, SOIR = T[6] - 0.05, FIN = T[7] - 0.15;
 const D = 3.6; // demi-côté du jardin
 const PLANS = [
-  { t: -9, d: 0, f: (t) => ({ p: v3(-3.2 + 0.7 * t, 2.1 + 0.15 * t, 7.4 - 0.3 * t), c: v3(-0.1, 1.55, 0), z: -0.05 }) },
+  { t: -9, d: 0, f: (t) => ({ p: v3(-3.2 + 0.7 * t, 2.1 + 0.15 * t, 7.4 - 0.3 * t), c: v3(-0.7, 1.55, 0), g: v3(-1.5, 1.5, -2.5), z: -0.05 }) },
   { t: ROL, d: 0.7, f: (t) => { const q = prog(t, ROL, TER); return { p: v3(lerp(2.4, 4.6, q), lerp(2.0, 4.8, q), lerp(7.2, 9.0, q)), c: v3(0, 1.5, lerp(0.4, 0, q)), z: 0.05 - 0.06 * q }; } },
-  { t: TER, d: 0.65, f: (t) => ({ p: v3(3.4 - 0.7 * (t - TER), 4.0, 5.8), c: v3(-1.0, 1.35, -0.8), z: -0.04 }) },
-  { t: OMB, d: 0.6, f: (t) => ({ p: v3(-3.0 - 0.7 * (t - OMB), 2.6, 11.0), c: v3(1.1, 2.9, 0.2), z: 0.04 }) },
+  { t: TER, d: 0.65, f: (t) => ({ p: v3(3.4 - 0.7 * (t - TER), 4.0, 5.8), c: v3(-1.0, 1.35, -0.8), g: v3(-1.5, 0.9, -0.95), z: -0.04 }) },
+  { t: OMB, d: 0.6, f: (t) => ({ p: v3(-3.0 - 0.7 * (t - OMB), 2.6, 11.0), c: v3(1.1, 2.9, 0.2), g: v3(2.55, 2.4, 1.0), z: 0.04 }) },
   { t: HAI, d: 0.65, f: (t) => { const q = E.inOutSine(prog(t, HAI, HAF)); return { p: v3(lerp(-0.9, 0.35, q), 2.9, 2.6), c: v3(lerp(0.2, 1.75, q), 1.75, -3), z: lerp(-0.05, 0.05, q) }; } },
-  { t: SOIR + 0.1, d: 0.9, f: (t) => { const q = prog(t, SOIR, FIN); return { p: v3(lerp(3.2, 1.2, q), lerp(3.0, 3.4, q), lerp(7.6, 7.9, q)), c: v3(-0.5, 2.0, -0.6), z: 0.02 }; } },
+  { t: SOIR + 0.1, d: 0.9, f: (t) => { const q = prog(t, SOIR, FIN); return { p: v3(lerp(3.2, 1.2, q), lerp(3.0, 3.4, q), lerp(7.6, 7.9, q)), c: v3(-0.5, 2.0, -0.6), g: v3(-1.45, 1.4, -0.95), z: 0.02 }; } },
   { t: FIN, d: 1, f: (t) => { const q = E.outCubic(prog(t, FIN, FIN + 3)); return { p: v3(1.6 + 0.5 * Math.sin((t - FIN) * 0.7), 8.6, lerp(15.4, 14.4, q)), c: v3(0, 4.0, 0), z: 0 }; } }];
 const NB = 9500, BR = [...Array(NB)].map((_, i) => ({ x: (alea(i) * 2 - 1) * (D - 0.12), z: (alea(i * 1.7 + 5) * 2 - 1) * (D - 0.12), h: 0.17 + 0.13 * alea(i + 9), r: alea(i + 4) * TAU, k: alea(i + 14) })).filter((b) => !(b.x < -0.2 && b.z < 0.35));
 const NL = 5200, bosse = (x) => 0.42 * Math.sin(x * 2.3 + 1) * Math.sin(x * 5.1) + 0.32 * alea(Math.floor(x * 5 + 40)) + 0.2;
