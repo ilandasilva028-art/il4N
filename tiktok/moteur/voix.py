@@ -8,7 +8,16 @@ import sys,json,re,os,subprocess,tempfile,unicodedata,difflib,numpy as np,soundf
 SR=48000;RAC=os.path.abspath(os.path.join(os.path.dirname(__file__),'../..'))
 mode,dos,prises=sys.argv[1],sys.argv[2],sys.argv[3:]
 N=json.load(open(f'{dos}/narration.json'))
-nor=lambda s:[w for w in re.sub(r"[^a-z0-9]+",' ',''.join(c for c in unicodedata.normalize('NFD',s.lower()) if unicodedata.category(c)!='Mn')).split()]
+U='zero un deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize dix-sept dix-huit dix-neuf'.split()
+def let(n):
+    if n<20:return U[n].replace('-',' ')
+    if n==100:return 'cent'
+    if n>100:return str(n)
+    d,u=divmod(n,10)
+    if d in(7,9):d-=1;u+=10
+    return {2:'vingt',3:'trente',4:'quarante',5:'cinquante',6:'soixante',8:'quatre vingt'}[d]+(' '+('et ' if u in(1,11) and d!=8 else '')+U[u].replace('-',' ') if u else '')
+chif=lambda s:re.sub(r'\d+',lambda m:' '+let(int(m[0]))+' ',re.sub(r'(\d+) ?h\b',r'\1 heures',s))
+nor=lambda s:[w for w in re.sub(r"[^a-z0-9]+",' ',''.join(c for c in unicodedata.normalize('NFD',chif(s.lower())) if unicodedata.category(c)!='Mn')).split()]
 from faster_whisper import WhisperModel
 asr=WhisperModel('medium',device='cpu',compute_type='int8',cpu_threads=4)
 def mots(f):
