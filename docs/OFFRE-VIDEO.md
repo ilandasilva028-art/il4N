@@ -1,4 +1,4 @@
-# Offre vidéo 3D il4n Studio (prix à confirmer par Ilan avant la mise en ligne)
+# Offre vidéo 3D il4n Studio (prix confirmés par Ilan le 24/12/2026)
 
 ## Est-ce possible ? Oui
 - Moteur 3D Three.js : licence MIT. Outil de montage motion-reel : MIT. Voix d'acteur Qwen3-TTS : Apache 2.0. Musiques et bruitages : composés pour chaque film. Polices : licences libres. Usage commercial permis.
@@ -12,7 +12,7 @@
 | Vidéo 3D avec voix | un décor 3D et un geste uniques, voix, musique, bruitages, sous-titres ; 2 retouches | 149 € |
 
 Durée : 10 à 15 s, format vertical. Voix : voix de synthèse validée par le client, ou la voix du client avec son accord écrit.
-Bloc prêt pour le site : `studio/SITE-VIDEO/` (pas en ligne tant qu'Ilan n'a pas validé). Aucun avis client cité sans accord écrit de la personne.
+Bloc prêt pour le site : `studio/SITE-VIDEO/` (validé, mise en ligne à faire). Aucun avis client cité sans accord écrit de la personne.
 TVA non applicable, art. 293 B du CGI. Cotisations : environ un quart du prix (24,6 % ou 25,6 % en 2026 selon les sources pour une activité libérale, 21,2 % pour une activité de service commerciale ou artisanale) : à vérifier sur urssaf.fr.
 
 ## Repères du marché (indicatifs, relevés le 24/12/2026)
