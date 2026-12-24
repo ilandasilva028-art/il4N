@@ -245,3 +245,15 @@ Source : vidIQ, une recherche (3 derniers mois, 5 crédits inclus). « × » = v
 **Points communs** : une seule idée, une question ou une énigme dès la première seconde, des objets qui viennent vers la caméra, une boucle.
 **Repris** dans `video-quotidien/signal/` (geste : **allumer**) : arrivée à la vitesse de la lumière, barre de recherche « 0 résultat », petite planète-boutique avec un visage, fin qui repart en vitesse lumière pour enchaîner sur le début.
 **Voix** : les mots isolés (« Croquez », « Un fleuriste ») se déforment à la conversion de timbre. Les convertir par groupes de deux ou trois phrases, puis couper dans les silences.
+
+## 17. Accroches : ce que disent nos chiffres, et le test « Demi-tour » (24/12/2026)
+Relevé Buffer sur les 40 derniers posts (petit échantillon : pistes, pas preuves).
+1. **Un problème reconnu en une seconde** est ce qui touche le plus de monde : « Google dit Fermé » (247 et 212 personnes), avis Google (214 et 211), « Même menu, pas le même effet » (205, et 11 partages).
+2. **Le conseil utile se partage** : « 5 photos à prendre » (10 partages). Les images fixes restent entre 2 et 22 personnes.
+3. **Aucun commentaire** : on finit par une question facile, à laquelle on répond par oui ou non.
+
+**Film `video-quotidien/demitour/`** (geste : **faire demi-tour**), 11,9 s, un seul film et deux débuts :
+- **A, l'action** : « Il allait entrer chez vous… Demi-tour ! » On voit partir le client avant de savoir pourquoi.
+- **B, la contradiction** : « Vous êtes ouvert. Google dit : fermé ! » Le problème est dit en deux secondes.
+
+**Méthode** : `variante.js` choisit le début ; le corps est calé à l'image près, donc seules les 3,6 premières secondes de B sont recalculées. Publier A et B à au moins une semaine d'écart, même jour et même heure, puis comparer la rétention à 3 s et la portée.
