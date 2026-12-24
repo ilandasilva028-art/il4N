@@ -509,7 +509,7 @@ section[hidden]{display:none!important}
 .grille ul.reste{gap:0;margin-top:10px}
 .grille ul.reste li{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:9px 0;border-top:1px solid var(--trait)}
 .grille ul.reste li::before{display:none}
-.reste b{display:block;line-height:1.25}.reste span{color:var(--gris);font-size:.9rem}.reste .montant{color:var(--deep);font-size:1.1rem;font-weight:850;white-space:nowrap}
+.reste div{min-width:0}.reste b{display:block;line-height:1.25}.reste span{color:var(--gris);font-size:.9rem}.reste .montant{color:var(--deep);font-size:1.1rem;font-weight:850;white-space:nowrap}
 @media(max-width:860px){.grille{grid-template-columns:minmax(0,1fr)}}
 .barre nav a.nv{color:var(--jaune)}
 @media(max-width:860px){.studio{grid-template-columns:minmax(0,1fr)!important}.choix li{grid-template-columns:1fr auto;row-gap:8px}.choix li>div{grid-column:1}.choix .add,.choix .btn{grid-column:1/-1}}
