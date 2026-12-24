@@ -232,3 +232,16 @@ Ce que disent les sources (blogs et outils surtout, aucune étude indépendante 
 7. **Sous-titres tirés du texte validé**, jamais de la reconnaissance vocale.
 
 **Tout centré (demande d'Ilan, 24/12).** Titres, sous-titres, étiquette « Exemple », bouton, logo et sujet principal sont au milieu de l'image (x = 540). Une liste ou un tableau garde ses colonnes, mais le bloc entier est centré.
+
+## 16. Veille « espace » du 24/12/2026 et film « Signal perdu »
+Source : vidIQ, une recherche (3 derniers mois, 5 crédits inclus). « × » = vues comparées à la médiane du compte. Un seul relevé : pistes, pas preuves.
+| Compte | Ce qu'on voit | Vues |
+|---|---|---|
+| [@anchorlinedigital](https://www.instagram.com/reel/DexJzycEnBE) (agence) | cubes 3D qui foncent vers nous, trois mots, 7 s, en boucle | 688 k (445×) |
+| [@claudian3710](https://www.tiktok.com/@claudian3710/video/7706951559611026721) | avion en papier qui vole dans l'espace, en boucle | 305 k (351×) |
+| [@shokh_mot1on](https://www.instagram.com/reel/DhNwFQHBjDO) (188 abonnés) | une question, une barre de recherche, voix et bruitages, boucle | 58 k (322×) |
+| [@collabios.eu](https://www.instagram.com/reel/Dfz9Dwpj4rA) (France, 755 abonnés) | histoire de vaisseau racontée à la voix | 12 k (113×) |
+
+**Points communs** : une seule idée, une question ou une énigme dès la première seconde, des objets qui viennent vers la caméra, une boucle.
+**Repris** dans `video-quotidien/signal/` (geste : **allumer**) : arrivée à la vitesse de la lumière, barre de recherche « 0 résultat », petite planète-boutique avec un visage, fin qui repart en vitesse lumière pour enchaîner sur le début.
+**Voix** : les mots isolés (« Croquez », « Un fleuriste ») se déforment à la conversion de timbre. Les convertir par groupes de deux ou trois phrases, puis couper dans les silences.
