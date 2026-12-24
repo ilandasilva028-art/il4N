@@ -28,7 +28,7 @@ Mis à jour le 24/12/2026. Détails dans `reports/cible-client.md` et `reports/p
 - **Règles ajoutées (20/12/2026) :** ne jamais inventer de prétexte (« je cherchais… ») ni de proximité (Ilan est basé à Sarrians) ; chaque mail porte identité, source de l'adresse et « stop » ; un groupe Facebook par jour, un texte par groupe, message à l'administrateur avant ; suivi dans `reports/suivi.csv`.
 
 ## Outils et limites
-- Les sites web et Facebook ne s'ouvrent pas depuis la session : les défauts viennent de la recherche. Toujours demander à Ilan de vérifier.
+- Les sites ne s'ouvrent que si leur adresse est autorisée dans l'environnement, et certains bloquent les robots (Le Bercail). Facebook et Google Maps : non. Toujours demander à Ilan de vérifier.
 - Gmail : connecteur `Gmail` (pas `plugin:small-business:gmail`, qui refuse l'authentification). Il se déconnecte souvent : `/mcp`, choisir Gmail, reconnecter.
 - Facebook, Instagram, groupes : Ilan publie lui-même, je rédige.
 
@@ -41,9 +41,11 @@ Mis à jour le 24/12/2026. Détails dans `reports/cible-client.md` et `reports/p
 
 - Techniques retenues (16/12/2026) : spécialisation par secteur/semaine, séquence multicanal (ci-dessus), mini-constat, passage sur place avec maquette A4, apporteurs d'affaires locaux, recommandation après livraison. Voir `reports/techniques-prospection.md`.
 
-## Cadre légal B2B (pages de la CNIL lues en extraits de recherche le 24/12/2026)
+## Cadre légal B2B (pages de la CNIL du 10/06/2026, lues en entier le 24/12/2026)
 - Mail, SMS, téléphone vers un pro : pas de consentement préalable, mais **informer** et permettre de **refuser simplement et gratuitement**. Chaque message dit qui écrit. Le message doit concerner son métier. [Mail et SMS](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel), [téléphone](https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles).
 - Adresses contact@ / info@ d'une société : hors de ces règles. On garde le « stop » quand même.
+- Contact pris dans un annuaire ou un registre : la personne doit être informée de l'usage de ses coordonnées. Donc dire **dès le premier message ou appel** d'où il vient et qu'elle peut refuser.
+- Ne pas deviner une adresse mail (prenom.nom@…) : la CNIL a publié une fiche sur ce sujet le 16/10/2026.
 - La règle du 11/08/2026 vise le démarchage téléphonique des **consommateurs**.
 - Au téléphone, si on demande d'où vient le contact : dire la vérité (registre officiel, fiche Google…).
 
