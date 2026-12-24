@@ -154,7 +154,7 @@ let intro=null,clic=null;
 function dessiner(anime){
  if(!intro)reconnaitre();if(document.activeElement!=bis)bis.value=champ.value;
  const m=style(),nom=champ.value.trim()||'Votre nom',dessin=teindre(m.m),lieu=ville.value.trim();
- for(const e of [feuille,scene,$('.contact'),$('.grille'),$('footer')]){[...e.style].forEach(k=>e.style.removeProperty(k));for(const k in m.v)e.style.setProperty(k,teindre(m.v[k]))}
+ for(const e of [feuille,scene,$('.contact'),$('.etal'),$('.mobile'),$('footer')]){[...e.style].forEach(k=>e.style.removeProperty(k));for(const k in m.v)e.style.setProperty(k,teindre(m.v[k]))}
  $('.fl').dataset.l=m.l;
  $$('.nom',feuille).forEach(e=>e.textContent=nom);
  $('.fl .motif').innerHTML=$('.si .motif').innerHTML=$('.motif-rue').innerHTML=$('#mm').innerHTML=$('#mr g').innerHTML=dessin;

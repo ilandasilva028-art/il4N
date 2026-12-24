@@ -1,7 +1,8 @@
-/* Aperçu vidéo : reprend le nom écrit, change de version, se met en pause hors de l'écran */
-(()=>{const t=document.querySelector('.mobile'),h=document.getElementById('nom-essai'),s=document.querySelector('.stop');if(!t)return;
-const ecrire=v=>t.querySelectorAll('.v-nom,.v-qui').forEach(e=>e.textContent=v.trim()||'Votre nom');
-h.addEventListener('input',()=>ecrire(h.value));
-if(h.value)ecrire(h.value);
-s.addEventListener('click',()=>{const f=t.classList.toggle('fige');s.setAttribute('aria-pressed',f);s.textContent=f?'Lecture':'Pause'});
-new IntersectionObserver(v=>t.classList.toggle('joue',v[0].isIntersecting)).observe(t)})();
+/* Le nom du visiteur dans la vidéo et dans la fenêtre du site ; rien ne tourne hors de l'écran */
+(()=>{const h=document.getElementById('nom-essai'),t=document.querySelector('.mobile');if(!t)return;
+const ecrire=()=>{const v=h.value.trim()||'Votre nom',n=Math.max(...v.split(/[\s-]+/).map(m=>m.length),5);
+ document.querySelectorAll('.v-nom').forEach(e=>{e.textContent=v;e.style.setProperty('--n',Math.max(n,Math.ceil(v.length/3)))})};
+h.addEventListener('input',ecrire);document.getElementById('nom-bis').addEventListener('input',ecrire);ecrire();
+new IntersectionObserver(v=>t.classList.toggle('joue',v[0].isIntersecting)).observe(t);
+const vu=new IntersectionObserver((v,o)=>v.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vu');o.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.t-site,.t-flyer,.petits>li,.couvs').forEach(e=>vu.observe(e))})();
