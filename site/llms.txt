@@ -12,6 +12,7 @@
 - Carte de visite recto-verso 25 € ; menu de restaurant 39 € ; visuel réseaux sociaux 15 €
 
 - Affiche 39 € ; plaquette 45 € ; Pack Lancement 97 € ; Pack Artisan 129 €
+- Vidéo motion design (sans voix ni 3D) 90 € ; vidéo 3D avec voix off 140 €
 
 ## Aperçu
 - Lien personnalisé : https://il4nstudio.netlify.app/?nom=Chez%20Exemple&metier=restaurant (métiers : restaurant, coiffure, artisan, boutique, bienetre, evenement)
