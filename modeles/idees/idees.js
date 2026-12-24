@@ -74,7 +74,7 @@ else if(g==4)o+=`<circle cx="${X+W/2}" cy="${B-12}" r="12" fill="#c8452b"/><path
 else{let u=X+5,q=0;while(u<X+W*(g%2?.92:.62)-9){const e=7+(q*3+j)%4,z=(rh-9)*(.68+((q*5+i+j)%4)*.08);o+=`<rect x="${u}" y="${B-z}" width="${e}" height="${z}" fill="${dos[(q+i*2+j)%6]}"/>`;u+=e+1;q++}}}
 o+=`<path d="M${x+10} ${y+2.500}h${w-20}M${x+2.500} ${y+14}v${h-26}" stroke="#e7b77c" stroke-width="1.500"/>`;
 o+=`<g stroke="#2b1a0d" stroke-width="1.500" fill="none"><path d="M${x} 318h${w}M${x} 312v12M${x+w} 312v12M${x-14} ${y}v${h}M${x-20} ${y}h12M${x-20} ${y+h}h12"/></g><g font-family="Archivo" font-weight="700" font-size="15" fill="#2b1a0d" text-anchor="middle"><text x="190" y="338">${L} cm</text><text transform="translate(${x-22} ${y+h/2}) rotate(-90)">${H} cm</text></g>`;
-s.innerHTML=o;$('.cta',a).textContent=`Mon devis en ${L} × ${H} cm`};
+s.innerHTML=o;$('.cta',a).textContent=`Devis en ${L} × ${H} cm`};
 l.oninput=t.oninput=va;va();const f=(e,v)=>()=>{e.value=v;va()};
 jeux.bois=[f(l,140),f(l,160),f(l,180),f(t,140),f(t,170),f(t,200)]}
 
@@ -125,7 +125,7 @@ h+=L.map(([,p])=>`<path d="M${p[0]} ${p[1]}Q${180+(p[0]-180)*.4} 190 180 268" st
 h+=[[70,130,-42],[290,130,42],[112,158,-26],[248,158,26],[112,40,-20],[248,40,20]].slice(0,2+b.length).map(p=>`<path transform="translate(${p[0]} ${p[1]}) rotate(${p[2]})" d="M0 34q-20-30 0-62 20 32 0 62zM0 34v-50" fill="#3f8f5a" stroke="#143d2b" stroke-width="1.500"/>`).join('');
 h+=L.map(([f,p,i])=>`<g transform="translate(${p[0]} ${p[1]})"><g class="${neuf&&i==b.length-1?'neuve':''}">${F[f][2]}</g></g>`).join('');
 h+='<path d="M84 160q50 38 96 40 46-2 96-40l-64 112h-64z" fill="#dcae78"/><path d="M84 160q58 52 128 112h-64zM276 160q-38 60-96 90l32 22z" fill="#c9965c"/><path d="M150 268h60l22 62H128z" fill="#dcae78"/><path d="M142 260h76v17h-76z" fill="#c81f58"/><path d="M180 268q-38-26-42 0t42 0q38-26 42 0t-42 0zM176 270l-15 36M184 270l15 36" fill="#c81f58" stroke="#c81f58" stroke-width="7" stroke-linejoin="round"/>';
-s.innerHTML=h;const n=b.length;$('.cta',a).textContent=n?`Commander ce bouquet (${n} fleur${n>1?'s':''})`:'Commander un bouquet';
+s.innerHTML=h;const n=b.length;$('.cta',a).textContent=n?`Commander (${n} fleur${n>1?'s':''})`:'Commander un bouquet';
 $('.moins',g).disabled=!n;$('.moins',g).style.opacity=n?1:.3;
 s.setAttribute('aria-label',n?'Bouquet : '+F.map((f,i)=>{const q=b.filter(x=>x==i).length;return q?`${q} ${f[q>1?1:0]}`:''}).filter(Boolean).join(', '):'Le papier du bouquet, encore vide')};
 const plus=f=>{if(b.length>8){dire('Neuf fleurs, le bouquet est plein.');return}b.push(f);va(true)};
