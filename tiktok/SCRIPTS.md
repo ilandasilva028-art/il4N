@@ -1,6 +1,6 @@
 # Scripts : « Les petites phrases qui cachent tout »
 Une phrase qu'on dit tous les jours = une vidéo qui montre ce qu'elle cache (niche validée par Ilan le 24/12). Version percutante demandée le 24/12.
-Base « La batterie » : 2 grands bonshommes, un seul lieu, une idée. BLEU remet à plus tard, ORANGE donne trop. Voix A (Chatterbox, clone d'Ilan).
+Base « La batterie » : 2 grands bonshommes, un seul lieu, une idée. BLEU remet à plus tard, ORANGE donne trop. Voix : narratrice « Femme intime ».
 
 **Règles pour que ça frappe**
 1. Une phrase = 8 mots maximum. Un point, pas une virgule.

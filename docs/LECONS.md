@@ -51,3 +51,4 @@ Format : date · contexte · leçon. Ajouter une ligne après chaque retour clie
 - 2026-12-24 · Voix TikTok : choisir la meilleure prise **phrase par phrase** (chaque phrase réécoutée seule) et chercher les bouts de mots en trop avant envoi ; une phrase qui commence par « Rappelle » ou « Jeudi, il dit » est mal prononcée par le clone, préférer d'autres mots.
 - 2026-12-24 · Voix TikTok : bégaiements et bouts de mots = défaut de Chatterbox **v2**. Passer à la **v3** (gratuite, MIT) ; VoxCPM2 (gratuit, Apache-2.0) pour un ton dynamique piloté.
 - 2026-12-24 · Voix TikTok : clones de la voix d'Ilan jugés « bof » → narrateurs inventés (`tiktok/narrateurs/`), attendre son choix. Toujours vérifier la licence du **modèle**, pas seulement du code.
+- 2026-12-24 · TikTok : voix officielle choisie = la narratrice « Femme intime » (inventée). La garder dans toutes les vidéos.

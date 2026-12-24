@@ -46,7 +46,7 @@ Contrôle : personnage coupé ? texte superposé ? yeux du bon côté ? 1re imag
 Ne jamais utiliser `ctx.filter='blur'` par objet (rendu 7× plus lent) : utiliser `E.doux`.
 
 ## Voix off (Ilan, 24/12 : « ajouter une voix très réaliste »)
-**Voix A choisie par Ilan le 24/12.** Clone de la voix d'Ilan (`voix/ref22.wav`, avec son accord, réservé à ses vidéos). **Chatterbox Multilingual v3** en local (MIT, 0 €) : test du 24/12, aucune prise avec bruit parasite, alors que la v2 en avait souvent. Ne plus utiliser la v2. Jamais la voix d'une autre personne sans son accord.
+**Voix officielle choisie par Ilan le 24/12 : la narratrice « Femme intime »** (inventée, n'imite personne ; référence `narrateurs/voix-femme-ref.wav`). La même dans toutes les vidéos. Les clones de la voix d'Ilan ont été jugés « bof » : ne plus les utiliser, sauf s'il le demande. **Chatterbox Multilingual v3** en local (MIT, 0 €) : test du 24/12, aucune prise avec bruit parasite, alors que la v2 en avait souvent. Ne plus utiliser la v2. Jamais la voix d'une autre personne sans son accord.
 0. Écrire la narration avec les 7 règles « Pour que ça frappe » de `SCRIPTS.md`.
 1. `narration.json` dans le dossier de la vidéo : `[{"t":début,"max":fin au plus tard,"texte":"…"}]`, 25 à 35 mots, nombres en lettres, phrases orales.
 2. Générer **tout le texte d'une traite** : `/home/user/tts-env/bin/python moteur/voix-prises.py videos/NN-nom` (3 prises, en arrière-plan).
@@ -54,9 +54,9 @@ Ne jamais utiliser `ctx.filter='blur'` par objet (rendu 7× plus lent) : utilise
 4. `moteur/voix.py caler <dossier> prise1 prise2 …` → `voix.wav` : garde la meilleure prise pour chaque phrase (réécoutée seule) ; une phrase ratée partout se refait avec `voix-prises.py <dossier> 5 6 phrases=3-3` ; accélération ≤ ×1,05, sinon déplacer la phrase ou raccourcir.
 5. `rendre.cjs` mélange tout seul la voix (musique baissée dessous). `rendre.cjs … --son` refait seulement le son en quelques secondes.
 6. Vérifier la transcription du `final.mp4`. À la publication, rappeler à Ilan l'étiquette « contenu généré par IA ».
-7. **Version dynamique** : `moteur/voix-dynamique.py <dossier> dyn 1 2 3` (VoxCPM2, Apache-2.0) garde la voix d'Ilan et suit un ton (`dyn`, `calme`, ou une consigne en anglais). Vérifier qu'aucune phrase n'est sautée. À lancer seul (mémoire).
+7. Deux moteurs pour la même voix : `voix-prises.py` (Chatterbox v3) et `voix-vox.py <dossier> fidele 1 2` (VoxCPM2, à lancer seul). Mélanger les prises dans `caler` seulement si la ressemblance est ≥ 0,90 partout.
 Réinstaller si le conteneur est neuf : `uv venv --python 3.11 /home/user/tts-env` puis `uv pip install --python /home/user/tts-env/bin/python "git+https://github.com/resemble-ai/chatterbox@ab55923c27757c90cfcc407baa57dc25a7d25217" faster-whisper soundfile "setuptools<81"` ; VoxCPM2 : voir l'en-tête du script.
-Écartés : Voxtral et XTTS (licence non commerciale), vidIQ (payant).
+Écartés : Voxtral, XTTS, OmniVoice, Higgs Audio, Fish S2 (licence non commerciale), vidIQ (payant).
 
 Si Ilan envoie sa vraie voix enregistrée : l'utiliser à la place du clone (`caler` marche pareil).
 

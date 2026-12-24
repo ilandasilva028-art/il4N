@@ -3,7 +3,7 @@ Scripts complets : `SCRIPTS.md`. A = Les silencieux · B = Toi contre toi.
 | Date | 12 h 30 | État | 18 h 30 | État |
 |---|---|---|---|---|
 | 24/12 | 04 La batterie V2 (A) | envoyée | 15 Je te rappelle (A) | envoyée le 24/12 |
-| 25/12 | 16 0 sur 3 (B) | prête avec voix A | 17 « Il arrive. » (A) | à faire |
+| 25/12 | 16 0 sur 3 (B) | voix femme en cours | 17 « Il arrive. » (A) | à faire |
 | 26/12 | 18 « Demain. » (B) | à faire | 19 « Ça va. » (A) | à faire |
 | 27/12 | 20 « T'y arriveras pas. » (B) | à faire | 21 « Il n'a qu'à m'écrire. » (A) | à faire |
 | 28/12 | 22 « Ça sert à rien. » (B) | à faire | 23 « Me lâche pas ! » (A) | à faire |

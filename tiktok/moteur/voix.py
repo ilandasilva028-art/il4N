@@ -42,8 +42,8 @@ if mode=='noter':
     ve=VoiceEncoder();ve.load_state_dict(torch.load(hf_hub_download('ResembleAI/chatterbox','ve.pt'),map_location='cpu',weights_only=True));ve.eval()
     emb=lambda f:ve.embeds_from_wavs([librosa.load(f,sr=16000)[0]],sample_rate=16000,as_spk=True)
     def f0(f):
-        y,_=librosa.load(f,sr=16000);p,v,_=librosa.pyin(y,fmin=65,fmax=350,sr=16000,hop_length=320);p=p[v&~np.isnan(p)];return np.median(p),12*np.std(np.log2(p/np.median(p)))
-    ref=f'{RAC}/voix/ref22.wav';er=emb(ref);print('vraie voix : %.0f Hz, vie %.1f demi-tons'%f0(ref))
+        y,_=librosa.load(f,sr=16000);p,v,_=librosa.pyin(y,fmin=65,fmax=450,sr=16000,hop_length=320);p=p[v&~np.isnan(p)];return np.median(p),12*np.std(np.log2(p/np.median(p)))
+    ref=f'{RAC}/tiktok/narrateurs/voix-femme-ref.wav';er=emb(ref);print('vraie voix : %.0f Hz, vie %.1f demi-tons'%f0(ref))
     for f in prises:
         W,sm=aligne(f);e=emb(f);sim=float(np.dot(e,er)/np.linalg.norm(e)/np.linalg.norm(er));h,v=f0(f)
         print(f"{os.path.basename(f)} | texte {sm.ratio():.2f} | ressemblance {sim:.2f} | {h:.0f} Hz, vie {v:.1f} | {W[-1][2]:.1f} s | {'PARASITE '+str(parasites(f,W)) if parasites(f,W) else 'propre'} | {' '.join(w[0] for w in W)}",flush=True)
