@@ -85,7 +85,7 @@ export const SUBS = [
 },
 {
 "t0": 5.11,
-"t1": 5.97,
+"t1": 5.96,
 "words": [
 {
 "w": "pas",
@@ -138,7 +138,7 @@ export const SUBS = [
 },
 {
 "t0": 7.49,
-"t1": 8.07,
+"t1": 8.05,
 "words": [
 {
 "w": "Moi",
@@ -148,23 +148,23 @@ export const SUBS = [
 {
 "w": "je",
 "key": false,
-"a": 7.64
+"a": 7.7
 },
 {
 "w": "remets",
 "key": false,
-"a": 7.8
+"a": 7.82
 }
 ]
 },
 {
-"t0": 8.07,
+"t0": 8.05,
 "t1": 9.14,
 "words": [
 {
 "w": "tout",
 "key": false,
-"a": 8.08
+"a": 8.06
 },
 {
 "w": "en",
@@ -174,7 +174,7 @@ export const SUBS = [
 {
 "w": "orbite",
 "key": true,
-"a": 8.46
+"a": 8.48
 }
 ]
 },
@@ -216,23 +216,23 @@ export const SUBS = [
 ]
 },
 {
-"t0": 12.23,
-"t1": 13.6,
+"t0": 12.57,
+"t1": 13.98,
 "words": [
 {
 "w": "Écrivez-moi",
 "key": false,
-"a": 12.24
+"a": 12.58
 },
 {
 "w": "en",
 "key": false,
-"a": 12.82
+"a": 13.22
 },
 {
 "w": "privé",
 "key": true,
-"a": 12.94
+"a": 13.3
 }
 ]
 }

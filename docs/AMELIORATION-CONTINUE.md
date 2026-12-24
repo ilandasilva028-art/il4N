@@ -197,3 +197,5 @@ Les trois premiers films « crayon » se ressemblaient : même phrase, même bal
 - Caméra : liste `PLANS` (un plan = une fonction du temps), `vue()` passe de l'un à l'autre en courbe, sans coupe. Étoiles étirées selon la vraie vitesse de la caméra. Titres en relief accrochés à la caméra (`mot()`).
 - Supports à deux faces (`plaque()`) : devant dépareillé, derrière assorti ; ils se retournent sur le mot.
 - `voix.js` contient aussi `K`, l'heure des mots importants : les plans tombent sur les mots.
+
+- Montrer chaque nouveau support au moins 0,7 s de face : dans la première version, le site « après » passait trop vite.

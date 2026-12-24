@@ -9,6 +9,6 @@ for i, p in enumerate(P):
     # du premier au dernier son réel (énergie), pas seulement les mots de Whisper qui coupe parfois les fins
     n = int(.02 * SR); e = np.array([np.sqrt((x[k:k + n] ** 2).mean()) for k in range(0, len(x) - n, n)]); on = np.where(e > max(.012, e.max() * .06))[0]
     x = x[max(0, on[0] * n - int(.03 * SR)):min(len(x), (on[-1] + 1) * n + int(.09 * SR))]; f = int(.012 * SR); x[:f] *= np.linspace(0, 1, f); x[-f * 4:] *= np.linspace(1, 0, f * 4)
-    x *= .11 / np.sqrt((x[np.abs(x) > .02] ** 2).mean()); s = int(t * SR); x = x[:len(out) - s]; out[s:s + len(x)] += x; V.append([round(t, 2), round(t + len(x) / SR - .06, 2)]); t += len(x) / SR + PAUSE
+    x *= .11 / np.sqrt((x[np.abs(x) > .02] ** 2).mean()); s = int(t * SR); x = x[:len(out) - s]; out[s:s + len(x)] += x; V.append([round(t, 2), round(t + len(x) / SR - .06, 2)]); t += len(x) / SR + PAUSE + (float(os.environ.get('PAUSE_FIN', '0')) if i == len(P) - 2 else 0)
 sf.write(F + '/audio/vo_raw.wav', np.clip(out, -.98, .98), SR); subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', F + '/audio/vo_raw.wav', '-af', CHAIN, '-ar', str(SR), F + '/audio/vo.wav'], check=True)
 open(F + '/voix.js', 'w').write('// écrit par docs/voix_montage.py : [début, fin] de chaque phrase, en secondes\nexport const V = ' + json.dumps(V) + ';\n'); print(V)
