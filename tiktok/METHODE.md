@@ -46,7 +46,8 @@ Contrôle : personnage coupé ? texte superposé ? yeux du bon côté ? 1re imag
 Ne jamais utiliser `ctx.filter='blur'` par objet (rendu 7× plus lent) : utiliser `E.doux`.
 
 ## Voix off (Ilan, 24/12 : « ajouter une voix très réaliste »)
-Clone de la voix d'Ilan (`voix/ref22.wav`, avec son accord, réservé à ses vidéos). Chatterbox en local, 0 €. Jamais la voix d'une autre personne sans son accord.
+**Voix A choisie par Ilan le 24/12.** Clone de la voix d'Ilan (`voix/ref22.wav`, avec son accord, réservé à ses vidéos). Chatterbox en local, 0 €. Jamais la voix d'une autre personne sans son accord.
+0. Écrire la narration avec les 7 règles « Pour que ça frappe » de `SCRIPTS.md`.
 1. `narration.json` dans le dossier de la vidéo : `[{"t":début,"max":fin au plus tard,"texte":"…"}]`, 25 à 35 mots, nombres en lettres, phrases orales.
 2. Générer **tout le texte d'une traite** : `/home/user/tts-env/bin/python moteur/voix-prises.py videos/NN-nom` (3 prises, en arrière-plan).
 3. `moteur/voix.py noter` : texte ≥ 0,98, puis la meilleure ressemblance et la vie la plus proche de la vraie voix.

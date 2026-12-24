@@ -1,57 +1,70 @@
 # Scripts : « Les petites phrases qui cachent tout »
-Une phrase qu'on dit tous les jours = une vidéo qui montre ce qu'elle cache (niche validée par Ilan le 24/12).
-Base « La batterie » : 2 grands bonshommes, un seul lieu, une idée. BLEU remet à plus tard, ORANGE donne trop.
-**Dans chaque vidéo** : choc à l'image 0 + titre de 6 mots maximum · la phrase dans sa bulle, dite 3 fois, de plus en plus lourde · silence · retournement · fin + question.
-**Voix** : 5 à 7 phrases courtes, 25 à 35 mots, qui racontent sans lire les bulles. Laisser le moment fort en silence.
-Une vidéo sur deux finit par « Quelle phrase tu dis trop souvent ? » : les réponses donnent les scripts suivants.
+Une phrase qu'on dit tous les jours = une vidéo qui montre ce qu'elle cache (niche validée par Ilan le 24/12). Version percutante demandée le 24/12.
+Base « La batterie » : 2 grands bonshommes, un seul lieu, une idée. BLEU remet à plus tard, ORANGE donne trop. Voix A (Chatterbox, clone d'Ilan).
 
-**15 « Je te rappelle. »** (faite) · Un lien casse à chaque fois.
-**16 « J'ai tout raté. »** (0 sur 3, faite, voix à ajouter) · La ligne qu'on oublie d'écrire : tenir.
+**Règles pour que ça frappe**
+1. Une phrase = 8 mots maximum. Un point, pas une virgule.
+2. Du concret, jamais une idée générale : « deux assiettes », pas « la solitude ».
+3. La voix n'explique pas ce qu'on voit : elle dit ce que l'image ne montre pas.
+4. Répéter la petite phrase, puis la casser à la 3e fois.
+5. Un vrai silence de 1 à 3 s avant le retournement.
+6. La dernière phrase change le sens du début. Pas de morale, pas de « il faut ».
+7. Test : si on enlève une phrase et que ça marche encore, on l'enlève.
 
-**17 « Il arrive. »** · Une chaise gardée. Choc : quelqu'un tire la chaise, il la retient. Titre « Touche pas à cette chaise. »
-« C'est pris ? » « Oui, il arrive. » ×3, la lampe baisse → il remet son manteau → l'autre arrive essoufflé : « Tu m'as attendu ? » → « Toujours. »
-Fin « Garde ceux qui t'attendent. » · Qui t'a déjà attendu ?
+Format : **Choc** (image 0) · **Voix** ( / = nouvelle phrase, [silence] = moment fort) · **Fin écran** · **Question**
 
-**18 « Demain. »** · Un caillou qui grossit. Choc : le rocher tombe et fait trembler l'image. Titre « Ce matin, c'était un caillou. »
-« Je le fais demain. » ×3, il double → seul devant le rocher → l'autre arrive avec un marteau : « On commence par un bout ? »
-Fin « Demain pèse plus lourd. » · Tu repousses quoi ?
+**15 « Je te rappelle. »** (faite) · Choc : un lien casse.
+Voix : Sa mère n'appelle plus. / Lundi : je te rappelle. / Jeudi : je te rappelle. / Dimanche, elle avait fait son gâteau. / Depuis, plus rien. [silence, ça sonne] / Appelle. Tant qu'elle décroche.
+Fin : « Appelle. Tant qu'elle décroche. » · Qui tu rappelles ce soir ?
 
-**19 « Ça va. »** · Un masque. Choc : le masque se fend. Titre « Il ment depuis ce matin. »
-« Ça va ? » « Ça va ! » ×3, une fissure à chaque fois → il l'enlève, seul → un ami s'assoit : « Et en vrai ? » → « … Pas trop. » « Je reste. »
-Fin « Demande deux fois. » · À qui tu penses ?
+**16 « 0 sur 3. »** (faite) · Choc : les croix tombent.
+Voix : Il s'était fait une promesse. / Un an après, il doit s'expliquer. / Trois objectifs. Zéro réussi. [silence] / Il a oublié une ligne. / Les jours où il s'est relevé. / Tu n'as pas tout réussi. Tu as tenu.
+Fin : « Tu as tenu. » · Tu as tenu face à quoi ?
 
-**20 « T'y arriveras pas. »** · Des briques. Choc : une brique le touche. Titre « Ils lui ont tout jeté. »
-3 phrases = 3 briques → il les ramasse, les empile, monte dessus → « Merci pour les briques. »
-Fin « Construis avec. » · C'est quoi, la pire phrase qu'on t'a dite ?
+**17 « Il arrive. »** · Choc : on tire la chaise, il la retient d'un coup.
+Voix : Touche pas à cette chaise. / Vingt heures. Il arrive. / Vingt-deux heures. Il arrive. / Minuit. Il ne dit plus rien. [silence, il se lève] / La porte s'ouvre. / Tout le monde était parti. Sauf lui.
+Fin : « Qui serait encore là ? » · Écris son prénom.
 
-**21 « Il n'a qu'à m'écrire. »** · Un pont coupé. Choc : le pont casse. Titre « 2 ans sans se parler. »
-Chacun pense la même phrase, le trou s'élargit → ils tapent, effacent → les deux posent une planche en même temps.
-Fin « Quelqu'un doit commencer. » · Tu écris à qui ?
+**18 « Demain. »** · Choc : le rocher tombe, l'image tremble.
+Voix : Ce matin, c'était un caillou. / Il a dit : demain. / Il a dit : demain. / Demain est arrivé. Il était énorme. [silence] / Le caillou n'a jamais été lourd. / C'est l'attente qui pèse.
+Fin : « C'est l'attente qui pèse. » · Tu repousses quoi ?
 
-**22 « Ça sert à rien. »** · Une marche par jour. Choc : l'autre saute et s'écrase. Titre « Tout le monde riait. »
-Jour 2, jour 9, jour 30 : « Ça sert à rien. » → Jour 100 : il passe le mur et tend la main.
-Fin « Petit, mais tous les jours. » · Tu en es à quel jour ?
+**19 « Ça va. »** · Choc : le masque se fend.
+Voix : Il ment depuis ce matin. / Au travail : ça va. / Au téléphone : ça va. / Dans le miroir… [silence, le masque tombe] / Un seul a posé la question deux fois. / C'est comme ça qu'on sauve une soirée.
+Fin : « Ça va ? … Non, vraiment. » · Tu la poses à qui ?
 
-**23 « Me lâche pas ! »** · Un vélo. Choc : le vélo part de travers. Titre « Il l'a lâché exprès. »
-« Tu me tiens ? » « Je te tiens. » ×2, il court déjà les mains vides → l'enfant est devenu grand ; le père marche mal : « Tu me tiens ? » « Je te tiens. »
-Fin « Un jour, on échange. » · Qui t'a appris ?
+**20 « T'y arriveras pas. »** · Choc : une brique le touche.
+Voix : Garde bien cette brique. / T'y arriveras pas. Une brique. / Laisse tomber. Une brique. / Pour qui tu te prends ? Une brique. [silence, il empile] / Ils voulaient l'enterrer. / Ils ont fait l'escalier.
+Fin : « Ils ont fait l'escalier. » · La pire phrase qu'on t'a dite ?
 
-**24 « Qu'est-ce qu'on va dire ? »** · Un bouton de volume. Choc : une bulle géante l'écrase. Titre « Il allait réussir. »
-Les bulles grossissent ×3, il rapetisse → il tourne le bouton, elles deviennent minuscules → il fait un pas.
-Fin « Baisse le son. Avance. » · Quelle phrase tu coupes ?
+**21 « Il n'a qu'à m'écrire. »** · Choc : le pont casse.
+Voix : Deux ans sans se parler. / Lui : il n'a qu'à m'écrire. / L'autre : il n'a qu'à m'écrire. / Ils ont oublié pourquoi. Pas l'un l'autre. [silence, « … écrit »] / Le message faisait trois mots. / Il a mis deux ans.
+Fin : « Trois mots. Deux ans. » · Tu écris à qui ?
 
-**25 « C'est rien. »** · Des paquets. Choc : la porte claque. Titre « Personne n'a dit merci. »
-« Merci ? Non, c'est rien. » : il donne 3 paquets, ils partent sans se retourner → une petite main tire sa manche : un mot, « Merci d'être là. »
-Fin « Un mot, ça suffit. » · À qui tu dois un merci ?
+**22 « Ça sert à rien. »** · Choc : ORANGE saute et s'écrase contre le mur.
+Voix : Tout le monde riait. / Jour deux. Une marche. / Jour neuf. Une marche. / Jour trente. Plus personne ne regardait. [silence] / Jour cent. / Maintenant, ils demandent comment il a fait.
+Fin : « Jour 100. » · Tu en es à quel jour ?
 
-**27 « À ton âge, moi… »** · Une montre. Choc : le réveil sonne. Titre « Il est en retard sur tout. »
-3 personnes montrent leur montre → la sienne n'a pas d'aiguilles : « ton heure » → il se retourne, tout le chemin est derrière lui.
-Fin « Tu n'es pas en retard. » · Tu commences quoi en 2027 ?
+**23 « Me lâche pas ! »** · Choc : le vélo part de travers.
+Voix : Il l'a lâché exprès. / Tu me tiens ? Je te tiens. / Il ne tenait plus rien. / Il courait juste à côté. [silence, trente ans passent] / Papa marche moins bien. / Tu me tiens ? / Je te tiens.
+Fin : « Un jour, on échange. » · Qui t'a tenu ?
 
-**28 « Reste encore un peu. »** · Un manteau. Choc : la porte claque. Titre « Elle avait mis deux assiettes. »
-« Reste encore un peu. » « Je suis pressé. » ×3 → il revient pour ses clés, la voit ranger la 2e assiette → il raccroche son manteau : « T'as encore du café ? »
-Fin « Reste cinq minutes. » · Avec qui ?
+**24 « Qu'est-ce qu'on va dire ? »** · Choc : une bulle géante l'écrase.
+Voix : Il était à deux pas. / Et si tu rates ? / Et qu'est-ce qu'on va dire ? / Il a reculé. Encore. [silence, il coupe le son] / Tu sais ce qu'ils ont dit ? / Rien. Ils pensaient à eux.
+Fin : « Ils pensaient à eux. » · Tu ferais quoi, sans leur avis ?
 
-**26 « J'aurais dû. »** · Une porte à 23 h 59. Choc : le sac se coince dans la porte. Titre « Il voulait tout emporter. »
-Il sort du sac 3 phrases : « J'aurais dû. » « Si j'avais su. » « C'est trop tard. » → minuit, il passe léger.
-Fin « Laisse-le en 2026. » · Tu laisses quoi ?
+**25 « C'est rien. »** · Choc : une porte claque sur son cadeau.
+Voix : Il n'attend jamais de merci. / C'est rien. / C'est rien. / C'est rien. / Ce n'était pas rien. [silence, une petite main] / Un mot sur un petit papier. / Il l'a gardé toute sa vie.
+Fin : « Merci d'être là. » · Copie ces mots. Envoie-les.
+
+**27 « À ton âge, moi… »** · Choc : trois réveils sonnent ensemble.
+Voix : Il est en retard sur tout. / À ton âge, j'avais une maison. / À ton âge, j'avais des enfants. / À ton âge, j'avais réussi. [silence, sa montre n'a pas d'aiguilles] / À ton âge… / Personne n'avait ta vie.
+Fin : « Personne n'avait ta vie. » · On t'a dit quoi, à toi ?
+
+**28 « Reste encore un peu. »** · Choc : la porte claque, une assiette tremble.
+Voix : Elle avait mis deux assiettes. / Reste encore un peu. Je suis pressé. / Reste encore un peu. Je suis pressé. / Il a oublié ses clés. [silence, elle range la 2e assiette] / Il a enlevé son manteau. / Il n'était plus pressé.
+Fin : « Il n'était plus pressé. » · Tu vas voir qui cette semaine ?
+
+**26 « J'aurais dû. »** · Choc : le sac se coince dans la porte, 23 h 59.
+Voix : Ça ne passe pas. / J'aurais dû. Il pose. / Si j'avais su. Il pose. / C'est trop tard. Il hésite. [silence, minuit] / Celle-là, il l'a laissée devant la porte. / Il n'est pas trop tard.
+Fin : « Il n'est pas trop tard. » · Tu laisses quoi en 2026 ?

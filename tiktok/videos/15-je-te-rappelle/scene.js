@@ -16,7 +16,7 @@ const fils=(a,b,t,rev,vib)=>{const C=E.C,ord=[0,3,1];C.lineCap='round';for(let i
   if(c>=0&&t>tc&&k<=0){const d=seg(t,tc,tc+.9),al=1-S(d);if(al>0){tr(0,.48-.12*d,al,260*d*d);tr(.52+.12*d,1,al,260*d*d);const p=pt(.5);E.lueur(p[0],p[1],110*(1-d),'#fff0c0',.9*(1-d))}}
   if(i===2&&k>=1)for(let j=0;j<3;j++){const p=pt((t*.5+j/3)%1);E.lueur(p[0],p[1],26,'#fff0b8',.8*(t>SEUL&&t<ALLO?.25:1))}}};
 window.FILM={duree:17.6,bpm:80,couverture:.45,ambiance:{racine:53,style:'piano',creux:[SEUL,ALLO-.1]},
-sons:[{t:0,type:'choc',g:.8},{t:0,type:'tic',g:.9},{t:.02,type:'cloche',g:.25},{t:.9,type:'eteint',g:.4},{t:HK,type:'souffle',g:.6},...J.flatMap((j,i)=>[{t:j[0]+.25,type:'pop',g:.5},{t:j[0]+1.05,type:'pop',g:.4},{t:CASSE[i],type:'pose',g:.7},{t:CASSE[i]+.02,type:'tic',g:.7}]),{t:SEUL+.1,type:'eteint',g:.4},{t:SEUL+.35,type:'choc',g:.45},...[APP+.35,APP+.55,APP+1.25,APP+1.45].map(t=>({t,type:'tic',g:.6})),{t:ALLO,type:'pop',g:.7},{t:ALLO+.05,type:'cloche',g:.6},{t:13.9,type:'pop',g:.5},{t:15,type:'choc',g:.5},{t:15.4,type:'pop',g:.4},{t:16.1,type:'pop',g:.4}],
+sons:[{t:0,type:'choc',g:.8},{t:0,type:'tic',g:.9},{t:.02,type:'cloche',g:.25},{t:.9,type:'eteint',g:.4},{t:HK,type:'souffle',g:.6},...J.flatMap((j,i)=>[{t:j[0]+.25,type:'pop',g:.5},{t:j[0]+1.05,type:'pop',g:.4},{t:CASSE[i],type:'pose',g:.7},{t:CASSE[i]+.02,type:'tic',g:.7}]),{t:SEUL+.1,type:'eteint',g:.4},{t:SEUL+.35,type:'choc',g:.45},...[APP+.35,APP+.55,APP+1.25,APP+1.45].map(t=>({t,type:'tic',g:.6})),{t:ALLO,type:'pop',g:.7},{t:ALLO+.05,type:'cloche',g:.6},{t:13.9,type:'pop',g:.5},{t:15,type:'choc',g:.5},{t:15.75,type:'pop',g:.4},{t:16.4,type:'pop',g:.4}],
 dessine(t0){const X=E.X,acc=t0<HK,t=acc?lerp(8.03,9.5,t0/HK):t0,ch=S(seg(t,ALLO,ALLO+.9)),nb=CASSE.filter(c=>t>c).length,vie=t<ALLO?1-S(seg(t,SEUL,SEUL+.6))*.9-.0*nb:lerp(.1,1,ch);
  E.fond(E.mix('#121728',ch>0?'#4f3a4b':'#2d3560',vie),E.mix('#070910','#0e1122',vie));X.save();
  const z=acc?1.36-.10*S(t0/HK):1+.04*S(seg(t,SEUL,11)),px=acc?550:540;X.translate(px,1120);X.scale(z,z);X.translate(-px,-1120);
@@ -55,7 +55,7 @@ dessine(t0){const X=E.X,acc=t0<HK,t=acc?lerp(8.03,9.5,t0/HK):t0,ch=S(seg(t,ALLO,
  const b=(a,c,f)=>E.bloc(t0,a,c,f);
  b(0,HK,k=>{E.texte('Sa mère',540,215,120,BLANC,{k});E.texte('n’appelle plus.',540,345,120,'#ff5f57',{k})});
  J.forEach((j,i)=>b(j[0],i<2?J[i+1][0]-.02:SEUL,k=>{E.texte((4-nb)+(4-nb>1?' LIENS.':' LIEN.'),540,225,130*(1+.12*Math.max(0,Math.sin(Math.PI*seg(t0,CASSE[i],CASSE[i]+.3)))),'#ffcf7a',{k});E.texte(j[1],540,340,58,BLANC,{k,poids:700})}));
- b(SEUL+.15,APP,k=>E.texte('Et puis, plus rien.',540,235,100,BLANC,{k}));
+ b(SEUL+.15,APP,k=>E.texte('Depuis, plus rien.',540,235,100,BLANC,{k}));
  b(APP+.1,ALLO-.05,k=>E.ligne([['Il ne reste ',BLANC],['qu’un lien.','#ffcf7a']],540,235,92,{k}));
- b(15,99,k=>E.texte('Quelqu’un attend',540,235,108,BLANC,{k}));b(15.4,99,k=>E.texte('ton appel.',540,360,124,'#ffb35c',{k}));b(16.1,99,k=>E.texte('C’est qui, pour toi ?',540,478,58,BLANC,{poids:700,k}));
+ b(15,99,k=>E.texte('Appelle.',540,225,150,BLANC,{k}));b(15.75,99,k=>E.texte('Tant qu’elle décroche.',540,360,84,'#ffb35c',{k}));b(16.4,99,k=>E.texte('Qui tu rappelles ce soir ?',540,470,56,BLANC,{poids:700,k}));
  E.signature();E.grain(t0)}}})();

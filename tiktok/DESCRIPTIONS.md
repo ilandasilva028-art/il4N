@@ -3,20 +3,21 @@ Règles : TikTok = 1 phrase + 1 question + 3-4 hashtags. Instagram = 2-4 lignes 
 Jamais le même texte sur les trois. Aucun chiffre ni résultat inventé, pas de « lien en bio » s'il n'y en a pas.
 
 ## 15 · Je te rappelle
-**TikTok** : « Je te rappelle. » On l'a tous dit à quelqu'un qui attendait. C'est qui, pour toi ? 👇 #maman #famille #émotion #pourtoi
+**TikTok** : « Je te rappelle. » Elle attend toujours l'appel. Qui tu rappelles ce soir ? 👇 #maman #famille #émotion #pourtoi
 **Instagram** :
 « Je te rappelle. »
 
-On le dit sans y penser.
-Elle, elle garde le téléphone à côté d'elle.
+Lundi. Jeudi. Dimanche.
+Elle avait fait son gâteau.
 
-Envoie cette vidéo à quelqu'un que tu dois rappeler. 🧡
+Appelle. Tant qu'elle décroche. 🧡
+Qui tu rappelles ce soir ?
 
 #maman #famille #émotion #animation
 **YouTube, titre** : Sa mère n'appelle plus… 🧡
 **YouTube, description** :
-Il répondait toujours « Je te rappelle ». Jusqu'au jour où il n'est resté qu'un lien.
-Et toi, qui attend ton appel ?
+Lundi, il a dit « Je te rappelle ». Jeudi aussi. Dimanche, elle avait fait son gâteau.
+Qui tu rappelles ce soir ?
 #Shorts #famille #émotion
 
 ## 16 · 0 sur 3
@@ -33,7 +34,7 @@ Tu as tenu face à quoi, cette année ? 👇
 #nouvelleannée #mentalité #motivation #animation
 **YouTube, titre** : Il s'était fait une promesse le 1er janvier
 **YouTube, description** :
-Toi au 31 décembre, face à toi au 1er janvier. Trois lignes ratées, et une que personne n'avait écrite.
+Trois objectifs. Zéro réussi. Mais il a oublié une ligne.
 Tu as tenu face à quoi, cette année ?
 #Shorts #motivation #nouvelleannée
 
