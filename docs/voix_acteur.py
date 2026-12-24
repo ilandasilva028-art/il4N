@@ -10,5 +10,5 @@ m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign", device
 for k in range(int(os.environ.get("TAKES", "3"))):
     f = f"{out}_{k}.wav"
     if os.path.exists(f): continue
-    t0 = time.time(); w, sr = m.generate_voice_design(text=texte, language="French", instruct=JEU, temperature=float(os.environ.get("CHALEUR", "1.0")))
+    t0 = time.time(); w, sr = m.generate_voice_design(text=texte, language="French", instruct=JEU, temperature=float(os.environ.get("CHALEUR", "1.0")), max_new_tokens=int(float(os.environ.get("MAXI", "22")) * 12.5))  # 12,5 jetons par seconde : une prise qui s'emballe s'arrête à MAXI secondes
     sf.write(f, w[0], sr); print(k, round(time.time() - t0), "s de calcul", round(len(w[0]) / sr, 2), "s", flush=True)
