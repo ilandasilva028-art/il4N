@@ -1,11 +1,11 @@
 # TikTok « Toi contre toi » : la niche et la méthode
 
-**Promesse (23/12/2026) : « Ce que tu vis sans jamais le dire, en 15 secondes. »** Bonshommes animés, en français, sans voix. Deux personnages à nous : **BLEU** et **ORANGE** (avec des yeux).
+**Niche (validée par Ilan, 24/12/2026) : « Les petites phrases qui cachent tout. »** Une phrase du quotidien = une vidéo de 15 à 17 s. Bonshommes animés, en français, **avec voix off**, mais compréhensible sans le son. **BLEU** remet à plus tard, **ORANGE** donne trop.
 Public : ceux qui donnent beaucoup, portent beaucoup et n'en parlent pas. Test avant de fabriquer : **« à qui on l'enverrait ? »** Pas de réponse claire = on change d'idée.
 
 **La base à garder (Ilan, 24/12) : la série « L'immeuble » est refusée (« nul, repars sur la base de départ mais améliorée »).** Donc : 2 grands bonshommes (T ≥ 450), une seule idée, un seul lieu, pas d'histoire à épisodes. Améliorer par l'accroche, les phrases du quotidien dans des bulles, la lumière et les expressions, pas en ajoutant des personnages ou des décors. Modèles : 04 La batterie V2, 15 Je te rappelle, 16 0 sur 3. Scripts : `SCRIPTS.md`.
 
-Test en cours sur 10 vidéos, une seule niche mais deux séries :
+Test en cours sur 10 vidéos, un seul thème (la phrase) et deux familles :
 - **A · Les silencieux** (amitié, famille, amour, fatigue) : question « Écris son prénom » / « Envoie-la-lui ».
 - **B · Toi contre toi** (motivation contre discipline) : question « Bleu ou orange ? ».
 Décision au bilan, sur 3 chiffres par vidéo : % de gens qui regardent en entier, partages pour 1 000 vues, vues (médiane de la série). La série qui gagne sur 2 chiffres sur 3 prend 4 vidéos sur 5. Si aucune ne décolle : changer l'accroche et le sujet avant le style. 5 vidéos par série = une indication, pas une preuve.
@@ -24,7 +24,7 @@ Tout est calculé par le code : 0 €, aucune image, musique originale.
 Ce sont des corrélations, pas des preuves : on teste, on mesure.
 
 ## Règles d'une vidéo
-1. **13 à 17 s**, muette, compréhensible sans le son. Action dès l'image 0, titre lisible tout de suite.
+1. **13 à 17 s**, avec voix off, compréhensible sans le son. Action dès l'image 0, titre lisible tout de suite.
 2. **Une seule métaphore physique** (feu, sac, batterie, escalier), sur un sujet qui touche tout le monde : effort, amitié, famille, amour, regard des autres, temps.
 3. Un compteur qui avance (date, heure, %, distance) : il donne envie d'attendre la fin.
 4. Retournement ou réconfort vers 70 %, puis phrase de fin ≤ 8 mots et **une** question facile (« Bleu ou orange ? », « Écris son prénom »).
@@ -44,6 +44,16 @@ Prêts dans le moteur : `E.bulle` (dialogue), `E.ap` (apparition), `E.bloc` (tit
 Musique : `ambiance.style:'piano'` pour l'émotion, sinon électro. `final.mp4` n'est pas versionné : le relancer s'il manque.
 Contrôle : personnage coupé ? texte superposé ? yeux du bon côté ? 1re image forte ? fin lisible ≥ 2 s ?
 Ne jamais utiliser `ctx.filter='blur'` par objet (rendu 7× plus lent) : utiliser `E.doux`.
+
+## Voix off (Ilan, 24/12 : « ajouter une voix très réaliste »)
+Clone de la voix d'Ilan (`voix/ref22.wav`, avec son accord, réservé à ses vidéos). Chatterbox en local, 0 €. Jamais la voix d'une autre personne sans son accord.
+1. `narration.json` dans le dossier de la vidéo : `[{"t":début,"max":fin au plus tard,"texte":"…"}]`, 25 à 35 mots, nombres en lettres, phrases orales.
+2. Générer **tout le texte d'une traite** : `/home/user/tts-env/bin/python moteur/voix-prises.py videos/NN-nom` (3 prises, en arrière-plan).
+3. `moteur/voix.py noter` : texte ≥ 0,98, puis la meilleure ressemblance et la vie la plus proche de la vraie voix.
+4. `moteur/voix.py caler` → `voix.wav` ; accélération ≤ ×1,05, sinon déplacer la phrase ou raccourcir.
+5. `rendre.cjs` mélange tout seul la voix (musique baissée dessous). `rendre.cjs … --son` refait seulement le son en quelques secondes.
+6. Vérifier la transcription du `final.mp4`. À la publication, rappeler à Ilan l'étiquette « contenu généré par IA ».
+Si Ilan envoie sa vraie voix enregistrée : l'utiliser à la place du clone (`caler` marche pareil).
 
 ## Livrer chaque jour (Ilan, 24/12)
 Les 2 vidéos + pour chacune **3 descriptions prêtes à copier : TikTok, Instagram, YouTube Shorts (titre + description)**, règles et exemples dans `DESCRIPTIONS.md`.

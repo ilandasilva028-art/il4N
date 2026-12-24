@@ -46,3 +46,4 @@ Format : date · contexte · leçon. Ajouter une ligne après chaque retour clie
 - 2026-12-24 · TikTok : l'épisode « L'immeuble » (petits personnages, plusieurs étages, flashback) est jugé « nul ». Revenir à la base : deux grands bonshommes, une idée comprise en 2 secondes. Plus unique ne veut pas dire plus compliqué.
 - 2026-12-24 · TikTok : Ilan demande « nouveau script, 2 par jours ». Rythme 2 vidéos/jour (12 h 30 et 18 h 30) avec des scripts neufs (`tiktok/SCRIPTS.md`), les anciennes vidéos ne servent que de secours.
 - 2026-12-24 · TikTok : chaque jour, livrer les 2 vidéos avec une description pour TikTok, Instagram et YouTube (`tiktok/DESCRIPTIONS.md`). Attention au mot « fils » (liens ou garçons) : relire chaque titre comme quelqu'un qui découvre.
+- 2026-12-24 · TikTok : Ilan valide la niche « Les petites phrases qui cachent tout » et demande une voix très réaliste → narration avec le clone de sa propre voix (`tiktok/moteur/voix.py`), en local, 0 €.

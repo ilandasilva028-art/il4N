@@ -73,5 +73,10 @@ for i,s in enumerate(F.get('sons') or []):
 fx=np.stack([L,Rr])
 # la musique s'efface un peu sous les bruitages
 env=np.convolve(np.abs(fx).max(0),np.ones(2400)/2400,'same');mus*=1/(1+1.6*np.minimum(env,1))
-y=(mus+fx)[:,:n];f=int(.05*SR);y[:,-f:]*=np.linspace(1,0,f);y=np.tanh(y*.9)
+# voix off : au centre, la musique et les bruitages passent dessous
+v=np.zeros(L.shape[0])
+if F.get('voix'):
+    w=wave.open(F['voix']);assert w.getframerate()==SR and w.getnchannels()==1;x=np.frombuffer(w.readframes(w.getnframes()),'<i2')/32768;v[:len(x)]=x[:len(v)]
+    e=np.convolve(np.abs(v),np.ones(9600)/9600,'same');d=1/(1+2.2*np.minimum(e/.05,1));mus*=d;fx*=.45+.55*d
+y=(mus+fx+v*1.25)[:,:n];f=int(.05*SR);y[:,-f:]*=np.linspace(1,0,f);y=np.tanh(y*.9)
 w=wave.open(sys.argv[2],'wb');w.setnchannels(2);w.setsampwidth(2);w.setframerate(SR);w.writeframes((y.T*32000).astype('<i2').tobytes());w.close()
