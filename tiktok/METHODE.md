@@ -3,6 +3,8 @@
 **Promesse (23/12/2026) : « Ce que tu vis sans jamais le dire, en 15 secondes. »** Bonshommes animés, en français, sans voix. Deux personnages à nous : **BLEU** et **ORANGE** (avec des yeux).
 Public : ceux qui donnent beaucoup, portent beaucoup et n'en parlent pas. Test avant de fabriquer : **« à qui on l'enverrait ? »** Pas de réponse claire = on change d'idée.
 
+**La série : L'IMMEUBLE (validée par Ilan le 24/12).** Toutes les nouvelles histoires se passent dans le même immeuble : « Derrière chaque fenêtre, quelqu'un ne dit rien. » Décor commun : `moteur/immeuble.js` (`window.I`). Chaque épisode : une fenêtre s'allume → on entre → on comprend pourquoi l'habitant est comme ça → sa fenêtre reste allumée les épisodes suivants (4e : allumée depuis l'épisode 1) → « Quelle fenêtre on ouvre demain ? » avec les étages. Le chat noir est caché dans chaque épisode. Habitants : 1er les fêtards · 2e celui des séries · 3e la dormeuse · 4e l'ancien coureur (rouge, a retrouvé sa couleur) · 5e vide, avec le chat · 6e la voisine qui encourage. Bleu attend au rez-de-chaussée, Orange monte.
+
 Test en cours sur 10 vidéos, une seule niche mais deux séries :
 - **A · Les silencieux** (amitié, famille, amour, fatigue) : question « Écris son prénom » / « Envoie-la-lui ».
 - **B · Toi contre toi** (motivation contre discipline) : question « Bleu ou orange ? ».
