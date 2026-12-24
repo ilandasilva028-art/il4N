@@ -2,7 +2,7 @@
 // Boulangerie IMAGINAIRE. Affiche A3 ou A2 39 € lue sur le site le 23/12/2026.
 import { M, C, W, H, E, prog, lerp, homo, font, text, pill, cam, pic, off, pencil, rrect, bump, lettres, alea, saut, FONTS, TI, S, X0, TAU } from '../commun.js';
 import { G } from '../assets/geo.js';
-const hm = homo(G.rois), CT = hm([0.5, 916 / 1414]), LG = hm([0.86, 916 / 1414])[0] - hm([0.14, 916 / 1414])[0], CX = 490, CY = 1010, R0 = 372;
+const hm = homo(G.rois), CT = hm([0.5, 916 / 1414]), LG = hm([0.86, 916 / 1414])[0] - hm([0.14, 916 / 1414])[0], CX = 540, CY = 1010, R0 = 372;
 const CUT = [2.4, 2.8, 3.2], FEVE = 3.6, VOL = 5.5, POSE = 6.2, COUR = 6.95, VRAI = 7.3, OFF = 9.1, FIN = 11.6, ANG = [Math.PI / 2, Math.PI / 6, Math.PI * 5 / 6];
 function fond(ctx, t) { const g = ctx.createRadialGradient(CX, CY, 60, CX, CY, 1250); g.addColorStop(0, '#D13558'); g.addColorStop(0.5, '#A71E40'); g.addColorStop(1, '#6B0F2A'); ctx.fillStyle = g; ctx.fillRect(-80, -80, W + 160, H + 160); ctx.save(); ctx.translate(CX, CY); ctx.rotate(t * 0.12); ctx.fillStyle = 'rgba(255,225,170,.05)'; for (let i = 0; i < 14; i++) { ctx.rotate(TAU / 14); ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(1900, -150); ctx.lineTo(1900, 150); ctx.fill(); } ctx.restore(); }
 function feston(ctx, r, n, d) { ctx.beginPath(); for (let i = 0; i <= 360; i++) { const a = i / 360 * TAU, q = r * (1 + d * Math.abs(Math.sin(a * n / 2))); ctx.lineTo(Math.cos(a) * q, Math.sin(a) * q); } ctx.closePath(); }
