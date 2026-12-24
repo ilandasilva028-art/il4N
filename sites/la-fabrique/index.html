@@ -295,7 +295,7 @@ footer{padding-block:18px 22px}
 
  // Photos en grand
  const G = $('#grand'), L = $$('.tableau'), gi = $('img', G); let n = 0, solo = null;
- const met = a => { gi.src = a.getAttribute('href'); gi.alt = $('img', a).alt; $('p', G).textContent = gi.alt; };
+ const met = a => { gi.src = $('img', a).src; gi.alt = $('img', a).alt; $('p', G).textContent = gi.alt; };
  $$('[data-voir]').forEach(a => a.addEventListener('click', e => { if (!G.showModal || e.ctrlKey || e.metaKey) return; e.preventDefault(); n = L.indexOf(a); solo = n < 0; $$('[data-d]', G).forEach(b => b.hidden = solo); met(a); G.showModal(); }));
  const va = d => { if (solo) return; n = (n + d + L.length) % L.length; met(L[n]); };
  $$('[data-d]', G).forEach(b => b.addEventListener('click', () => va(+b.dataset.d))); $('#fermer').addEventListener('click', () => G.close());
