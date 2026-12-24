@@ -1,3 +1,3 @@
 // écrit par docs/voix_montage.py : [début, fin] de chaque phrase, en secondes
-export const V = [[0.1, 2.03], [2.29, 5.88], [6.14, 7.25], [7.51, 8.93], [9.19, 11.95], [12.59, 13.97]];
-export const K = [3.68, 5.16, 10.66, 11.32]; // « un flyer », « pas », « même style », « partout »
+export const V = [[0.1, 1.5], [1.73, 3.93], [4.16, 5.28], [5.51, 6.91], [7.14, 9.06], [9.59, 10.61]];
+export const K = [2.58, 3.44, 8.0, 8.64]; // « un flyer », « pas », « même style », « partout »

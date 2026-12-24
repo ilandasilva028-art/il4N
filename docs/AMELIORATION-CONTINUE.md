@@ -199,3 +199,13 @@ Les trois premiers films « crayon » se ressemblaient : même phrase, même bal
 - `voix.js` contient aussi `K`, l'heure des mots importants : les plans tombent sur les mots.
 
 - Montrer chaque nouveau support au moins 0,7 s de face : dans la première version, le site « après » passait trop vite.
+
+## 14. Voix « jouée » (24/12) : nouvelle méthode par défaut
+Demande d'Ilan : « la voix la plus dynamique ». Le clone direct copie le ton posé de l'enregistrement de référence. On sépare donc le jeu et le timbre :
+1. `docs/voix_acteur.py` : une voix inventée (Qwen3-TTS VoiceDesign) joue le texte **entier, d'une traite**, avec une consigne de jeu (`JEU=…`). 5 ou 6 prises, environ 1 min chacune.
+2. `docs/voix_timbre.py` : transfert de timbre (Chatterbox VC) avec `voix/acteur/ref_energie.wav`, les passages les plus vivants de la vraie voix d'Ilan. Garde le rythme et l'intonation.
+3. Découper par phrase et composer une courbe d'énergie qui monte (accroche, tension, apaisement, montée finale), puis `voix_expression.py` sur les phrases encore plates.
+4. `docs/voix_clarte.py "dossier/*.wav"` : chaque phrase est relue sans bruit, puis avec du bruit. Écarter celle qui se déforme (« flotte » → « flèche »).
+- Résultat « En orbite » : variation d'intonation 2,3 → 4,1 demi-tons, même texte en 10,5 s au lieu de 13,9 s, ressemblance 0,93 (seuil 0,92).
+- Un silence de 0,24 s avant le mot fort (« … partout ! ») vaut mieux qu'accélérer.
+- Uniquement pour les vidéos d'Ilan. La vraie voix enregistrée reste le meilleur choix.
