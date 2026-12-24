@@ -15,6 +15,7 @@ let vols=[],V=0,L=0;
 
 /* ---------- 2. Le flyer et le site se découpent de la feuille et partent dans la rue */
 function mesurerVols(){
+ if(!decor.getClientRects().length){vols=[];return}
  const enc=un('.encre').getBoundingClientRect(),k=enc.width/100,oy=enc.top+scrollY;
  const de=(x,y,w)=>({x:enc.left+x*k,y:oy+enc.height*y/100,w:w*k});
  const f=un('.piece.fl'),s=un('.piece.si');
