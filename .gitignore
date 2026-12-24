@@ -9,3 +9,7 @@ video-premiere-annee/voix/
 voix/tests/
 video-quotidien/*/voix/
 video-quotidien/*/audio/mix.wav
+
+# Maquette prospect non validee : jamais dans le depot public
+video-quotidien/garcin/
+studio/VIDEOS-3D/garcin/
