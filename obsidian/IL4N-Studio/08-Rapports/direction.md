@@ -19,6 +19,9 @@ Nouveau site de commande prêt en maquette (`sites/gourmandises-pellegrino/`), t
 Maquette prête, testée en local, pas en ligne, rien envoyé : Ilan la propose lui-même. Elle est dans l'archive remise à Ilan, pas dans le dépôt (public). Notes : `sites/_sources/menuiseries-garcin/A-LIRE.md`.
 **Décision d'Ilan attendue : passer le dépôt GitHub en privé** (il contient le suivi des prospects).
 
+## Sites sur Drive (24/12)
+12 zips (un par site) dans le dossier Drive « Sites IL4N (24-12-2026) » du compte ilandasilva028.
+
 ## Priorités
 1. **ACRE : déposer avant le 30/12** (prudence : FA-001 est datée du 31/10 ; délai à confirmer avec l'URSSAF).
 2. **La Fabrique** : appel le 28 ou 29/12. C'est la seule réponse positive.
