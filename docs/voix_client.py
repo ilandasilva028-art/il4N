@@ -1,6 +1,6 @@
 # D'une prise complète (voix d'acteur) au film : coupe par phrase, monte, écrit voix.js (V + MOTS) et subs.js.
 # Les sous-titres viennent TOUJOURS du texte affiché (affichage.txt, une phrase par ligne, mots clés entre *…*), jamais de la reconnaissance vocale : zéro faute.
-# usage : voix_client.py FILM PRISE.wav affichage.txt debut1,debut2,…   (ou DECOUPE=1:prise2.wav pour remplacer une phrase)   env : TEMPO PAUSE PAUSE_FIN
+# usage : voix_client.py FILM PRISE.wav affichage.txt debut1,debut2,…   (ou DECOUPE=1:prise2.wav pour remplacer une phrase)   ou PHRASE=2:phrase.wav (phrase déjà coupée)   env : TEMPO PAUSE PAUSE_FIN
 import sys, os, re, json, subprocess, unicodedata, difflib, numpy as np, soundfile as sf
 from faster_whisper import WhisperModel
 F, P, AFF, DEB = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4].split(','); ICI = os.path.dirname(os.path.abspath(__file__)); M = WhisperModel('small', device='cpu', compute_type='int8')
@@ -25,6 +25,7 @@ T = os.path.join(F, 'audio', 'phrases'); os.makedirs(T, exist_ok=True); rem = di
 fs = []
 for k in range(len(DEB)):
     p = rem.get(str(k + 1), P); lots.setdefault(p, None); lots[p] = lots[p] or coupe(p); x, s, c = lots[p]; f = f'{T}/p{k + 1}.wav'; sf.write(f, serre(x[int(c[k] * s):int(c[k + 1] * s)], s), s); fs.append(f)
+for q in filter(None, os.environ.get('PHRASE', '').split(',')): k, f = q.split(':'); fs[int(k) - 1] = f
 D = json.load(open(F + '/film.json'))['duration']; subprocess.run([sys.executable, ICI + '/voix_montage.py', F, str(D + 6), *fs], check=True)
 V = json.loads(re.search(r'V = (.*);', open(F + '/voix.js').read()).group(1)); D = round(V[-1][1] + float(os.environ.get('QUEUE', '1.6')), 1); j = json.load(open(F + '/film.json')); j['duration'] = D; json.dump(j, open(F + '/film.json', 'w'), ensure_ascii=False)
 x, s = sf.read(F + '/audio/vo.wav'); sf.write(F + '/audio/vo.wav', x[:int(D * s)], s); W = mots(F + '/audio/vo.wav'); L = [l.strip() for l in open(AFF) if l.strip()]; SUBS, MOTS = [], []; SEC = set('le la les un une de du des et ou à au aux en sur votre pour avec ne se on'.split())
