@@ -85,9 +85,13 @@ function fin(t,t0,l1,l2,q='T’ES LEQUEL ?',o={}){const k=seg(t,t0,t0+.3);if(k<=
  const b=(d)=>outBack(seg(t,t0+d,t0+d+.32));
  if(seg(t,t0+.05,t0+.1)>0)ligne(l1,W/2,640,o.sz||78,{k:b(.05)});if(t>t0+.4)ligne(l2,W/2,740,o.sz||78,{k:b(.4)});
  if(q&&t>t0+1.0){texte(q,W/2,930,104,BLANC,{k:b(1.0)});const p=1+.03*Math.sin((t-t0)*7);pastille(o.b1||'BLEU',335,1090,BLEU,{sz:62,k:b(1.15)*p});pastille(o.b2||'ORANGE',700,1090,ORANGE,{sz:62,k:b(1.3)*p});}}
+/* bulle de dialogue : x,y = pointe ; k = échelle d'apparition. ap = apparition/disparition ; bloc = titre visible entre a et b */
+function bulle(s,x,y,k,o={}){if(k<=0)return;const sz=o.sz||48;C.save();C.translate(x,y);C.scale(k,k);C.globalAlpha*=o.a??1;C.font=`700 ${sz}px Inter`;C.letterSpacing='-1px';const w=C.measureText(s).width+sz*1.3,h=sz*1.85,g=clamp(-w/2,45-x,1000-x-w);C.shadowColor='rgba(0,0,0,.45)';C.shadowBlur=22;C.fillStyle=o.col||BLANC;C.beginPath();C.roundRect(g,-h-20,w,h,h*.36);C.fill();C.shadowBlur=0;C.beginPath();C.moveTo(-17,-24);C.lineTo(0,4);C.lineTo(17,-24);C.fill();C.fillStyle='#12141f';C.textBaseline='middle';C.textAlign='center';C.fillText(s,g+w/2,-h/2-18);C.restore()}
+const ap=(t,a,b=99)=>outBack(seg(t,a,a+.22))*(1-S(seg(t,b-.14,b)));
+const bloc=(t,a,b,f)=>{if(t>=a&&t<b){X.save();X.globalAlpha=b<90?1-S(seg(t,b-.13,b)):1;f(a?outBack(seg(t,a,a+.25)):1);X.restore()}};
 function signature(){texte('TOI CONTRE TOI',W/2,1478,22,BLANC,{mono:1,a:.38,esp:7})}
 function grain(t){X.save();X.globalAlpha=.05;for(let i=0;i<260;i++){const a=rnd(i+Math.floor(t*24)*3.1),b=rnd(i*2.3+Math.floor(t*24));X.fillStyle=i%2?'#fff':'#000';X.fillRect(a*W,b*H,2.5,2.5)}X.restore();const g=X.createRadialGradient(W/2,H*.42,500,W/2,H*.45,1250);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.6)');X.fillStyle=g;X.fillRect(0,0,W,H)}
-window.E={W,H,X,get C(){return C},avec,BLEU,ORANGE,BLANC,NUIT,clamp,lerp,seg,S,out,inn,outBack,rnd,hexa,mix,P,mel,suite,perso,fond,lueur,projecteur,panneau,doux,sol,texte,ligne,pastille,calendrier,fin,signature,grain};
+window.E={W,H,X,bulle,ap,bloc,get C(){return C},avec,BLEU,ORANGE,BLANC,NUIT,clamp,lerp,seg,S,out,inn,outBack,rnd,hexa,mix,P,mel,suite,perso,fond,lueur,projecteur,panneau,doux,sol,texte,ligne,pastille,calendrier,fin,signature,grain};
 window.pret=Promise.all([['Inter',900,'Inter-900'],['Inter',700,'Inter-700'],['Mono',900,'JetBrainsMono-ExtraBold']].map(([f,w,u])=>{const a=new FontFace(f,`url(/moteur/fonts/${u}.ttf)`,{weight:w});document.fonts.add(a);return a.load()}));
 window.image=(t,type='image/jpeg')=>{X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;FILM.dessine(t,E);return cv.toDataURL(type,.95)};
 })();

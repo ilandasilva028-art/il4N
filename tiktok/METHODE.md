@@ -3,7 +3,7 @@
 **Promesse (23/12/2026) : « Ce que tu vis sans jamais le dire, en 15 secondes. »** Bonshommes animés, en français, sans voix. Deux personnages à nous : **BLEU** et **ORANGE** (avec des yeux).
 Public : ceux qui donnent beaucoup, portent beaucoup et n'en parlent pas. Test avant de fabriquer : **« à qui on l'enverrait ? »** Pas de réponse claire = on change d'idée.
 
-**La base à garder (Ilan, 24/12) : la série « L'immeuble » est refusée (« nul, repars sur la base de départ mais améliorée »).** Donc : 2 grands bonshommes (T ≥ 450), une seule idée, un seul lieu, pas d'histoire à épisodes. Améliorer par l'accroche, les phrases du quotidien dans des bulles, la lumière et les expressions, pas en ajoutant des personnages ou des décors. Modèle : 04 La batterie V2.
+**La base à garder (Ilan, 24/12) : la série « L'immeuble » est refusée (« nul, repars sur la base de départ mais améliorée »).** Donc : 2 grands bonshommes (T ≥ 450), une seule idée, un seul lieu, pas d'histoire à épisodes. Améliorer par l'accroche, les phrases du quotidien dans des bulles, la lumière et les expressions, pas en ajoutant des personnages ou des décors. Modèles : 04 La batterie V2, 15 Je te rappelle, 16 0 sur 3. Scripts : `SCRIPTS.md`.
 
 Test en cours sur 10 vidéos, une seule niche mais deux séries :
 - **A · Les silencieux** (amitié, famille, amour, fatigue) : question « Écris son prénom » / « Envoie-la-lui ».
@@ -29,7 +29,7 @@ Ce sont des corrélations, pas des preuves : on teste, on mesure.
 3. Un compteur qui avance (date, heure, %, distance) : il donne envie d'attendre la fin.
 4. Retournement ou réconfort vers 70 %, puis phrase de fin ≤ 8 mots et **une** question facile (« Bleu ou orange ? », « Écris son prénom »).
 5. Zones sûres : rien d'utile au-dessus de y=140 ni sous y=1440 ; texte entre x=50 et x=1030, plutôt < 930 sous y=850.
-6. **1 vidéo par jour, pas plus.** 3 à 4 hashtags liés au sujet, jamais le même bloc partout.
+6. **2 vidéos par jour, pas plus (demande d'Ilan, 24/12)** : 12 h 30 et 18 h 30, deux sujets différents, une musique différente (tonalité `racine`, `bpm`). 3 à 4 hashtags liés au sujet, jamais le même bloc partout.
 7. On reprend la **mécanique**, jamais l'idée, le dessin, le texte ou le nom d'un autre. Pas de statistique inventée, pas de sujet santé/suicide.
 8. Une vidéo qui dépasse 5× la médiane du compte → sa « Partie 2 » dans les 48 h.
 
@@ -40,6 +40,7 @@ Ce sont des corrélations, pas des preuves : on teste, on mesure.
 `tiktok/videos/NN-nom/scene.js` (partir de la plus proche), puis depuis `tiktok/moteur/`, avec `NODE_PATH=$(npm root -g)` :
 - `node rendre.cjs ../videos/NN-nom --planche` → 15 images à regarder (4 s) ;
 - `node rendre.cjs ../videos/NN-nom` → `final.mp4` 1080×1920 60 i/s, −14 LUFS + `couverture.png` (~1 min).
+Prêts dans le moteur : `E.bulle` (dialogue), `E.ap` (apparition), `E.bloc` (titre entre deux temps). Rendre les 2 vidéos en parallèle (~80 s).
 Musique : `ambiance.style:'piano'` pour l'émotion, sinon électro. `final.mp4` n'est pas versionné : le relancer s'il manque.
 Contrôle : personnage coupé ? texte superposé ? yeux du bon côté ? 1re image forte ? fin lisible ≥ 2 s ?
 Ne jamais utiliser `ctx.filter='blur'` par objet (rendu 7× plus lent) : utiliser `E.doux`.
@@ -49,7 +50,7 @@ Ne plus utiliser aucun outil vidIQ, même pour la veille ou les statistiques.
 1. Par défaut : envoyer `final.mp4` + légende à Ilan, qui publie ou programme depuis l'appli TikTok.
 2. Si TikTok est connecté à Buffer (offre gratuite, 3 comptes maximum) : préparer le post dans Buffer, puis ne le programmer qu'après **l'OK d'Ilan sur la vidéo du jour**.
 Visibilité, commentaires et accord musique : choix d'Ilan, à noter ici → `(à confirmer)`.
-Heure de départ à tester : 18 h 30.
+Heures de départ à tester : 12 h 30 et 18 h 30.
 Résultats : captures d'écran des statistiques TikTok envoyées par Ilan (ou chiffres Buffer si connecté). Veille concurrents : recherche web gratuite, 1 fois par semaine.
 
 ## Argent

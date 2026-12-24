@@ -1,21 +1,19 @@
-# Calendrier (1 par jour)
-| Date | Série | Vidéo | État |
-|---|---|---|---|
-| 24/12 | A | 04 La batterie **V2** | prête, envoyée à Ilan le 24/12 |
-| 25/12 | B | 01 J'attends janvier (**avant le 31/12**) | prête |
-| 26/12 | A | 03 Le sac | prête |
-| 27/12 | B | 02 Le feu | prête |
-| 28/12 | A | 05 Le parapluie | prête |
-| 29/12 | B | 08 L'ascenseur en panne contre l'escalier | prête |
-| 30/12 | A | 12 Le message « vu » : deux téléphones, un seul écrit | à faire |
-| 31/12 | B | 09 Minuit : ce que tu laisses de l'autre côté de la porte | à faire |
-| 01/01 | A | 11 Papa / maman : la main qui tient le vélo, puis qui lâche | à faire |
-| 02/01 | B | 10 Jour 1 : tout le monde court. Jour 20 : qui reste sur la piste ? | à faire |
-| 05/01 | | **bilan A contre B** (règle dans METHODE.md) avec les captures d'Ilan | |
+# Calendrier (2 par jour : 12 h 30 et 18 h 30, demandé par Ilan le 24/12)
+Scripts complets : `SCRIPTS.md`. A = Les silencieux · B = Toi contre toi.
+| Date | 12 h 30 | État | 18 h 30 | État |
+|---|---|---|---|---|
+| 24/12 | 04 La batterie V2 (A) | envoyée | 15 Je te rappelle (A) | envoyée le 24/12 |
+| 25/12 | 16 0 sur 3 (B) | envoyée le 24/12 | 17 La place gardée (A) | à faire |
+| 26/12 | 18 Demain (B) | à faire | 19 Ça va (A) | à faire |
+| 27/12 | 20 La critique (B) | à faire | 21 Le premier message (A) | à faire |
+| 28/12 | 22 1 % (B) | à faire | 23 Ne me lâche pas (A) | à faire |
+| 29/12 | 24 Le bruit des autres (B) | à faire | 25 Merci (A) | à faire |
+| 30/12 | 27 En retard (B) | à faire | 28 Reste encore un peu (A) | à faire |
+| 31/12 | 01 J'attends janvier (B) | prête | 26 Minuit moins une (B) | à faire |
+| 03/01 | **bilan A contre B** avec les captures d'Ilan | | | |
 
-Abandonné (24/12, « nul ») : 14 L'immeuble.
-
-Réserve (moins personnel, à retravailler) : 06 La file d'attente · 07 Le verre · 13 Le miroir.
+Secours si une vidéo du jour n'est pas au niveau (déjà faites) : 02 Le feu · 03 Le sac · 05 Le parapluie · 08 L'ascenseur.
+Abandonné (24/12, « nul ») : 14 L'immeuble. À retravailler : 06, 07, 09, 10, 11, 12, 13.
 
 # Légendes prêtes
 **04** · « Et toi, ça va ? » La question qu'on oublie de poser à celui qui dit toujours oui. Écris son prénom 👇 #amitié #émotion #mentalité #pourtoi
@@ -25,6 +23,8 @@ Réserve (moins personnel, à retravailler) : 06 La file d'attente · 07 Le verr
 **05** · Il a abrité tout le monde. Personne n'a vu qu'il était trempé. Qui s'est déjà mouillé pour toi ? Envoie-lui 👇 #amitié #émotion #famille #pourtoi
 **08** · Tu as vu l'excuse à chaque étage ? Laquelle t'arrête le plus ? Bleu ou orange 👇 #discipline #motivation #mentalité #pourtoi
 **14** · Il dit « À quoi bon ? » à tout le monde. Au 4e, personne ne savait pourquoi. Quelle fenêtre on ouvre demain : 1er, 2e, 3e, 5e ou 6e ? 👇 #histoire #émotion #mentalité #pourtoi
+**15** · « Je te rappelle. » On l'a tous dit à quelqu'un qui attendait. C'est qui, pour toi ? 👇 #maman #famille #émotion #pourtoi
+**16** · Tu n'as pas tout réussi cette année. Mais tu as tenu. Face à quoi ? 👇 #nouvelleannée #mentalité #motivation #pourtoi
 
 # Résultats (à remplir à J+2)
 | Vidéo | Série | Vues | % vue en entier | Durée moyenne | Partages | Commentaires | Leçon |
