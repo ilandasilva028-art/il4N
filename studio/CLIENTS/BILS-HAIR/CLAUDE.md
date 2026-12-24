@@ -18,6 +18,10 @@ Tests : 320 / 390 / 1440 px, 0 débordement, 0 erreur JS, parcours réservation 
 ## Photos (v2)
 3 images de la fiche Planity du salon (intérieur ×2 + logo « Bil's Hair · coiffure masculine », jamais modifié, affiché en entier). **Accord de Bilal à confirmer** avant tout envoi / mise en ligne. Source : planity.com/bilhair-84000-avignon (ids ybg6aijl9efna91jnruf, swarjlisr7k16iezxtga, ptdomzhjejskkofr18u6).
 
+## Contact et mail
+- Contact : bilshair7@gmail.com (donné par Ilan, à confirmer). Nom : Bilal.
+- 24/12/2026 : brouillon Gmail « Une maquette de site pour Bil's Hair » créé (id r-4152347459773693958), **non envoyé**. Il propose d'envoyer le lien de la maquette si Bilal est d'accord (aucun lien de démo en ligne pour l'instant). Offre citée : site 290 €. Ne pas proposer de passer au salon.
+
 ## Historique
 | Date | Version | Statut |
 |---|---|---|
