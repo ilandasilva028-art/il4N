@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bil's Hair, barbier à Avignon</title>
+<meta name="description" content="Bil's Hair, coiffure masculine et barbe au 36 rue des Fourbisseurs à Avignon. Du lundi au samedi, 9 h à 19 h. Carte des prestations et réservation en ligne.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add("js")</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HairSalon","name":"Bil's Hair","address":{"@type":"PostalAddress","streetAddress":"36 rue des Fourbisseurs","postalCode":"84000","addressLocality":"Avignon","addressCountry":"FR"},"openingHours":"Mo-Sa 09:00-19:00","url":"https://www.planity.com/bilhair-84000-avignon"}
+</script>
+<style>
+@font-face{font-family:Caslon;font-display:swap;src:url(fonts/libre-caslon-display-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-weight:400;font-display:swap;src:url(fonts/figtree-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-weight:600;font-display:swap;src:url(fonts/figtree-latin-600-normal.woff2) format("woff2")}
+:root{color-scheme:dark;--noir:#0b0a09;--cuir:#151210;--ivoire:#f2ede5;--pierre:#b9afa3;--trait:#ffffff24;--mur:#d8d0c5;
+--g:max(6vw,20px,(100vw - 1280px)/2,env(safe-area-inset-left,0px));--d:max(6vw,20px,(100vw - 1280px)/2,env(safe-area-inset-right,0px))}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--noir);color:var(--ivoire);font:17px/1.65 Figtree,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Caslon,"Times New Roman",serif;font-weight:400;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(42px,6vw,84px);line-height:1.02}
+p{margin:0}a{color:inherit}ul{list-style:none;margin:0;padding:0}
+:focus-visible{outline:2px solid currentColor;outline-offset:5px}
+section{padding:clamp(72px,8.5vw,128px) var(--d) clamp(72px,8.5vw,128px) var(--g)}
+.lien{display:inline-flex;align-items:center;min-height:48px;text-decoration:none;font-weight:600;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 9px)/100% 1px no-repeat;transition:background-size .45s cubic-bezier(.2,.7,.2,1)}
+.lien:hover{background-size:0 1px;background-position:100% calc(100% - 9px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 38px;background:var(--ivoire);color:var(--noir);font-weight:600;text-decoration:none;transition:background .3s}
+.btn:hover{background:#fff}
+
+header{position:fixed;inset:0 0 auto;z-index:5;display:flex;align-items:center;gap:36px;padding:calc(12px + env(safe-area-inset-top,0px)) var(--d) 12px var(--g);transition:background .4s}
+header.plein{background:#0b0a09f5}
+header>a:first-child{font:26px/1 Caslon,serif;text-decoration:none;margin-right:auto;padding-block:11px;white-space:nowrap;opacity:0;transition:opacity .4s}
+header.plein>a:first-child{opacity:1}
+nav{display:flex;gap:36px}nav a{text-decoration:none;padding-block:10px}nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:1px}
+
+.hero{position:relative;min-height:100svh;padding:110px var(--d) clamp(40px,6vw,76px) var(--g);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate}
+.photo{position:absolute;inset:0 0 0 20%;z-index:-1;-webkit-mask:linear-gradient(90deg,#0000,#000 46%);mask:linear-gradient(90deg,#0000,#000 46%)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:40% 50%;animation:pose 7s cubic-bezier(.15,.6,.2,1) both}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(#0b0a09b0,#0b0a0900 26%,#0b0a0900 62%,#0b0a09d9)}
+@keyframes pose{from{transform:scale(1.07)}}
+.logo{width:clamp(250px,29vw,410px);margin:auto 0 auto -8px}
+.js .hero .logo,.js h1,.js .pied{animation:monte 1.1s cubic-bezier(.15,.6,.2,1) .15s both}.js h1{animation-delay:.35s}.js .pied{animation-delay:.5s}
+@keyframes monte{from{opacity:0;transform:translateY(26px)}}
+h1{font-size:clamp(36px,4.4vw,62px);line-height:1.06;max-width:13em}
+.pied{display:flex;flex-wrap:wrap;align-items:center;gap:18px 34px;margin-top:30px}
+#etat::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:11px;vertical-align:2px;background:var(--pierre)}
+#etat.o::before{background:#7fc796}
+
+.faits{padding-block:0;border-block:1px solid var(--trait);display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.faits p{padding:26px 24px 26px 0;color:var(--pierre)}.faits p+p{padding-left:28px;border-left:1px solid var(--trait)}
+.faits b{display:block;font:400 clamp(22px,2vw,28px)/1.2 Caslon,serif;color:var(--ivoire);margin-bottom:4px}
+
+.sig{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,7vw,110px);align-items:center}
+.sig>img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.sig .intro{color:var(--pierre);margin:18px 0 30px}
+fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}legend{padding:0;position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ch{position:relative}.ch input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.ch span{display:flex;align-items:center;min-height:50px;padding:0 20px;border:1px solid #ffffff4d;transition:background .3s,color .3s,border-color .3s}
+.ch input:hover+span{border-color:var(--ivoire)}.ch input:checked+span{background:var(--ivoire);color:var(--noir);border-color:var(--ivoire);font-weight:600}
+.ch input:focus-visible+span{outline:2px solid var(--ivoire);outline-offset:4px}
+.res{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 28px;align-items:end;margin:36px 0 30px;padding-top:30px;border-top:1px solid var(--trait);min-height:150px}
+.res h3{font-size:clamp(27px,2.9vw,40px);line-height:1.12}.res p{color:var(--pierre);margin-top:8px}
+.res output{font:clamp(76px,9vw,132px)/.82 Caslon,serif;white-space:nowrap;letter-spacing:-.03em}
+.res.bouge>*{animation:monte .55s cubic-bezier(.15,.6,.2,1) both}
+
+.bande{padding:0;position:relative;overflow:hidden}.bande img{width:100%;aspect-ratio:16/9;object-fit:cover}
+@supports(animation-timeline:view()){.js .bande img{animation:glisse linear both;animation-timeline:view()}}
+@keyframes glisse{from{transform:scale(1.12)}to{transform:none}}
+.js .v{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.15,.6,.2,1),transform .9s cubic-bezier(.15,.6,.2,1)}.js .v.vu{opacity:1;transform:none}
+
+.carte{background:var(--mur);color:var(--noir)}
+.carte .tete{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 60px;margin-bottom:clamp(40px,6vw,84px)}
+.carte .tete p{max-width:36ch}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(40px,8vw,130px)}
+.cols li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 24px;align-items:baseline;padding:20px 0;border-top:1px solid #0b0a0938;font-size:18px}
+.cols small{display:block;font-size:15px;color:#4c453e}
+.cols span{font:30px/1 Caslon,serif;white-space:nowrap}.cols .mot{font:16px/1.4 Figtree,sans-serif}
+
+.lieu{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);padding-left:0}
+.lieu>img{width:100%;height:100%;object-fit:cover;aspect-ratio:7/8}
+.lieu>div{display:flex;flex-direction:column;justify-content:space-between;gap:56px}
+.lieu p{color:var(--pierre);max-width:38ch;margin-top:26px}
+.lieu>div img{width:82%;align-self:flex-end}
+.eq{display:flex;gap:56px}.eq p{margin:0}.eq b{display:block;font:400 32px/1.25 Caslon,serif;color:var(--ivoire)}
+
+.note{padding-block:clamp(56px,7vw,100px);border-top:1px solid var(--trait);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px 48px}
+.note div{display:flex;flex-wrap:wrap;align-items:center;gap:16px 40px}.note strong{font:400 clamp(110px,15vw,210px)/.8 Caslon,serif;letter-spacing:-.04em}.note p{font:clamp(24px,2.5vw,36px)/1.25 Caslon,serif;max-width:15em}
+
+.acces{background:var(--cuir);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px clamp(40px,8vw,130px)}
+address{font:clamp(42px,6vw,84px)/1.04 Caslon,serif;letter-spacing:-.01em;margin-bottom:34px}
+.h li{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--trait);color:var(--pierre)}
+.h .j{color:var(--ivoire);font-weight:600;border-color:var(--ivoire)}
+.acces small{display:block;font-size:15px;color:var(--pierre);margin-top:18px}
+footer{background:var(--cuir);color:var(--pierre);font-size:15px;border-top:1px solid var(--trait);padding:30px var(--d) 34px var(--g);display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between}
+.bas{display:none}
+@media(max-width:820px){
+ nav,header>.lien{display:none}header{justify-content:center;pointer-events:none}header.plein{pointer-events:auto}header>a:first-child{margin:0}
+ .hero{padding-top:44px;padding-bottom:calc(112px + env(safe-area-inset-bottom,0px))}
+ .photo{inset:26% 0 24%;-webkit-mask:linear-gradient(#0000,#000 30%,#000 70%,#0000);mask:linear-gradient(#0000,#000 30%,#000 70%,#0000)}
+ .photo::after{display:none}.photo img{object-position:33% 50%}
+ .logo{width:min(66vw,270px);margin:0 auto auto}
+ .hero .btn,.hero .lien{display:none}.pied{margin-top:16px}
+ .sig,.cols,.lieu,.acces{grid-template-columns:minmax(0,1fr)}
+ .faits{grid-template-columns:minmax(0,1fr);padding-block:6px}.faits p{padding:18px 0}.faits p+p{padding-left:0;border-left:0;border-top:1px solid var(--trait)}
+ .sig>img{display:none}.res{align-items:center}.sig .btn{width:100%}.ch span{padding:0 16px}
+ .lieu{padding-top:0;padding-right:0}.lieu>img{aspect-ratio:1}.lieu>div{padding:24px var(--d) 0 var(--g)}.lieu>div img{width:100%}
+ .bas{display:block;position:fixed;inset:auto 0 0;z-index:6;background:var(--noir);padding:10px var(--d) calc(10px + env(safe-area-inset-bottom,0px)) var(--g)}.bas .btn{width:100%;min-height:54px}
+ footer{padding-bottom:calc(108px + env(safe-area-inset-bottom,0px))}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.js .v{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header id="tete">
+ <a href="#haut">Bil’s Hair</a>
+ <nav aria-label="Menu"><a href="#carte">La carte</a><a href="#salon">Le salon</a><a href="#acces">Horaires et accès</a></nav>
+ <a class="lien" href="https://www.planity.com/bilhair-84000-avignon" target="_blank" rel="noopener">Réserver</a>
+</header>
+<main id="haut">
+<section class="hero">
+ <div class="photo"><img src="images/fauteuil.webp" width="1480" height="890" alt="Fauteuil de barbier en cuir noir devant le comptoir en bois du salon" fetchpriority="high"></div>
+ <img class="logo" src="images/logo.webp" width="600" height="370" alt="Logo Bil's Hair, coiffure masculine">
+ <h1>Coupe et barbe, rue des Fourbisseurs à Avignon</h1>
+ <div class="pied"><a class="btn" href="https://www.planity.com/bilhair-84000-avignon" target="_blank" rel="noopener">Réserver un créneau</a><a class="lien" href="#carte">Voir la carte</a><span id="etat">Lundi au samedi, 9 h à 19 h</span></div>
+</section>
+
+<section class="faits" aria-label="Réserver, en bref">
+ <p><b>Jour et nuit</b>Vous réservez en ligne, sur Planity.</p><p><b>Tout de suite</b>Votre créneau est confirmé sans attendre.</p><p><b>Sur place</b>Vous payez au salon, pas en ligne.</p>
+</section>
+
+<section class="sig" id="choisir">
+ <img class="v" src="images/detail.webp" width="620" height="630" loading="lazy" alt="Détail du fauteuil Belmont : cuir noir surpiqué et accoudoirs chromés">
+ <div class="v"><h2>Prenez place</h2><p class="intro">Dites ce qu’on fait, le prix s’affiche.</p>
+  <fieldset><legend>Votre prestation</legend>
+   <label class="ch"><input type="radio" name="p" value="0" checked data-n="Coupe, coiffage et shampooing" data-d="30 minutes" data-e="25"><span>Cheveux</span></label>
+   <label class="ch"><input type="radio" name="p" value="1" data-n="Coupe, coiffage et barbe" data-d="1 heure" data-e="30"><span>Cheveux et barbe</span></label>
+   <label class="ch"><input type="radio" name="p" value="2" data-n="Taille de barbe et traçage" data-d="" data-e="15"><span>Barbe</span></label>
+   <label class="ch"><input type="radio" name="p" value="3" data-n="Rasage à l’ancienne" data-d="" data-e="20"><span>Rasage à l’ancienne</span></label>
+   <label class="ch"><input type="radio" name="p" value="4" data-n="Rasage de tête et taille de barbe" data-d="1 heure" data-e="20"><span>Crâne et barbe</span></label>
+   <label class="ch"><input type="radio" name="p" value="5" data-n="Offre étudiant" data-d="30 minutes, 1 mois de repousse maximum" data-e="20"><span>Étudiant</span></label>
+   <label class="ch"><input type="radio" name="p" value="6" data-n="Enfant de moins de 10 ans" data-d="30 minutes" data-e="17"><span>Enfant</span></label>
+  </fieldset>
+  <div class="res" id="res" aria-live="polite"><div><h3>Coupe, coiffage et shampooing</h3><p>30 minutes</p></div><output>25 €</output></div>
+  <a class="btn" href="https://www.planity.com/bilhair-84000-avignon" target="_blank" rel="noopener">Réserver sur Planity</a>
+ </div>
+</section>
+
+<section class="bande"><img src="images/enseigne.webp" width="1600" height="900" loading="lazy" alt="Le salon Bil’s Hair : l’enseigne au mur, le comptoir en bois et les fauteuils Belmont"></section>
+
+<section class="carte" id="carte">
+ <div class="tete v"><h2>Toute la carte</h2><p>Prix de la fiche Planity du salon, relevés le 21 décembre 2026.</p></div>
+ <div class="cols v">
+  <ul>
+   <li><div>Coupe, coiffage et shampooing<small>30 min</small></div><span>25 €</span></li>
+   <li><div>Coupe, coiffage et barbe<small>1 h</small></div><span>30 €</span></li>
+   <li><div>Coupe homme<small>45 min</small></div><span>20 €</span></li>
+   <li><div>Offre étudiant<small>30 min, 1 mois de repousse maximum</small></div><span>20 €</span></li>
+   <li><div>Enfant de moins de 10 ans<small>30 min</small></div><span>17 €</span></li>
+  </ul>
+  <ul>
+   <li><div>Taille de barbe et traçage</div><span>15 €</span></li>
+   <li><div>Rasage à l’ancienne</div><span>20 €</span></li>
+   <li><div>Rasage de tête et taille de barbe<small>1 h</small></div><span>20 €</span></li>
+   <li><div>Teinture de barbe</div><span class="mot">Prix au salon</span></li>
+   <li><div>Coloration ou permanente</div><span class="mot">Sur devis</span></li>
+  </ul>
+ </div>
+</section>
+
+<section class="lieu" id="salon">
+ <img class="v" src="images/salon.webp" width="835" height="720" loading="lazy" alt="Les postes de coiffage du salon, face à la rue des Fourbisseurs">
+ <div>
+  <div><h2>Le salon</h2><p>Fauteuils Belmont, bois sombre et lumière de la rue, au cœur du centre d’Avignon.</p></div>
+  <div class="eq"><p><b>Bilal</b>Barbier</p><p><b>Sasha</b>Apprenti coiffeur</p></div>
+  <img class="v" src="images/attente.webp" width="760" height="505" loading="lazy" alt="Le coin d'attente : deux fauteuils en velours côtelé et une table basse noire">
+ </div>
+</section>
+
+<section class="note"><div class="v"><strong>4,9</strong><p>sur 5, d’après 100 avis de clients sur Planity au 21 décembre 2026.</p></div><a class="lien" href="https://www.planity.com/bilhair-84000-avignon" target="_blank" rel="noopener">Lire les avis</a></section>
+
+<section class="acces" id="acces">
+ <div><address>36 rue des Fourbisseurs, Avignon</address><a class="lien" href="https://www.google.com/maps/search/?api=1&query=Bil%27s+Hair+36+rue+des+Fourbisseurs+84000+Avignon" target="_blank" rel="noopener">Ouvrir l’itinéraire</a></div>
+ <div><ul class="h" id="h" aria-label="Horaires">
+  <li data-j="1"><span>Lundi</span><span>9 h à 19 h</span></li><li data-j="2"><span>Mardi</span><span>9 h à 19 h</span></li><li data-j="3"><span>Mercredi</span><span>9 h à 19 h</span></li><li data-j="4"><span>Jeudi</span><span>9 h à 19 h</span></li><li data-j="5"><span>Vendredi</span><span>9 h à 19 h</span></li><li data-j="6"><span>Samedi</span><span>9 h à 19 h</span></li><li data-j="0"><span>Dimanche</span><span>Fermé</span></li>
+ </ul><small>Jours fériés : vérifiez les créneaux sur Planity.</small></div>
+</section>
+</main>
+<footer><span>Bil’s Hair, coiffure masculine, 84000 Avignon</span><span>Maquette il4n Studio, non publiée</span></footer>
+<div class="bas"><a class="btn" href="https://www.planity.com/bilhair-84000-avignon" target="_blank" rel="noopener">Réserver un créneau</a></div>
+<script>
+{
+ // Jour et heure à Avignon, quel que soit le fuseau du visiteur. Hors ligne ou sans JS, les horaires restent affichés.
+ const ferie = t => {
+  const c = new Date(t), y = c.getUTCFullYear(), k = c.getUTCDate() + '/' + (c.getUTCMonth() + 1);
+  if (['1/1','1/5','8/5','14/7','15/8','1/11','11/11','25/12'].includes(k)) return true;
+  const F = Math.floor, a = y%19, b = F(y/100), e = y%100, h = (19*a+b-F(b/4)-F((b-F((b+8)/25)+1)/3)+15)%30, l = (32+2*(b%4)+2*F(e/4)-h-e%4)%7, q = F((a+11*h+22*l)/451), n = h+l-7*q+114;
+  return [1,39,50].includes((t - Date.UTC(y, F(n/31)-1, n%31+1)) / 864e5); // lundi de Pâques, Ascension, Pentecôte
+ };
+ const maj = () => {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',weekday:'short',hour:'2-digit',day:'2-digit',month:'2-digit',year:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+  const j = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), h = +p.hour, e = document.getElementById('etat');
+  document.querySelectorAll('#h li').forEach(l => l.classList.toggle('j', +l.dataset.j === j));
+  const a = +p.year, d = Date.UTC(a, p.month - 1, +p.day), f0 = ferie(d), f1 = ferie(d + 864e5);
+  const o = !f0 && j && h >= 9 && h < 19;
+  e.classList.toggle('o', !!o);
+  e.textContent = f0 ? 'Jour férié : voir les créneaux sur Planity' : o ? 'Ouvert jusqu’à 19 h' : j && h < 9 ? 'Ouvre à 9 h' : j === 6 ? 'Fermé, ouvre lundi à 9 h' : f1 ? 'Fermé, demain férié : voir Planity' : 'Fermé, ouvre demain à 9 h';
+ };
+ const tete = document.getElementById('tete'), defile = () => tete.classList.toggle('plein', scrollY > innerHeight * .55);
+ addEventListener('scroll', defile, {passive:true}); defile();
+ maj(); setInterval(maj, 60000);
+ // Choix de la prestation : le prix suit, rien n'est envoyé.
+ const res = document.getElementById('res'), montre = i => {
+  res.querySelector('h3').textContent = i.dataset.n; res.querySelector('p').textContent = i.dataset.d; res.querySelector('output').textContent = i.dataset.e + ' €';
+  res.classList.remove('bouge'); void res.offsetWidth; res.classList.add('bouge');
+ };
+ document.querySelectorAll('[name=p]').forEach(i => i.addEventListener('change', () => montre(i)));
+ const deja = document.querySelector('[name=p]:checked'); if (deja && deja.value !== '0') montre(deja);
+ const io = new IntersectionObserver(x => x.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vu'); io.unobserve(e.target); } }), {rootMargin:'0px 0px -8% 0px'});
+ document.querySelectorAll('.v').forEach(e => io.observe(e));
+}
+</script>
+</body>
+</html>

@@ -4,8 +4,8 @@ Mise à jour : 24/12/2026. Historique complet : `archives/simplification-2026-12
 ## 🔥 Pistes chaudes
 | Qui | État vérifié dans Gmail | Prochaine action | Quand |
 |---|---|---|---|
-| **La Fabrique**, barbier, Lyon (M. Empereur, 06 07 86 08 64) | A dit OK le 21/12 ; aperçu envoyé le 21/12 à 21h55 (site 290 €, option 100 €/an) | **Appeler** : « Avez-vous pu ouvrir l'aperçu ? ». Le lien envoyé passe par google.com : renvoyer l'adresse directe s'il ne s'ouvre pas | lun 28 ou mar 29/12, une fois |
-| **Bil's Hair** (Bilel) | Maquettes envoyées les 18/12 et 22/12, pas de réponse | Appeler ou passer, plus de mail | à partir du 29/12, une fois |
+| **La Fabrique**, barbier, Lyon (M. Empereur, 06 07 86 08 64) | A dit OK le 21/12 ; aperçu envoyé le 21/12 ; démo refaite et 2e mail envoyé le 24/12 avec le lien direct (290 €, ou 261 € avant le 31/12 ; option 100 €/an) | **Appeler** : « Avez-vous pu ouvrir le nouvel aperçu ? » Demander les photos en grand. Plus de mail | lun 28 ou mar 29/12, une fois |
+| **Bil's Hair** (Bilel) | Maquettes envoyées les 18 et 22/12, 3e mail le 24/12 à la demande d'Ilan (maquette v5, 290 € ou 261 € avant le 31/12), pas de réponse | Passer au salon avec la maquette (`sites/bils-hair/`). Plus de mail sans réponse | à partir du 29/12, une fois |
 | **Mme Akpa** (logo, marque de vêtements) | Pas de réponse ; brouillon « logo 20 € » du 10/12 toujours non envoyé | Ilan : l'envoyer ou l'abandonner | décision |
 | **Louis, Label Autolink** (Carpentras) | Même mail reçu 2 fois début décembre | Appeler ou passer, plus de mail | à partir du 29/12 |
 | **Terrassier** | RDV à fixer | SMS : `dossiers/rdv-site-prospect/05-message-fixer-rdv.md` | dès que possible |
@@ -35,4 +35,4 @@ Relire le fil et « Envoyés » avant chaque envoi ; 5 par jour max. Liste tiré
 | 21/12 | La Fabrique OK pour l'aperçu | Mo's Carrosserie | aperçu envoyé | La Fabrique |
 | 22/12 | Carreaux du Ventoux : a un site | — | relances + maquette Bil's Hair | Bil's Hair |
 | 23/12 | aucune vue à 16h | — | 4 relances J+7 (Candidog, Casa Venaissia, Chez Nine, Petit Japon) | reprise des appels le 29/12 |
-| 24/12 | aucune, aucun échec d'envoi (spam non lisible par l'outil) | — | — | aucun mail ni appel (veille de Noël) ; Facebook : 2 posts le 23/12 et 2 programmés le 26/12 (règle : 1 par jour) |
+| 24/12 | aucune | — | 2 mails demandés par Ilan : La Fabrique et Bil's Hair (maquettes refaites) | appel La Fabrique 28–29/12, passage Bil's Hair ; Facebook : 2 posts le 23/12 et 2 programmés le 26/12 (règle : 1 par jour) |
