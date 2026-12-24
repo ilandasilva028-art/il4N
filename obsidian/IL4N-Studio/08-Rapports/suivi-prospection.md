@@ -4,7 +4,7 @@ Mise à jour : 24/12/2026. Historique complet : `archives/simplification-2026-12
 ## 🔥 Pistes chaudes
 | Qui | État vérifié dans Gmail | Prochaine action | Quand |
 |---|---|---|---|
-| **La Fabrique**, barbier, Lyon (M. Empereur, 06 07 86 08 64) | A dit OK le 21/12 ; aperçu envoyé le 21/12 ; démo refaite et 2e mail envoyé le 24/12 avec le lien direct (290 €, ou 261 € avant le 31/12 ; option 100 €/an) | **Appeler** : « Avez-vous pu ouvrir le nouvel aperçu ? » Demander les photos en grand. Plus de mail | lun 28 ou mar 29/12, une fois |
+| **La Fabrique**, barbier, Lyon (M. Empereur, 06 07 86 08 64) | A dit OK le 21/12 ; aperçu envoyé le 21/12 ; démo refaite et 2e mail envoyé le 24/12, mais l'outil Gmail a encore transformé le lien en google.com/url : **lui envoyer l'adresse directe par SMS** (290 €, ou 261 € avant le 31/12 ; option 100 €/an) | **Appeler** : « Avez-vous pu ouvrir le nouvel aperçu ? » Demander les photos en grand. Plus de mail | lun 28 ou mar 29/12, une fois |
 | **Bil's Hair** (Bilel) | Maquettes envoyées les 18 et 22/12, 3e mail le 24/12 à la demande d'Ilan (maquette v5, 290 € ou 261 € avant le 31/12), pas de réponse | Passer au salon avec la maquette (`sites/bils-hair/`). Plus de mail sans réponse | à partir du 29/12, une fois |
 | **Mme Akpa** (logo, marque de vêtements) | Pas de réponse ; brouillon « logo 20 € » du 10/12 toujours non envoyé | Ilan : l'envoyer ou l'abandonner | décision |
 | **Louis, Label Autolink** (Carpentras) | Même mail reçu 2 fois début décembre | Appeler ou passer, plus de mail | à partir du 29/12 |
