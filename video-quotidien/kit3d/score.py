@@ -1,4 +1,4 @@
-# Musiques originales des vidéos clientes (aucun son protégé). usage : score.py DSP FILM STYLE   (barbier | cour | jardin | dominos | corbeille | rideau | paysage | garcin)
+# Musiques originales des vidéos clientes (aucun son protégé). usage : score.py DSP FILM STYLE   (barbier | cour | jardin | dominos | corbeille | rideau | paysage | taille | garcin)
 import sys, re, json, os, numpy as np
 sys.path.insert(0, sys.argv[1]); from dsp import *
 import soundfile as sf
@@ -163,6 +163,26 @@ elif ST == 'paysage':   # folk de jardin : ukulélé, sifflet, claps ; vent sec 
     S = T[6]; [put(w, cl((1047, 1175, 1319, 1568)[i % 4], .8), S + .5 + .045 * i, .06, r.uniform(-.6, .6)) for i in range(18)]; [boum(S + .3 + .12 * i, .3, 140) for i in range(4)]
     for j in range(7): t = I + 1.2 + j * 1.35; [put(w, np.sin(TAU * (3000 + 500 * i) * tt(.07) + 6 * np.sin(TAU * 30 * tt(.07))) * np.sin(np.pi * tt(.07) / .07), t + .1 * i, .05, r.uniform(-.8, .8)) for i in range(3) if t < S]
     pop(T[7], 520, .24); put(w, cl(1397, 1.4), h('demandez', T[7] + 1), .16)
+elif ST == 'taille':   # bluegrass d'atelier : banjo qui roule, basse qui saute ; tronçonneuse, taille-haie, tondeuse, remorque
+    P = 60 / 132; I = T[2] + .15; CH = [('G2', ['G4', 'B4', 'D5', 'G5']), ('C2', ['G4', 'C5', 'E5', 'G5']), ('G2', ['G4', 'B4', 'D5', 'G5']), ('D2', ['F#4', 'A4', 'D5', 'A5'])]; RO = [0, 2, 1, 3, 0, 2, 3, 1]
+    def ban(n, v, t, p): put(b, pince(hz(n), .32, 10), t, v, p)
+    def moteur(a, z, f, v, bande=(200, 3200), ouv=0): q = tt(z - a); y = np.sin(TAU * np.cumsum(f * (1 + .06 * np.sin(TAU * 2.3 * q)) + ouv * np.clip(q / .3, 0, 1)) / SR); put(w, filt(np.tanh(4 * y) + .5 * r.standard_normal(len(q)), 'bp', bande) * np.clip(q / .12, 0, 1) * np.clip((q[-1] - q) / .18, 0, 1), a, v)
+    q = tt(I); put(b, filt(r.standard_normal(len(q)), 'bp', (300, 1100)) * (.5 + .5 * np.sin(TAU * .5 * q)), 0, .1)
+    for k in range(int(I / (P * 2))): ban(('G4', 'A#4', 'D5', 'C5')[k % 4], .3, k * P * 2, 0); put(b, basse(hz('G2'), P), k * P * 2, .3)
+    for m in range(0, 12):
+        t0 = I + m * 4 * P; ba, ns = CH[m % 4]
+        if t0 > D - .7: break
+        for k in range(16): ban(ns[RO[k % 8]], .24 if k % 4 else .36, t0 + k * P / 4, -.3 + .6 * (k % 2))
+        for k in (0, 1, 2, 3): put(b, basse(hz(ba) * (2 if hz(ba) < 75 else 1) * (1 if k % 2 == 0 else .75), P * .8), t0 + k * P, .4); put(b, kick() if k % 2 == 0 else clap(True), t0 + k * P, .5 if k % 2 == 0 else .26)
+        for k in range(8): put(b, hat(), t0 + k * P / 2, .08, .4)
+    A, Z = T[3] + .12, T[4] - .3; tc = [A + (Z - A) * i / 5 for i in range(6)]
+    moteur(I - .1, T[4] - .1, 96, .12, ouv=22)
+    for i, t in enumerate(tc): grain(t, .05, (900, 6000), .34, (-.4, .4)[i > 2]); put(w, whoosh(.5, 300, 1500), t + .1, .16); boum(t + .72, .45, 105); [grain(t + .72 + .03 * j, .05, (1500, 7000), .14, r.uniform(-.6, .6)) for j in range(5)]
+    HA, HB = T[4] + .1, T[5] - .25; moteur(HA - .15, HB + .3, 118, .11, (400, 4200)); [grain(HA + i * .045, .04, (2500, 8000), .13, r.uniform(-.6, .6)) for i in range(int((HB - HA) / .045))]
+    TO = T[5]; moteur(TO - .1, TO + 1.35, 62, .16, (90, 1700), 10); [boum(TO - .15 + x, .28, 130) for x in (0, .14, .3)]
+    RA = T[6]; boum(RA, .6, 80); put(w, whoosh(.8, 300, 3800), RA + .1, .3); [pop(RA + .5 + .07 * i, 330 + 60 * i, .16) for i in range(7)]; put(w, whoosh(.6, 200, 1500), T[7] - .4, .22)
+    S = T[7]; [put(w, cl((784, 988, 1175, 1568)[i % 4], .8), S + .1 + .05 * i, .06, r.uniform(-.6, .6)) for i in range(16)]
+    pop(T[8], 520, .24); put(w, cl(1568, 1.4), h('demandez', T[8] + 1.5), .16)
 elif ST == 'garcin':   # rock d'atelier : mistral, marteau, guitare étouffée ; un coup par pièce posée
     P = 60 / 124; I = h('change', T[2] + .25); CH = [('E2', ['E3', 'B3', 'E4']), ('G2', ['G3', 'D4', 'G4']), ('A2', ['A3', 'E4', 'A4']), ('C2', ['C3', 'G3', 'C4'])]
     def gt(f, s, st=1): q = tt(s); y = np.tanh(3.2 * sum(np.sin(TAU * f * k * q) / k for k in range(1, 7))); return filt(y, 'lp', 2600) * np.exp(-q * (13 if st else 1.6)) * np.clip(q / .003, 0, 1) * np.clip((s - q) / .04, 0, 1)
@@ -205,5 +225,5 @@ else:                 # jardin : guitare pincée, marimba, percussions de bois ;
     for i, k in enumerate(('discute', 'découvre', 'partage')): t = h(k, T[3] + i * .7); put(w, cl((1568, 1760, 2093)[i], .8), t + .1, .15); put(w, cl((1318, 1480, 1760)[i], .8), t + .24, .12); put(w, whoosh(.4, 400, 2200), t - .25, .18)   # les tasses se posent
     put(w, whoosh(.6, 3000, 500), T[4] - .25, .2); pop(T[4] + .2, 420, .22); put(w, cl(1568, 1.4), T[4] + .5, .13); pop(T[5], 520, .2)
     for i, n in enumerate(('G3', 'B3', 'D4', 'G4', 'B4')): put(b, pince(hz(n), 1.6, 2), D - 1.7 + i * .05, .42)
-x = b.x[:, :b.n]; x = x + {'barbier': .16, 'cour': .34, 'jardin': .24, 'dominos': .1, 'corbeille': .1, 'rideau': .26, 'paysage': .14, 'garcin': .12}[ST] * reverb(x, wet=1.)[:, :b.n]; t = np.arange(b.n) / SR; x *= np.clip((D - t) / .45, 0, 1); s = w.x[:, :b.n]; s = s + .2 * reverb(s, wet=1.)[:, :b.n]; s *= np.clip((D - t) / .3, 0, 1)
+x = b.x[:, :b.n]; x = x + {'barbier': .16, 'cour': .34, 'jardin': .24, 'dominos': .1, 'corbeille': .1, 'rideau': .26, 'paysage': .14, 'taille': .1, 'garcin': .12}[ST] * reverb(x, wet=1.)[:, :b.n]; t = np.arange(b.n) / SR; x *= np.clip((D - t) / .45, 0, 1); s = w.x[:, :b.n]; s = s + .2 * reverb(s, wet=1.)[:, :b.n]; s *= np.clip((D - t) / .3, 0, 1)
 sf.write(R + '/audio/music.wav', (x / abs(x).max() * .8).T, SR); sf.write(R + '/audio/sfx.wav', (s / abs(s).max() * .7).T, SR)
