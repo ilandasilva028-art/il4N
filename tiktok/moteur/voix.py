@@ -36,6 +36,19 @@ def parasites(f,W):  # sons forts là où aucun mot n'est reconnu (bafouillage d
         z=e[int((a+.15)*100):int((b-.15)*100)]
         if b-a>.6 and (z>s).sum()>25:r.append((round(a,1),round(b,1)))
     return r
+def serre(g,seuil,place):  # phrase trop longue : raccourcir ses silences internes (jamais sous 0,12 s), sans toucher aux mots
+    h=240
+    for garde in(.3,.22,.16,.12):
+        if len(g)/SR<=place:break
+        e=np.array([np.sqrt((g[i:i+h]**2).mean()) for i in range(0,len(g)-h,h)])<seuil*.8;r=[];i=0;prec=0
+        while i<len(e):
+            j=i
+            while j<len(e) and e[j]:j+=1
+            if (j-i)*h/SR>garde and i>0 and j<len(e):
+                k=int(garde*SR/2);a,b=i*h+k,j*h-k;f=min(240,k);x=g[prec:a].copy();x[-f:]*=np.linspace(1,0,f);r.append(x);g[b:b+f]*=np.linspace(0,1,f);prec=b
+            i=max(j,i+1)
+        g=np.concatenate(r+[g[prec:]])
+    return g
 if mode=='noter':
     from chatterbox.models.voice_encoder import VoiceEncoder
     import torch;from huggingface_hub import hf_hub_download
@@ -63,7 +76,7 @@ else:
             if not len(on):continue
             deb=lo+on[0]-int(.03*SR);x=int((B[i][-1][1]+.12)*SR)  # fin = premier vrai silence après le dernier mot
             while x<hi and (en[x:x+int(.13*SR)]>seuil).any():x+=h//2
-            g=y[max(0,deb):min(x+int(.07*SR),len(y))].copy();g=g[:int(p.get('coupe',99)*SR)];s,_=asr.transcribe(librosa.resample(np.pad(g,int(.4*SR)),orig_sr=SR,target_sr=16000),language='fr');t=nor(' '.join(q.text for q in s))
+            g=y[max(0,deb):min(x+int(.07*SR),len(y))].copy();g=g[:int(p.get('coupe',99)*SR)];g=serre(g,seuil,p['max']-p['t']);s,_=asr.transcribe(librosa.resample(np.pad(g,int(.4*SR)),orig_sr=SR,target_sr=16000),language='fr');t=nor(' '.join(q.text for q in s))
             r=difflib.SequenceMatcher(None,''.join(nor(p['texte'])),''.join(t)).ratio();tp=max(1,len(g)/SR/(p['max']-p['t']))
             C[i].append((r-max(0,tp-1.05),r,tp,os.path.basename(f),g,' '.join(t)))
     for i,p in enumerate(N):
