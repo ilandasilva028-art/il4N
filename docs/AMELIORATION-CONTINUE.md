@@ -190,3 +190,10 @@ Les trois premiers films « crayon » se ressemblaient : même phrase, même bal
 - Geste : **ouvrir des portes**. Décor Blender rendu en deux états (`assets/calendrier.py ferme|ouvert`) ; les battants sont redessinés en perspective dans `film.js` (`battant()`), donc animables sans nouveau rendu 3D.
 - L'image suit la voix : `docs/voix_qwen.py` (prises) → `docs/voix_expression.py` (intonation) → `docs/voix_montage.py` (monte la voix et écrit `voix.js`). `film.js` et `audio/score.py` lisent `voix.js` : avec la vraie voix d'Ilan, on relance le montage et tout se recale.
 - Ne pas lancer la voix et un rendu Blender en même temps : la première prise est passée de 20 s à 4 min.
+
+### Film « En orbite » (24/12) : la vraie 3D en mouvement
+- Demande d'Ilan : « une vidéo dans l'espace pour voir le motion design à fond ». Geste : **mettre en orbite**.
+- `video-quotidien/espace/film.js` : Three.js 0.186.1 (MIT, copié dans `lib/`) dessiné dans le moteur motion-reel. Environ 0,3 s par image sans carte graphique : la caméra peut voler librement, contrairement aux décors Blender fixes.
+- Caméra : liste `PLANS` (un plan = une fonction du temps), `vue()` passe de l'un à l'autre en courbe, sans coupe. Étoiles étirées selon la vraie vitesse de la caméra. Titres en relief accrochés à la caméra (`mot()`).
+- Supports à deux faces (`plaque()`) : devant dépareillé, derrière assorti ; ils se retournent sur le mot.
+- `voix.js` contient aussi `K`, l'heure des mots importants : les plans tombent sur les mots.
