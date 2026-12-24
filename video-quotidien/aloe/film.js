@@ -9,7 +9,7 @@ const h = (m, d) => MOTS.find(([w]) => w.startsWith(m))?.[1] ?? d, L3 = V[3][1] 
 const GO = 0.62; // la goutte touche la terre
 const PLANS = [
   { t: -9, d: 0, f: (t) => { const q = E.inOutCubic(prog(t, 0.25, 1.1)); return { a: 0.25 + t * 0.2, r: 4.9 - 0.7 * q, y: lerp(4.4, 2.5, q), c: v3(0, lerp(2.7, 1.75, q), 0), z: 0.03 * Math.sin(t) }; } },
-  { t: T1, d: 0.9, f: (t) => { const q = E.inOutSine(prog(t, T1 - 0.2, T2)); return { a: 0.6 + 1.9 * q, r: 5.0 + 1.5 * q, y: 2.3 + 1.7 * q, c: v3(0, 2.0 + 0.45 * q, 0), z: -0.05 }; } },
+  { t: T1, d: 0.9, f: (t) => { const q = E.inOutSine(prog(t, T1 - 0.2, T2)); return { a: 0.6 + 1.9 * q, r: 5.0 + 1.5 * q, y: 2.3 + 1.7 * q, c: v3(0, 2.45 + 0.1 * q, 0), z: -0.05 }; } },
   { t: T2, d: 0.85, f: (t) => { const q = prog(t, T2, T3); return { a: 2.7 + 0.9 * q, r: 8.4 - 0.5 * q, y: 6.4 - 1.4 * q, c: v3(0, 2.75, 0), z: 0.08 * (1 - q) }; } },
   ...[0, 1, 2].map((i) => ({ t: TR[i], d: 0.55, f: (t) => ({ a: 4.1 + i * 0.72 + (t - TR[i]) * 0.3, r: [8.6, 8.4, 9.2][i], y: [5.0, 5.6, 6.2][i], c: v3(0, [2.45, 2.4, 2.45][i], 0), z: [0.05, -0.05, 0.03][i] }) })),
   { t: FIN, d: 1.0, f: (t) => { const q = E.outCubic(prog(t, FIN, FIN + 3)); return { a: TAU + 0.12 * Math.sin((t - FIN) * 0.7), r: lerp(11.2, 10.4, q), y: 4.4, c: v3(0.15, 4.25, 0), z: 0 }; } }];
@@ -48,7 +48,7 @@ function init() {
   titres(T, { police: A, tranche: '#fffaf0', epais: 6, pose: (k, s, t, i) => ({ rx: -1.45 * (1 - k) + 1.2 * s, y: -0.9 * (1 - k) + 0.5 * s, rz: 0.014 * Math.sin(t * 1.3 + i), e: 0.75 + 0.25 * k, o: clamp(k * 1.8) * (1 - s) }) });
 }
 function scene(t) {
-  O.sol.position.set(6 + 1.5 * Math.sin(t * 0.3), 9, 5); const ch = E.inQuad(prog(t, 0, GO)); O.goutte.visible = t < GO; O.goutte.position.y = lerp(4.1, 1.55, ch); O.goutte.scale.set(1.25 - 0.2 * ch, 1.25 + 0.4 * ch, 1.25 - 0.2 * ch);
+  O.sol.position.set(6 + 1.5 * Math.sin(t * 0.3), 9, 5); const ch = E.inQuad(prog(t, 0, GO)); O.goutte.visible = t < GO; O.goutte.position.y = lerp(3.05, 1.55, ch); O.goutte.scale.set(1.25 - 0.2 * ch, 1.25 + 0.4 * ch, 1.25 - 0.2 * ch);
   O.ecl.forEach((m, i) => { const d = t - GO, a = alea(i) * TAU, v = 0.8 + 1.5 * alea(i + 2), y = 1.45 + (2 + 2.2 * alea(i + 5)) * d - 5.5 * d * d; m.visible = d > 0 && y > 1.2; m.position.set(Math.cos(a) * v * d, y, Math.sin(a) * v * d); });
   O.f.forEach((m, i) => { const pointe = clamp((t - GO) / 0.5) * 0.12, t0 = i > 20 ? GO + 0.15 + (NF - i) * 0.03 : lerp(T1 - 0.35, T2 + 0.2, (20 - i) / 20); const k = i > 20 ? saut(t, t0, 40, 8) * lerp(0.42, 1, E.inOutSine(prog(t, T1, T2 + 0.3))) : saut(t, t0, 38, 7.5); deplie(m, i, Math.max(k, i > 20 ? pointe : 0) * (1 + 0.03 * bump(t, T2 + 0.1, 0.4)), t); });
   O.ros.forEach((m, i) => { const f = 2 + ((i * 5) % 17), g = O.f[f], p = g.geometry.attributes.position, a = 7 + ((i * 3) % 9), n = a * 13 + 3; const q = saut(t, T2 + 0.25 + i * 0.05, 200, 12); m.visible = q > 0 && g.visible; m.position.set(p.getX(n), p.getY(n) + 0.02, p.getZ(n)); m.scale.setScalar(Math.max(0.001, q * (0.6 + 0.8 * alea(i)))); });

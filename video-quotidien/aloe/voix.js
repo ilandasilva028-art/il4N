@@ -1,1 +1,3 @@
-export const V=[[0.1,1.3],[1.55,2.6],[2.9,5.2],[5.45,6.9],[7.15,8.9],[9.2,11.9]]; export const MOTS=[];
+// écrit par docs/voix_montage.py : [début, fin] de chaque phrase, en secondes
+export const V = [[0.1, 1.2], [1.39, 3.82], [4.01, 5.77], [5.96, 8.24], [8.43, 9.63], [9.82, 11.21]];
+export const MOTS = [["et", 0.1], ["si", 0.24], ["vous", 0.36], ["preniez", 0.48], ["le", 0.82], ["temps", 0.9], ["une", 1.42], ["plante", 1.52], ["un", 2.2], ["après-midi", 2.4], ["des", 3.2], ["échanges", 3.26], ["découverte", 4.04], ["bien-être", 4.51], ["au", 4.98], ["naturel", 5.22], ["on", 6.0], ["discute", 6.08], ["on", 6.8], ["découvre", 6.86], ["on", 7.56], ["partage", 7.6], ["régine", 8.52], ["vous", 8.92], ["accueille", 9.12], ["envoyez-lui", 9.82], ["un", 10.4], ["message", 10.72]];
