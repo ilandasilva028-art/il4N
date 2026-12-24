@@ -1,0 +1,3 @@
+// écrit par docs/voix_montage.py : [début, fin] de chaque phrase, en secondes
+export const V = [[0.1, 0.97], [1.16, 2.08], [2.27, 4.43], [4.62, 5.96], [6.15, 7.89], [8.18, 11.06]];
+export const MOTS = [["envie", 0.1], ["d’une", 0.31], ["nouvelle", 0.52], ["tête", 0.68], ["suivez", 1.26], ["la", 1.48], ["spirale", 1.56], ["coupe", 2.3], ["coiffage", 2.56], ["et", 2.94], ["shampooing:", 3.1], ["25 €", 3.74], ["avec", 4.62], ["la", 4.78], ["barbe:", 4.98], ["30 €", 5.48], ["rasage", 6.15], ["à", 6.48], ["l’ancienne:", 6.6], ["20 €", 7.38], ["bil’s", 8.18], ["hair", 8.6], ["à", 9.06], ["avignon", 9.06], ["réservez", 9.73], ["sur", 10.4], ["planity", 10.58]];
