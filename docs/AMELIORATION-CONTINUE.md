@@ -185,3 +185,8 @@ Les trois premiers films « crayon » se ressemblaient : même phrase, même bal
 - Partagés : la police, le crayon, « Écrivez-moi en privé », la mention « Exemple ». Rien d'autre.
 - Aucun plan fixe : même quand on lit, un élément secondaire bouge (vapeur, balancement, mascotte).
 - `commun.js` : `lettres()` anime un texte lettre par lettre ; `assets/eclosion.png` : éclosion en 22 images ; calques `van_rue` / `van_seul_*` pour déplacer le camion dans la rue. Anciennes versions dans `serie-crayon/v1/`.
+
+### Film du 24/12 : le calendrier de l'avent
+- Geste : **ouvrir des portes**. Décor Blender rendu en deux états (`assets/calendrier.py ferme|ouvert`) ; les battants sont redessinés en perspective dans `film.js` (`battant()`), donc animables sans nouveau rendu 3D.
+- L'image suit la voix : `docs/voix_qwen.py` (prises) → `docs/voix_expression.py` (intonation) → `docs/voix_montage.py` (monte la voix et écrit `voix.js`). `film.js` et `audio/score.py` lisent `voix.js` : avec la vraie voix d'Ilan, on relance le montage et tout se recale.
+- Ne pas lancer la voix et un rendu Blender en même temps : la première prise est passée de 20 s à 4 min.
