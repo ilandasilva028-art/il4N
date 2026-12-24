@@ -57,16 +57,6 @@ if(matchMedia('(hover:hover) and (pointer:fine)').matches){
  if(matchMedia('(hover:hover) and (pointer:fine)').matches)z.addEventListener('pointermove',e=>{z.style.setProperty('--x',(e.clientX/innerWidth-.5).toFixed(3));z.style.setProperty('--y',(e.clientY/innerHeight-.5).toFixed(3))});
  new IntersectionObserver(v=>v.forEach(e=>z.classList.toggle('dort',!e.isIntersecting))).observe(z)}
 
-/* ---------- 5. Un point doré file du bouton jusqu'à la commande */
-document.addEventListener('click',e=>{
- const b=e.target.closest('button[data-nom]');if(!b||b.getAttribute('aria-pressed')!=='true')return;
- const cible=['.bon .montant','.flot','.pouce a+a'].map(un).find(c=>{if(!c)return;const r=c.getBoundingClientRect();return r.width&&getComputedStyle(c).visibility!='hidden'&&r.top>0&&r.bottom<=innerHeight});if(!cible)return;
- const a=b.getBoundingClientRect(),z=cible.getBoundingClientRect(),x=a.left+a.width/2,y=a.top+a.height/2,X=z.left+z.width/2,Y=z.top+z.height/2;
- const g=document.createElement('i');g.className='bille';document.body.append(g);
- const pas=[];for(let i=0;i<=12;i++){const t=i/12;pas.push({transform:`translate(${mix(x,X,t)-9}px,${mix(y,Y,t)-Math.sin(Math.PI*t)*Math.min(150,innerHeight*.18)-9}px) scale(${1+Math.sin(Math.PI*t)*.7})`})}
- g.animate(pas,{duration:620,easing:'cubic-bezier(.4,0,.5,1)'}).finished.finally(()=>{g.remove();cible.animate([{scale:1},{scale:1.13},{scale:1}],{duration:260,easing:'ease-out'})});
-});
-
 /* ---------- 6. Les vrais travaux se manipulent : le dépliant s'ouvre, la carte se retourne */
 const dep=un('.depliant'),plie=un('[data-plie]'),carte=un('.carte3d'),plier=f=>{if(dep.classList.contains('ferme')!==f)plie.click()};
 plier(true);
