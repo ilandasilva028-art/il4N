@@ -12,6 +12,9 @@
 ## Argent
 Registre au 09/12 : 121 € encaissés, objectif 300 €/mois. À facturer : Alex Pellegrino 30 € (quand il valide). Points à régler : `reports/finances.md` §4.
 
+## Pellegrino (24/12)
+Nouveau site de commande prêt en maquette (`sites/gourmandises-pellegrino/`), testé en local, pas en ligne. Il manque les gâteaux, prix, allergènes et délais d'Alex : questions dans `sites/_sources/gourmandises-pellegrino/A-LIRE.md`. Site 290 € à confirmer avec Alex.
+
 ## Priorités
 1. **ACRE : déposer avant le 30/12** (prudence : FA-001 est datée du 31/10 ; délai à confirmer avec l'URSSAF).
 2. **La Fabrique** : appel le 28 ou 29/12. C'est la seule réponse positive.
