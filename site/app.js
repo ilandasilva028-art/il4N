@@ -58,9 +58,56 @@ const AFFICHES={
  bienetre:{n:'Camomille',c:'#1d4637',o:'#f6faf3',d:(L,H,h)=>`<g transform="translate(${h?450:1010} ${h?560:450})"><g class="tourne lent">${rond(14,i=>`<ellipse class="petale" style="--n:${i}" cy="-${h?390:420}" rx="${h?96:104}" ry="${h?290:310}" transform="rotate(${i*360/14})" fill="${i%2?'#7fb08c':'#f2a58b'}"/>`)}</g><circle r="${h?150:165}" fill="#1d4637"/>${rond(16,i=>`<circle cx="${Math.cos(i*2.4)*Math.sqrt(i)*30}" cy="${Math.sin(i*2.4)*Math.sqrt(i)*30}" r="9" fill="#f2a58b"/>`)}</g>`},
  evenement:{n:'Le Grand Bal',c:'#ffc42e',o:'#1b0f45',d:(L,H,h)=>{const x=h?450:1130,y=h?500:330;return`<g transform="translate(${x} ${y})"><g class="tourne lent">${rond(16,i=>`<path transform="rotate(${i*22.5})" d="M0 0L-270-1500H270z" fill="${i%2?'#ff4f7b':'#5536e0'}"/>`)}</g><g class="balance"><circle r="${h?330:350}" fill="#ffc42e"/><g fill="#1b0f45"><ellipse class="oeil" cx="-110" cy="-110" rx="38" ry="54"/><ellipse class="oeil" cx="110" cy="-110" rx="38" ry="54"/><path d="M-210 20a210 210 0 0 0 420 0z"/></g><path d="M-92 184a130 90 0 0 1 184 0 210 210 0 0 1-184 0z" fill="#ff4f7b"/></g></g>`}}
 };
+/* ---------- Le nom dit souvent le métier : « Garage Martin » reçoit une voiture, pas une maison ----------
+   Chaque dessin est centré sur 0,0, dans un rond de 90, avec les couleurs de sa famille. */
+const fleur=(x,y,r,c,k)=>`<g transform="translate(${x} ${y})">${rond(6,i=>`<circle cx="${(Math.cos(i*Math.PI/3)*r).toFixed(1)}" cy="${(Math.sin(i*Math.PI/3)*r).toFixed(1)}" r="${r*.62}" fill="${c}"/>`)}<circle r="${r*.58}" fill="${k}"/></g>`;
+const cypres=(x,y,k,c)=>`<path transform="translate(${x} ${y}) scale(${k})" d="M0-128C24-70 30-20 18 6H5v18H-5V6H-18C-30-20-24-70 0-128z" fill="${c}"/>`;
+const PRECIS=[
+ {r:/pizz/,k:'restaurant',t:'Pizzeria',qui:'une pizzeria',p:'Pâte maison, four bien chaud.',b:'Commander',s:['Pizzas','À emporter','Horaires'],
+  o:`<path d="M0 0L88 0A88 88 0 1 1 62.200-62.200z" fill="#ffc42e"/><path d="M0 0L72 0A72 72 0 1 1 50.900-50.900z" fill="#fff3dc"/><g transform="translate(17-9)"><path d="M0 0L62.200-62.200A88 88 0 0 1 88 0z" fill="#ffc42e"/><path d="M0 0L50.900-50.900A72 72 0 0 1 72 0z" fill="#fff3dc"/><circle cx="49" cy="-19" r="11" fill="#23402f"/></g>${[[-34,-34],[4,-50],[-48,14],[-8,-6],[-22,46],[28,36]].map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="${i%2?11:14}" fill="${i%2?'#23402f':'#ffc42e'}"/>${i%2?`<circle cx="${x}" cy="${y}" r="4.500" fill="#fff3dc"/>`:`<circle cx="${x}" cy="${y}" r="8" fill="#e8432d"/>`}`).join('')}<path d="M6 14q20-12 26 6-18 8-26-6zM-62-12q2-20 20-18 2 18-20 18z" fill="#8fb35c"/>`},
+ {r:/japon|sushi|ramen|nippon|wok/,k:'restaurant',t:'Restaurant japonais',qui:'un restaurant',p:'Bouillons, bols et baguettes.',b:'Voir la carte',s:['La carte','À emporter','Réserver'],
+  o:`<path d="M-24-88L22 6M8-92L40 6" stroke="#3a1009" stroke-width="7" stroke-linecap="round"/><ellipse cy="4" rx="84" ry="24" fill="#fff3dc"/><path d="M-70 4q14-20 28 0t28 0 28 0 28 0 28 0" fill="none" stroke="#ffc42e" stroke-width="9"/><circle cx="-34" cy="-6" r="19" fill="#fff3dc"/><circle cx="-34" cy="-6" r="9" fill="#ffc42e"/><path d="M34-34h30v38H34z" fill="#23402f"/><path d="M-86 6H86C86 52 54 82 0 82S-86 52-86 6z" fill="#23402f"/><path d="M-79 34H79L73 48H-73z" fill="#fff3dc"/><path d="M-30 80h60v10h-60z" fill="#23402f"/>`},
+ {r:/\bcafes?\b|\bbar\b|brasserie|tabac|coffee|salon de the/,k:'restaurant',t:'Café',qui:'un café',p:'Le comptoir ouvre tôt.',b:'Nous trouver',s:['La carte','Terrasse','Horaires'],
+  o:`<ellipse cx="-4" cy="74" rx="86" ry="13" fill="#23402f"/><path d="M58-6q40-4 36 26T46 48" fill="none" stroke="#fff3dc" stroke-width="13"/><path d="M-72-22H64V8C64 48 36 70-4 70S-72 48-72 8z" fill="#fff3dc"/><ellipse cx="-4" cy="-22" rx="68" ry="15" fill="#fff3dc"/><ellipse cx="-4" cy="-21" rx="57" ry="10" fill="#3a1009"/><path d="M-72 8H64v14q0 5-1 9H-71q-1-5-1-9z" fill="#ffc42e"/><g class="vapeur" fill="none" stroke="#ffc42e" stroke-width="8" stroke-linecap="round"><path d="M-34-46q-14-14 0-26t0-20M-4-46q-14-14 0-26t0-20M26-46q-14-14 0-26t0-20"/></g>`},
+ {r:/barb(er|ier)/,k:'coiffure',t:'Barbier',qui:'un barbier',p:'Coupe, barbe, serviette chaude.',b:'Prendre rendez-vous',s:['Coupe','Barbe','Rasage'],
+  o:`<path d="M-27-62h54V66h-54z" fill="#fff"/>${rond(5,i=>`<path d="M-27 ${-28+i*24}L27 ${-56+i*24}v12L-27 ${-16+i*24}z" fill="${i%2?'#3b0d2e':'#d8284f'}"/>`)}<path d="M-38-74h76v15h-76zM-38 62h76v15h-76z" fill="#3b0d2e"/><path d="M-26-74a26 20 0 0 1 52 0zM-20 77h40l-6 13h-28z" fill="#3b0d2e"/><circle cy="-93" r="8" fill="#d8284f"/><path d="M-21-56h7V60h-7z" fill="#ffe3ea" opacity=".8"/>`},
+ {r:/garage|\bauto|mecani|carross|\bmoto|pneu/,k:'artisan',t:'Garage',qui:'un garage',p:'Entretien, pneus, réparations.',b:'Prendre rendez-vous',s:['Entretien','Pneus','Freins'],raison:'Logo, cartes et plaquette d’un coup : une carte dans chaque boîte à gants.',
+  o:`<path d="M-76 40h32v34q0 6-6 6h-20q-6 0-6-6zM44 40h32v34q0 6-6 6H50q-6 0-6-6z" fill="#13202f"/><path d="M-62-8L-44-60q4-12 16-12h56q12 0 16 12L62-8z" fill="#13202f"/><path d="M-48-10L-34-54q2-6 8-6h52q6 0 8 6l14 44z" fill="#fff"/><path d="M4-60h16L6-10h-20z" fill="#ff7a1a" opacity=".35"/><path d="M-88-24h18l8 14h-20q-6 0-6-6zM88-24H70l-8 14h20q6 0 6-6z" fill="#13202f"/><path d="M-70-12H70q18 4 18 24v34q0 10-10 10H-78q-10 0-10-10V12q0-20 18-24z" fill="#13202f"/><circle cx="-60" cy="14" r="14" fill="#fff"/><circle cx="60" cy="14" r="14" fill="#fff"/><circle cx="-60" cy="14" r="7" fill="#ff7a1a"/><circle cx="60" cy="14" r="7" fill="#ff7a1a"/><path d="M-34 4h68v5h-68zM-34 13h68v5h-68zM-34 22h68v5h-68z" fill="#ff7a1a"/><path d="M-24 36h48v13h-48z" fill="#fff"/>`},
+ {r:/plomb|chauffag|sanitaire/,k:'artisan',t:'Plomberie',qui:'un plombier',p:'Fuites, chauffe-eau, bains.',b:'Demander un devis',s:['Dépannage','Chauffe-eau','Salle de bains'],
+  o:`<path d="M-90-28h16v52h-16z" fill="#fff"/><path d="M-76-20H14q52 0 52 52v8H28v-6q0-16-16-16h-88z" fill="#13202f"/><path d="M21 38h52v14H21z" fill="#fff"/><path d="M-28-46h20v28h-20z" fill="#13202f"/><path d="M-64-66q0-10 10-10h72q10 0 10 10t-10 10h-72q-10 0-10-10z" fill="#fff"/><path class="goutte" d="M47 60q20 24 0 34-20-10 0-34z" fill="#fff"/>`},
+ {r:/electri|elec\b/,k:'artisan',t:'Électricité',qui:'un électricien',p:'Dépannage, tableau, éclairage.',b:'Demander un devis',s:['Dépannage','Tableau','Éclairage'],
+  o:`<path d="M-24 38h48v8h-48zM-24 51h48v8h-48zM-18 64h36l-8 14h-20z" fill="#13202f"/><path d="M0-76a52 52 0 0 1 32 93q-8 7-8 15h-48q0-8-8-15A52 52 0 0 1 0-76z" fill="#fff"/><path d="M12-62L-24-14H-4L-12 24 26-28H6z" fill="#13202f"/><path d="M-70-62l-14-10M-80-24h-17M70-62l14-10M80-24h17M-66 14l-14 9M66 14l14 9" stroke="#13202f" stroke-width="7" stroke-linecap="round"/>`},
+ {r:/paysag|jardini|jardinage|\belag|espaces? verts?/,k:'artisan',t:'Paysagiste',qui:'un paysagiste',p:'Taille, tonte, création de jardins.',b:'Demander un devis',s:['Taille','Tonte','Création'],raison:'Logo, cartes et plaquette d’un coup : de quoi laisser une trace après chaque jardin.',
+  o:`<circle cx="30" cy="-36" r="42" fill="#fff"/>${cypres(-52,50,1,'#13202f')}${cypres(4,58,1.180,'#13202f')}${cypres(56,48,.82,'#13202f')}<path d="M-90 66q45-22 90-8t90-6V96H-90z" fill="#13202f"/><path d="M-70 72q36-12 66-4M12 74q30-2 58-8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>`},
+ {r:/menuis|ebenis|\bbois\b|charpent/,k:'artisan',t:'Menuiserie',qui:'un menuisier',p:'Portes, escaliers, sur mesure.',b:'Demander un devis',s:['Portes','Escaliers','Sur mesure'],
+  o:`<g transform="rotate(-24)"><path d="M-90-8L30-36V28${rond(12,i=>`l-5 9-5-9`)}z" fill="#fff"/><path d="M26-42h40q22 0 20 20l-6 40q-3 20-22 20H26z" fill="#13202f"/><path d="M46-22h16q7 0 6 8l-4 24q-1 8-9 8h-9z" fill="#ff7a1a"/><circle cx="35" cy="-30" r="4" fill="#fff"/><circle cx="35" cy="26" r="4" fill="#fff"/></g><path d="M-90 56H90v14H-90z" fill="#13202f"/>`},
+ {r:/boulang|patiss|\bpains?\b|fournil/,k:'boutique',t:'Boulangerie',qui:'une boulangerie',p:'Du pain chaud dès l’ouverture.',b:'Commander',s:['Pains','Pâtisseries','Horaires'],
+  o:`${[[-20,-58,1],[24,-46,.96]].map(([x,y,k])=>`<g transform="translate(${x} ${y}) rotate(13) scale(${k})"><path d="M0-50C16-44 21-20 21 10V90H-21V10C-21-20-16-44 0-50z" fill="#ffc42e"/><path d="M-10-14L12-30M-14 8L14-12M-14 30L14 10" stroke="#fff" stroke-width="8" stroke-linecap="round"/></g>`).join('')}<path d="M-52-6l8.700-9 8.700 9 8.700-9 8.700 9 8.700-9 8.500 9 8.700-9 8.700 9 8.700-9 8.700 9 8.700-9 8.700 9-5 98H-47z" fill="#fff"/><path d="M34.500-6L30 92" stroke="#12285c" stroke-width="2.500"/><circle cx="-9" cy="46" r="26" fill="#e0304a"/><path transform="translate(-9)" d="M0 64V32M0 38q-12-1-13-12 12 0 13 12 1-12 13-12-1 11-13 12M0 52q-12-1-13-12 12 0 13 12 1-12 13-12-1 11-13 12" fill="#fff" stroke="#fff" stroke-width="3"/>`},
+ {r:/fleuri|\bfleurs\b/,k:'boutique',t:'Fleuriste',qui:'un fleuriste',p:'Des bouquets faits devant vous.',b:'Commander un bouquet',s:['Bouquets','Mariage','Livraison'],raison:'Le flyer, trois visuels, une story et la bannière : la même main pour chaque fête.',
+  o:`<path d="M-14 40L-52-30M-4 40L-18-52M6 40L28-46M14 40L58-16" stroke="#12285c" stroke-width="6"/><path d="M-66 4q22-14 30 12-22 8-30-12zM70 12q-24-10-28 14 22 6 28-14z" fill="#12285c"/>${fleur(-50,-32,19,'#e0304a','#ffc42e')}${fleur(56,-20,18,'#ffc42e','#e0304a')}${fleur(30,-58,18,'#fff','#ffc42e')}${fleur(-14,-62,20,'#ffc42e','#e0304a')}${fleur(4,-14,22,'#fff','#e0304a')}<path d="M-46 14Q0 40 50 12L16 90h-30z" fill="#12285c"/><path d="M-46 14Q0 40 50 12L6 58z" fill="#e0304a"/>`},
+ {r:/toilett|\bchiens?\b|canin|animal|\w*dog\b/,k:'boutique',t:'Toilettage',qui:'un salon de toilettage',p:'Bain, coupe, brushing.',b:'Prendre rendez-vous',s:['Bain','Coupe','Griffes'],raison:'Le flyer, trois visuels, une story et la bannière, dans le même style.',
+  o:`<path d="M-52-46Q-96-52-90 6t30 34q14-10 14-40zM52-46Q96-52 90 6T60 40Q46 30 46 0z" fill="#12285c"/><path d="M0-76c44 0 60 30 58 68S38 78 0 78-56 30-58-8-44-76 0-76z" fill="#fff"/><path d="M10-75c34 4 50 32 48 67-2 18-40 14-46-10S0-70 10-75z" fill="#ffc42e"/><circle class="oeil" cx="-24" cy="-16" r="8" fill="#12285c"/><circle class="oeil" cx="28" cy="-16" r="8" fill="#12285c"/><path d="M-10 44h20v16a10 10 0 0 1-20 0z" fill="#e0304a"/><path d="M-18 12q18-10 36 0 2 16-18 22-20-6-18-22z" fill="#12285c"/><path d="M0 32v10M-24 40q14 10 24 2 10 8 24-2" fill="none" stroke="#12285c" stroke-width="5" stroke-linecap="round"/>`},
+ {r:/\bvins?\b|\bcaves?\b|caviste|domaine/,k:'boutique',t:'Cave à vins',qui:'une cave à vins',p:'Des bouteilles bien choisies.',b:'Voir la cave',s:['Rouges','Blancs','Coffrets'],
+  o:`<path d="M-48-90h22v44q0 12 10 20 8 8 8 22v86q0 8-8 8h-42q-8 0-8-8V-4q0-14 8-22 10-8 10-20z" fill="#12285c"/><path d="M-50-90h26v20h-26z" fill="#e0304a"/><path d="M-66 14h58v40h-58z" fill="#fff"/><path d="M-58 24h42v6h-42zM-58 36h28v5h-28z" fill="#e0304a"/><path d="M14-36h62q8 62-31 66T14-36z" fill="#fff"/><path d="M13-10h64q-3 37-32 40T13-10z" fill="#e0304a"/><path d="M41 28h8v50h20v10H21V78h20z" fill="#fff"/>`}
+];
+/* Quand le nom ne donne que la famille */
+const FAMILLES=[[/resto|restaurant|bistro|\btables?\b|cuisine|traiteur|trattoria|burger|grill|creper/,'restaurant'],[/coiff|\bhair|\btifs?\b/,'coiffure'],[/\bmacon|peintre|peinture|carrel|platr|renov|travaux|batiment|toitur|couvreur|terrass|\bbtp\b/,'artisan'],[/boutique|\bmode\b|\bdeco|epicerie|concept|bijou|vetement/,'boutique'],[/institut|\bspa\b|\bzen\b|massage|beaute|yoga|esthet|\bongl|bien.?etre/,'bienetre'],[/festival|\bbal\b|\bloto\b|concert|\bfetes?\b|comite/,'evenement']];
+const nu=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+/* Où poser le dessin sur le flyer : en haut si le nom est en bas, et l'inverse */
+const POSE={haut:[166,.74],bas:[62,.7]};
+const SOINS={restaurant:['La carte','Réserver','Horaires'],coiffure:['Coupe','Couleur','Coiffage'],artisan:['Travaux','Rénovation','Devis'],boutique:['Nouveautés','La boutique','Horaires'],bienetre:['Soins','Massages','Horaires'],evenement:['Programme','Le lieu','Billets']};
+const CENTRE={restaurant:50,coiffure:200,artisan:196,boutique:66,bienetre:178,evenement:74};
+let precis=null,choisi=false;
+/* Lit le nom ; le bouton de métier choisi à la main garde toujours le dernier mot */
+function reconnaitre(){
+ const n=nu(champ.value),x=PRECIS.find(o=>o.r.test(n)),f=x?x.k:(FAMILLES.find(([r])=>r.test(n))||[])[1];
+ if(f&&!choisi&&f!=metier){metier=f;encre=0}
+ precis=x&&x.k==metier?x:null;
+}
+const style=()=>{const m=METIERS[metier];if(!precis)return{...m,s:SOINS[metier],cy:CENTRE[metier]};const [cy,k]=POSE[m.l];return{...m,...precis,cy,m:`<g transform="translate(100 ${cy}) scale(${k})">${precis.o}</g>`}};
 let encre=0;
 const teindre=(s,k=metier,i=encre)=>{const a=ENCRES[k][0].split(' '),b=ENCRES[k][i].split(' ');return String(s).replace(/#[0-9a-f]{6}/g,c=>b[a.indexOf(c)]||c)};
-const feuille=$('.feuille'),champ=$('#nom-essai'),scene=$('.scene'),chips=$('.metiers');
+const feuille=$('.feuille'),champ=$('#nom-essai'),bis=$('#nom-bis'),ville=$('#ville'),scene=$('.scene'),chips=$('.metiers');
 let metier='restaurant';
 const choc=$('.choc'),fonds=$('.fonds'),boite=$('.geants'),calme=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let vu='';
@@ -72,13 +119,13 @@ function calerGeant(){
 }
 function affiche(nom,m,i,frappe,x,y){
  choc.style.setProperty('--ph',$('.pupitre').offsetHeight+'px');
- const A=AFFICHES[m],h=fonds.clientWidth<fonds.clientHeight*1.05,L=h?900:1600,H=h?1100:900,cle=m+i+h;
+ const A=AFFICHES[m],h=fonds.clientWidth<fonds.clientHeight*1.05,L=h?900:1600,H=h?1100:900,P=intro?null:precis,cle=m+i+h+(P?P.t:'');
  for(const k of [...choc.style])if(!['--x','--y','--ph'].includes(k))choc.style.removeProperty(k);
  for(const k in METIERS[m].v)choc.style.setProperty(k,teindre(METIERS[m].v[k],m,i));
  choc.style.setProperty('--nc',teindre(A.c,m,i));choc.style.setProperty('--no',teindre(A.o,m,i));
  if(cle!=vu){vu=cle;
   const f=document.createElement('div');f.className='fond';f.style.background=teindre(METIERS[m].v['--b'],m,i);
-  f.innerHTML=`<svg viewBox="0 0 ${L} ${H}" preserveAspectRatio="xMidYMin slice">${teindre(A.d(L,H,h)+DETAILS[m](h),m,i)}</svg>`;
+  f.innerHTML=`<svg viewBox="0 0 ${L} ${H}" preserveAspectRatio="xMidYMin slice">${teindre(P?rond(h?5:7,j=>`<circle cx="${h?450:1120}" cy="${h?560:440}" r="${(h?430:460)+j*150}" fill="none" stroke="${METIERS[m].v['--t']}" stroke-width="3" stroke-dasharray="2 26" stroke-linecap="round" opacity=".5"/>`)+`<g transform="translate(${h?450:1120} ${h?560:440}) scale(${h?4.3:4.500})"><g class="balance doux">${P.o}</g></g>`:A.d(L,H,h)+DETAILS[m](h),m,i)}</svg>`;
   const vieux=[...fonds.children];fonds.append(f);
   if(vieux.length&&!calme&&f.animate){const r=choc.getBoundingClientRect(),X=(x??r.left+r.width/2)-r.left,Y=(y??r.top+r.height*.55)-r.top,R=Math.hypot(Math.max(X,r.width-X),Math.max(Y,r.height-Y));
    f.animate([{clipPath:`circle(0px at ${X}px ${Y}px)`},{clipPath:`circle(${R}px at ${X}px ${Y}px)`}],{duration:560,easing:'cubic-bezier(.6,0,.2,1)'}).finished.finally(()=>vieux.forEach(v=>v.remove()))}
@@ -89,7 +136,7 @@ function affiche(nom,m,i,frappe,x,y){
  boite.classList.toggle('jambe',/[gjpqyç,;]/.test(nom)&&!METIERS[m].v['--tt']);
  calerGeant();
 }
-const lien=()=>{const q=new URLSearchParams({nom:champ.value.trim(),metier});if(encre)q.set('encre',encre+1);return champ.value.trim()?'https://il4nstudio.netlify.app/?'+q:''};
+const lien=()=>{const q=new URLSearchParams({nom:champ.value.trim(),metier});if(encre)q.set('encre',encre+1);if(ville.value.trim())q.set('ville',ville.value.trim());return champ.value.trim()?'https://il4nstudio.netlify.app/?'+q:''};
 chips.innerHTML=Object.entries(METIERS).map(([k,m])=>`<button type="button" data-m="${k}" aria-pressed="false">${m.t}</button>`).join('');
 
 /* Le nom prend toute la place disponible, sans jamais couper un mot */
@@ -98,7 +145,7 @@ function caler(el,max,min,haut){
  for(;n>min;n-=.35){el.style.fontSize=n*u+'px'; if(el.scrollWidth<=el.clientWidth+1&&el.offsetHeight<=haut*u)break}
  el.style.overflowWrap=n<=min?'anywhere':'';
 }
-function calerTout(){caler($('.fl .nom'),17,3.6,23);caler($('.si .nom'),6.4,1.9,9.5);caler($('.ca .nom'),6.2,1.9,10);[[$('.enseigne'),44,410],[$('.petite'),46,178]].forEach(([e,n,l])=>{do e.style.fontSize=n+'px';while(e.getComputedTextLength()>l&&(n-=1)>8)})}
+function calerTout(){caler($('.fl .nom'),17,3.6,23);caler($('.si .nom'),6.4,1.9,7.6);caler($('.ca .nom'),6.2,1.9,9);[[$('.enseigne'),44,410],[$('.petite'),46,178]].forEach(([e,n,l])=>{do e.style.fontSize=n+'px';while(e.getComputedTextLength()>l&&(n-=1)>8)})}
 /* Par quoi commencer, selon le métier : une seule idée, avec les prix de la page */
 const CONSEILS={
  restaurant:['un restaurant',['Menu de restaurant','Site internet'],'La carte en main à table, et en ligne avant de venir.'],
@@ -111,19 +158,20 @@ const CONSEILS={
 const enPromo=Date.now()<=Date.parse('2026-12-31T23:59:59+01:00');
 const boutons=()=>CONSEILS[metier][1].map(n=>$$('.add[data-nom]').find(b=>b.dataset.nom==n));
 function conseiller(){
- const [qui,noms,pourquoi]=CONSEILS[metier],c=$('.debut'),nom=champ.value.trim();
+ let [qui,noms,pourquoi]=CONSEILS[metier];if(precis){qui=precis.qui;pourquoi=precis.raison||pourquoi}const c=$('.debut'),nom=champ.value.trim();
  const t=boutons().reduce((a,b)=>a+ +(enPromo&&b.dataset.promo||b.dataset.prix),0),pris=noms.every(n=>bon.has(n));
  $('.pour',c).textContent=(nom?nom+', pour ':'Pour ')+qui+', je commencerais par';
  $('.quoi',c).textContent=noms.join(' + ');$('.raison',c).textContent=pourquoi;
  $('button',c).textContent=pris?'C’est dans votre commande':`Ajouter, ${euros(t)}`;$('button',c).disabled=pris;
 }
 /* Le même message, prêt à partir par SMS ou par e-mail */
-const bref=()=>{const n=champ.value.trim(),c=$('#commande').value;return`Bonjour Ilan,${n?` je suis ${n}`+($('#metier').value?` (${$('#metier').value.toLowerCase()})`:'')+'.':''} J’aimerais un devis${c?` pour : ${c}. Total : ${$('#total').value}`:''}.`};
+const bref=()=>{const n=champ.value.trim(),c=$('#commande').value;return`Bonjour Ilan,${n?` je suis ${n}`+($('#metier').value?` (${$('#metier').value.toLowerCase()}${ville.value.trim()?', '+ville.value.trim():''})`:'')+'.':''} J’aimerais un devis${c?` pour : ${c}. Total : ${$('#total').value}`:''}.`};
 const parSms=t=>'sms:+33610557125?&body='+encodeURIComponent(t);
 const TITRE=document.title;
 let intro=null,clic=null;
 function dessiner(anime){
- const m=METIERS[metier],nom=champ.value.trim()||'Votre nom',dessin=teindre(m.m);
+ if(!intro)reconnaitre();if(document.activeElement!=bis)bis.value=champ.value;
+ const m=style(),nom=champ.value.trim()||'Votre nom',dessin=teindre(m.m),lieu=ville.value.trim();
  for(const e of [feuille,scene,$('.contact'),$('.unites'),$('table'),$('footer')]){[...e.style].forEach(k=>e.style.removeProperty(k));for(const k in m.v)e.style.setProperty(k,teindre(m.v[k]))}
  $('.fl').dataset.l=m.l;
  $$('.nom',feuille).forEach(e=>e.textContent=nom);
@@ -132,7 +180,10 @@ function dessiner(anime){
  $$('.enseigne').forEach(e=>e.textContent=nom);$('.petite').setAttribute('y',m.l=='bas'?212:52);
  $('.palettes').innerHTML=ENCRES[metier].map((p,i)=>`<button type="button" data-e="${i}" aria-pressed="${i==encre}" aria-label="Couleurs ${i+1}" style="--1:${p.split(' ')[0]};--2:${p.split(' ')[1]};--3:${p.split(' ')[2]||'#fff'}"></button>`).join('');
  $('#lien').value=lien();$('.epreuve').textContent=`Épreuve 1, ${nom}, ${new Date().toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'})}`;
- $('.si .motif').setAttribute('viewBox',m.l=='bas'?'0 -24 200 150':'0 100 200 150');
+ $('.si .motif').setAttribute('viewBox',precis?`0 ${m.cy-68} 200 136`:m.l=='bas'?'0 -18 200 136':'0 110 200 136');
+ $('.sceau').innerHTML=dessin;$('.sceau').setAttribute('viewBox',`20 ${m.cy-80} 160 160`);
+ $('.soins').replaceChildren(...m.s.map(t=>{const l=document.createElement('li');l.textContent=t;return l}));
+ $('.fl small').textContent=lieu?lieu+', votre téléphone':'Votre adresse, votre téléphone';$('.ca p').replaceChildren('Votre téléphone',document.createElement('br'),lieu||'Votre adresse');
  $('.fl p').textContent=m.p;$('.si em').textContent=m.b;
  $('.si header b').textContent=nom.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.fr';
  {const v=champ.value.trim();$('.quand').textContent=v?v+', ':'';$('.on').textContent=(v?'on':'On')+' s’y met\u00a0?';if(metier=='boutique'&&!encre)[$('.contact'),$('footer')].forEach(e=>e.style.setProperty('--cb','#d2263f'))}
@@ -141,23 +192,28 @@ function dessiner(anime){
  $('.tampon span').textContent=champ.value.trim()||'Votre nom, votre accord';
  $('.encre').setAttribute('aria-label',`Aperçu pour « ${nom} », style ${m.t} : flyer, site internet et carte de visite`);
  $$('button',chips).forEach(b=>b.setAttribute('aria-pressed',b.dataset.m==metier));
+ {const b=$(`[data-m=${metier}]`,chips);if(chips.scrollWidth>chips.clientWidth)chips.scrollLeft=b.offsetLeft-chips.offsetLeft-(chips.clientWidth-b.offsetWidth)/2}
  const c=$('#commerce');if(!c.dataset.main)c.value=champ.value.trim();
  $('#metier').value=champ.value.trim()?m.t:'';
  calerTout();
  if(!intro)affiche(nom,metier,encre,anime?'tout':'fin',...(clic||[]));clic=null;
  if(anime){feuille.classList.remove('tire');void feuille.offsetWidth;feuille.classList.add('tire')}
 }
-chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b){clic=e.detail?[e.clientX,e.clientY]:null;metier=b.dataset.m;encre=0;dessiner(true)}});
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b){clic=e.detail?[e.clientX,e.clientY]:null;choisi=true;metier=b.dataset.m;encre=0;dessiner(true)}});
 $('.palettes').addEventListener('click',e=>{const b=e.target.closest('button');if(b){encre=+b.dataset.e;dessiner(true);$(`[data-e="${encre}"]`).focus({preventScroll:true})}});
 $('.copier').addEventListener('click',async e=>{const b=e.currentTarget,t='Copier le lien de mon aperçu';if(!lien()){b.textContent='Écrivez d’abord votre nom';champ.focus()}else try{await navigator.clipboard.writeText(lien());b.textContent='Lien copié'}catch{b.textContent=lien()}setTimeout(()=>b.textContent=t,2600)});
 $$('.heure button').forEach(b=>b.addEventListener('click',()=>{$('.rue').classList.toggle('soir',b.dataset.h=='soir');$$('.heure button').forEach(x=>x.setAttribute('aria-pressed',x==b))}));
 champ.addEventListener('input',()=>dessiner(false));
+bis.addEventListener('input',()=>{champ.value=bis.value;champ.dispatchEvent(new Event('input'))});
+ville.addEventListener('input',()=>dessiner(false));
+[bis,ville].forEach(c=>c.addEventListener('keydown',e=>{if(e.key=='Enter'){c.blur();dessiner(true)}}));
 $('.essai').addEventListener('submit',e=>{e.preventDefault();champ.blur();dessiner(true);$('#apercu').scrollIntoView({block:'center'})});
 $('#commerce').addEventListener('input',e=>e.target.dataset.main=1);
 /* Lien personnalisé : /?nom=Chez+Nine&metier=restaurant */
 const q=new URLSearchParams(location.search);
 if(q.get('nom'))champ.value=q.get('nom').slice(0,40);
-if(Object.hasOwn(METIERS,q.get('metier')||''))metier=q.get('metier');
+if(q.get('ville'))ville.value=q.get('ville').slice(0,30);
+if(Object.hasOwn(METIERS,q.get('metier')||'')){metier=q.get('metier');choisi=true}
 if(/^[23]$/.test(q.get('encre')))encre=q.get('encre')-1;
 /* À l'arrivée, sans nom dans le lien : six métiers défilent en quatre secondes, puis c'est à vous. Un geste suffit à l'arrêter. */
 const suite=Object.keys(AFFICHES);
@@ -224,7 +280,22 @@ const vus=new Set(),guet=new IntersectionObserver(v=>{v.forEach(e=>e.isIntersect
 const tampon=$('.tampon');new IntersectionObserver((v,o)=>v.forEach(e=>{if(e.isIntersecting){tampon.classList.add('frappe');o.disconnect()}}),{threshold:.6}).observe(tampon);
 
 /* ---------- Agrandir une création ---------- */
-const dlg=$('dialog');
+const dlg=$('dialog.photo');
+/* Voir un exemple en grand : la même pièce, agrandie sans perte, avec son prix */
+const loupe=$('.loupe'),GRANDS={fl:['Votre flyer','Flyer Start'],si:['Votre site','Site internet'],ca:['Votre carte de visite','Carte de visite']};
+function ouvrir(p){
+ const e=$('.piece.'+p),W=feuille.clientWidth,l=e.offsetWidth,h=e.offsetHeight,k=Math.min(Math.min(innerWidth*.92,p=='ca'?760:620)/l,(innerHeight-(innerWidth<430?250:190))/h),c=e.cloneNode(true),t=document.createElement('div'),b=$$('.add[data-nom]').find(x=>x.dataset.nom==GRANDS[p][1]),prix=euros(enPromo&&b.dataset.promo||b.dataset.prix);
+ c.classList.remove('vole');c.removeAttribute('style');c.classList.add('posee');Object.assign(c.style,{width:l+'px',height:h+'px'});
+ t.className='table-loupe';for(const v of [...feuille.style])if(!/^--p[xy]$/.test(v))t.style.setProperty(v,feuille.style.getPropertyValue(v));
+ t.style.width=W+'px';t.style.transform=`scale(${k})`;t.append(c);
+ const z=$('.cadre-loupe');z.style.width=l*k+'px';z.style.height=h*k+'px';z.replaceChildren(t);
+ const n=champ.value.trim();$('#loupe-t').textContent=`${GRANDS[p][0]}${n?', pour '+n:''}. Premier jet automatique, avec des textes d’exemple\u00a0: le vrai est dessiné pour vous.`;
+ const a=$('.ajout'),pris=bon.has(GRANDS[p][1]);a.textContent=pris?'C’est dans votre commande':`Ajouter\u00a0: ${GRANDS[p][1]}, ${prix}`;a.disabled=pris;a.onclick=()=>{b.click();loupe.close()};
+ loupe.showModal();
+}
+$$('.grandir button').forEach(b=>b.addEventListener('click',()=>ouvrir(b.dataset.p)));
+for(const p in GRANDS)$('.piece.'+p).addEventListener('click',()=>ouvrir(p));
+loupe.addEventListener('click',e=>{if(e.target==loupe||e.target.closest('.fermer'))loupe.close()});
 const grand=(s,a)=>{$('img',dlg).src=s;$('img',dlg).alt=a;dlg.showModal()};
 $$('[data-grand]').forEach(b=>b.addEventListener('click',()=>grand(b.dataset.grand,b.dataset.alt)));
 const dep=$('.depliant'),plie=$('[data-plie]'),carte=$('.carte3d');

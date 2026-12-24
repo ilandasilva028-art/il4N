@@ -44,16 +44,19 @@
 
 <section class="accueil"><div class="w">
 <div class="dire"><h2>Votre flyer, votre site, votre carte<i class="pt">.</i></h2>
-<p>Un premier jet, fait pendant que vous écriviez. Changez les couleurs, envoyez le lien à votre associé. Si l’idée vous plaît, je dessine la vraie version.</p>
+<p>Un premier jet, fait pendant que vous écriviez. Changez les couleurs, ouvrez-les en grand, envoyez le lien à votre associé. Si l’idée vous plaît, je dessine la vraie version.</p>
 <a class="btn vouloir" href="#contact">Je veux la vraie version</a></div>
 <div id="apercu">
 <div class="feuille" role="img" aria-label="Aperçu d’un flyer, d’un site et d’une carte de visite">
 <p class="epreuve" aria-hidden="true"></p><div class="encre"><i class="trou"></i><i class="trou b"></i><div class="piece fl"><svg class="motif" viewBox="0 0 200 283.8" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg><div class="nom">Votre nom</div><p></p><small>Votre adresse, votre téléphone</small></div>
-<div class="piece si"><header><b></b></header><div class="vue"><svg class="motif" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg></div><div class="nom">Votre nom</div><em></em></div>
-<div class="piece ca"><u></u><div class="nom">Votre nom</div><p>Votre téléphone<br>Votre adresse</p></div></div><div class="rouleau"></div>
+<div class="piece si"><header><b></b></header><div class="vue"><svg class="motif" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg></div><div class="nom">Votre nom</div><ul class="soins"></ul><em></em></div>
+<div class="piece ca"><svg class="sceau" aria-hidden="true"></svg><div class="nom">Votre nom</div><p>Votre téléphone<br>Votre adresse</p></div></div><div class="rouleau"></div>
 <svg class="reps" viewBox="0 0 1000 920" aria-hidden="true"><path fill="none" stroke="#17122b" stroke-width="1.6" d="M60 18v28M560 18v28M610 18v28M940 18v28M16 60h30M16 769h30M954 60h30M954 515h30M954 557h30M954 769h30M60 779v18M560 779v18M610 779v18M940 779v18"/></svg>
 <div class="gamme"><i></i><i></i><i></i><span>Premier jet automatique. Le vôtre est dessiné pour vous.</span></div>
 </div>
+<div class="infos"><div><label for="nom-bis">Votre nom</label><input id="nom-bis" maxlength="40" autocomplete="organization" enterkeyhint="done" placeholder="Votre commerce"></div>
+<div><label for="ville">Votre commune</label><input id="ville" maxlength="30" autocomplete="address-level2" enterkeyhint="done" placeholder="Sarrians"></div></div>
+<div class="grandir" role="group" aria-label="Voir en grand"><button type="button" data-p="fl">Flyer en grand</button><button type="button" data-p="si">Site en grand</button><button type="button" data-p="ca">Carte en grand</button></div>
 <div class="outils"><div class="palettes" role="group" aria-label="Couleurs de l’aperçu"></div><button type="button" class="copier">Copier le lien de mon aperçu</button></div>
 </div>
 </div></section>
@@ -204,6 +207,7 @@
 <p>© 2026 il4n Studio, Ilan Da Silva, graphiste à Sarrians (84). TVA non applicable, art. 293 B du CGI.</p></div></footer>
 <a class="flot" href="#contact" hidden></a>
 <nav class="pouce" aria-label="Contact rapide"><a href="tel:+33610557125">Appeler</a><a href="#contact">Demander un devis</a></nav>
-<dialog aria-label="Création agrandie"><img src="data:," alt=""><button type="button">Fermer</button></dialog>
+<dialog class="loupe" aria-labelledby="loupe-t"><div class="cadre-loupe" aria-hidden="true"></div><p id="loupe-t"></p><div class="agir"><button type="button" class="ajout"></button><button type="button" class="fermer">Fermer</button></div></dialog>
+<dialog class="photo" aria-label="Création agrandie"><img src="data:," alt=""><button type="button">Fermer</button></dialog>
 <script src="app.js"></script><script src="anime.js"></script>
 </body></html>

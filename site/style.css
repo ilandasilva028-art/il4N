@@ -116,12 +116,13 @@ footer .pause{border:2px solid #ffffff59}
 .si header::before{content:"";width:1.2cqw;height:1.2cqw;border-radius:50%;background:#b3adc9;box-shadow:1.8cqw 0 #b3adc9,3.6cqw 0 #b3adc9;margin-right:4cqw;flex:none}
 .si header b{overflow:hidden;text-overflow:ellipsis;font-weight:600}
 .si .vue{position:absolute;inset:4.6cqw 0 0;overflow:hidden}
-.si .vue .motif{height:52%;top:0;background:var(--b)}
-.si .nom{left:2.2cqw;right:2.2cqw;top:27.6cqw}
+.si .vue .motif{height:44%;top:0;background:var(--b)}
+.si .nom{left:2.2cqw;right:2.2cqw;top:24.2cqw}
 .si em{position:absolute;left:2.2cqw;bottom:2.4cqw;font-style:normal;background:var(--a);color:var(--at);font-size:1.75cqw;font-weight:750;padding:1cqw 1.7cqw;border-radius:.5cqw}
 .ca .nom{left:2.2cqw;right:2.2cqw;top:2.2cqw}
 .ca p{position:absolute;left:2.2cqw;bottom:2cqw;font-size:1.6cqw;font-weight:600;line-height:1.35}
-.ca u{position:absolute;right:0;top:0;bottom:0;width:1.6cqw;background:var(--a)}
+.soins{position:absolute;left:2.2cqw;right:2.2cqw;bottom:7.8cqw;display:flex;gap:1.5cqw;margin:0;padding:.9cqw 0 0;list-style:none;border-top:.16cqw solid;font-size:1.4cqw;font-weight:650;line-height:1.2;white-space:nowrap}
+.sceau{position:absolute;right:1.8cqw;bottom:1.8cqw;width:7.8cqw;height:7.8cqw;border-radius:50%;background:var(--b)}
 .encre{position:absolute;inset:0}
 .rouleau{position:absolute;left:-2%;right:-2%;top:0;height:7cqw;background:linear-gradient(#ecd0a3 0 22%,#d6a96a 22% 62%,#9f7440 62%);transform:translateY(-12cqw);opacity:0;pointer-events:none}
 .outils{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-top:26px}
@@ -314,7 +315,7 @@ tbody td{font-weight:650}
 .comptefils.la{opacity:1;scale:1}
 .comptefils::before{content:"";position:absolute;inset:-9px;border:6px solid;border-image:repeating-linear-gradient(90deg,var(--jaune) 0 1.5px,#0000 1.5px 9px) 6;border-width:6px 0}
 .comptefils::after{content:"";position:absolute;inset:-9px;border:6px solid;border-image:repeating-linear-gradient(0deg,var(--jaune) 0 1.5px,#0000 1.5px 9px) 6;border-width:0 6px}
-.epreuve{position:absolute;left:12%;right:12%;top:1.5%;font-size:max(10px,1.7cqw);font-weight:600;color:var(--gris);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.epreuve{position:absolute;left:12%;right:45%;top:1.5%;font-size:max(10px,1.7cqw);font-weight:600;color:var(--gris);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @container (max-width:460px){.epreuve{display:none}}
 .sous{color:var(--gris);max-width:60ch;margin:-6px 0 26px}
 .exemples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 18px}
@@ -431,3 +432,23 @@ footer a{padding:8px 0;text-underline-offset:4px}footer p{width:100%;color:#bdb6
  .impr-tete{display:block;font-weight:700;margin-bottom:14px}
  .que-bon .tete,.que-bon .prix>div{display:none}.que-bon .bon{margin:0;border:0;padding:0;font-size:14pt}
 }
+
+/* Les exemples au nom du visiteur : ses champs, et chaque pièce en grand */
+.infos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+.infos label{display:block;font-weight:700;margin-bottom:6px}
+.infos input{width:100%;min-height:52px;border:0;border-radius:6px;background:#fff;color:var(--ink);padding:8px 14px;font-size:1.1rem;font-weight:700}
+.infos input::placeholder{color:#79738f;opacity:1}
+.grandir{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.grandir button{min-height:48px;border:2px solid #fff;border-radius:6px;background:none;color:#fff;font-weight:700;font-size:1rem;padding:6px 8px;line-height:1.15}
+.grandir button:hover{background:#fff;color:var(--ink)}
+.feuille .piece{cursor:zoom-in}
+.loupe .cadre-loupe{position:relative;overflow:hidden;margin:auto;box-shadow:0 30px 70px #000a}
+.table-loupe{position:absolute;left:0;top:0;container-type:inline-size;transform-origin:0 0;aspect-ratio:100/92}
+.table-loupe .piece.posee{left:0;top:0;transform:none;transition:none}
+.loupe>p{position:relative;color:#fff;max-width:46ch;margin:16px auto 0;text-align:center;font-size:1rem;line-height:1.4}
+.loupe .agir{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.loupe .agir button{margin:12px 0 0}.loupe .ajout{background:var(--jaune);color:var(--ink)}.loupe .ajout:disabled{opacity:.75}
+.vivant .balance.doux{transform-origin:0 0}
+.vivant .vapeur{animation:vapeur 2.6s ease-in-out infinite alternate}@keyframes vapeur{from{transform:translateY(5px)}to{transform:translateY(-5px)}}
+.vivant .goutte{transform-box:fill-box;transform-origin:50% 0;animation:goutte 2.2s cubic-bezier(.6,0,.9,.5) infinite}@keyframes goutte{0%{transform:scale(0)}45%{transform:none;opacity:1}80%,100%{transform:translateY(46px);opacity:0}}
+@media(max-width:430px){.infos,.grandir{gap:8px}.infos{grid-template-columns:1.6fr 1fr}.infos input{padding-inline:11px}.grandir button{font-size:.92rem}}
