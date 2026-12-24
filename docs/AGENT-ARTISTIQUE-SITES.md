@@ -67,3 +67,12 @@ Avant livraison, les 5 points suivants sont vrais, sinon le site n'est pas livr�
 5. **Fonctionnel** : `node modeles/qa.js` sans problème, Lighthouse mobile ≥ 90, formulaire testé en vrai après dépôt, téléphone cliquable testé.
 Les effets visuels sont inclus dans tous les sites, **sans supplément** (décision d'Ilan, 12/12/2026).
 6. **Identité de marque** : le dossier `<sortie>-marque/` (logo en 6 versions, palette, charte PDF) est relu à l'œil, validé par le client, puis remis avec le site. Inclus, sans supplément.
+
+## Méthode tirée des vrais retours d'Ilan (24/12/2026) — à suivre dans l'ordre
+1. **Le haut de page d'abord.** Montrer seulement l'ouverture, sur téléphone. Continuer après le « oui ». (On a refait des pages entières pour rien.)
+2. **Une idée propre au métier, que le visiteur manipule** (ex. il4n : « Écrivez votre nom »). Pas un effet posé sur un modèle.
+3. **Même niveau de dessin jusqu'en bas.** (Bil's Hair : « le début est bien mais la suite trop simple ».)
+4. **5 à 7 sections, un seul libellé de bouton, l'essentiel en texte.** Offres dans une seule grille : dessin, ce qui est compris, prix.
+5. **Le plus important ou le nouveau se voit sans descendre**, sinon personne ne le voit.
+6. **Léger** : viser 2 Mo maximum, animations courtes, à l'arrivée à l'écran, coupées si le visiteur le demande.
+7. **Avant de livrer** : 320, 390, 768 et 1440 px, noms très longs, et une vraie demande envoyée ET reçue par mail. Enregistrée chez l'hébergeur ne suffit pas.
