@@ -50,7 +50,7 @@ Ne jamais utiliser `ctx.filter='blur'` par objet (rendu 7× plus lent) : utilise
 0. Écrire la narration avec les 7 règles « Pour que ça frappe » de `SCRIPTS.md`.
 1. `narration.json` dans le dossier de la vidéo : `[{"t":début,"max":fin au plus tard,"texte":"…"}]`, 25 à 35 mots, nombres en lettres, phrases orales.
 2. Générer **tout le texte d'une traite** : `/home/user/tts-env/bin/python moteur/voix-prises.py videos/NN-nom` (3 prises, en arrière-plan).
-3. `moteur/voix.py noter` : texte ≥ 0,98, puis la meilleure ressemblance et la vie la plus proche de la vraie voix.
+3. `moteur/voix.py noter` : texte ≥ 0,98 et « propre » (jamais une prise marquée PARASITE), puis la meilleure ressemblance et la vie la plus proche de la vraie voix.
 4. `moteur/voix.py caler` → `voix.wav` ; accélération ≤ ×1,05, sinon déplacer la phrase ou raccourcir.
 5. `rendre.cjs` mélange tout seul la voix (musique baissée dessous). `rendre.cjs … --son` refait seulement le son en quelques secondes.
 6. Vérifier la transcription du `final.mp4`. À la publication, rappeler à Ilan l'étiquette « contenu généré par IA ».

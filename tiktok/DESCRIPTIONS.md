@@ -10,7 +10,7 @@ Jamais le même texte sur les trois. Aucun chiffre ni résultat inventé, pas de
 Lundi. Jeudi. Dimanche.
 Elle avait fait son gâteau.
 
-Appelle. Tant qu'elle décroche. 🧡
+Rappelle-la. Tant qu'elle décroche. 🧡
 Qui tu rappelles ce soir ?
 
 #maman #famille #émotion #animation

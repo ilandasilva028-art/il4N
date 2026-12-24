@@ -14,8 +14,8 @@ Base « La batterie » : 2 grands bonshommes, un seul lieu, une idée. BLEU reme
 Format : **Choc** (image 0) · **Voix** ( / = nouvelle phrase, [silence] = moment fort) · **Fin écran** · **Question**
 
 **15 « Je te rappelle. »** (faite) · Choc : un lien casse.
-Voix : Sa mère n'appelle plus. / Lundi : je te rappelle. / Jeudi : je te rappelle. / Dimanche, elle avait fait son gâteau. / Depuis, plus rien. [silence, ça sonne] / Appelle. Tant qu'elle décroche.
-Fin : « Appelle. Tant qu'elle décroche. » · Qui tu rappelles ce soir ?
+Voix : Sa mère n'appelle plus. / Lundi, il dit : je te rappelle. / Jeudi, il dit : je te rappelle. / Dimanche, elle avait fait son gâteau. / Depuis, plus rien. [silence, ça sonne] / Rappelle-la. Tant qu'elle décroche.
+Fin : « Rappelle-la. Tant qu'elle décroche. » · Qui tu rappelles ce soir ?
 
 **16 « 0 sur 3. »** (faite) · Choc : les croix tombent.
 Voix : Il s'était fait une promesse. / Un an après, il doit s'expliquer. / Trois objectifs. Zéro réussi. [silence] / Il a oublié une ligne. / Les jours où il s'est relevé. / Tu n'as pas tout réussi. Tu as tenu.

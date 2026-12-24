@@ -57,5 +57,5 @@ dessine(t0){const X=E.X,acc=t0<HK,t=acc?lerp(8.03,9.5,t0/HK):t0,ch=S(seg(t,ALLO,
  J.forEach((j,i)=>b(j[0],i<2?J[i+1][0]-.02:SEUL,k=>{E.texte((4-nb)+(4-nb>1?' LIENS.':' LIEN.'),540,225,130*(1+.12*Math.max(0,Math.sin(Math.PI*seg(t0,CASSE[i],CASSE[i]+.3)))),'#ffcf7a',{k});E.texte(j[1],540,340,58,BLANC,{k,poids:700})}));
  b(SEUL+.15,APP,k=>E.texte('Depuis, plus rien.',540,235,100,BLANC,{k}));
  b(APP+.1,ALLO-.05,k=>E.ligne([['Il ne reste ',BLANC],['qu’un lien.','#ffcf7a']],540,235,92,{k}));
- b(15,99,k=>E.texte('Appelle.',540,225,150,BLANC,{k}));b(15.75,99,k=>E.texte('Tant qu’elle décroche.',540,360,84,'#ffb35c',{k}));b(16.4,99,k=>E.texte('Qui tu rappelles ce soir ?',540,470,56,BLANC,{poids:700,k}));
+ b(15,99,k=>E.texte('Rappelle-la.',540,225,150,BLANC,{k}));b(15.75,99,k=>E.texte('Tant qu’elle décroche.',540,360,84,'#ffb35c',{k}));b(16.4,99,k=>E.texte('Qui tu rappelles ce soir ?',540,470,56,BLANC,{poids:700,k}));
  E.signature();E.grain(t0)}}})();

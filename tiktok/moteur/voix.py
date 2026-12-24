@@ -19,6 +19,13 @@ def mots(f):
 cible=[(m,i) for i,p in enumerate(N) for m in nor(p['texte'])]
 def aligne(f):
     W=mots(f);sm=difflib.SequenceMatcher(None,[c[0] for c in cible],[w[0] for w in W],autojunk=False);return W,sm
+def parasites(f,W):  # sons forts là où aucun mot n'est reconnu (bafouillage du modèle)
+    y,_=librosa.load(f,sr=16000);h=160;e=np.array([np.sqrt((y[i:i+h]**2).mean()) for i in range(0,len(y)-h,h)]);s=np.percentile(e,90)*.12;r=[]
+    B=[0]+[t for w in W for t in(w[1],w[2])]+[len(y)/16000]
+    for a,b in zip(B[::2],B[1::2]):
+        z=e[int((a+.15)*100):int((b-.15)*100)]
+        if b-a>.6 and (z>s).sum()>25:r.append((round(a,1),round(b,1)))
+    return r
 if mode=='noter':
     from chatterbox.models.voice_encoder import VoiceEncoder
     import torch;from huggingface_hub import hf_hub_download
@@ -29,7 +36,7 @@ if mode=='noter':
     ref=f'{RAC}/voix/ref22.wav';er=emb(ref);print('vraie voix : %.0f Hz, vie %.1f demi-tons'%f0(ref))
     for f in prises:
         W,sm=aligne(f);e=emb(f);sim=float(np.dot(e,er)/np.linalg.norm(e)/np.linalg.norm(er));h,v=f0(f)
-        print(f"{os.path.basename(f)} | texte {sm.ratio():.2f} | ressemblance {sim:.2f} | {h:.0f} Hz, vie {v:.1f} | {W[-1][2]:.1f} s | {' '.join(w[0] for w in W)}",flush=True)
+        print(f"{os.path.basename(f)} | texte {sm.ratio():.2f} | ressemblance {sim:.2f} | {h:.0f} Hz, vie {v:.1f} | {W[-1][2]:.1f} s | {'PARASITE '+str(parasites(f,W)) if parasites(f,W) else 'propre'} | {' '.join(w[0] for w in W)}",flush=True)
 else:
     W,sm=aligne(prises[0]);y,_=librosa.load(prises[0],sr=SR);B=[[] for _ in N]
     for a,b,n in sm.get_matching_blocks():
@@ -40,7 +47,7 @@ else:
         i,j=int(a*SR),max(int(b*SR),int(a*SR)+h);return i+int(np.argmin(en[i:j]))
     bords=[0]+[coupe(B[i][-1][2]-.12,B[i+1][0][1]+.12) for i in range(len(N)-1)]+[len(y)]
     for i,p in enumerate(N):
-        s=y[bords[i]:bords[i+1]];e=en[bords[i]:bords[i+1]];on=np.where(e>seuil)[0];s=s[max(0,on[0]-int(.03*SR)):on[-1]+int(.09*SR)].copy()
+        s=y[bords[i]:bords[i+1]];e=en[bords[i]:bords[i+1]];on=np.where(e>seuil)[0];fin=min(on[-1]+int(.09*SR),max(0,int((B[i][-1][2]+.3)*SR)-bords[i]));deb=max(0,on[0]-int(.03*SR),int((B[i][0][1]-.45)*SR)-bords[i]);s=s[deb:fin].copy()
         place=p['max']-p['t'];tp=max(1,len(s)/SR/place)
         if tp>1.01:
             a,b=tempfile.mktemp('.wav'),tempfile.mktemp('.wav');sf.write(a,s,SR);subprocess.run(['ffmpeg','-v','error','-y','-i',a,'-af',f'atempo={min(tp,1.05):.4f}',b],check=True);s=sf.read(b,dtype='float32')[0]
