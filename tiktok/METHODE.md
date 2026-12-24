@@ -3,7 +3,7 @@
 **Promesse (23/12/2026) : « Ce que tu vis sans jamais le dire, en 15 secondes. »** Bonshommes animés, en français, sans voix. Deux personnages à nous : **BLEU** et **ORANGE** (avec des yeux).
 Public : ceux qui donnent beaucoup, portent beaucoup et n'en parlent pas. Test avant de fabriquer : **« à qui on l'enverrait ? »** Pas de réponse claire = on change d'idée.
 
-**La série : L'IMMEUBLE (validée par Ilan le 24/12).** Toutes les nouvelles histoires se passent dans le même immeuble : « Derrière chaque fenêtre, quelqu'un ne dit rien. » Décor commun : `moteur/immeuble.js` (`window.I`). Chaque épisode : une fenêtre s'allume → on entre → on comprend pourquoi l'habitant est comme ça → sa fenêtre reste allumée les épisodes suivants (4e : allumée depuis l'épisode 1) → « Quelle fenêtre on ouvre demain ? » avec les étages. Le chat noir est caché dans chaque épisode. Habitants : 1er les fêtards · 2e celui des séries · 3e la dormeuse · 4e l'ancien coureur (rouge, a retrouvé sa couleur) · 5e vide, avec le chat · 6e la voisine qui encourage. Bleu attend au rez-de-chaussée, Orange monte.
+**La base à garder (Ilan, 24/12) : la série « L'immeuble » est refusée (« nul, repars sur la base de départ mais améliorée »).** Donc : 2 grands bonshommes (T ≥ 450), une seule idée, un seul lieu, pas d'histoire à épisodes. Améliorer par l'accroche, les phrases du quotidien dans des bulles, la lumière et les expressions, pas en ajoutant des personnages ou des décors. Modèle : 04 La batterie V2.
 
 Test en cours sur 10 vidéos, une seule niche mais deux séries :
 - **A · Les silencieux** (amitié, famille, amour, fatigue) : question « Écris son prénom » / « Envoie-la-lui ».
@@ -34,7 +34,7 @@ Ce sont des corrélations, pas des preuves : on teste, on mesure.
 8. Une vidéo qui dépasse 5× la médiane du compte → sa « Partie 2 » dans les 48 h.
 
 9. **Accroche (demande d'Ilan, 24/12)** : ouvrir sur le moment le plus injuste ou le plus fort (≈1,5 s, une phrase courte et concrète), puis rembobiner au début. Ne pas dévoiler la fin.
-10. **Un monde vivant** : décors qui racontent (voisins, objets qui s'accumulent, lumières), un détail à revoir une 2e fois, et une fin qui donne une 2e chance.
+10. **Un détail qui raconte** (lampe qui baisse avec la batterie, objet qui change), pas une foule de détails.
 
 ## Fabriquer
 `tiktok/videos/NN-nom/scene.js` (partir de la plus proche), puis depuis `tiktok/moteur/`, avec `NODE_PATH=$(npm root -g)` :
