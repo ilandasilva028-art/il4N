@@ -15,8 +15,8 @@ Basé sur une recherche web. **Les chiffres viennent surtout de blogs d'éditeur
 | Objection : être d'accord, poser **une question**, proposer **un petit pas**. | Voir la table d'objections ci-dessous. |
 | Instagram : ne pas vendre dans le premier message, 2 à 4 phrases, un détail réel, une question facile, pas de lien. | Voir le DM ci-dessous. |
 
-## Cadre légal (à vérifier sur cnil.fr)
-- Prospection **B2B par mail ou téléphone** : généralement possible sans consentement préalable (intérêt légitime), **si l'offre concerne l'activité du professionnel**, s'il est informé, et s'il peut **refuser simplement à chaque message**. Les sources divergent sur le téléphone, mais convergent sur : l'opt-in de 2026 vise les **particuliers**, pas les professionnels.
+## Cadre légal (à jour dans `docs/PROSPECTION.md`)
+- Prospection **B2B par mail ou téléphone** : généralement possible sans consentement préalable (intérêt légitime), **si l'offre concerne l'activité du professionnel**, s'il est informé, et s'il peut **refuser simplement à chaque message**. L'opt-in de 2026 vise les **particuliers**, pas les professionnels.
 - Dans chaque mail : la phrase « stop ». Un « stop » = on ne recontacte plus, et tu le notes.
 - Ne garde que : nom de l'entreprise, contact professionnel public, date, statut.
 
@@ -25,7 +25,7 @@ Basé sur une recherche web. **Les chiffres viennent surtout de blogs d'éditeur
 **J0 : mail de base** (déjà dans les brouillons)
 > Bonjour,
 > Je suis Ilan, graphiste à Sarrians. [ligne vraie sur eux]
-> Je refais des sites qui donnent envie de commander et qui se trouvent mieux sur Google.
+> Je refais des sites qui donnent envie de commander et qui sont pensés pour être mieux trouvés sur Google.
 > Je peux vous envoyer une maquette gratuite de votre site, sans engagement ? Un simple « oui » suffit.
 
 **J+3 : un exemple concret** (objet : « Un exemple pour [Nom] »)
@@ -43,7 +43,7 @@ Basé sur une recherche web. **Les chiffres viennent surtout de blogs d'éditeur
 > Bonjour, c'est Ilan, graphiste à Sarrians. Je vous appelle à cause de **[détail vrai]**. Je peux avoir 30 secondes pour vous expliquer ?
 
 **Si oui, 3 phrases maximum :**
-> J'ai vu que **[défaut / détail]**. Je refais des sites qui donnent envie de commander et qui se trouvent mieux sur Google. Je peux vous envoyer une maquette gratuite, sans engagement ?
+> J'ai vu que **[défaut / détail]**. Je refais des sites qui donnent envie de commander et qui sont pensés pour être mieux trouvés sur Google. Je peux vous envoyer une maquette gratuite, sans engagement ?
 
 **Objections : être d'accord → une question → un petit pas**
 

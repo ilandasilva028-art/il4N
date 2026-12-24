@@ -34,7 +34,7 @@ Sans preuve vue (0 sur le premier critère), le maximum est 7 : **la preuve est 
 | 4 | **Chambre de métiers (CMA 84) et CCI** | Annuaire des artisans et nouvelles immatriculations | Artisans du bâtiment et métiers d'art |
 | 5 | **Écho du Mardi, mairies, marchés de Noël** | Annonces d'ouverture, exposants | Commerçants en pleine saison |
 
-**Pour que Claude fasse la source n°1 automatiquement :** l'API `recherche-entreprises.api.gouv.fr` est dans les hôtes autorisés de l'environnement, mais elle a refusé la connexion dans cette session (« connection reset »). À retester dans une nouvelle session.
+**Source n°1 automatisée (24/12/2026) :** `python3 outils/nouveaux_pros.py`, résultat dans `reports/nouveaux-pros.csv`. Ouvre chaque nom sur Google Maps, puis remplis site, téléphone et note : relancer le script garde ce que tu as rempli.
 
 ## À écarter tout de suite
 Franchises et chaînes, entreprises radiées, sites récents bien faits, entreprises déjà contactées, prospects qui ont dit « stop », commerces fermés l'hiver.

@@ -24,11 +24,11 @@ Choisis **un secteur** par semaine (ex. S1 : bâtiment, S2 : restaurants, S3 : a
 ### 2. Séquence multicanal sur 12 jours (pour les prospects note 4 et 5)
 | Jour | Action |
 |---|---|
-| J0 | Mail court (base v4, 1 ligne perso vraie) |
-| J+2 | Mail 2 : 1 constat gratuit (« mini-constat ») |
-| J+3 | **Appel** (après le 2e mail), script « raison + 30 secondes » |
-| J+7 | Message court (DM ou SMS pro) : une question |
-| J+12 | Dernier message de clôture, puis stop |
+| J0 | Mail court, 1 ligne vraie |
+| J+3 | **Appel** (ou exemple par mail si pas de numéro) |
+| J+7 | Une question |
+| J+12 | Dernier message, puis stop |
+
 Chaque contact sans réponse = on passe au suivant. Un « stop » = jamais plus.
 
 ### 3. Audit personnalisé (le mini-constat)
