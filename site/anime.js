@@ -48,9 +48,9 @@ new IntersectionObserver((v,o)=>v.forEach(e=>{if(e.isIntersecting){rue.classList
 /* ---------- 4. La feuille suit la main : elle s'incline, les papiers se décollent */
 if(matchMedia('(hover:hover) and (pointer:fine)').matches){
  const zone=un('.accueil');
- zone.addEventListener('pointermove',e=>{const r=sheet.getBoundingClientRect(),x=borne((e.clientX-r.left)/r.width-.5,-.9,.9),y=borne((e.clientY-r.top)/r.height-.5,-.9,.9),k=borne(1-(scrollY-vols[0].s0)/160);sheet.style.setProperty('--px',x*k);sheet.style.setProperty('--py',y*k)});
+ zone.addEventListener('pointermove',e=>{const r=sheet.getBoundingClientRect(),x=borne((e.clientX-r.left)/r.width-.5,-.9,.9),y=borne((e.clientY-r.top)/r.height-.5,-.9,.9),k=borne(1-(scrollY-(vols[0]?vols[0].s0:200))/160);sheet.style.setProperty('--px',x*k);sheet.style.setProperty('--py',y*k)});
  const plat=()=>{sheet.style.setProperty('--px',0);sheet.style.setProperty('--py',0)};
- zone.addEventListener('pointerleave',plat);addEventListener('scroll',()=>{if(scrollY>vols[0].s0+40)plat()},{passive:true});
+ zone.addEventListener('pointerleave',plat);addEventListener('scroll',()=>{if(scrollY>(vols[0]?vols[0].s0:200)+40)plat()},{passive:true});
 }
 
 /* ---------- L'affiche géante a de la profondeur : le dessin et les lettres glissent à des vitesses différentes */
