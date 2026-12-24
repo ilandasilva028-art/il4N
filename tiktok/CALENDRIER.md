@@ -21,7 +21,7 @@ Réserve (moins personnel, à retravailler) : 06 La file d'attente · 07 Le verr
 **02** · Six bûches chacun. Un seul a encore chaud au matin. Bleu ou orange ? 👇 #motivation #discipline #mentalité #pourtoi
 **03** · Tu n'es pas fatigué, tu portes trop. Tu poses quoi en premier ? Un mot en commentaire 👇 #mentalité #émotion #confianceensoi #pourtoi
 **05** · Il a abrité tout le monde. Personne n'a vu qu'il était trempé. Qui s'est déjà mouillé pour toi ? Envoie-lui 👇 #amitié #émotion #famille #pourtoi
-**08** · Il attend que ça remarche. L'autre est déjà au 3e. T'es bleu ou orange ? 👇 #discipline #motivation #mentalité #pourtoi
+**08** · Tu as vu l'excuse à chaque étage ? Laquelle t'arrête le plus ? Bleu ou orange 👇 #discipline #motivation #mentalité #pourtoi
 
 # Résultats (à remplir à J+2)
 | Vidéo | Série | Vues | % vue en entier | Durée moyenne | Partages | Commentaires | Leçon |

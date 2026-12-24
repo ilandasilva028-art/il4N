@@ -31,6 +31,9 @@ Ce sont des corrélations, pas des preuves : on teste, on mesure.
 7. On reprend la **mécanique**, jamais l'idée, le dessin, le texte ou le nom d'un autre. Pas de statistique inventée, pas de sujet santé/suicide.
 8. Une vidéo qui dépasse 5× la médiane du compte → sa « Partie 2 » dans les 48 h.
 
+9. **Accroche (demande d'Ilan, 24/12)** : ouvrir sur le moment le plus injuste ou le plus fort (≈1,5 s, une phrase courte et concrète), puis rembobiner au début. Ne pas dévoiler la fin.
+10. **Un monde vivant** : décors qui racontent (voisins, objets qui s'accumulent, lumières), un détail à revoir une 2e fois, et une fin qui donne une 2e chance.
+
 ## Fabriquer
 `tiktok/videos/NN-nom/scene.js` (partir de la plus proche), puis depuis `tiktok/moteur/`, avec `NODE_PATH=$(npm root -g)` :
 - `node rendre.cjs ../videos/NN-nom --planche` → 15 images à regarder (4 s) ;
