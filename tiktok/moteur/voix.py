@@ -1,8 +1,9 @@
 """Voix off (clone de la voix d'Ilan, avec son accord, réservée à ses vidéos). 0 €, tout en local.
 Lancer avec /home/user/tts-env/bin/python :
   voix.py noter  <dossier-video> prise1.wav ...   → fidélité au texte, ressemblance avec sa vraie voix, vie de l'intonation
-  voix.py caler  <dossier-video> prise.wav        → <dossier-video>/voix.wav (chaque phrase à son temps)
-<dossier-video>/narration.json = [{"t":0.1,"max":1.6,"texte":"…"}, …] ; max = temps de fin à ne pas dépasser."""
+  voix.py caler  <dossier-video> prise1.wav …     → <dossier-video>/voix.wav (chaque phrase à son temps)
+<dossier-video>/narration.json = [{"t":0.1,"max":1.6,"texte":"…"}, …] ; max = temps de fin à ne pas dépasser ;
+"coupe":1.42 (facultatif) = durée maximum gardée, pour enlever un bout de mot en trop."""
 import sys,json,re,os,subprocess,tempfile,unicodedata,difflib,numpy as np,soundfile as sf,librosa
 SR=48000;RAC=os.path.abspath(os.path.join(os.path.dirname(__file__),'../..'))
 mode,dos,prises=sys.argv[1],sys.argv[2],sys.argv[3:]
@@ -38,22 +39,31 @@ if mode=='noter':
         W,sm=aligne(f);e=emb(f);sim=float(np.dot(e,er)/np.linalg.norm(e)/np.linalg.norm(er));h,v=f0(f)
         print(f"{os.path.basename(f)} | texte {sm.ratio():.2f} | ressemblance {sim:.2f} | {h:.0f} Hz, vie {v:.1f} | {W[-1][2]:.1f} s | {'PARASITE '+str(parasites(f,W)) if parasites(f,W) else 'propre'} | {' '.join(w[0] for w in W)}",flush=True)
 else:
-    W,sm=aligne(prises[0]);y,_=librosa.load(prises[0],sr=SR);B=[[] for _ in N]
-    for a,b,n in sm.get_matching_blocks():
-        for k in range(n):B[cible[a+k][1]].append(W[b+k])
+    # plusieurs prises possibles (même voix) : chaque phrase est réécoutée SEULE, la mieux comprise et la mieux placée gagne
     D=json.load(open(f'{dos}/film.json'))['duree'] if os.path.exists(f'{dos}/film.json') else max(p['max'] for p in N)+1
-    out=np.zeros(int(D*SR)+SR,np.float32);h=480;en=np.sqrt(np.convolve(y**2,np.ones(h)/h,'same'));seuil=en.max()*.025
-    def coupe(a,b):  # point le plus silencieux entre deux phrases
-        i,j=int(a*SR),max(int(b*SR),int(a*SR)+h);return i+int(np.argmin(en[i:j]))
-    bords=[0]+[coupe(B[i][-1][2]-.12,B[i+1][0][1]+.12) for i in range(len(N)-1)]+[len(y)]
+    out=np.zeros(int(D*SR)+SR,np.float32);h=480;C=[[] for _ in N]
+    for f in prises:
+        W,sm=aligne(f);y,_=librosa.load(f,sr=SR);B=[[] for _ in N]
+        for a,b,n in sm.get_matching_blocks():
+            for k in range(n):B[cible[a+k][1]].append(W[b+k])
+        en=np.sqrt(np.convolve(y**2,np.ones(h)/h,'same'));seuil=np.percentile(en,95)*.06
+        for i,p in enumerate(N):
+            if not B[i]:continue
+            av=max([w[2] for w in W if w[2]<=B[i][0][1]+.01] or [0]);ap=min([w[1] for w in W if w[1]>=B[i][-1][1]+.05] or [len(y)/SR])
+            lo=int(max(av,B[i][0][1]-.35)*SR);hi=int(min(ap+.05,len(y)/SR)*SR);on=np.where(en[lo:hi]>seuil)[0]
+            if not len(on):continue
+            deb=lo+on[0]-int(.03*SR);x=int((B[i][-1][1]+.12)*SR)  # fin = premier vrai silence après le dernier mot
+            while x<hi and (en[x:x+int(.13*SR)]>seuil).any():x+=h//2
+            g=y[max(0,deb):min(x+int(.07*SR),len(y))].copy();g=g[:int(p.get('coupe',99)*SR)];s,_=asr.transcribe(librosa.resample(np.pad(g,int(.4*SR)),orig_sr=SR,target_sr=16000),language='fr');t=nor(' '.join(q.text for q in s))
+            r=difflib.SequenceMatcher(None,''.join(nor(p['texte'])),''.join(t)).ratio();tp=max(1,len(g)/SR/(p['max']-p['t']))
+            C[i].append((r-max(0,tp-1.05),r,tp,os.path.basename(f),g,' '.join(t)))
     for i,p in enumerate(N):
-        s=y[bords[i]:bords[i+1]];e=en[bords[i]:bords[i+1]];on=np.where(e>seuil)[0];fin=min(on[-1]+int(.09*SR),max(0,int((B[i][-1][2]+.3)*SR)-bords[i]));deb=max(0,on[0]-int(.03*SR),int((B[i][0][1]-.45)*SR)-bords[i]);s=s[deb:fin].copy()
-        place=p['max']-p['t'];tp=max(1,len(s)/SR/place)
+        _,ok,tp,nom,s,t=max(C[i],key=lambda c:c[0])
         if tp>1.01:
             a,b=tempfile.mktemp('.wav'),tempfile.mktemp('.wav');sf.write(a,s,SR);subprocess.run(['ffmpeg','-v','error','-y','-i',a,'-af',f'atempo={min(tp,1.05):.4f}',b],check=True);s=sf.read(b,dtype='float32')[0]
         n=int(.012*SR);s[:n]*=np.linspace(0,1,n);s[-3*n:]*=np.linspace(1,0,3*n)
         r=np.sqrt((s[np.abs(s)>.01]**2).mean());s*=.12/r;k=int(p['t']*SR);out[k:k+len(s)]+=s[:len(out)-k]
-        print(f"{p['t']:5.2f} → {p['t']+len(s)/SR:5.2f} (max {p['max']}) ×{tp:.2f}{'  TROP LONG' if tp>1.05 else ''}  {p['texte']}")
+        print(f"{p['t']:5.2f} → {p['t']+len(s)/SR:5.2f} (max {p['max']}) ×{tp:.2f}{'  TROP LONG' if tp>1.05 else ''}  {p['texte']}  [{nom} compris {ok:.2f} : {t}]  "+' '.join(f'{c[3]}={c[1]:.2f}/×{c[2]:.2f}' for c in C[i]),flush=True)
     t=tempfile.mktemp('.wav');sf.write(t,out[:int(D*SR)],SR)
     # micro proche, naturel : grave nettoyé, présence légère, compression douce, sifflantes adoucies
     subprocess.run(['ffmpeg','-v','error','-y','-i',t,'-af','highpass=f=80,equalizer=f=250:t=q:w=1:g=-2,equalizer=f=3500:t=q:w=1.2:g=2,deesser=i=0.25,acompressor=threshold=-21dB:ratio=2.5:attack=8:release=120:makeup=2,alimiter=limit=0.85','-ar',str(SR),'-ac','1',f'{dos}/voix.wav'],check=True)
