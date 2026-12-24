@@ -1,2 +1,3 @@
-export const V = [[0.1,1.5],[1.8,3.2],[3.5,4.3],[4.6,6.2],[6.5,7.7],[8,9],[9.2,10.2],[10.5,11.6],[12,15]];
-export const MOTS = [["demandez",13.9]];
+// écrit par docs/voix_montage.py : [début, fin] de chaque phrase, en secondes
+export const V = [[0.1, 1.13], [1.39, 2.71], [2.97, 3.85], [4.11, 5.23], [5.49, 6.65], [6.91, 7.71], [7.97, 8.66], [8.92, 10.0], [10.36, 13.0]];
+export const MOTS = [["votre", 0.1], ["arbre", 0.38], ["touche", 0.54], ["le", 0.8], ["toit", 0.88], ["et", 1.52], ["la", 1.58], ["haie", 1.82], ["part", 2.0], ["chez", 2.18], ["le", 2.36], ["voisin", 2.44], ["allez", 2.97], ["on", 3.48], ["taille", 3.56], ["les", 4.16], ["branches", 4.24], ["une", 4.76], ["par", 4.88], ["une", 5.04], ["la", 5.49], ["haie", 5.68], ["bien", 6.12], ["droite", 6.32], ["un", 6.91], ["coup", 7.04], ["de", 7.18], ["tondeuse", 7.24], ["et", 8.0], ["on", 8.06], ["ramasse", 8.16], ["tout", 8.44], ["regardez-moi", 8.92], ["ce", 9.44], ["jardin", 9.64], ["un", 10.36], ["arbre", 10.52], ["une", 11.04], ["haie", 11.26], ["à", 11.48], ["tailler", 11.62], ["demandez", 12.18], ["votre", 12.48], ["devis", 12.675]];

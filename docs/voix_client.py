@@ -44,8 +44,8 @@ for (a, b), l in zip(V, L):
         while k > 1 and len(' '.join(toks[i:i + k])) > 23: k -= 1
         while k > 1 and i + k < len(toks) and (nu(toks[i + k - 1]) in SEC or toks[i + k - 1].endswith("’")): k -= 1
         for q in range(1, k):
-            if re.search(r'[,.:]$', toks[i + q - 1]): k = q; break
-        if len(toks) - i - k == 1 and k > 1 and not re.search(r'[,.:]$', toks[i + k - 1]) and len(' '.join(toks[i:])) > 23: k -= 1
+            if re.search(r'[,.:?!]$', toks[i + q - 1]): k = q; break
+        if len(toks) - i - k == 1 and k > 1 and not re.search(r'[,.:?!]$', toks[i + k - 1]) and len(' '.join(toks[i:])) > 23: k -= 1
         g.append(range(i, i + k)); i += k
     for r in g: SUBS.append({'t0': round(pos[r[0]] - .05, 3), 't1': round(b + .15, 3), 'words': [{'w': re.sub(r'[,.:]$', '', toks[i].replace('*', '')), 'key': '*' in toks[i], 'a': round(pos[i] - .03, 3)} for i in r]})
     MOTS += [[t.replace('*', '').lower().strip(' ,.!?\u202f'), p] for t, p in zip(toks, pos)]
