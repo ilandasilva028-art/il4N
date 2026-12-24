@@ -37,6 +37,13 @@ export function vol(plans, t) {
   if (i) { const d = plans[i].d, k = E.inOutCubic(prog(t, plans[i].t - d * 0.45, plans[i].t + d * 0.55)); if (k < 1) { const p = plein(plans[i - 1].f(t)); for (const n of ['a', 'r', 'y', 'z', 'fov']) c[n] = lerp(p[n], c[n], k); c.c.lerpVectors(p.c, c.c, k); } }
   const m = X.cam; m.position.set(Math.sin(c.a) * c.r, c.y, Math.cos(c.a) * c.r); m.fov = c.fov; m.up.set(0, 1, 0); m.lookAt(c.c); m.rotateZ(c.z); m.updateProjectionMatrix(); m.updateMatrixWorld(); return c;
 }
+// variante libre : f(t) → {p position, c point regardé, z roulis, fov} ; pour suivre un objet qui se déplace
+export function travel(plans, t) {
+  let i = 0; while (i + 1 < plans.length && t >= plans[i + 1].t - plans[i + 1].d * 0.45) i++;
+  const plein = (q) => ({ z: 0, fov: 50, ...q, p: q.p.clone(), c: q.c.clone() }), c = plein(plans[i].f(t));
+  if (i) { const d = plans[i].d, k = E.inOutCubic(prog(t, plans[i].t - d * 0.45, plans[i].t + d * 0.55)); if (k < 1) { const p = plein(plans[i - 1].f(t)); c.z = lerp(p.z, c.z, k); c.fov = lerp(p.fov, c.fov, k); c.c.lerpVectors(p.c, c.c, k); c.p.lerpVectors(p.p, c.p, k); } }
+  const m = X.cam; m.position.copy(c.p); m.fov = c.fov; m.up.set(0, 1, 0); m.lookAt(c.c); m.rotateZ(c.z); m.updateProjectionMatrix(); m.updateMatrixWorld(); return c;
+}
 export const flou = (plans, extra = []) => (t) => (plans.some((p) => p.t > 0 && Math.abs(t - p.t) < p.d * 0.6) || extra.some((x) => Math.abs(t - x) < 0.2) ? 5 : 2);
 
 // titres en relief accrochés à la caméra ; pose(k entrée 0→1, s sortie 0→1, t, i) est propre à chaque film
