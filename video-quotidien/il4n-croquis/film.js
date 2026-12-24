@@ -23,10 +23,10 @@ function pencil(ctx, x, y, a = 1) {
   ctx.fillStyle = C.craie; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(-9, -26); ctx.lineTo(9, -26); ctx.closePath(); ctx.fill(); ctx.save(); ctx.translate(9, -330); ctx.rotate(-Math.PI / 2); text(ctx, 'il4n.', 0, 0, font(34, 900, TI), C.encre, 'center', -2); ctx.restore(); ctx.restore();
 }
 // ---- textes
-function up(ctx, str, x, y, size, col, u, u0, { fam = TI, w = 900, track, d = 0.8, out, align = 'left' } = {}) { const k = E.outQuint(prog(u, u0, u0 + d)), o = out ? E.inCubic(prog(u, out, out + 0.45)) : 0; if (k <= 0 || o >= 1) return; ctx.save(); ctx.beginPath(); ctx.rect(0, y - size * 1.05, W, size * 1.4); ctx.clip(); ctx.globalAlpha = 1 - o; text(ctx, str, x, y + (1 - k) * size * 1.3 - o * 30, font(size, w, fam), col, align, track ?? (fam === TI ? -size * 0.045 : 0)); ctx.restore(); }
-function hand(ctx, str, x, y, size, u, u0, u1, col = C.craie) { const k = prog(u, u0, u0 + 0.9), o = u1 ? prog(u, u1, u1 + 0.35) : 0; if (k <= 0 || o >= 1) return; ctx.save(); ctx.font = font(size, 400, MA); const w = ctx.measureText(str).width; ctx.beginPath(); ctx.rect(x - 20, y - size * 1.1, (w + 50) * k, size * 1.6); ctx.clip(); ctx.globalAlpha = 1 - o; text(ctx, str, x, y, font(size, 400, MA), col); ctx.restore(); }
+function up(ctx, str, x, y, size, col, u, u0, { fam = TI, w = 900, track, d = 0.8, out, align = 'left' } = {}) { if (x === X0) { x = 540; align = 'center'; } const k = E.outQuint(prog(u, u0, u0 + d)), o = out ? E.inCubic(prog(u, out, out + 0.45)) : 0; if (k <= 0 || o >= 1) return; ctx.save(); ctx.beginPath(); ctx.rect(0, y - size * 1.05, W, size * 1.4); ctx.clip(); ctx.globalAlpha = 1 - o; text(ctx, str, x, y + (1 - k) * size * 1.3 - o * 30, font(size, w, fam), col, align, track ?? (fam === TI ? -size * 0.045 : 0)); ctx.restore(); }
+function hand(ctx, str, x, y, size, u, u0, u1, col = C.craie) { const k = prog(u, u0, u0 + 0.9), o = u1 ? prog(u, u1, u1 + 0.35) : 0; if (k <= 0 || o >= 1) return; ctx.save(); ctx.font = font(size, 400, MA); const w = ctx.measureText(str).width; if (x === X0) x = 540 - w / 2; ctx.beginPath(); ctx.rect(x - 20, y - size * 1.1, (w + 50) * k, size * 1.6); ctx.clip(); ctx.globalAlpha = 1 - o; text(ctx, str, x, y, font(size, 400, MA), col); ctx.restore(); }
 function shade(ctx, y0, y1, a0, a1) { const g = ctx.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, `rgba(17,16,24,${a0})`); g.addColorStop(1, `rgba(17,16,24,${a1})`); ctx.fillStyle = g; ctx.fillRect(0, Math.min(y0, y1), W, Math.abs(y1 - y0)); }
-function pill(ctx, X0, Y0, a = 1) { ctx.save(); ctx.globalAlpha = a; ctx.font = font(30, 600, S); const s = 'Exemple · commerce imaginaire', w = ctx.measureText(s).width; rrect(ctx, X0, Y0, w + 44, 58, 29); ctx.fillStyle = 'rgba(17,16,24,.82)'; ctx.fill(); text(ctx, s, X0 + 22, Y0 + 40, font(30, 600, S), C.creme); ctx.restore(); }
+function pill(ctx, X0, Y0, a = 1) { ctx.save(); ctx.globalAlpha = a; ctx.font = font(30, 600, S); const s = 'Exemple · commerce imaginaire', w = ctx.measureText(s).width; X0 = 540 - (w + 44) / 2; rrect(ctx, X0, Y0, w + 44, 58, 29); ctx.fillStyle = 'rgba(17,16,24,.82)'; ctx.fill(); text(ctx, s, X0 + 22, Y0 + 40, font(30, 600, S), C.creme); ctx.restore(); }
 function cam(ctx, s, px, py, fn) { ctx.save(); ctx.translate(px, py); ctx.scale(s, s); ctx.translate(-px, -py); fn(); ctx.restore(); }
 const pic = (ctx, im) => { ctx.imageSmoothingQuality = 'high'; ctx.drawImage(im, 0, 0, W, H); };
 // ---- la boutique : avant, croquis, après
@@ -38,31 +38,31 @@ function boutique(ctx, u, I) {
       if (r < 1) { ctx.globalCompositeOperation = 'lighter'; const x = lerp(-420, W + 420, r), q = ctx.createLinearGradient(x - 200, 0, x + 120, 90); q.addColorStop(0, 'rgba(255,205,130,0)'); q.addColorStop(0.6, 'rgba(255,205,130,.5)'); q.addColorStop(1, 'rgba(255,205,130,0)'); ctx.fillStyle = q; ctx.fillRect(0, 0, W, H); ctx.globalCompositeOperation = 'source-over'; } }
     if (u > TL.b && u < TL.c) { const [x, y] = tip(B, u), i = E.outCubic(prog(u, TL.b, 5.7)), o = E.inCubic(prog(u, 12.35, 12.95)); pencil(ctx, x + (1 - i) * 700 + o * 800, y - (1 - i) * 500 - o * 500); }
   });
-  text(ctx, 'Votre travail est bon.', X0, 262, font(84, 900, TI), `rgba(23,19,29,${1 - prog(u, TL.b - 0.35, TL.b)})`, 'left', -3.8);
+  text(ctx, 'Votre travail est bon.', 540, 262, font(84, 900, TI), `rgba(23,19,29,${1 - prog(u, TL.b - 0.35, TL.b)})`, 'center', -3.8);
   up(ctx, 'Votre vitrine', X0, 374, 104, C.encre, u, 0.7, { out: TL.b - 0.35 }); up(ctx, 'ne le dit pas.', X0, 482, 104, C.encre, u, 0.95, { out: TL.b - 0.35 });
   hand(ctx, 'Alors je prends', X0, 350, 142, u, TL.b + 0.3, TL.c - 0.5); hand(ctx, 'mon crayon.', X0, 482, 142, u, TL.b + 1.0, TL.c - 0.5);
   up(ctx, 'Là, on a envie', X0, 350, 112, C.encre, u, TL.c + 0.6); up(ctx, 'd’entrer.', X0, 468, 112, C.encre, u, TL.c + 0.85);
 }
-function prix(ctx, nom, p, u, a) { up(ctx, nom, X0, 372, 118, C.creme, u, a + 0.05, { d: 0.6 }); const z = springU(u, a + 0.45, SPRING.snappy); if (z > 0.01) { ctx.save(); ctx.translate(904, 372); ctx.scale(z, z); text(ctx, p, 0, 0, font(150, 900, TI), C.or, 'right', -7); ctx.restore(); } }
+function prix(ctx, nom, p, u, a) { up(ctx, nom, X0, 262, 118, C.creme, u, a + 0.05, { d: 0.6 }); const z = springU(u, a + 0.45, SPRING.snappy); if (z > 0.01) { ctx.save(); ctx.translate(540, 412); ctx.scale(z, z); text(ctx, p, 0, 0, font(150, 900, TI), C.or, 'center', -7); ctx.restore(); } }
 function gros(ctx, u, a, b, im, nom, p, m) { const q = prog(u, a, b), k = E.outQuint(prog(u, a, a + 0.8)); cam(ctx, lerp(1.13, 1.06, k) + 0.05 * q, m[0], m[1], () => { ctx.translate(0, 44); pic(ctx, im); }); shade(ctx, 0, 760, 0.9, 0); prix(ctx, nom, p, u, a); }
 function table(ctx, u, I) {
   const r = E.inOutCubic(prog(u, TL.e2 - 0.1, TL.e2 + 0.7)), z = lerp(1.09, 1.0, E.outCubic(prog(u, TL.e, TL.f)));
   cam(ctx, z, 480, 900, () => { pic(ctx, I.vide); ctx.fillStyle = `rgba(17,16,24,${0.4 * E.outCubic(prog(u, TL.e, TL.e + 0.4))})`; ctx.fillRect(-60, -60, W + 120, H + 120); B2.forEach((b) => draw1(ctx, EL[b[0]], kk(b, u), b[3]));
     if (r > 0) { ctx.globalAlpha = r; pic(ctx, I.table); ctx.globalAlpha = 1; } if (u < TL.e2 + 0.5) { const [x, y] = tip(B2, u), o = E.inCubic(prog(u, 25.05, 25.6)); pencil(ctx, x + o * 800, y - o * 500); } });
   shade(ctx, 0, 620, 0.8, 0); hand(ctx, 'Et en ligne aussi.', X0, 340, 132, u, TL.e + 0.15, TL.e2 - 0.15);
-  up(ctx, 'Site internet', X0, 280, 96, C.creme, u, TL.e2 + 0.25); up(ctx, 'Carte de visite', X0, 384, 72, C.creme, u, TL.e2 + 0.7); const z2 = springU(u, TL.e2 + 1.0, SPRING.snappy); if (z2 > 0.01) { ctx.save(); ctx.translate(900, 386); ctx.scale(z2, z2); text(ctx, '25 €', 0, 0, font(96, 900, TI), C.or, 'right', -4); ctx.restore(); }
+  up(ctx, 'Site internet', X0, 236, 96, C.creme, u, TL.e2 + 0.25); up(ctx, 'Carte de visite', X0, 332, 72, C.creme, u, TL.e2 + 0.7); const z2 = springU(u, TL.e2 + 1.0, SPRING.snappy); if (z2 > 0.01) { ctx.save(); ctx.translate(540, 440); ctx.scale(z2, z2); text(ctx, '25 €', 0, 0, font(96, 900, TI), C.or, 'center', -4); ctx.restore(); }
 }
 function fin(ctx, u, I) {
   const a = TL.f; cam(ctx, 1.25 + 0.03 * prog(u, a, 34), 540, 700, () => { ctx.filter = 'blur(26px)'; pic(ctx, I.apres); ctx.filter = 'none'; }); ctx.fillStyle = 'rgba(17,16,24,.88)'; ctx.fillRect(0, 0, W, H);
-  ctx.save(); ctx.font = font(300, 900, TI); ctx.textAlign = 'left'; ctx.letterSpacing = '-24px'; const w = ctx.measureText('il4n').width, x = 480 - (w + 78) / 2, y = 640, k = E.inOutSine(prog(u, a, a + 1.5)), f = E.outCubic(prog(u, a + 1.3, a + 1.9));
+  ctx.save(); ctx.font = font(300, 900, TI); ctx.textAlign = 'left'; ctx.letterSpacing = '-24px'; const w = ctx.measureText('il4n').width, x = 540 - (w + 78) / 2, y = 640, k = E.inOutSine(prog(u, a, a + 1.5)), f = E.outCubic(prog(u, a + 1.3, a + 1.9));
   ctx.strokeStyle = C.craie; ctx.lineWidth = 5; ctx.lineJoin = 'round'; if (f < 1) { ctx.setLineDash([1500 * k, 3000]); ctx.strokeText('il4n', x, y); ctx.setLineDash([]); } ctx.globalAlpha = f; ctx.fillStyle = C.creme; ctx.fillText('il4n', x, y); ctx.restore();
   const z = springU(u, a + 1.5, SPRING.snappy); if (z > 0.01) { ctx.fillStyle = C.or; ctx.beginPath(); ctx.arc(x + w + 46, y - 31, 31 * z, 0, TAU); ctx.fill(); }
-  up(ctx, 'Graphiste et sites internet', 480, 770, 54, C.creme, u, a + 1.5, { align: 'center', track: -1.5 }); up(ctx, 'Sarrians, Vaucluse', 480, 842, 46, C.or, u, a + 1.7, { align: 'center', fam: S, w: 600 });
-  const b = E.outQuint(prog(u, a + 1.9, a + 2.7)); if (b > 0) { const q = 1 + 0.025 * bump(u, 32, 0.7); ctx.save(); ctx.globalAlpha = b; ctx.translate(480, 1030 + (1 - b) * 60); ctx.scale(q, q); rrect(ctx, -385, -76, 770, 152, 76); ctx.fillStyle = C.or; ctx.fill(); text(ctx, 'Écrivez-moi en privé', 0, 22, font(64, 900, TI), C.encre, 'center', -2.6); ctx.restore(); }
-  const n = E.outCubic(prog(u, a + 2.4, a + 3)); ctx.save(); ctx.globalAlpha = n; text(ctx, 'Fichiers prêts à imprimer', 480, 1190, font(38, 600, S), 'rgba(255,253,248,.8)', 'center'); ctx.restore();
+  up(ctx, 'Graphiste et sites internet', 540, 770, 54, C.creme, u, a + 1.5, { align: 'center', track: -1.5 }); up(ctx, 'Sarrians, Vaucluse', 540, 842, 46, C.or, u, a + 1.7, { align: 'center', fam: S, w: 600 });
+  const b = E.outQuint(prog(u, a + 1.9, a + 2.7)); if (b > 0) { const q = 1 + 0.025 * bump(u, 32, 0.7); ctx.save(); ctx.globalAlpha = b; ctx.translate(540, 1030 + (1 - b) * 60); ctx.scale(q, q); rrect(ctx, -385, -76, 770, 152, 76); ctx.fillStyle = C.or; ctx.fill(); text(ctx, 'Écrivez-moi en privé', 0, 22, font(64, 900, TI), C.encre, 'center', -2.6); ctx.restore(); }
+  const n = E.outCubic(prog(u, a + 2.4, a + 3)); ctx.save(); ctx.globalAlpha = n; text(ctx, 'Fichiers prêts à imprimer', 540, 1190, font(38, 600, S), 'rgba(255,253,248,.8)', 'center'); ctx.restore();
 }
 function draw(ctx, u, t, I) {
   if (u < TL.d) boutique(ctx, u, I); else if (u < TL.d2) gros(ctx, u, TL.d, TL.d2, I.affiche, 'Affiche', '39 €', [420, 1000]); else if (u < TL.e) gros(ctx, u, TL.d2, TL.e, I.menu, 'Menu', '39 €', [480, 1000]); else if (u < TL.f) table(ctx, u, I); else return fin(ctx, u, I);
-  u < TL.d ? pill(ctx, 400, 1352) : u < TL.e ? pill(ctx, 76, 176) : pill(ctx, 440, 1376);
+  u < TL.d ? pill(ctx, 400, 1352) : u < TL.e ? pill(ctx, 76, 1480) : pill(ctx, 440, 1376);
 }
 M.film({ fonts: [font(100, 900, TI), font(100, 600, S), font(100, 400, MA)], images: { avant: 'assets/avant.jpg', apres: 'assets/apres.jpg', affiche: 'assets/plan_affiche.jpg', menu: 'assets/plan_menu.jpg', table: 'assets/table.jpg', vide: 'assets/tablevide.jpg' }, hits: [], samples: () => 2, draw });

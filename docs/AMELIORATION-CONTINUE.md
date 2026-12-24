@@ -230,3 +230,5 @@ Ce que disent les sources (blogs et outils surtout, aucune étude indépendante 
 5. **Une question ou un manque au début, la réponse à la fin.**
 6. **Tester deux accroches sur le même film** : seules les 2 premières secondes changent. Comparer la rétention à 3 s dans les statistiques avant de généraliser.
 7. **Sous-titres tirés du texte validé**, jamais de la reconnaissance vocale.
+
+**Tout centré (demande d'Ilan, 24/12).** Titres, sous-titres, étiquette « Exemple », bouton, logo et sujet principal sont au milieu de l'image (x = 540). Une liste ou un tableau garde ses colonnes, mais le bloc entier est centré.

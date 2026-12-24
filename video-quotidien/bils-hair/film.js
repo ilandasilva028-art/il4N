@@ -3,14 +3,14 @@
 import * as M from './lib/motion.js';
 const { W, H, E, prog, lerp, clamp, font, text, glyph, layout, fill, rrect, bump, springU, SPRING, TAU } = M;
 const C = { noir: '#0b0a09', ivoire: '#f4efe7', pierre: '#b9afa3', encre: '#171310', gris: '#6f665d', bois: '#8a4f2e' };
-const T = 'Titre', S = 'Texte', X0 = 84, TL = { s2: 5, s3: 9, s4: 17, s5: 22.2 };
+const T = 'Titre', S = 'Texte', X0 = 130, TL = { s2: 5, s3: 9, s4: 17, s5: 22.2 };
 const pool = {}; const off = (k, w = W, h = H) => { if (!pool[k]) { const c = document.createElement('canvas'); c.width = w; c.height = h; pool[k] = c; } const g = pool[k].getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1; g.clearRect(0, 0, w, h); return [pool[k], g]; };
 // photo (repère 1600×1200) : le point (px,py) arrive au centre (cx,cy), échelle s
 function cam(ctx, im, s, px, py, cx = 540, cy = 960, rot = 0) { ctx.save(); ctx.translate(cx, cy); ctx.rotate(rot); ctx.scale(s, s); ctx.imageSmoothingQuality = 'high'; ctx.drawImage(im, -px, -py, 1600, 1200); ctx.restore(); }
 function shade(ctx, y0, y1, a0, a1) { const g = ctx.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, `rgba(11,10,9,${a0})`); g.addColorStop(1, `rgba(11,10,9,${a1})`); ctx.fillStyle = g; ctx.fillRect(0, Math.min(y0, y1), W, Math.abs(y1 - y0)); }
 // titre qui sort de derrière une ligne, comme coupé net
 function cut(ctx, str, x, y, size, color, u, u0, { d = 0.7, track = 0, align = 'left', w = 700, fam = T } = {}) {
-  const k = E.outQuint(prog(u, u0, u0 + d)); if (k <= 0) return; ctx.save(); ctx.beginPath(); ctx.rect(0, y - size * 1.12, W, size * 1.4); ctx.clip(); text(ctx, str, x, y + (1 - k) * size * 1.35, font(size, w, fam), color, align, track); ctx.restore();
+  align = 'center'; x = 540; const k = E.outQuint(prog(u, u0, u0 + d)); if (k <= 0) return; ctx.save(); ctx.beginPath(); ctx.rect(0, y - size * 1.12, W, size * 1.4); ctx.clip(); text(ctx, str, x, y + (1 - k) * size * 1.35, font(size, w, fam), color, align, track); ctx.restore();
 }
 // ---- 1. le salon s'allume
 const lum = (u) => u < 0.6 ? 0 : u < 0.72 ? 0.8 : u < 0.95 ? 0.12 : u < 1.05 ? 0.9 : u < 1.5 ? 0.25 : clamp(0.75 + (u - 1.5) * 0.6);
@@ -20,7 +20,7 @@ function s1(ctx, u, t, I) {
   // reflet qui glisse sur le cuir quand la lumière arrive
   const g = prog(u, 1.7, 4.2); if (g > 0 && g < 1) { ctx.save(); ctx.globalCompositeOperation = 'soft-light'; ctx.translate(lerp(-500, 1500, E.inOutSine(g)), 0); ctx.rotate(0.35); const l = ctx.createLinearGradient(-210, 0, 210, 0); l.addColorStop(0, 'rgba(255,240,215,0)'); l.addColorStop(0.5, `rgba(255,240,215,${0.6 * Math.sin(g * Math.PI)})`); l.addColorStop(1, 'rgba(255,240,215,0)'); ctx.fillStyle = l; ctx.fillRect(-210, -700, 420, 3400); ctx.restore(); }
   shade(ctx, 0, 860, 0.86, 0); shade(ctx, 1920, 1450, 0.6, 0);
-  text(ctx, 'CE FAUTEUIL', X0 - 4, 372, font(188, 700, T), C.ivoire, 'left', -1);
+  text(ctx, 'CE FAUTEUIL', 540, 372, font(188, 700, T), C.ivoire, 'center', -1);
   cut(ctx, 'VOUS ATTEND.', X0 - 4, 580, 188, C.ivoire, u, -0.55, { d: 1.0, track: -1 });
 }
 // ---- 2. détails, un par service
@@ -39,12 +39,12 @@ function s2(ctx, u, t, I) {
 const ROWS = [['Coupe, coiffage, shampooing', '30 min', '25 €'], ['La même, avec la barbe', '1 h', '30 €'], ['Rasage à l’ancienne', '', '20 €'], ['Enfant, moins de 10 ans', '30 min', '17 €']];
 function edge(x, t) { return 34 * Math.sin(x / 97 + 1) + 24 * Math.sin(x / 41 + 2.2) + 13 * Math.sin(x / 19 + t); }
 function foam(g, u, t, I) {   // mousse + prix
-  const z0 = 1 + 0.045 * prog(u, TL.s3, TL.s4); g.save(); g.translate(500, 860); g.scale(z0, z0); g.translate(-500, -860); g.drawImage(I.mousse, 0, 0, W, H);
+  const z0 = 1 + 0.045 * prog(u, TL.s3, TL.s4); g.save(); g.translate(540, 860); g.scale(z0, z0); g.translate(-540, -860); g.drawImage(I.mousse, 0, 0, W, H);
   cut(g, 'LA CARTE', X0 - 4, 372, 176, C.encre, u, TL.s3 + 0.9, { track: -1 });
   ROWS.forEach(([n, m, p], i) => { const y = 560 + i * 205, u0 = TL.s3 + 1.7 + i * 1.0, k = E.outCubic(prog(u, u0, u0 + 0.6)); if (k <= 0) return;
     g.fillStyle = 'rgba(23,19,16,.28)'; g.fillRect(X0, y + 72, 820 * k, 3);
     g.save(); g.globalAlpha = k; text(g, n, X0, y - 4 + (1 - k) * 24, font(43, 600, S), C.encre); if (m) text(g, m, X0, y + 48 + (1 - k) * 24, font(36, 400, S), C.gris); g.restore();
-    const z = springU(u, u0 + 0.12, SPRING.snappy); if (z > 0.01) { g.save(); g.translate(904, y + 44); g.scale(z, z); text(g, p, 0, 0, font(118, 700, T), C.encre, 'right', -1); g.restore(); } });
+    const z = springU(u, u0 + 0.12, SPRING.snappy); if (z > 0.01) { g.save(); g.translate(950, y + 44); g.scale(z, z); text(g, p, 0, 0, font(118, 700, T), C.encre, 'right', -1); g.restore(); } });
   g.restore();
 }
 function sFoamIn(ctx, u, t, I) {

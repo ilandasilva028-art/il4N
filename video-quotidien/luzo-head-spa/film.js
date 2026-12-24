@@ -3,7 +3,7 @@
 import * as M from './lib/motion.js';
 const { W, H, E, prog, lerp, clamp, font, layout, glyph, text, fill, rrect, TAU } = M;
 const C = { cream: '#fdf9f8', ink: '#26222b', soft: '#6b6472', plum: '#76508f', lilac: '#e9e0ef', lilac2: '#c4a3dd', sage: '#b5ccb5', sage2: '#e6efe2', green: '#44704a', grey: '#e4dde3', white: '#ffffff' };
-const T = 'Titre', S = 'Script', L = 'Texte', X0 = 84;
+const T = 'Titre', S = 'Script', L = 'Texte', X0 = 130;
 const TL = { s2: 4, s3: 11, s4: 14.8, end: 20 };
 const ease = (u, a, d = 1.1) => E.outCubic(prog(u, a, a + d));
 
@@ -47,8 +47,8 @@ function s1(ctx, u, t, IMG) {
   // fines gouttes de lumière qui descendent
   for (let i = 0; i < 26; i++) { const v = 0.10 + 0.07 * M.hash01(i, 5), p = (M.hash01(i, 2) + t * v) % 1, x = 90 + 900 * M.hash01(i, 3); ctx.globalAlpha = 0.45 * Math.sin(p * Math.PI) * (0.4 + 0.6 * M.hash01(i, 9)); ctx.beginPath(); ctx.arc(x + 14 * Math.sin(t + i), 640 + p * 760, 1.6 + 2.6 * M.hash01(i, 4), 0, TAU); ctx.fillStyle = '#efe2ff'; ctx.fill(); }
   ctx.globalAlpha = 1;
-  rise(ctx, '50 minutes', X0 - 4, 340, font(168, 400, T), C.white, u, -1.6, { track: -2 });
-  script(ctx, 'rien que pour vous', X0, 490, 146, '#dcc3f2', u, -1.5, 1.8);
+  rise(ctx, '50 minutes', 540, 340, font(168, 400, T), C.white, u, -1.6, { track: -2, align: 'center' });
+  script(ctx, 'rien que pour vous', 540, 490, 146, '#dcc3f2', u, -1.5, 1.8, 'center');
 }
 
 // ---- fond clair du dépliant
@@ -60,7 +60,7 @@ function ground(ctx, t, a = 1) {
 // ---- 2. les étapes du rituel
 const STEPS = ['Gommage', 'Shampooing', 'Massage shiatsu', 'Arche de pluie', 'Bain vapeur', 'Brushing'];
 const Y0 = 500, DYs = 150, at = (i) => TL.s2 + 0.6 + i * 1.0;
-const strandX = (y) => 146 + 20 * Math.sin(y / 118 + 0.6);
+const strandX = (y) => 230 + 20 * Math.sin(y / 118 + 0.6);
 const BC = [C.lilac2, C.sage, C.grey, C.lilac2, C.sage, C.grey];
 function icon(ctx, i, x, y, k, t) {
   ctx.save(); ctx.translate(x, y); ctx.scale(k, k); ctx.strokeStyle = C.ink; ctx.fillStyle = C.ink; ctx.lineWidth = 3.6; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
@@ -75,8 +75,8 @@ function icon(ctx, i, x, y, k, t) {
 }
 function s2(ctx, u, t) {
   ground(ctx, t);
-  rise(ctx, 'LE RITUEL', X0, 262, font(76, 400, T), C.ink, u, TL.s2 - 0.25, { track: 6, st: 0.03 });
-  script(ctx, 'découverte', X0 + 6, 390, 150, C.plum, u, TL.s2 - 0.05, 1.1);
+  rise(ctx, 'LE RITUEL', 540, 262, font(76, 400, T), C.ink, u, TL.s2 - 0.25, { track: 6, st: 0.03, align: 'center' });
+  script(ctx, 'découverte', 540, 390, 150, C.plum, u, TL.s2 - 0.05, 1.1, 'center');
   // le trait du logo relie les étapes
   const yEnd = lerp(Y0 - 60, Y0 + DYs * 5 + 60, prog(u, at(0) - 0.35, at(5) + 0.5));
   ctx.strokeStyle = C.ink; ctx.lineWidth = 4; ctx.lineCap = 'round'; ctx.beginPath(); for (let y = Y0 - 60; y <= yEnd; y += 4) ctx.lineTo(strandX(y), y); ctx.stroke();
@@ -84,7 +84,7 @@ function s2(ctx, u, t) {
     const y = Y0 + i * DYs, k = ease(u, at(i) - 0.12, 0.8); if (k <= 0) return; const x = strandX(y);
     const now = i === 5 ? 1 : 1 - ease(u, at(i + 1) - 0.1, 0.6);
     blob(ctx, x, y, 58 * k, 55 * k, C.cream, t, i, 1); blob(ctx, x, y, 54 * k, 51 * k, BC[i], t, i, 1); icon(ctx, i, x, y, k, t);
-    rise(ctx, w, 262, y + 25, font(lerp(70, 80, now), 400, T), M.mix(C.soft, C.ink, now), u, at(i), { st: 0.022, d: 0.7, drop: 22 });
+    rise(ctx, w, 346, y + 25, font(lerp(70, 80, now), 400, T), M.mix(C.soft, C.ink, now), u, at(i), { st: 0.022, d: 0.7, drop: 22 });
   });
 }
 
@@ -93,11 +93,11 @@ function leafPath(ctx, x, y, w, h) { ctx.beginPath(); ctx.roundRect(x, y, w, h, 
 function s3(ctx, u, t, IMG) {
   ground(ctx, t);
   const k = ease(u, TL.s3 - 0.1, 1.3), y = 200 + (1 - k) * 60;
-  ctx.save(); ctx.globalAlpha = k; leafPath(ctx, X0, y, 912, 560); ctx.clip(); photo(ctx, IMG, t, lerp(1.0, 1.1, prog(u, TL.s3, TL.s4 + 1)), 880, 432, 540, y + 285); ctx.restore();
-  rise(ctx, 'RITUEL DÉCOUVERTE', X0, 862, font(66, 400, T), C.ink, u, TL.s3 + 0.35, { track: 2, st: 0.018 });
+  ctx.save(); ctx.globalAlpha = k; leafPath(ctx, 84, y, 912, 560); ctx.clip(); photo(ctx, IMG, t, lerp(1.0, 1.1, prog(u, TL.s3, TL.s4 + 1)), 880, 432, 540, y + 285); ctx.restore();
+  rise(ctx, 'RITUEL DÉCOUVERTE', 540, 862, font(66, 400, T), C.ink, u, TL.s3 + 0.35, { track: 2, st: 0.018, align: 'center' });
   const l = ease(u, TL.s3 + 0.5, 1); ctx.fillStyle = '#d9d0da'; ctx.fillRect(X0, 896, 820 * l, 2.5);
   rise(ctx, '50 min', X0, 1030, font(92, 400, T), C.green, u, TL.s3 + 0.6, { st: 0.03 });
-  rise(ctx, '75 €', 604, 1036, font(150, 400, T), C.plum, u, TL.s3 + 0.8, { st: 0.06 });
+  rise(ctx, '75 €', 650, 1036, font(150, 400, T), C.plum, u, TL.s3 + 0.8, { st: 0.06 });
   const c = ease(u, TL.s3 + 1.5, 0.9);
   if (c > 0) { ctx.save(); ctx.globalAlpha = c; ctx.translate(0, (1 - c) * 40); rrect(ctx, X0, 1120, 820, 190, 34); ctx.fillStyle = C.lilac; ctx.fill();
     text(ctx, 'À S’OFFRIR OU À OFFRIR', X0 + 42, 1182, font(32, 700, L), C.plum, 'left', 5);
@@ -106,7 +106,7 @@ function s3(ctx, u, t, IMG) {
 }
 
 // ---- 4. le logo se dessine
-const LW = 900, LS = LW / 1682, LX = 84, LY = 215;
+const LW = 900, LS = LW / 1682, LX = 90, LY = 215;
 function s4(ctx, u, t, IMG) {
   const m = E.inOutCubic(prog(u, TL.s4, TL.s4 + 1.15));
   fill(ctx, C.cream);
@@ -118,12 +118,12 @@ function s4(ctx, u, t, IMG) {
   if (w > 0) { const cw = 1682, c = off(ctx, cw, 1031), g = c.getContext('2d'); g.globalCompositeOperation = 'source-over'; g.clearRect(0, 0, cw, 1031); g.drawImage(IMG.logo, 0, 0);
     const e = -40 + E.inOutSine(w) * (cw + 420), gr = g.createLinearGradient(e - 340, 0, e, 60); gr.addColorStop(0, '#000'); gr.addColorStop(1, 'rgba(0,0,0,0)'); g.globalCompositeOperation = 'destination-in'; g.fillStyle = gr; g.fillRect(0, 0, cw, 1031);
     ctx.drawImage(c, LX, LY, LW, 1031 * LS); }
-  script(ctx, 'Ça commence à la racine', 520, 905, 112, C.plum, u, TL.s4 + 1.15, 1.3, 'center');
+  script(ctx, 'Ça commence à la racine', 540, 905, 112, C.plum, u, TL.s4 + 1.15, 1.3, 'center');
   const b = ease(u, TL.s4 + 1.7, 0.9);
-  if (b > 0) { ctx.save(); ctx.globalAlpha = b; ctx.translate(0, (1 - b) * 36); const br = 1 + 0.018 * Math.sin((u - 17) * Math.PI / 2) * prog(u, 17, 17.5); ctx.translate(520, 1050); ctx.scale(br, br);
+  if (b > 0) { ctx.save(); ctx.globalAlpha = b; ctx.translate(0, (1 - b) * 36); const br = 1 + 0.018 * Math.sin((u - 17) * Math.PI / 2) * prog(u, 17, 17.5); ctx.translate(540, 1050); ctx.scale(br, br);
     rrect(ctx, -390, -66, 780, 132, 66); ctx.fillStyle = C.plum; ctx.fill(); text(ctx, 'Réservez en message privé', 0, 18, font(56, 700, L), C.white, 'center'); ctx.restore(); }
   const n = ease(u, TL.s4 + 2.0, 0.9); ctx.save(); ctx.globalAlpha = n;
-  text(ctx, '@luzoheadspa', 520, 1212, font(60, 400, T), C.ink, 'center'); text(ctx, 'Noves · sur rendez-vous', 520, 1284, font(44, 400, L), C.soft, 'center'); ctx.restore();
+  text(ctx, '@luzoheadspa', 540, 1212, font(60, 400, T), C.ink, 'center'); text(ctx, 'Noves · sur rendez-vous', 540, 1284, font(44, 400, L), C.soft, 'center'); ctx.restore();
 }
 
 function draw(ctx, u, t, IMG) {
