@@ -1,0 +1,24 @@
+<!-- Bloc « Vidéos » : à placer dans la section #offres, juste avant <div class="extras">. Fichiers : videos/en-orbite.mp4 et .webp -->
+<style>
+.videos{margin-top:56px;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:40px;align-items:center;padding:34px;border-radius:var(--radius);background:var(--night);color:var(--white)}
+.videos figure{margin:0}.videos video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000}.videos figcaption{margin-top:10px;font-size:12px;color:#b9b2c0}
+.videos h3{margin:0 0 14px;font-size:clamp(28px,3.6vw,44px);line-height:1.02;letter-spacing:-.05em}.videos .lead{margin:0 0 24px;max-width:56ch;font-size:15px;line-height:1.6;color:#d8d2dd}
+.vid-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.vid{display:flex;flex-direction:column;padding:22px;border-radius:14px;background:#1c1a26;border:1px solid #34303f}.vid.v3d{background:var(--white);color:var(--ink);border-color:var(--accent)}
+.vid h4{margin:0;font-size:18px;letter-spacing:-.03em}.vid b{display:block;margin:8px 0 12px;font-size:42px;line-height:1;letter-spacing:-.05em}.vid ul{margin:0 0 20px;padding:0;list-style:none;font-size:14px;line-height:1.5}.vid li{padding:7px 0;border-top:1px solid #34303f}.vid.v3d li{border-color:#e2dcd3}
+.vid a{margin-top:auto;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:99px;font-size:14px;font-weight:700;background:var(--accent);color:var(--ink)}.videos .note{margin:18px 0 0;font-size:13px;line-height:1.55;color:#b9b2c0}
+@media(max-width:950px){.videos{grid-template-columns:minmax(0,1fr);gap:26px}.videos figure{width:min(260px,100%);margin-inline:auto}}
+@media(max-width:700px){.videos{padding:24px 18px}.vid-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="videos" id="videos">
+  <figure><video src="videos/en-orbite.mp4" poster="videos/en-orbite.webp" muted loop playsinline controls preload="none" aria-label="Vidéo 3D « En orbite » créée par il4n Studio"></video><figcaption>« En orbite », vidéo 3D créée pour il4n Studio.</figcaption></figure>
+  <div>
+    <h3>Votre commerce en&nbsp;vidéo.</h3>
+    <p class="lead">Une vidéo verticale de 10 à 15 secondes pour Instagram, Facebook et TikTok, avec vos prix, vos textes et vos couleurs.</p>
+    <div class="vid-grid">
+      <article class="vid"><h4>Vidéo simple</h4><b>99&nbsp;€</b><ul><li>Vos photos ou visuels animés</li><li>Textes et prix à l’écran</li><li>Musique originale</li><li>1 retouche incluse</li></ul><a href="#contact" data-prestation="Vidéo simple — 99 €">Demander un devis</a></article>
+      <article class="vid v3d"><h4>Vidéo 3D avec voix</h4><b>149&nbsp;€</b><ul><li>Un décor 3D créé pour vous</li><li>Voix, sous-titres et musique</li><li>Bruitages calés sur l’image</li><li>2 retouches incluses</li></ul><a href="#contact" data-prestation="Vidéo 3D avec voix — 149 €">Demander un devis</a></article>
+    </div>
+    <p class="note">La voix est une voix de synthèse, choisie et validée avec vous. Vous préférez la vôtre ? Envoyez-moi un enregistrement. Vous validez avant de payer.</p>
+  </div>
+</div>
+<script>{const v=document.querySelector('.videos video'),r=matchMedia('(prefers-reduced-motion:reduce)').matches;if(v&&!r&&'IntersectionObserver'in window)new IntersectionObserver(([e])=>e.isIntersecting?v.play().catch(()=>{}):v.pause(),{threshold:.4}).observe(v);document.querySelectorAll('[data-prestation]').forEach(a=>a.addEventListener('click',()=>{const s=document.getElementById('offer');if(s)s.value=a.dataset.prestation}))}</script>

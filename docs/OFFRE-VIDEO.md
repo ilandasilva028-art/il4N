@@ -1,19 +1,18 @@
-# Offre vidéo 3D il4n Studio (proposition, à valider par Ilan, pas encore sur le site)
+# Offre vidéo 3D il4n Studio (prix à confirmer par Ilan avant la mise en ligne)
 
 ## Est-ce possible ? Oui
 - Moteur 3D Three.js : licence MIT. Outil de montage motion-reel : MIT. Voix d'acteur Qwen3-TTS : Apache 2.0. Musiques et bruitages : composés pour chaque film. Polices : licences libres. Usage commercial permis.
 - Le client doit fournir ou valider : logo, photos, prix, textes. Aucun logo d'une grande marque (LR, Planity…) sans autorisation.
 - Toujours dire au client que la voix est une voix de synthèse. La voix d'Ilan reste réservée aux vidéos d'il4n Studio.
 
-## Prix conseillés
+## Prix
 | Formule | Contenu | Prix |
 |---|---|---|
-| Express | un décor déjà créé, adapté au client ; 10 à 12 s ; musique et textes ; 1 retouche | 79 € |
-| Sur mesure | un décor 3D et un geste uniques ; 12 à 15 s ; voix, musique, sous-titres ; 2 retouches | 149 € |
-| 4 vidéos par mois | 1 sur mesure + 3 déclinaisons du même univers | 390 € par mois |
-| Lancement, 3 premiers clients | la formule Sur mesure | 99 € |
+| Vidéo simple | photos ou visuels du client animés, textes et prix, musique ; sans 3D ni voix ; 1 retouche | 99 € |
+| Vidéo 3D avec voix | un décor 3D et un geste uniques, voix, musique, bruitages, sous-titres ; 2 retouches | 149 € |
 
-Le prix de lancement se donne contre le droit de montrer la vidéo, jamais contre un avis. Il s'arrête vraiment au 3e client.
+Durée : 10 à 15 s, format vertical. Voix : voix de synthèse validée par le client, ou la voix du client avec son accord écrit.
+Bloc prêt pour le site : `studio/SITE-VIDEO/` (pas en ligne tant qu'Ilan n'a pas validé). Aucun avis client cité sans accord écrit de la personne.
 TVA non applicable, art. 293 B du CGI. Cotisations : environ un quart du prix (24,6 % ou 25,6 % en 2026 selon les sources pour une activité libérale, 21,2 % pour une activité de service commerciale ou artisanale) : à vérifier sur urssaf.fr.
 
 ## Repères du marché (indicatifs, relevés le 24/12/2026)

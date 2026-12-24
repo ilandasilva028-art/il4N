@@ -33,6 +33,7 @@ if ST == 'barbier':   # soul / hip-hop : batterie qui balance, basse ronde, orgu
         else:
             for k in (0, .5, 1, 1.5): put(b, clap(True), t0 + k * P, .10); put(b, hat(), t0 + k * P + P * .25, .08)
     for i, t in enumerate(T[1:]): put(w, whoosh(.6, 300, 3600), t - .4, .34, (-.5, .5)[i % 2]); pop(t + .15, 360, .2)
+    for k in range(4): grain(.02 + k * .35, .05, (3500, 9000), .26, .5 - k * .3); grain(.08 + k * .35, .035, (5000, 12000), .22, .5 - k * .3)      # accroche : premiers coups de ciseaux
     for k in range(6): grain(T[2] + .15 + k * .33, .05, (3500, 9000), .22); grain(T[2] + .21 + k * .33, .035, (5000, 12000), .20)          # ciseaux
     for k in range(5): grain(T[3] + .25 + k * .22, .14, (1800, 5200), .12, .3)                                                                  # peigne
     put(w, cl(2900, .7), T[4] + .38, .16); grain(T[4] + .7, .35, (2500, 7000), .16); grain(T[4] + 1.2, .4, (2200, 6500), .14)                   # rasoir

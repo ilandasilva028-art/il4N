@@ -209,3 +209,13 @@ Demande d'Ilan : « la voix la plus dynamique ». Le clone direct copie le ton p
 - Résultat « En orbite » : variation d'intonation 2,3 → 4,1 demi-tons, même texte en 10,5 s au lieu de 13,9 s, ressemblance 0,93 (seuil 0,92).
 - Un silence de 0,24 s avant le mot fort (« … partout ! ») vaut mieux qu'accélérer.
 - Uniquement pour les vidéos d'Ilan. La vraie voix enregistrée reste le meilleur choix.
+
+## 15. Accroche et rétention (24/12/2026)
+Ce que disent les sources (blogs et outils surtout, aucune étude indépendante solide ; les seuils de 55 à 65 % à 3 s se contredisent) : on garde les principes, on mesure sur nos propres comptes.
+1. **Mouvement dès l'image 0** : un objet du métier agit tout de suite (ciseaux qui coupent, goutte qui tombe, enfant seul). Jamais de fondu ni de logo au début.
+2. **La voix commence à 0,1 s** et le titre complet est lisible sans le son dès la première image.
+3. **Une phrase = un changement visuel** (caméra, objet ou lumière).
+4. **Pas de blanc de plus de 0,24 s dans une phrase** : `docs/voix_client.py` les resserre (SILENCE=…). Débit visé : 150 à 200 mots par minute, plus lent si le sujet est grave.
+5. **Une question ou un manque au début, la réponse à la fin.**
+6. **Tester deux accroches sur le même film** : seules les 2 premières secondes changent. Comparer la rétention à 3 s dans les statistiques avant de généraliser.
+7. **Sous-titres tirés du texte validé**, jamais de la reconnaissance vocale.

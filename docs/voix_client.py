@@ -12,10 +12,19 @@ def coupe(prise):
         while not any(nu(W[i][0]).startswith(nu(k)) for k in d.split('|')): i += 1
         a, b = int((W[i][1] - .35) * 100), int((W[i][1] + .12) * 100); c.append((a + int(np.argmin(np.convolve(e, np.ones(5) / 5, 'same')[a:b]))) / 100); i += 1
     return x, s, c + [len(x) / s]
+def serre(y, s, maxi=float(os.environ.get('SILENCE', '.24'))):   # blancs internes ramenés à 0,24 s : pas de temps mort, la respiration reste
+    n = s // 100; e = np.array([np.sqrt((y[j:j + n] ** 2).mean()) for j in range(0, len(y) - n, n)]); bas = e < max(.006, e.max() * .035); out, i = [], 0
+    while i < len(e):
+        j = i
+        while j < len(e) and bas[j] == bas[i]: j += 1
+        z = y[i * n:j * n]
+        if bas[i] and (j - i) / 100 > maxi: m = int(maxi * s / 2); f = np.linspace(0, 1, n); g, d = z[:m].copy(), z[-m:].copy(); g[-n:] *= f[::-1]; d[:n] *= f; z = np.concatenate([g, d])
+        out.append(z); i = j
+    return np.concatenate(out)
 T = os.path.join(F, 'audio', 'phrases'); os.makedirs(T, exist_ok=True); rem = dict(q.split(':') for q in os.environ.get('DECOUPE', '').split(',') if q); lots = {}
 fs = []
 for k in range(len(DEB)):
-    p = rem.get(str(k + 1), P); lots.setdefault(p, None); lots[p] = lots[p] or coupe(p); x, s, c = lots[p]; f = f'{T}/p{k + 1}.wav'; sf.write(f, x[int(c[k] * s):int(c[k + 1] * s)], s); fs.append(f)
+    p = rem.get(str(k + 1), P); lots.setdefault(p, None); lots[p] = lots[p] or coupe(p); x, s, c = lots[p]; f = f'{T}/p{k + 1}.wav'; sf.write(f, serre(x[int(c[k] * s):int(c[k + 1] * s)], s), s); fs.append(f)
 D = json.load(open(F + '/film.json'))['duration']; subprocess.run([sys.executable, ICI + '/voix_montage.py', F, str(D + 6), *fs], check=True)
 V = json.loads(re.search(r'V = (.*);', open(F + '/voix.js').read()).group(1)); D = round(V[-1][1] + float(os.environ.get('QUEUE', '1.6')), 1); j = json.load(open(F + '/film.json')); j['duration'] = D; json.dump(j, open(F + '/film.json', 'w'), ensure_ascii=False)
 x, s = sf.read(F + '/audio/vo.wav'); sf.write(F + '/audio/vo.wav', x[:int(D * s)], s); W = mots(F + '/audio/vo.wav'); L = [l.strip() for l in open(AFF) if l.strip()]; SUBS, MOTS = [], []; SEC = set('le la les un une de du des et ou à au aux en sur votre pour avec ne se on'.split())
