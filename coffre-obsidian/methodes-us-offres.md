@@ -58,3 +58,14 @@ Sur Etsy : [1000+ modèles beauté à 6,59 $](https://www.etsy.com/listing/15675
 **À vérifier avant contact (non retrouvés au registre) :** Prisca Head SPA (Carpentras), Li'Naturel (Avignon), Flory Head Spa (Carpentras).
 
 **Ne pas démarcher (opposition au registre) :** Eveil Head Spa, Serenity Head Spa Avignon, Head Spa Provence, L'Instant Head Spa (Bédarrides), Beauté Djyna's, Serenity Beauty.
+
+## Tournée Saint-Valentin (visites, adresses vues sur Planity ou Google via la recherche)
+Aucun de ces noms n'est marqué opposé à la prospection au registre (25/12/2026). Beaucoup de salons ferment le lundi : partir le **mardi 5 janvier**.
+- **Mardi 5, 9h30-12h :** Le Rendez-vous des Dames (35 rue des Remparts, Sorgues), Maison Prana (1946 route de Sorgues, Le Pontet), Hair Drop Barber (6 rue Paul Sain, Avignon), Brume Provençale (51 place de la Liberté, Morières).
+- **Mercredi 6 :** L'Insolite (Orange, adresse à vérifier), Soma (380 route de Caumont, L'Isle-sur-la-Sorgue, à vérifier).
+
+### À dire en entrant
+> Bonjour, Ilan, graphiste à Sarrians. Je ne vous prends qu'une minute : j'ai préparé une idée pour la Saint-Valentin, je peux vous la montrer ?
+
+Chez Brume Provençale, montrer leur visuel. Ailleurs, le montrer comme un **exemple** (« une idée faite pour un autre salon ») seulement si Brume Provençale est d'accord ; sinon montrer le dépliant LUZO.
+Si une cliente est en soin : laisser une carte, demander quand repasser.
