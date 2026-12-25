@@ -15,7 +15,7 @@ Mise à jour : 24/12/2026. Historique complet : `archives/simplification-2026-12
 **Stop ou refus** : APEL (Pessat-Villeneuve, stop 19/12) · Mo's Carrosserie (Belley, 21/12) · Court-Bouillon (Caen, stop 11/12) · Sandra Doucet (11/12) · Romande-IA / Médéric Morin (11/12) · Pink Rabbit Event · Amarigot Traiteur · The Square Studio · Pâtisserie Peyrerol (Vaison) · Camille Créart · Camille Bourgues (décors mariage) · Au P'tit Sorgues · Back Bay (Nantes) · La Rôtisserie de la Mer · Bourgeon · Le Bœuf d'Argent · Les Nuances de Céline · Selva · Mont-Saint-Michel Shop (Aux 3 Croissants) · Restaurant Moon · La Komu.
 **A déjà un site** (pas un refus, mais ne pas relancer pour un site) : Les Carreaux du Ventoux (22/12).
 **Dernier message déjà envoyé** (21–22/12, ne plus écrire) : Hôtel de France · La Scierie · Un Brun d'Élégance · L'Atelier de Melodie · Le jardin de lily · GA Garage · Europauto · Frontoni Automobiles.
-**Adresse morte** : afrex@free.fr · coeurdartichaut69@yahoo.it · bahm_67@yahoo.fr (boîte pleine).
+**Adresse morte** : afrex@free.fr · coeurdartichaut69@yahoo.it · bahm_67@yahoo.fr (boîte pleine) · patisserie.girard@gmail.com (24/12).
 > À recopier dans l'outil qui envoie les mails.
 
 ## Relances possibles (Vaucluse, un seul mail parti, sans réponse vue au 24/12)
@@ -36,3 +36,11 @@ Relire le fil et « Envoyés » avant chaque envoi ; 5 par jour max. Liste tiré
 | 22/12 | Carreaux du Ventoux : a un site | — | relances + maquette Bil's Hair | Bil's Hair |
 | 23/12 | aucune vue à 16h | — | 4 relances J+7 (Candidog, Casa Venaissia, Chez Nine, Petit Japon) | reprise des appels le 29/12 |
 | 24/12 | aucune | — | 2 mails demandés par Ilan : La Fabrique et Bil's Hair (maquettes refaites) | appel La Fabrique 28–29/12, passage Bil's Hair ; Facebook : 2 posts le 23/12 et 2 programmés le 26/12 (règle : 1 par jour) |
+| 25/12 | aucune | — | aucun envoi (jour férié) | l'outil automatique a envoyé 30 mails le 24/12 : 19 premiers mails, tous hors Vaucluse, et 11 relances dont 9 troisièmes messages |
+
+## Bilan de la semaine du 21 au 25/12
+- **Mails** : 3 réponses vues : La Fabrique (OK pour l'aperçu), Mo's Carrosserie (non), Les Carreaux du Ventoux (a déjà un site). 2 adresses mortes. 0 vente notée dans les fichiers.
+- **Facebook** (21 au 24/12) : 12 posts, 1 494 personnes touchées en cumulé, 0 commentaire. LinkedIn : 4 posts, 29 personnes. Meilleurs : « Google dit Fermé » (247), « demander un avis » (211), « flyer à la poubelle » (209), « vous fermez le 25 ? » (190).
+- **Ce que ça suggère** (petit échantillon) : les posts qui partent d'un problème du commerçant touchent le plus de monde, mais personne n'écrit.
+- **Idée à tester le 29/12** : pendant l'appel, proposer d'envoyer par SMS l'idée de son métier (`modeles/idees/`, 8 métiers), au lieu de parler du prix d'abord. Mesure : combien disent « oui, envoyez » sur les 5 appels.
+- **Pas vérifié** : le dossier Spam (71 mails que l'outil ne montre pas).
