@@ -7,7 +7,7 @@ Aucun appel ni envoi les 24, 25, 31/12, 1er/01 et jours fériés.
 2. **Gmail** (toutes les pages) : `in:inbox -category:promotions -category:social`, `from:mailer-daemon`, `in:sent`. Lire le fil entier avant d'agir. Réponse positive ou question du Vaucluse → répondre soi-même, prix du site, rien promis de nouveau. Remise, litige, facture, hors Vaucluse, doute → brouillon + question. Stop ou refus → liste stop. Échec → adresse morte.
 3. **10 mails par jour maximum, relances comprises**, Vaucluse et communes voisines seulement, dans cet ordre :
    - relances : une seule par prospect, 7 jours après le premier mail sans réponse (5 au plus) → **envoyées** ;
-   - premiers mails → **brouillons tant qu'Ilan n'a pas dit oui au modèle** (voir plus bas), ensuite envoyés.
+   - premiers mails → **envoyés seuls à partir du 29/12/2026** (oui d'Ilan le 25/12/2026), avec le modèle ci-dessous, sans en changer le sens. Avant le 29/12 : préparer seulement. Autre texte, pièce jointe, prix ou remise = brouillon + question.
    Avant chaque mail : liste stop, « Envoyés » (un autre outil d'Ilan écrit aussi), constat revérifié le jour même. Jamais les commerces à appeler le même jour. Moins de 10 bons contacts = moins de 10 mails, et le dire.
 4. **10 appels par jour** : compléter les fiches `appels` pour qu'il y en ait 10 aujourd'hui et 10 demain. Sources : `python3 -I outils/prospects/nouveaux.py 120 <fichier hors dépôt>` puis recherche web du numéro public. Garder : Vaucluse, à 25 km au plus, numéro vu sur une page publique, pas de site trouvé, pas dans la liste stop. Champs : jour, heure (hors coup de feu), nom, ville, tel, constat, phrase, resultat "", chaud 0 ou 1. Le lundi : artisans et bureaux (beaucoup de commerces sont fermés).
 5. **Réseaux** : gérés par la tâche vidéo (`docs/ROUTINE-RESEAUX.md`). Ici, lecture seule de Buffer : signaler un prix différent du site, un post raté ou plus de 2 posts par jour et par réseau.
@@ -15,7 +15,7 @@ Aucun appel ni envoi les 24, 25, 31/12, 1er/01 et jours fériés.
 7. **Trace** : une ligne de **nombres** (mails, appels, réponses, rendez-vous) dans le journal de `reports/suivi-prospection.md`, sans nom nouveau. Vendredi : bilan + une idée à tester. Commit + push.
 8. **Message à Ilan, 5 lignes max** : le lien de sa page, ses 10 appels, les mails partis, ce qui attend un oui.
 
-## Modèle du premier mail
+## Modèle du premier mail (validé par Ilan le 25/12/2026)
 > **Objet** : {Nom} : une idée pour vous
 >
 > Bonjour,
