@@ -109,3 +109,12 @@ Prends la ligne suivante après le dernier thème livré (regarde `reels/` : le 
 - Écrire le texte **plan par plan** pour qu'il remplisse la vidéo (environ 2,5 mots par seconde de plan) : une phrase par plan, pas de texte trop court.
 - Générer le texte entier d'une traite (variante A : `exaggeration 0.5`, `cfg_weight 0.5`, référence `voix/ref22.wav`), 3 prises, garder la meilleure à la transcription.
 - Accroche en prise séparée. Puis `reel/audio/vo_sync.py` : chaque phrase démarre au début de son plan, débit ajusté entre 0,88 et 1,15 pour le remplir. Jamais de phrase recollée sur un temps fixe avec un silence avant.
+
+## Voix off : nouvelle méthode (25/12/2026), remplace les précédentes
+Ce qui faisait « robot » et bégayer : phrases générées à part puis recollées, ralenties, hauteur retouchée. On ne le fait plus.
+1. **Outil gratuit : Kyutai TTS 1.6B** (laboratoire français, licence CC-BY 4.0, usage commercial permis, tourne sur le processeur). Installation : venv `/home/user/kyutai-env`, `pip install torch` (cpu) puis `moshi soundfile`.
+2. **Voix : `unmute-prod-website/fabieng-enhanced-v2.wav`** (voix libre CC0 de Kyutai). Ne pas prendre les dossiers `expresso/` et `ears/` : non commercial.
+3. Texte ponctué pour l'oreille (`...` pour suspendre, `!` pour l'élan), lu **d'un seul trait**, 6 prises : `docs/voix_kyutai.py texte.txt sortie VOIX,VOIX,VOIX,VOIX,VOIX,VOIX 7 0.7`.
+4. Tri : `docs/voix_note.py` ; on jette tout mot faux et tout début coupé, puis on garde le meilleur naturel. Paquet `speechmos` installé avec `--no-deps`.
+5. Montage : `ENTIERE=1 BLANC=.3 TEMPO=1.05 docs/voix_client.py FILM PRISE.wav affichage.txt x` : la prise reste entière, seuls les blancs trop longs sont raccourcis. Puis musique (`kit3d/score.py`) et rendu.
+6. Crédit à garder dans le dépôt : « Voix : Kyutai TTS 1.6B, CC-BY 4.0 ».

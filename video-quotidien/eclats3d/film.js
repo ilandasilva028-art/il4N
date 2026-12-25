@@ -66,7 +66,7 @@ function morceaux(t) { // à l'instant ALI chaque sommet est sur son rayon vers 
     const nn = A[1].clone().sub(A[0]).cross(A[2].clone().sub(A[0])).normalize().multiplyScalar(-lerp(0.03, 0.07, k)), B = A.map((a) => a.clone().add(nn)), pz = (i, a) => { p.pos[i * 3] = a.x; p.pos[i * 3 + 1] = a.y; p.pos[i * 3 + 2] = a.z; }; A.forEach((a, i) => { pz(i, a); pz(m + i, B[i]); const j = (i + 1) % m, e = 2 * m + i * 4; pz(e, a); pz(e + 1, A[j]); pz(e + 2, B[i]); pz(e + 3, B[j]); }); p.geo.attributes.position.needsUpdate = true; p.geo.computeVertexNormals(); });
   ONDES.forEach((o, i) => { const a = [MORC, ALI, VIT + 0.3][i], q = prog(t, a, a + 0.9); o.visible = q > 0 && q < 1; o.scale.setScalar(0.4 + 5 * E.outCubic(q)); o.material.opacity = 0.85 * (1 - q) * (1 - q); }); POUDRE.rotation.y = t * 0.12; POUDRE.position.y = 0.1 * Math.sin(t);
 }
-let ANG = 0, DUR = 15.7; const DG = Math.PI / 180;
+let ANG = 0, DUR = Math.round((V[V.length - 1][1] + 1.6) * 10) / 10; const DG = Math.PI / 180;
 function oeil(t) { // la caméra traverse le nuage, recule d'un coup, fait un grand tour et tombe pile sur le point d'alignement
   const o = E.inOutCubic, c1 = G2(t, 0, 1.3), c2 = o(prog(t, T[1] - 0.2, COTE)), c3 = o(prog(t, COTE - 0.05, ALI)), coup = pic(t, MORC, MORC + 0.55), g1 = o(prog(t, VIT + 0.1, PART + 0.1)), g2 = o(prog(t, PART - 0.1, FIN + 0.1)), g3 = o(prog(t, FIN - 0.05, FIN + 1.3)), v = t > FIN ? Math.sin((t - FIN) * 1.5) : 0;
   let a = -132 + 44 * c1 + 14 * Math.min(t, T[1]) / T[1] - 128 * c2, z = -16 + 12 * c1 + 8 * c2, r = 1.75 + 1.75 * c1 + 0.45 * coup, y = 1.0 + 0.7 * c1 + 0.9 * Math.sin(Math.PI * c2) , ty = CY;
