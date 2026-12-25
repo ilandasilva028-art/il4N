@@ -4,8 +4,8 @@
 ## Qui fait quoi (un seul responsable par sujet)
 | Sujet | Où | Fichier |
 |---|---|---|
-| Réponses, appels, relances | Machine du matin (mar–ven 7h41) | `agents/ROUTINE-MATIN.md`, `reports/suivi-prospection.md`, `reports/appels.md` |
-| Marketing (1 vidéo par jour) | Tâche « Vidéo du jour » (6h53), branche `claude/il4n-studio-marketing-campaign-6z7uld` | `docs/PLAN-VIDEO-QUOTIDIEN.md` sur cette branche |
+| Réponses, appels, relances | Machine du matin (lun–ven 7h41) + page « Ma journée » | `agents/ROUTINE-MATIN.md`, `reports/suivi-prospection.md`, `reports/appels.md` |
+| Réseaux (2 vidéos par jour dès la mise à jour de la tâche) | Tâche « Vidéo du jour » (6h53), branche `claude/il4n-studio-marketing-campaign-6z7uld` | `docs/ROUTINE-RESEAUX.md`, `docs/SCRIPTS-TENDANCE.md` + plan sur la branche marketing |
 | Sites, visuels | Agents `sites` et `visuel` | `docs/PROCEDURE-CLIENT.md` |
 | Argent | Ilan | `reports/finances.md` |
 
@@ -25,7 +25,7 @@ Maquette prête, testée en local, pas en ligne, rien envoyé : Ilan la propose 
 ## Priorités
 1. **ACRE : déposer avant le 30/12** (prudence : FA-001 est datée du 31/10 ; délai à confirmer avec l'URSSAF).
 2. **La Fabrique** : appel le 28 ou 29/12. C'est la seule réponse positive.
-3. **Appels du 29/12** : 5 commerces dans `reports/appels.md`.
+3. **Appels du 29/12** : 10 appels sur « Ma journée ».
 4. **1er janvier** : l'offre de Noël s'éteint seule sur l'ancien site comme sur le nouveau ; vérifier.
 
 ## Décisions d'Ilan en attente
@@ -40,6 +40,7 @@ Vidéo du jour publiée seule sur Facebook (**réglage pas encore fait** : la t�
 - Buffer : Facebook et LinkedIn connectés, **Instagram déconnecté**. Sur les 25 derniers posts, les vidéos Facebook touchent souvent 80 à 250 personnes, les images et textes 2 à 23. 0 commentaire.
 
 ## Journal
+- **25/12 (nuit)** : but d'Ilan : ne plus rien faire sauf 10 appels. Page privée « Ma journée » créée (appels, mails, réseaux), routine du matin réécrite (lun–ven), 14 scripts tendance écrits (`docs/SCRIPTS-TENDANCE.md`), `docs/ROUTINE-RESEAUX.md` prête. **Bloqué** : la tâche vidéo ne se change que dans la discussion « Agent marketing ». **Attend Ilan** : oui sur le modèle du premier mail ; arrêter l'autre outil d'envoi (30 mails hors Vaucluse le 24/12) ; reconnecter Instagram, relier TikTok.
 - **25/12 (soir)** : flyer d'essai « Chez Coco » refait après retour d'Ilan : vraie photo de pizza (libre, CC BY 2.0, mention sur le flyer), village détaillé. Règle ajoutée à l'agent visuel. Impression réelle non testée.
 - 23/12 : simplification. 8 fichiers d’appels et de suivi fusionnés en 2, 4 anciens prompts et 7 carnets hors Vaucluse archivés, 5 contacts ajoutés à la liste « ne plus contacter ».
 - 23/12 (soir) : site refait dans `site/` : aperçu au nom du prospect (`/?nom=…&metier=…`), bon de commande avec total, 6 styles. Pas encore en ligne.

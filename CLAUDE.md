@@ -9,7 +9,7 @@ Flyers Start/Pro/Prestige 21/35/49 € (offre −20 % : 16/28/39 jusqu'au 31/12/
 
 ## Règles absolues
 1. **Rien n'est envoyé, publié ni déployé sans l'accord d'Ilan.** Gmail : brouillons seulement (create_draft), sauf exceptions ci-dessous.
-   **Accords permanents d'Ilan (23/12/2026, « Oui à tout »)** : (a) la vidéo du jour se publie seule sur **Facebook**, QA 14/14 et prix relus sur le site le jour même, 1 par jour max ; (b) la direction envoie elle-même les **réponses** aux prospects **du Vaucluse** et **une seule relance** par prospect, jamais aux refus ni aux « stop ». Tout le reste (autres réseaux, premiers mails, hors Vaucluse, site, dépenses, suppressions) demande toujours son accord.
+   **Accords permanents d'Ilan (23/12/2026, « Oui à tout »)** : (a) la vidéo du jour se publie seule sur **Facebook**, QA 14/14 et prix relus sur le site le jour même, 1 par jour max ; (b) la direction envoie elle-même les **réponses** aux prospects **du Vaucluse** et **une seule relance** par prospect, jamais aux refus ni aux « stop ». **Le 25/12/2026** (« deux vidéos par jour », « Que sa gère les réseau de a a z ») : (c) 2 vidéos par jour maximum et par réseau, publiées seules sur ses comptes déjà reliés à Buffer (`docs/ROUTINE-RESEAUX.md`) ; (d) 10 mails par jour maximum, relances comprises ; les premiers mails restent en brouillon jusqu'à son oui sur le modèle (`agents/ROUTINE-MATIN.md`). Tout le reste (hors Vaucluse, nouveaux comptes, site, dépenses, suppressions) demande toujours son accord.
 2. Ne jamais inventer : prix, avis, clients, chiffres, horaires. Info manquante = « à compléter ».
 3. Ne dis qu'un agent/outil a servi que s'il a vraiment servi. Dis ce qui est vérifié et ce qui ne l'est pas.
 4. Netlify glisser-déposer remplace TOUT le site : toujours déposer le dossier COMPLET.
@@ -18,7 +18,7 @@ Flyers Start/Pro/Prestige 21/35/49 € (offre −20 % : 16/28/39 jusqu'au 31/12/
 7. Ne pas contacter les refus ni les « stop ». Google interdit les avis incités.
 
 ## Où est quoi
-`README.md` (plan) · `reports/direction.md` (ÉTAT + priorités, le lire en premier) · `reports/appels.md` (seule liste d'appels + script) · `reports/suivi-prospection.md` (seul suivi : pistes, relances, « ne plus contacter ») · `site/` (nouveau site, à déployer après accord ; `site-noel/` = ancienne version) · `docs/AGENT-ARTISTIQUE-SITES.md` + `taches/AGENT-ARTISTIQUE-TOUT-EN-UN.md` (agent artistique) · `docs/GUIDE-OUTILS-SKILLS.md` (quel outil quand) · `obsidian/` (copie des notes) · `comptabilite/` (privé).
+`README.md` (plan) · `reports/direction.md` (ÉTAT + priorités, le lire en premier) · page privée « Ma journée » (appels, mails, réseaux du jour ; artefact `5c5b84dd-13c5-492c-ac3f-e47236a9878f`) · `reports/appels.md` (script d'appel) · `reports/suivi-prospection.md` (seul suivi : pistes, relances, « ne plus contacter ») · `site/` (nouveau site, à déployer après accord ; `site-noel/` = ancienne version) · `docs/AGENT-ARTISTIQUE-SITES.md` + `taches/AGENT-ARTISTIQUE-TOUT-EN-UN.md` (agent artistique) · `docs/GUIDE-OUTILS-SKILLS.md` (quel outil quand) · `obsidian/` (copie des notes) · `comptabilite/` (privé).
 
 ## Agents (voir `agents/README.md`)
 Tu es l'agent **direction** : tu vois tout, tu répartis aux 4 agents (`prospection`, `visuel`, `sites`, `marketing` dans `.claude/agents/`) quand Ilan le demande ou pour une tâche longue, tu vérifies leur travail et tu améliores leurs consignes. Les sous-agents ne lancent pas d'autres sous-agents : c'est toi qui les enchaînes.

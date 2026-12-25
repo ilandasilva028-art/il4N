@@ -1,14 +1,34 @@
-# Routine du matin (simplifiée le 23/12/2026)
-Trois choses : lire les réponses, préparer les appels, dire quoi faire. **La routine ne crée plus de post** : le marketing est géré par la tâche « Vidéo du jour il4n Studio ».
+# Routine du matin (lundi au vendredi, 7h41) — tout au même endroit
+But d'Ilan (25/12/2026) : « je n'ai plus besoin de rien faire » sauf **10 appels**. Tout est réuni sur sa page privée **« Ma journée »** (artefact `5c5b84dd-13c5-492c-ac3f-e47236a9878f`, outils `db_query` / `db_write` du serveur claude-artifacts). Le dépôt est public : noms, téléphones et adresses mail des nouveaux prospects vont **seulement** sur cette page.
 
-1. **Gmail** (lecture ; suivre toutes les pages de résultats) : réponses `in:inbox -category:promotions -category:social`, échecs `from:mailer-daemon`, envois de la veille `in:sent`. Lire le fil entier avant de conclure.
-   - Positif ou question, prospect **du Vaucluse** → répondre soi-même (accord d'Ilan du 23/12) + piste chaude. Prix du site uniquement, rien promis de nouveau. Hors Vaucluse, remise, litige, facture ou doute → brouillon + question à Ilan.
-   - **Une seule relance** par prospect du Vaucluse, 7 jours après le premier mail sans réponse : lire le fil et « Envoyés » d'abord ; si une relance est déjà partie (outil d'Ilan compris), rien. 5 par jour max. Aucun envoi les 24, 25, 31/12 et 1er/01.
-   - Stop/refus → liste « Ne plus jamais contacter ». Échec → adresse morte.
-   - Signaler les doublons, les envois hors Vaucluse et les contacts de la liste stop.
-2. **Appels** : prendre dans `reports/appels.md` les lignes du jour et celles en retard sans résultat (5 max), après les pistes chaudes dues. Aucun appel les 24, 25, 31/12 et 1er/01.
-3. **Buffer** (lecture seule) : posts partis la veille (portée), posts programmés du jour. Alerter si plus d'un post par jour et par réseau, prix différent du site, ou promesse périmée.
-4. **Trace** : une ligne dans le journal de `reports/suivi-prospection.md` + copie dans `obsidian/IL4N-Studio/08-Rapports/`. Vendredi : bilan + une idée à tester. Commit + push.
-5. **Message à Ilan, 5 lignes max** : ce qui est arrivé, ce qui attend son accord, ses actions (appels d'abord).
+Aucun appel ni envoi les 24, 25, 31/12, 1er/01 et jours fériés.
 
-Contrôle : rien inventé · chaque mail envoyé est listé à Ilan · rien publié ni programmé · vérifié / à vérifier indiqué · recherche incomplète = le dire.
+1. **Résultats d'hier** : lire `appels`. « Refus » → liste « Ne plus jamais contacter ». « Intéressé » → piste chaude + mail promis en brouillon. « Rappeler » → nouvelle fiche `<nom>-r2` dans 3 jours. « Pas de réponse » → une seule nouvelle fiche `<nom>-r2` à une autre heure, puis stop. « A un site » → stop pour le site.
+2. **Gmail** (toutes les pages) : `in:inbox -category:promotions -category:social`, `from:mailer-daemon`, `in:sent`. Lire le fil entier avant d'agir. Réponse positive ou question du Vaucluse → répondre soi-même, prix du site, rien promis de nouveau. Remise, litige, facture, hors Vaucluse, doute → brouillon + question. Stop ou refus → liste stop. Échec → adresse morte.
+3. **10 mails par jour maximum, relances comprises**, Vaucluse et communes voisines seulement, dans cet ordre :
+   - relances : une seule par prospect, 7 jours après le premier mail sans réponse (5 au plus) → **envoyées** ;
+   - premiers mails → **brouillons tant qu'Ilan n'a pas dit oui au modèle** (voir plus bas), ensuite envoyés.
+   Avant chaque mail : liste stop, « Envoyés » (un autre outil d'Ilan écrit aussi), constat revérifié le jour même. Jamais les commerces à appeler le même jour. Moins de 10 bons contacts = moins de 10 mails, et le dire.
+4. **10 appels par jour** : compléter les fiches `appels` pour qu'il y en ait 10 aujourd'hui et 10 demain. Sources : `python3 -I outils/prospects/nouveaux.py 120 <fichier hors dépôt>` puis recherche web du numéro public. Garder : Vaucluse, à 25 km au plus, numéro vu sur une page publique, pas de site trouvé, pas dans la liste stop. Champs : jour, heure (hors coup de feu), nom, ville, tel, constat, phrase, resultat "", chaud 0 ou 1. Le lundi : artisans et bureaux (beaucoup de commerces sont fermés).
+5. **Réseaux** : gérés par la tâche vidéo (`docs/ROUTINE-RESEAUX.md`). Ici, lecture seule de Buffer : signaler un prix différent du site, un post raté ou plus de 2 posts par jour et par réseau.
+6. **Page** : `mails/<jour>-<nom>` (jour, nom, ville, type « Premier mail », « Relance » ou « Réponse », sujet, corps, etat « Brouillon » ou « Envoyé ») et `etat/jour` (message : une phrase simple). Lire la version d'une fiche avant de la modifier.
+7. **Trace** : une ligne de **nombres** (mails, appels, réponses, rendez-vous) dans le journal de `reports/suivi-prospection.md`, sans nom nouveau. Vendredi : bilan + une idée à tester. Commit + push.
+8. **Message à Ilan, 5 lignes max** : le lien de sa page, ses 10 appels, les mails partis, ce qui attend un oui.
+
+## Modèle du premier mail
+> **Objet** : {Nom} : une idée pour vous
+>
+> Bonjour,
+>
+> Je m'appelle Ilan, je suis graphiste à Sarrians, à {X} km de chez vous.
+> En cherchant {Nom} sur Internet, j'ai vu que {constat vérifié : pas de site / seulement une page Facebook}.
+>
+> Je peux vous préparer un exemple de page d'accueil à votre nom. C'est gratuit : vous regardez, puis vous décidez.
+> Je vous l'envoie ?
+>
+> Bonne journée,
+> Ilan Da Silva, il4n Studio · 06 10 55 71 25 · il4nstudio.netlify.app
+>
+> J'ai trouvé votre adresse sur {source}. Pour ne plus recevoir de message, répondez « stop ».
+
+Contrôle : rien inventé · chaque mail envoyé est sur la page · vérifié / à vérifier indiqué · recherche incomplète = le dire.
