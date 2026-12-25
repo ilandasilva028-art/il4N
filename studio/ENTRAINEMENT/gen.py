@@ -67,6 +67,7 @@ def menuisier():
     s+=t(7.2,34.6,'VASSEUR',61,N,'saira-condensed',800,ls=.01)
     s+=t(8.2,43.6,'Menuiserie sur mesure. Vraiment.',14,N,'saira-condensed',600)
     s+=t(8.2,52.8,'Vérifiez&#160;: cette carte fait 8,5 cm.',8,N,'saira-condensed',600)
+    s+=t(83,52.8,'Exemple · commerce imaginaire',6.6,N,'saira-condensed',600,'end')
     ecrire('03-menuisier-carte-recto','',psvg(91,61,s),85,55,4,J)
     # verso : veinage de bois calculé (courbes de niveau autour d’un nœud)
     import numpy as np,cv2
@@ -196,7 +197,7 @@ def garage():
     <radialGradient id="k"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="#fff6c8" stop-opacity=".95"/><stop offset="1" stop-color="#ffe36b" stop-opacity="0"/></radialGradient></defs>
     <rect y="315" width="1080" height="190" fill="url(#h)"/><rect y="900" width="1080" height="450" fill="url(#b)"/>
     <path d="M0 0H1010L655 735L575 790L0 640Z" fill="url(#c)"/><circle cx="618" cy="752" r="210" fill="url(#k)"/></svg>
-    <h1 class="a">On y voit<br>clair,<br>ou bien ?</h1>
+    <h1 class="a">On y voit<br>encore<br>clair&#160;?</h1>
     <div class="a o"><b>Contrôle des phares offert</b><br>jusqu’au 31 janvier, sans rendez-vous</div><div class="a r"></div>
     <div class="a n">Garage du Vieux Pont</div><div class="a t">04 65 71 33 08</div><div class="a l">Exemple · commerce imaginaire</div>''')
 
