@@ -1,4 +1,4 @@
-# Musiques originales des vidéos clientes (aucun son protégé). usage : score.py DSP FILM STYLE   (barbier | cour | jardin | dominos | corbeille | rideau | paysage | taille | garcin | rendezvous | chocolats | signal | demitour)
+# Musiques originales des vidéos clientes (aucun son protégé). usage : score.py DSP FILM STYLE   (barbier | cour | jardin | dominos | corbeille | rideau | paysage | taille | garcin | rendezvous | chocolats | signal | demitour | noel25)
 import sys, re, json, os, numpy as np
 sys.path.insert(0, sys.argv[1]); from dsp import *
 import soundfile as sf
@@ -277,6 +277,28 @@ elif ST == 'demitour':   # poursuite : guitare surf et batterie ; tout s'arrête
     put(w, whoosh(.45, 500, 4200), T[3] + .1, .3); put(w, cl(1568, .9), T[3] + .45, .2); put(w, cl(2093, 1.1), T[3] + .53, .2); pneu(RV - .05, .42, .26); moteur(RV + .3, .8, 110, 240, .24); tut(RV + .55, .2); [put(w, cl((1319, 1568, 1976, 2349)[i % 4], .8), RV + .35 + .05 * i, .07, r.uniform(-.7, .7)) for i in range(10)]
     J_ = h('garde', T[4] + 1.1); put(w, whoosh(.4, 400, 3000), T[4] - .15, .25); pop(T[4] + .1, 480, .25); [(pop(J_ - .05 + i * (T[5] - J_) / 3, 620 + 130 * i, .24), grain(J_ - .05 + i * (T[5] - J_) / 3, .04, (1800, 6000), .3)) for i in (1, 2)]
     put(w, whoosh(.6, 300, 3600), T[5] - .25, .26); pop(h('écrivez', T[5] + 1) - .03, 560, .26); put(w, cl(1568, 1.3), h('écrivez', T[5] + 1), .13); tut(D - 1.0, .14)
+elif ST == 'noel25':   # sonnerie affolée, silence, puis boîte à musique, contrebasse pincée et grelots (mélodie originale)
+    P = 60 / 126; PO = h('posiez', T[0] + .6) - .05; J24 = h('vingt', T[1] + 1.1) - .1; NO = T[3] - .08; CT = h('écrivez', T[4] + .9) - .05
+    def grelot(t, v): q = tt(.22); put(w, sum(np.sin(TAU * f * q + f) for f in (4186, 5274, 6272, 7459)) / 4 * np.exp(-q * 22) + filt(r.standard_normal(len(q)), 'hp', 7000) * np.exp(-q * 40) * .5, t, v, r.uniform(-.4, .4))
+    def boite(n, t, v, pan=0): q = tt(1.1); f = hz(n); put(b, (np.sin(TAU * f * q) + .35 * np.sin(TAU * f * 3.01 * q) * np.exp(-q * 9) + .15 * np.sin(TAU * f * 5.4 * q) * np.exp(-q * 20)) * np.exp(-q * 4.2) * np.clip(q / .003, 0, 1), t, v, pan)
+    for k in range(int((PO + .1) / .075)): f = (1319, 1568)[k // 2 % 2]; put(w, np.sin(TAU * f * tt(.06)) * np.clip((.06 - tt(.06)) / .015, 0, 1), k * .075, .11, (-.3, .3)[k % 2])
+    [pop(.05 + .13 * i, 620 + 90 * (i % 5), .16) for i in range(int((PO + .2) / .13))]; q = tt(PO + .1); put(w, filt(np.tanh(3 * np.sin(TAU * 78 * q)), 'lp', 500) * (.55 + .45 * np.sign(np.sin(TAU * 6 * q))), 0, .16)
+    put(w, whoosh(.5, 3600, 300), PO - .05, .26); boum(PO + .46, .4, 80); put(w, whoosh(.35, 900, 260), PO + .4, .2); [put(w, cl(f, 1.2), PO + .72 + .09 * i, .09) for i, f in enumerate((1568, 1319, 1047))]
+    AC = [('C2', ['E4', 'G4', 'C5']), ('A1', ['E4', 'A4', 'C5']), ('F2', ['F4', 'A4', 'C5']), ('G2', ['D4', 'G4', 'B4'])]; ME = ['G5', 'E5', 'C5', 'E5', 'A5', 'G5', 'E5', 'C5', 'F5', 'A5', 'C6', 'A5', 'B5', 'G5', 'D5', 'G5']; a = PO + .75; k = 0
+    while a + k * P / 2 < D - .9:
+        t = a + k * P / 2; m = (k // 8) % 4; ba, ns = AC[m]; g = 1.0 if t > NO - .1 else .72
+        if k % 2 == 0: boite(ME[(k // 2) % 16], t, .2 * g, .2); grelot(t, .1 * g)
+        elif t > T[2]: grelot(t, .06 * g)
+        if k % 4 == 0: put(b, pince(hz(ba) * 2, .5, 4), t, .42 * g)
+        if k % 4 == 2: [put(b, pince(hz(n), .3, 6), t, .12 * g, (-.4, 0, .4)[i]) for i, n in enumerate(ns)]
+        if t > NO and k % 4 == 0: put(b, kick(True), t, .3)
+        if t > NO and k % 4 == 2: put(b, clap(True), t, .12)
+        k += 1
+    [boite(n, D - .85 + .05 * i, .22) for i, n in enumerate(('C4', 'G4', 'E5', 'C6'))]
+    q = tt(T[2] - T[1]); put(b, filt(r.standard_normal(len(q)), 'bp', (250, 900)) * (.5 + .5 * np.sin(TAU * .7 * q)) * np.clip(q / .3, 0, 1) * np.clip((q[-1] - q) / .3, 0, 1), T[1], .06)
+    for i in range(int((T[2] - J24) / .11)): put(w, filt(r.standard_normal(900), 'bp', (2600, 6500)) * np.exp(-np.arange(900) / 130), J24 + .11 * i, .12, (-.3, .3)[i % 2])
+    put(w, whoosh(.45, 400, 2600), T[1] - .22, .2); [pop(T[2] - .1 + .09 * i, 420 + 110 * i, .24) for i in range(4)]; put(w, whoosh(.6, 400, 5200), NO - .15, .22); [put(w, cl((1047, 1319, 1568, 2093, 2637, 3136)[i], 1.3), NO + .1 * i, .1, -.5 + .2 * i) for i in range(6)]; put(w, cl(2093, 1.8), NO + .66, .2); put(w, cl(3136, 1.6), NO + .7, .14)
+    put(w, whoosh(.45, 2400, 500), T[4] - .2, .18); pop(CT - .03, 560, .24); put(w, cl(1568, 1.3), CT, .12)
 elif ST == 'garcin':   # acoustique tranquille : guitare pincée, piano, cordes ; le mistral se tait quand on change tout
     P = 60 / 84; I = h('change', T[2] + .25); CH = [('C2', ['G3', 'C4', 'E4', 'B4']), ('A2', ['A3', 'C4', 'E4', 'G4']), ('F2', ['A3', 'C4', 'F4', 'G4']), ('G2', ['G3', 'B3', 'D4', 'A4'])]
     q = tt(I + .3); put(b, filt(r.standard_normal(len(q)), 'bp', (300, 1100)) * (.55 + .45 * np.sin(TAU * .8 * q + 1)) * np.clip((q[-1] - q) / .3, 0, 1), 0, .3); f = 900 + 260 * np.sin(TAU * .7 * q) + 90 * np.sin(TAU * 2.3 * q); put(w, np.sin(TAU * np.cumsum(f) / SR) * (.5 + .5 * np.sin(TAU * .8 * q)) * np.clip((q[-1] - q) / .3, 0, 1), 0, .07)
@@ -315,5 +337,5 @@ else:                 # jardin : guitare pincée, marimba, percussions de bois ;
     for i, k in enumerate(('discute', 'découvre', 'partage')): t = h(k, T[3] + i * .7); put(w, cl((1568, 1760, 2093)[i], .8), t + .1, .15); put(w, cl((1318, 1480, 1760)[i], .8), t + .24, .12); put(w, whoosh(.4, 400, 2200), t - .25, .18)   # les tasses se posent
     put(w, whoosh(.6, 3000, 500), T[4] - .25, .2); pop(T[4] + .2, 420, .22); put(w, cl(1568, 1.4), T[4] + .5, .13); pop(T[5], 520, .2)
     for i, n in enumerate(('G3', 'B3', 'D4', 'G4', 'B4')): put(b, pince(hz(n), 1.6, 2), D - 1.7 + i * .05, .42)
-x = b.x[:, :b.n]; x = x + {'barbier': .16, 'cour': .34, 'jardin': .24, 'dominos': .1, 'corbeille': .1, 'rideau': .26, 'paysage': .14, 'rendezvous': .2, 'chocolats': .24, 'signal': .26, 'demitour': .16, 'taille': .1, 'garcin': .12}[ST] * reverb(x, wet=1.)[:, :b.n]; t = np.arange(b.n) / SR; x *= np.clip((D - t) / .45, 0, 1); s = w.x[:, :b.n]; s = s + .2 * reverb(s, wet=1.)[:, :b.n]; s *= np.clip((D - t) / .3, 0, 1)
+x = b.x[:, :b.n]; x = x + {'barbier': .16, 'cour': .34, 'jardin': .24, 'dominos': .1, 'corbeille': .1, 'rideau': .26, 'paysage': .14, 'rendezvous': .2, 'chocolats': .24, 'signal': .26, 'demitour': .16, 'noel25': .3, 'taille': .1, 'garcin': .12}[ST] * reverb(x, wet=1.)[:, :b.n]; t = np.arange(b.n) / SR; x *= np.clip((D - t) / .45, 0, 1); s = w.x[:, :b.n]; s = s + .2 * reverb(s, wet=1.)[:, :b.n]; s *= np.clip((D - t) / .3, 0, 1)
 sf.write(R + '/audio/music.wav', (x / abs(x).max() * .8).T, SR); sf.write(R + '/audio/sfx.wav', (s / abs(s).max() * .7).T, SR)

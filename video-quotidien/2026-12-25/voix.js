@@ -1,0 +1,3 @@
+// prov
+export const V = [[0.1, 1.8], [2.0, 4.3], [4.5, 6.0], [6.2, 8.4], [8.6, 10.8]];
+export const MOTS = [["et", 0.1], ["si", 0.236], ["vous", 0.372], ["posiez", 0.644], ["le", 1.052], ["téléphone", 1.188], ["la", 2.0], ["boutique", 2.112], ["attendra", 2.561], ["bien", 3.01], ["vingt-quatre", 3.234], ["heures", 3.907], ["profitez", 4.5], ["de", 5.022], ["votre", 5.152], ["famille", 5.478], ["joyeux", 6.2], ["noël", 6.655], ["à", 6.959], ["tous", 7.034], ["les", 7.338], ["commerçants", 7.566], ["et", 8.6], ["en", 8.747], ["janvier", 8.893], ["écrivez-moi", 9.48], ["en", 10.287], ["privé", 10.433]];
