@@ -41,7 +41,7 @@ function oeil(t) { // l'œil tourne autour de la vitrine ; il passe exactement p
 }
 function objets(t) {
   const po = (o, t0, x, y, z, ry, sc = 1) => { const k = saut(t, t0, 120, 13); o.visible = t > t0; o.position.set(lerp(x * 0.7, x, k), y + 0.02 * Math.sin(t * 1.7 + x * 3), lerp(-0.1, z, k)); o.rotation.y = ry * k + 0.05 * Math.sin(t * 1.2 + x); o.scale.setScalar(Math.max(0.001, sc * Math.min(1.06, 0.4 + 0.6 * k))); };
-  logo.visible = false; po(menu, ME2, -0.42, 0.86, 0.85, 0.24, 0.86); po(tel, SI2, 0.40, 0.96, 1.05, -0.1, 0.86);
+  logo.visible = false; po(menu, ME2, -0.35, 0.86, 0.72, 0.24, 0.8); po(tel, SI2, 0.40, 0.96, 1.05, -0.1, 0.86);
 }
 function titre(ctx, t, t0, t1, y, s, taille, { coul = '#fff', pas = 0.06, pol = 'Fig', g = 800 } = {}) {
   t1 -= 0.15; if (t < t0 || t > t1 + 0.2) return; const f = font(taille, g, pol); ctx.save(); ctx.font = f; const ms = s.split(' '), es = ctx.measureText(' ').width, la = ms.map((m) => ctx.measureText(m).width); let x = W / 2 - (la.reduce((a, b) => a + b, 0) + es * (ms.length - 1)) / 2; const so = E.inCubic(prog(t, t1, t1 + 0.18));
