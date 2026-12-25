@@ -52,3 +52,4 @@ Format : date · contexte · leçon. Ajouter une ligne après chaque retour clie
 - Photos v2 : feu Elisabeth Arnold, braises Patrick Hendry, boxe amir rostami (Unsplash). Marque du pantalon cachée par le papier déchiré.
 - Vernis rouge qui coule = on dirait du sang : lettres laquées oui, coulures non.
 - Une promo IL4N avec des commerces imaginaires : mention visible sur chaque image, jamais présentée comme des clients.
+- Deux objets ronds côte à côte au-dessus d'une pointe = un visage (hibou, Maison Prana) : regarder l'image de loin avant d'envoyer.
