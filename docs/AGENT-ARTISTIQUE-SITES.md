@@ -1,4 +1,5 @@
 # Consignes permanentes : agent artistique, création de sites pour de VRAIS clients
+> Version courte et à jour : `docs/TECHNIQUES-SITES.md` + `.claude/agents/sites.md`. En cas de désaccord, ce sont elles qui comptent.
 À coller en début de session de l'agent (ou à lui faire lire). Elles complètent `archives/simplification-2026-12-23/taches/prompt-agent-artistique-demos-sites.md`.
 
 ## 0. Principe
@@ -33,7 +34,7 @@ Si une info manque, mettre un **repère visible « à compléter »** dans la ma
 ## 5. Accessibilité et performance (portes de qualité)
 - Contraste texte ≥ 4,5:1 (7:1 pour les petits textes), corps de texte ≥ 16 px, zones tactiles ≥ 44 px.
 - Navigation au clavier, `:focus` visible, `prefers-reduced-motion` respecté, aucun texte dans une image sans `alt`.
-- Poids total < 1,5 Mo, aucune librairie lourde, polices locales limitées (2 familles, 3 graisses), pas de script tiers sans raison.
+- Poids total 2 Mo au plus, aucune librairie lourde, polices locales limitées (2 familles, 3 graisses), pas de script tiers sans raison.
 - Mesure : Lighthouse mobile ≥ 90 en Performance, Accessibilité, Bonnes pratiques, SEO (sinon corriger avant livraison).
 
 ## 6. Légal
