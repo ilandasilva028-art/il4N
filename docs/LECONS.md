@@ -50,3 +50,5 @@ Format : date · contexte · leçon. Ajouter une ligne après chaque retour clie
 - **25/12 · Ilan : « Les flyers sont trop simples, démarque-toi ».** Aplat + formes dessinées + titre = trop simple. Niveau attendu : `studio/ENTRAINEMENT/v2/` (vraies photos montées, titre intégré à la scène, matière, profondeur avant/arrière, un effet spectaculaire lié au métier).
 - Recoloriser une zone (gants rouges) : limiter le masque, ne jamais déborder sur un visage (on aurait dit une blessure).
 - Photos v2 : feu Elisabeth Arnold, braises Patrick Hendry, boxe amir rostami (Unsplash). Marque du pantalon cachée par le papier déchiré.
+- Vernis rouge qui coule = on dirait du sang : lettres laquées oui, coulures non.
+- Une promo IL4N avec des commerces imaginaires : mention visible sur chaque image, jamais présentée comme des clients.

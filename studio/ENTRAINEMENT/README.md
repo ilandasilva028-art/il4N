@@ -15,3 +15,7 @@
 Alertes de contrôle assumées : 02 (la tête passe devant le titre, voulu), 03 (faux positif : boîte de ligne du nom), 05 (« plouf » 2,6:1 au pire point, corps 65 pt).
 
 Photos (libres, usage commercial) : pizza Joanie Simon, chien Tony Heally, piscine Bernard Hermant, phare Tristan Beischel (Unsplash) ; boxeur : compte Pexels (Pixabay). Polices : Google Fonts (OFL).
+
+## v2 (niveau à atteindre) · `v2/`
+Les 8 métiers refaits avec de vraies photos montées : `python3 <metier>.py` crée le fond, `bash v2/faire.sh [NN]` rend et contrôle. Promo tirée de la série : `studio/CLIENTS/IL4N-STUDIO/PROMO/SERIE-8-METIERS/`.
+Photos ajoutées : boule Clara Devred, chien Linoleum Creative Collective, mains photo koala, eau Ryunosuke Kikuno, fumée Kristin O Karlsen (Unsplash), rabot Ralphs_Fotos (Pixabay), bois ambientCG.
