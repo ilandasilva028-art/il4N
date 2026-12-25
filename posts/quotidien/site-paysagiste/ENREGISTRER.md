@@ -3,11 +3,11 @@
 ## Le texte à lire (2 minutes)
 Debout, posé, comme si vous le montriez à un ami artisan. Téléphone à 20 cm, pièce calme, 2 prises entières, 1 seconde entre les phrases.
 
-> Paysagiste ? Regardez ce site.
-> On fait défiler, et le jardin pousse.
+> Vous êtes paysagiste ? Regardez bien ce site.
+> On fait défiler, et le jardin pousse : les oliviers, la lavande, la piscine.
 > Avant, après : tout le monde comprend.
-> Le devis ? Trois questions, même sur téléphone.
-> Vous voulez le vôtre ? Envoyez-moi le mot « site » en privé !
+> Et le devis ? Trois questions, même sur téléphone.
+> Vous voulez le vôtre ? Envoyez-moi SITE en privé !
 
 ## La version filmée avec votre main (recommandée)
 1. Ouvrez `index.html` (dossier du site) sur votre ordinateur, en plein écran (touche F11).

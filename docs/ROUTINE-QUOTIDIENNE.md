@@ -113,8 +113,8 @@ Prends la ligne suivante après le dernier thème livré (regarde `reels/` : le 
 ## Voix off : nouvelle méthode (25/12/2026), remplace les précédentes
 Ce qui faisait « robot » et bégayer : phrases générées à part puis recollées, ralenties, hauteur retouchée. On ne le fait plus.
 1. **Outil gratuit : Kyutai TTS 1.6B** (laboratoire français, licence CC-BY 4.0, usage commercial permis, tourne sur le processeur). Installation : venv `/home/user/kyutai-env`, `pip install torch` (cpu) puis `moshi soundfile`.
-2. **Voix : `unmute-prod-website/fabieng-enhanced-v2.wav`** (voix libre CC0 de Kyutai). Ne pas prendre les dossiers `expresso/` et `ears/` : non commercial.
+2. **Voix : `voice-donations/SSA150803.wav`** (don de voix, CC0) : ton naturel, comme au téléphone. En secours : `unmute-prod-website/fabieng-enhanced-v2.wav` (CC0). Ne pas prendre les dossiers `expresso/` et `ears/` : non commercial. Commencer le texte par « Vous êtes… » : un premier mot en « P » est souvent coupé.
 3. Texte ponctué pour l'oreille (`...` pour suspendre, `!` pour l'élan), lu **d'un seul trait**, 6 prises : `docs/voix_kyutai.py texte.txt sortie VOIX,VOIX,VOIX,VOIX,VOIX,VOIX 7 0.7`.
 4. Tri : `docs/voix_note.py` ; on jette tout mot faux et tout début coupé, puis on garde le meilleur naturel. Paquet `speechmos` installé avec `--no-deps`.
-5. Montage : `ENTIERE=1 BLANC=.3 TEMPO=1.05 docs/voix_client.py FILM PRISE.wav affichage.txt x` : la prise reste entière, seuls les blancs trop longs sont raccourcis. Puis musique (`kit3d/score.py`) et rendu.
+5. Montage : `ENTIERE=1 BLANC=.3 TEMPO=1.12 docs/voix_client.py FILM PRISE.wav affichage.txt x` : la prise reste entière, seuls les blancs trop longs sont raccourcis. Puis musique (`kit3d/score.py`) et rendu.
 6. Crédit à garder dans le dépôt : « Voix : Kyutai TTS 1.6B, CC-BY 4.0 ».
