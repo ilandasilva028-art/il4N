@@ -15,18 +15,18 @@ Une pensée pour ceux qui ouvrent.
 #JoyeuxNoël #commercelocal #Vaucluse #Sarrians #Carpentras
 
 ## Instagram (compte à reconnecter dans Buffer)
-Chut… il dort 📱💤
+Ce soir, on retourne le téléphone. 🕯️
 
 La boutique attendra bien 24 heures.
 Joyeux Noël à tous les commerçants !
 
 (Boutique imaginaire.)
-Tu poses le téléphone aujourd'hui, ou pas du tout ? 😄
+Vous arrivez à le poser, vous ?
 
 #joyeuxnoel #commerçant #vaucluse #commercelocal #motiondesign
 
 ## TikTok
-Le téléphone d'un commerçant le 25 décembre 📱💤 Tu le poses, toi ? #noel #commerçant #vaucluse
+Et si vous posiez le téléphone ? 🕯️ Vous y arrivez, vous ? #noel #commerçant #vaucluse
 
 ## Threads
 Et si vous posiez le téléphone ? La boutique attendra bien 24 heures. Joyeux Noël à tous les commerçants ! Vous êtes fermé aujourd'hui, ou au travail ?

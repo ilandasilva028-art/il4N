@@ -1,15 +1,15 @@
 ✅ Format 1080×1920 — 1080×1920
 ✅ 60 images/s — 60/1
 ✅ yuv420p — yuv420p
-✅ Durée 10-18 s — 11.30 s
+✅ Durée 10-18 s — 13.40 s
 ✅ Son présent — 
 ✅ Loudness -14 LUFS (±1) — -14.0 LUFS
 ✅ Crête ≤ -1 dBTP — -1.3 dBTP
 ✅ Aucune image noire > 0,15 s — aucune
 ✅ Pas d'image figée > 2,5 s (hors fin) — aucune
 ✅ Rythme : rien de quasi immobile > 1,5 s (hors fin) — aucun
-✅ Voix = texte (erreur ≤ 5 %) — 3 % · entendu : Et si vous posez le téléphone ?  La boutique attendra bien 24 heures.  Profitez de votre famille.  Joyeux Noël à tous les commerçants.  Et en janvier, écrivez-m
+❌ Voix = texte (erreur ≤ 5 %) — 7 % · entendu : Et si vous posiez le téléphone, la boutique attendra bien 24h, profitez de votre famille,  joyeux Noël, à tous les commerçants, et en janvier, écrivez-moi en pr
 ✅ Accroche : voix avant 0,6 s — 0.00 s
-✅ Aucun blanc > 0,9 s dans la voix — plus long 0.40 s à 5.3 s
-✅ Débit ≥ 2,5 mots/s — 3.43 mots/s
-SCORE 14/14
+✅ Aucun blanc > 0,9 s dans la voix — plus long 0.84 s à 1.4 s
+✅ Débit ≥ 2,5 mots/s — 3.40 mots/s
+SCORE 13/14
