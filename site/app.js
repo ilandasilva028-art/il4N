@@ -132,7 +132,7 @@ function affiche(nom,m,i,frappe,x,y){
   else vieux.forEach(v=>v.remove());
  }
  let n=0;const total=[...nom].length;
- for(const e of $$('.nomg',boite)){n=0;e.replaceChildren(...nom.split(/\s+/).flatMap((mot,j)=>{const w=document.createElement('span');w.className='mot';for(const c of mot){const s=document.createElement('span');s.textContent=c;s.style.setProperty('--n',n++);if(frappe=='tout')s.className='tape';w.append(s)}if(frappe=='fin')w.lastChild&&j==nom.split(/\s+/).length-1&&(w.lastChild.className='tape',w.lastChild.style.setProperty('--n',0));return j?[' ',w]:[w]}))}
+ for(const a of $$('.nomg',boite)){const e=a.cloneNode(false);a.replaceWith(e);n=0;e.replaceChildren(...nom.split(/\s+/).flatMap((mot,j)=>{const w=document.createElement('span');w.className='mot';for(const c of mot){const s=document.createElement('span');s.textContent=c;s.style.setProperty('--n',n++);if(frappe=='tout')s.className='tape';w.append(s)}if(frappe=='fin')w.lastChild&&j==nom.split(/\s+/).length-1&&(w.lastChild.className='tape',w.lastChild.style.setProperty('--n',0));return j?[' ',w]:[w]}))}
  boite.classList.toggle('jambe',/[gjpqyç,;]/.test(nom)&&!METIERS[m].v['--tt']);
  calerGeant();
 }
@@ -199,6 +199,7 @@ if(/^[23]$/.test(q.get('encre')))encre=q.get('encre')-1;
 const suite=Object.keys(AFFICHES);
 const finir=()=>{if(!intro)return;clearInterval(intro);intro=null;['pointerdown','keydown','wheel','touchstart'].forEach(t=>removeEventListener(t,finir));dessiner(true)};
 if(!calme&&!champ.value&&!q.get('metier')&&!scrollY){let k=1;intro=1;
+ for(const m of suite)document.fonts?.load(METIERS[m].v['--fw']+' 20px '+METIERS[m].v['--f']);
  affiche(AFFICHES.restaurant.n,'restaurant',0,'tout');
  intro=setInterval(()=>{if(document.hidden)return;if(k>=suite.length)return finir();const m=suite[k++];$$('button',chips).forEach(b=>b.setAttribute('aria-pressed',b.dataset.m==m));const r=choc.getBoundingClientRect();affiche(AFFICHES[m].n,m,0,'tout',r.left+r.width*(k%2?.2:.8),r.top+r.height*(k%3?.3:.7))},720);
  ['pointerdown','keydown','wheel','touchstart'].forEach(t=>addEventListener(t,finir,{passive:true}));

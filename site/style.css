@@ -86,7 +86,7 @@ footer .pause{border:2px solid #ffffff59}
 .essai label{font-weight:700}
 .essai input{width:100%;min-height:66px;border:0;border-radius:6px;background:#fff;color:var(--ink);padding:10px 20px;font-size:1.4rem;font-weight:750;font-stretch:106%}
 .essai input::placeholder{color:#79738f;opacity:1}
-.metiers{display:flex;flex-wrap:wrap;gap:8px}
+.metiers{display:flex;flex-wrap:wrap;gap:8px;min-height:44px}
 .metiers button{min-height:44px;padding:6px 16px;border:2px solid #ffffff80;border-radius:6px;background:none;color:#fff;font-weight:650;font-size:16px;transition:background-color .14s,color .14s}
 .metiers button[aria-pressed=true]{background:#fff;color:var(--ink);border-color:#fff}
 .suite{display:flex;flex-wrap:wrap;gap:12px}
