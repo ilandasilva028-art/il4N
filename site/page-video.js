@@ -37,10 +37,10 @@ const dessine=()=>{F.style.setProperty('--ciel',`rgb(${ciel(t)})`);ray.style.tra
  let n=T.findIndex((x,i)=>t>=x[0]&&(!T[i+1]||t<T[i+1][0]));if(n!=scene){scene=n;mot.textContent=T[n][1];mot.style.fontSize=T[n][1].length>5?'min(25vw,30vh)':'';st.textContent=T[n][2];if(!calme&&lit)mot.animate([{transform:'translateY(18%) scale(.9)',opacity:0},{transform:'none',opacity:1}],{duration:260,easing:'cubic-bezier(.2,1.4,.4,1)'})}
  mot.style.opacity=1-e;const f=re(.88,.95,t);fin.style.opacity=f>.05?1:0;fin.style.transform=`scale(${Math.max(.01,f)})`;
  if(!main||lit)r.value=t*1000;r.setAttribute('aria-valuetext',T[n][2])};
-const boucle=n=>{const d=Math.min(60,n-dern);dern=n;let bouge=false;
+const boucle=n=>{const d=Math.max(0,Math.min(60,n-dern));dern=n;let bouge=false;
  if(lit&&vu&&!document.hidden){t+=d/10500;if(t>=1.12)t=0;bouge=true}
  if(Math.abs(voulu-e)>.002){e+=(voulu-e)*Math.min(1,d/140);bouge=true}else e=voulu;
- const vrai=t;t=Math.min(1,t);dessine();t=vrai;if(bouge)requestAnimationFrame(boucle);else dort=true};
+ const vrai=t;t=Math.max(0,Math.min(1,t));dessine();t=vrai;if(bouge)requestAnimationFrame(boucle);else dort=true};
 let dort=true;const anime=()=>{if(dort){dort=false;dern=performance.now();requestAnimationFrame(boucle)}};
 const lire=v=>{lit=v;jeu.setAttribute('aria-label',v?'Mettre le film en pause':'Lire le film');jeu.innerHTML=v?'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg>':'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2l16 10L6 22z"/></svg>';sous.classList.toggle('pause',!v);if(v)anime()};
 const mode=i=>{pi(bs[i],bs);voulu=i;sous.hidden=!i;if(calme){e=i;dessine()}else anime();cale()};
