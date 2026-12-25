@@ -14,7 +14,7 @@ METIERS = {  # code NAF : (métier, intérêt 1-3 : a besoin d'être vu tout de 
  "96.02A": ("coiffeur", 3), "96.02B": ("institut de beauté", 3), "96.04Z": ("bien-être", 3), "47.71Z": ("boutique de vêtements", 2),
  "47.59B": ("décoration, maison", 2), "47.78C": ("boutique spécialisée", 2), "45.20A": ("garage", 2), "81.30Z": ("paysagiste", 2),
  "43.32A": ("menuisier", 2), "43.34Z": ("peintre", 2), "43.22A": ("plombier", 2), "43.21A": ("électricien", 2), "43.31Z": ("plâtrier", 1),
- "43.33Z": ("carreleur", 2), "43.91B": ("couvreur", 2), "55.20Z": ("gîte, location", 2), "93.13Z": ("salle de sport", 3),
+ "43.22B": ("chauffagiste, clim", 2), "43.99C": ("maçon", 2), "43.33Z": ("carreleur", 2), "43.91B": ("couvreur", 2), "55.20Z": ("gîte, location", 2), "93.13Z": ("salle de sport", 3),
  "96.09Z": ("services à la personne", 1), "74.20Z": ("photographe", 1)}
 
 LOCAL = {"56.10A", "56.10C", "56.30Z", "10.71C", "10.71D", "47.22Z", "47.76Z", "96.02A", "96.02B", "47.71Z", "47.59B", "47.78C", "45.20A", "93.13Z"}
