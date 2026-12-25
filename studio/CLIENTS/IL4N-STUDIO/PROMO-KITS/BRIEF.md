@@ -1,10 +1,10 @@
 # Brief · promotion des kits IL4N (25/12/2026)
 
 - Demande d'Ilan : « Promouvoir du mieux possible les kit ».
-- Kits retenus (site en ligne) : Pack Lancement 360° (97 €), Pack Artisan (129 €), Social Media Kit (sur devis).
+- Kits retenus (site EN LIGNE, lu le 25/12) : Pack Lancement 97 €, Pack Artisan 129 €, 5 visuels 59 € ; à télécharger (Payhip) : Pack Canva Coiffure 39 €, Kit Visibilité Locale 24 €, guide gratuit.
 - Objectif : déclencher des messages privés de commerçants et d'artisans (Vaucluse).
-- Source unique des prix et contenus : `SITE/EN-LIGNE-16-12/index.html`.
-- Formats : carrousel 5 pages 1080×1350 + 3 stories 1080×1920 + légendes + calendrier.
+- Source des prix : site en ligne + pages Payhip (25/12/2026), pas les copies du dépôt.
+- Formats : posts 1080×1350 (2 carrousels) + 6 stories 1080×1920 + légendes + calendrier.
 - Commerces montrés : imaginaires (Maison Pivoine, Atelier Boisclair, Brûlerie Ocre), signalés sur chaque image.
-- Interdits : « moins cher qu'à l'unité » (non vérifiable, voir LISEZMOI), l'abonnement à 39 € (pas en ligne), la promo de Noël (ne concerne pas les packs).
+- Interdits : abonnement à 39 € (pas en ligne), promo de Noël (ne concerne ni packs ni kits), toute mention absente du site.
 - Reconstruire : `sh SOURCES/controle.sh`.

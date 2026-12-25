@@ -1,12 +1,15 @@
 CALENDRIER PROPOSÉ (à ajuster). Rien n'est publié sans ton accord.
 
-Lun 28/12 : carrousel « Mes 3 packs » (post_1 à 5) + story_1
-Mer 30/12 : post Pack Artisan (post_3) + story_2
-Sam 02/01 : post Social Media Kit (post_4) + story_3
-Mar 05/01 : post Pack Lancement 360° (post_2) + story_1
-Ensuite : reposter les stories 1 fois par semaine, à la une « Packs » sur le profil.
+Lun 28/12 : guide gratuit (dl_4) + story_6   ← on donne d'abord
+Mar 29/12 : carrousel « Mes packs » (post_1 à 5) + story_1
+Jeu 31/12 : Kit Visibilité Locale (dl_3) + story_5
+Sam 02/01 : Pack Canva Coiffure (dl_2) + story_4
+Mar 05/01 : Pack Artisan (post_3) + story_2
+Jeu 07/01 : carrousel « À faire vous-même » (dl_1 à 4)
+Sam 09/01 : 5 visuels réseaux (post_4) + story_3
 
 POUR VENDRE, PAS SEULEMENT PUBLIER (10 min après chaque publication)
-1. Envoie le visuel du pack en message à 3 personnes que ça concerne vraiment (commerçants ou artisans que tu connais).
-2. Réponds à chaque commentaire le jour même.
-3. Note qui a répondu dans studio/OFFRE-PACK-PRESENCE/04-SUIVI-PROSPECTS.csv.
+- Guide gratuit : envoie-le à 5 commerçants que tu connais.
+- Pack Canva : envoie-le à 3 salons de coiffure ou instituts.
+- Kit Google : propose-le à ceux qui ont aimé le guide gratuit.
+- Réponds à chaque commentaire le jour même.

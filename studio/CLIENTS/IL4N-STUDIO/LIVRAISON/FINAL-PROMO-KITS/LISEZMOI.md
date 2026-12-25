@@ -1,9 +1,9 @@
 # Promotion des kits · prêt à publier (rien n'est publié sans toi)
 
-- `2-RESEAUX/` : carrousel (post_1 à post_5, dans l'ordre), 3 stories, `LEGENDES.txt`, `PLANNING.txt`.
-- Les commerces sur les images sont **imaginaires** (mention sur chaque visuel).
+- `2-RESEAUX/` : `dl_*` = kits à télécharger (Canva, Google, guide gratuit) · `post_*` = packs sur mesure · `story_*` = stories · `LEGENDES.txt` · `PLANNING.txt`.
+- Prix et contenus : site en ligne et pages Payhip, lus le 25/12/2026. **À revérifier si tu changes un prix.**
+- Les commerces des visuels « packs » sont imaginaires (mention sur chaque visuel). Les aperçus des kits sont ceux de tes produits.
+- Avec l'offre de Noël (-20 % flyers, -10 % site) : elle ne concerne ni les packs ni les kits, elle n'est pas citée.
 
-## À vérifier par toi avant de publier
-1. **Pack Lancement : ton site dit « moins cher qu'à l'unité ».** Or Flyer Pro 35 € + « 5 visuels pour 59 € » = 94 € (87 € avec le -20 % de décembre), contre 97 € pour le pack, si la bannière compte comme un visuel. Je n'ai pas repris cette phrase. À corriger sur le site, ou à confirmer (la bannière a-t-elle un prix à part ?).
-2. **Impression** : les packs annoncent des fichiers prêts à imprimer. Si l'impression n'est pas comprise, dis-le clairement quand on te le demande.
-3. **Social Media Kit** : prépare ton tarif avant le premier message (le site dit « sur devis » ; ton visuel à l'unité est à 15 €, 5 à 59 €).
+## À vérifier sur Payhip
+Le lecteur des pages a vu sur les trois fiches un bouton « Obtenir le kit -- 9,90 $ » qui mène à un autre produit (payhip.com/b/Dm0bz). Ouvre tes pages et retire-le s'il n'est pas voulu.
