@@ -24,7 +24,7 @@ button:hover{background:#0000000f}button:focus-visible,a:focus-visible,summary:f
 button.oui{background:#1d1740;color:#fff;border-color:#1d1740}button:disabled{opacity:.5}
 .sous{color:var(--doux);margin-bottom:16px}
 .l{border-top:1px solid var(--ligne);padding:14px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:center}
-.l small{color:var(--doux);font-size:15px;display:block}.l .tel{font-size:20px;color:var(--lien)}
+.l small{overflow-wrap:anywhere;color:var(--doux);font-size:15px;display:block}.l .tel{font-size:20px;color:var(--lien)}
 .l.fait h3{font-weight:500;color:var(--doux)}
 .et{font-weight:700;padding:5px 11px;border-radius:8px;background:var(--champ);font-size:15px;text-align:center}
 .et.ok{background:var(--jaune);color:#1d1740}
@@ -64,7 +64,7 @@ function dessine(){
  liste('appels',liste10.slice(1).concat(faits),x=>{const l=E('div','l'+(x.resultat?' fait':'')),g=E('div');g.append(E('h3','',x.nom),E('small','',[x.ville,x.heure,x.constat].filter(Boolean).join(' · ')));l.append(g);if(x.resultat){const b=E('button','',x.resultat+' · annuler');b.onclick=()=>note(x.id,'',[b]);l.append(b)}else l.append(tel(x.tel));return l},'Rien à appeler pour le moment.');
  const mj=M.slice().sort((a,b)=>String(b.jour).localeCompare(String(a.jour))).slice(0,20),env=M.filter(m=>m.jour==jour&&m.etat=='Envoyé').length;
  $('sm').textContent=M.length?env+" envoyé"+(env>1?'s':'')+" aujourd'hui":'';
- liste('mails',mj,x=>{const l=E('div','l'),g=E('div');g.append(E('h3','',x.nom),E('small','',[x.type,x.ville,dit(x.jour)].filter(Boolean).join(' · ')));l.append(g,E('span','et'+(x.etat=='Envoyé'?' ok':''),x.etat));if(x.corps){const d=E('details'),s=E('summary','','Lire le mail');d.append(s,E('pre','',(x.sujet?x.sujet+'\n\n':'')+x.corps));l.append(d)}return l},'Les prochains mails seront préparés mardi 29 décembre.');
+ liste('mails',mj,x=>{const l=E('div','l'),g=E('div');g.append(E('h3','',x.nom),E('small','',[x.type,x.email,x.ville,dit(x.jour)].filter(Boolean).join(' · ')));l.append(g,E('span','et'+(x.etat=='Envoyé'?' ok':''),x.etat));if(x.corps){const d=E('details'),s=E('summary','','Lire le mail');d.append(s,E('pre','',(x.sujet?x.sujet+'\n\n':'')+x.corps));l.append(d)}return l},'Les prochains mails seront préparés mardi 29 décembre.');
  $('sv').textContent='Midi et soir. Vues et réactions ajoutées après publication.';
  liste('videos',V.slice().sort((a,b)=>(a.jour<jour)-(b.jour<jour)||(a.jour<jour?-1:1)*(a.jour+a.heure).localeCompare(b.jour+b.heure)).slice(0,14),x=>{const l=E('div','l'),g=E('div');g.append(E('h3','',x.titre),E('small','',[dit(x.jour),x.heure,x.reseaux,x.chiffres].filter(Boolean).join(' · ')));l.append(g,E('span','et'+(x.etat=='Publiée'?' ok':''),x.etat));return l},'Rien de prévu.');
 }

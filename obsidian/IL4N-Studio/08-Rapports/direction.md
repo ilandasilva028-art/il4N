@@ -40,6 +40,7 @@ Vidéo du jour publiée seule sur Facebook (**réglage pas encore fait** : la t�
 - Buffer : Facebook et LinkedIn connectés, **Instagram déconnecté**. Sur les 25 derniers posts, les vidéos Facebook touchent souvent 80 à 250 personnes, les images et textes 2 à 23. 0 commentaire.
 
 ## Journal
+- **25/12 (nuit, suite)** : adresses mail cherchées pour les 22 commerces : 4 mails prêts pour le 29/12, 1 à vérifier, 1 à confirmer au téléphone, 16 sans adresse publique trouvée (détail sur « Ma journée »). Deux commerces ont peut-être déjà un site : fiches corrigées.
 - **25/12 (nuit)** : but d'Ilan : ne plus rien faire sauf 10 appels. Page privée « Ma journée » créée (appels, mails, réseaux), routine du matin réécrite (lun–ven), 14 scripts tendance écrits (`docs/SCRIPTS-TENDANCE.md`), `docs/ROUTINE-RESEAUX.md` prête. **Bloqué** : la tâche vidéo ne se change que dans la discussion « Agent marketing ». **Oui d'Ilan** : les premiers mails partent seuls dès le 29/12 (modèle validé, Vaucluse et voisins, 10/jour max relances comprises). **Attend Ilan** : arrêter l'autre outil d'envoi (30 mails hors Vaucluse le 24/12) ; reconnecter Instagram, relier TikTok.
 - **25/12 (soir)** : flyer d'essai « Chez Coco » refait après retour d'Ilan : vraie photo de pizza (libre, CC BY 2.0, mention sur le flyer), village détaillé. Règle ajoutée à l'agent visuel. Impression réelle non testée.
 - 23/12 : simplification. 8 fichiers d’appels et de suivi fusionnés en 2, 4 anciens prompts et 7 carnets hors Vaucluse archivés, 5 contacts ajoutés à la liste « ne plus contacter ».
