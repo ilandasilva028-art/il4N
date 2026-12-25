@@ -83,7 +83,7 @@ function draw(ctx, u, t) {
   const v = ctx.createRadialGradient(540, 960, 520, 540, 960, 1200); v.addColorStop(0, 'rgba(6,3,5,0)'); v.addColorStop(1, 'rgba(6,3,5,.62)'); ctx.fillStyle = v; ctx.fillRect(0, 0, W, H); voile(ctx, lerp(0.8, 0.86, prog(t, FIN, FIN + 0.3)), 0, lerp(800, 1000, prog(t, FIN, FIN + 0.3)));
   const b = ctx.createLinearGradient(0, 1240, 0, 1560); b.addColorStop(0, 'rgba(6,3,5,0)'); b.addColorStop(0.5, 'rgba(6,3,5,.5)'); b.addColorStop(1, 'rgba(6,3,5,.18)'); ctx.fillStyle = b; ctx.fillRect(0, 1240, W, 680);
   titre(ctx, t, -1, FERME, 290, 'Et si vous posiez', 132); titre(ctx, t, -1, FERME, 430, 'le téléphone ?', 158, { or: true });
-  titre(ctx, t, FERME + 0.12, FAM, 270, 'La boutique attendra', 112); titre(ctx, t, H24, FAM, 420, '24 heures', 168, { or: true });
+  titre(ctx, t, FERME + 0.12, FAM, 270, 'La boutique attendra', 112); titre(ctx, t, H24, FAM, 415, 'vingt-quatre heures', 122, { or: true });
   titre(ctx, t, FAM + 0.08, NOE, 290, 'Profitez', 150); titre(ctx, t, VOT, NOE, 430, 'de votre famille', 140, { or: true });
   titre(ctx, t, NOE + 0.1, FIN, 340, 'Joyeux Noël', 204, { or: true, pas: 0.14 }); titre(ctx, t, TOU, FIN, 450, 'à tous les commerçants', 92);
   titre(ctx, t, FIN + 0.1, 99, 330, 'Et en janvier,', 132); const q = E.outCubic(prog(t, CTA, CTA + 0.5)); titre(ctx, t, CTA, 99, 470, 'écrivez-moi en privé', 116, { or: true });
