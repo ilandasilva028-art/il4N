@@ -15,12 +15,13 @@ const [a,b,c]=$$('.pd svg',pg);
 a.innerHTML=bon(60,62,.86,...R,-8);
 b.innerHTML='<g class="bonbon"><path d="M60 62v52" stroke="#fff" stroke-width="8" stroke-linecap="round"/><circle cx="60" cy="42" r="36" fill="#8a4fd8"/><path d="M60 42q10-10 18 0t-6 20-32-2-2-36 40-4 14 34" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g>';
 c.innerHTML='<g class="bonbon"><path d="M12 44l70-16 26 18-68 20z" fill="#fff7e4"/><path d="M12 44l28 22v34L12 76z" fill="#e9d3ac"/><path d="M40 66l68-20v32l-68 22z" fill="#f7e7c6"/><path d="M52 74l12-4M80 62l12 4M62 88l14-6M90 74l8-4M34 44l14 2M62 38l14 4" stroke="#b8702a" stroke-width="7" stroke-linecap="round"/><path d="M76 82l8-2M52 90l4-2M80 48l8-2" stroke="#4e9a3a" stroke-width="6" stroke-linecap="round"/></g>';
+$('.bonbons')&&($('.bonbons').innerHTML=bon(70,96,1.1,...R,-12)+bon(168,70,1,...M,14)+bon(252,112,1.12,...V,-6)+bon(158,140,.8,...J,22));
 let forme='l';
 const lieux=()=>new Map($$(':scope>*',pg).filter(e=>e.offsetWidth).map(e=>[e,[e.offsetLeft,e.offsetTop,e.offsetWidth]]));
 const pose=()=>{const v=r.value/100,W=1060-(1060-390)*v,H=660+(780-660)*v,f=W>850?'l':W>560?'m':'s';
  app.style.width=W+'px';app.style.height=H+'px';app.style.setProperty('--ray',20+26*v+'px');socle.style.opacity=Math.max(0,1-v*4);socle.style.transform=`scaleX(${1-v*.5})`;
- const bas=46*Math.max(0,1-v*4),k=Math.min((sc.clientWidth-16)/(W*(1+.18*Math.max(0,1-v*4))),(sc.clientHeight-24)/(H+28+bas));
- app.style.transform=`scale(${k}) translate(-50%,calc(-50% - ${bas/2}px))`;
+ const bas=46*Math.max(0,1-v*4),k=Math.min((sc.clientWidth-16)/(W*(1+.18*Math.max(0,1-v*4))),(sc.clientHeight-14)/(H+28+bas));
+ app.style.transform=`scale(${k}) translate(-50%,${-(H+16+bas)}px)`;
  r.setAttribute('aria-valuetext',{l:'Ordinateur',m:'Tablette',s:'Téléphone'}[f]);
  if(f!=forme){const av=lieux();pg.className='pg '+f;forme=f;
   if(!calme)for(const[e,[x,y,w]]of lieux()){const o=av.get(e);if(o)e.animate([{transform:`translate(${o[0]-x}px,${o[1]-y}px)`},{transform:'none'}],{duration:520,easing:'cubic-bezier(.2,1.1,.3,1)'});else e.animate([{opacity:0,transform:'translateY(20px)'},{opacity:1,transform:'none'}],{duration:420})}}};
@@ -32,6 +33,14 @@ sc.addEventListener('pointermove',e=>{if(x0==null)return;r.value=v0-(e.clientX-x
 new ResizeObserver(pose).observe(sc);pose();requestAnimationFrame(()=>app.classList.add('pret'));
 /* Une seule fois à l'arrivée : ordinateur, téléphone, puis la main au visiteur */
 if(!calme){const d=performance.now()+1300,pas=t=>{if(main)return;const u=Math.min(1,Math.max(0,(t-d)/2600));r.value=100*(u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2);pose();if(u<1)requestAnimationFrame(pas)};requestAnimationFrame(pas)}}
+
+/* ---------- La boutique s'allume : la même en bleu nuit dessous, les couleurs par-dessus ---------- */
+{const s=$('.nuit'),bs=$$('.inters button'),g=n=>$('.g'+n,s);
+const nuit=c=>{let h=c.slice(1);if(h.length==3)h=[...h].map(x=>x+x).join('');const l=(parseInt(h.slice(0,2),16)*.3+parseInt(h.slice(2,4),16)*.59+parseInt(h.slice(4),16)*.11)/255;return`rgb(${22+l*44|0} ${28+l*50|0} ${72+l*78|0})`};
+[1,4,2,3].forEach(n=>{const o=g(n),d=o.cloneNode(true);d.setAttribute('class','eteint');d.innerHTML=o.innerHTML.replace(/#[0-9a-f]{6}\b|#[0-9a-f]{3}\b/gi,nuit);if(n!=1)$$('[opacity]',d).forEach(e=>e.remove());o.before(d)});
+const met=(b,v)=>{b.setAttribute('aria-checked',v);g(b.dataset.g).classList.toggle('non',!v)};
+let touche=false,fait=0;bs.forEach(b=>b.onclick=()=>{touche=true;met(b,b.getAttribute('aria-checked')!='true')});
+if(!calme){bs.forEach(b=>met(b,false));guette(s,v=>{if(v&&!fait++)bs.forEach((b,i)=>setTimeout(()=>{if(!touche)met(b,true)},450+i*650))},.35)}}
 
 /* ---------- Une idée par métier ---------- */
 const jeux={};

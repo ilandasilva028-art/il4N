@@ -24,7 +24,7 @@ if(!calme){for(const k of 'yrb')C[k].style.clipPath='inset(0 0 100% 0)';pots.for
 /* ---------- Les trois formules : ce qui arrive sur la table ---------- */
 {const s=$('.table-f>svg'),bs=$$('.trio button'),l=$('.recu');
 const V=[[],['#ffe26b','#17b28f','#5a2ca8'],['#ffb3cf','#ff7a1a','#123f7a']];
-const ombre='<rect x="7" y="10" width="420" height="594" fill="#7a4d00" opacity=".32"/>';
+const ombre='<rect x="7" y="10" width="420" height="594" fill="#6b3a10" opacity=".38"/>';
 const T={p0:ombre+affiche(),p1:ombre+affiche(...V[1]),p2:ombre+affiche(...V[2]),
 v:ombre+`<rect width="420" height="594" fill="#1f6fe5"/><g fill="#fffaf0">${plume(-60,1,'#ff3f5e')}${plume(-30,1.05,'#ffd400')}${plume(0,.95,'#fffaf0')}</g><g fill="none" stroke="#fffaf0" stroke-width="13" stroke-linecap="round"><path d="M250 90h120M250 128h84M50 440h320M50 480h270M50 520h300"/></g><text x="50" y="84" font-family="Barlow,sans-serif" font-weight="800" font-size="60" fill="#ffd400">PROGRAMME</text>`,
 st:`<rect x="-16" y="-22" width="332" height="604" rx="44" fill="#111018"/><svg x="0" y="0" width="300" height="560" viewBox="60 0 300 594" preserveAspectRatio="xMidYMid slice">${affiche()}</svg><path d="M20 16h80M110 16h80M200 16h80" stroke="#fff" stroke-width="6" stroke-linecap="round"/>`,
@@ -32,7 +32,11 @@ a3:ombre+affiche()};
 /* x, y, rotation, échelle ; absent = hors de la table */
 const F=[{p0:[300,40,-4,.92]},{p0:[42,112,-6,.62],p1:[246,74,3,.62],v:[494,128,-3,.62],st:[762,150,6,.56]},{a3:[352,18,1.5,.95],p0:[20,28,-5,.45],p1:[176,150,4,.45],p2:[28,326,-3,.45],v:[752,330,-5,.43],st:[784,24,5,.47]}];
 const ordre=['a3','p0','v','p1','p2','st'];
-s.innerHTML='<g stroke="#c98d00" stroke-width="3" opacity=".55"><path d="M0 150h960M0 300h960M0 450h960M210 0v150M640 0v150M90 150v150M470 150v150M800 150v150M300 300v150M690 300v150M130 450v170M540 450v170M860 450v170"/></g>'+ordre.map((k,i)=>`<g class="pc" data-k="${k}" style="transition-delay:${i*60}ms">${T[k]}</g>`).join('');
+/* La table : des planches, un café, un crayon */
+const bois=Array.from({length:6},(_,i)=>{const y=i*104,c=['#d9964a','#cf8a3e','#dea053','#d49144','#ca8439','#d9964a'][i],x=[210,640,380,760,150,520][i];let v='';for(let k=0;k<5;k++)v+=`M${(k*211+i*77)%900} ${y+18+k*17}q90-${6+k%3*5} 190 0t${120+k*20} 2`;return`<path d="M0 ${y}h960v104H0z" fill="${c}"/><path d="${v}" stroke="#a9651f" stroke-width="2" fill="none" opacity=".45"/><path d="M0 ${y+102}h960M${x} ${y}v104" stroke="#8a4f17" stroke-width="4"/><circle cx="${x-12}" cy="${y+22}" r="3.500" fill="#8a4f17"/><circle cx="${x+12}" cy="${y+22}" r="3.500" fill="#8a4f17"/>`}).join('');
+const cafe='<g transform="translate(866 92)"><circle cx="8" cy="12" r="70" fill="#6b3a10" opacity=".3"/><circle r="68" fill="#fff"/><circle r="56" fill="none" stroke="#1f6fe5" stroke-width="4"/><path d="M34-34l28-28 14 14-28 28z" fill="#fff"/><circle r="42" fill="#fff" stroke="#e1d8c8" stroke-width="3"/><circle r="34" fill="#5a2c12"/><path d="M-18 4q0-18 14-18t10 14q14-8 14 6-6 18-24 16-14-2-14-18z" fill="#e8b98a"/></g>';
+const crayon='<g transform="translate(70 560) rotate(-14)"><path d="M10 12h230v20H10z" fill="#6b3a10" opacity=".3"/><path d="M0 0h200v20H0z" fill="#ff3f5e"/><path d="M0 7h200v6H0z" fill="#ff8a9c"/><path d="M200 0l34 10-34 10z" fill="#f3d9b0"/><path d="M224 7l10 3-10 3z" fill="#111018"/><path d="M-18 0H0v20h-18z" fill="#cfd4d8"/></g>';
+s.innerHTML=bois+cafe+crayon+ordre.map((k,i)=>`<g class="pc" data-k="${k}" style="transition-delay:${i*60}ms">${T[k]}</g>`).join('');
 const L=[['1 proposition, recto','1 retouche','Livré en 72 h'],['2 propositions, recto-verso','3 retouches','Livré en 48 h','Version story Instagram'],['3 propositions, recto-verso','Retouches jusqu’à validation','24 h possible','Version story et affiche A3']];
 const va=i=>{pi(bs[i],bs);l.innerHTML=L[i].map(t=>`<li>${t}</li>`).join('');s.setAttribute('aria-label','Formule '+['Start','Pro','Prestige'][i]+' : '+L[i].join(', '));
  $$('.pc',s).forEach((g,n)=>{const p=F[i][g.dataset.k];g.style.opacity=p?1:0;g.style.transform=p?`translate(${p[0]}px,${p[1]}px) rotate(${p[2]}deg) scale(${p[3]})`:`translate(${300+n*60}px,760px) rotate(${n%2?30:-30}deg) scale(.5)`})};
@@ -55,3 +59,12 @@ ${plat(34,346,'Tarte aux abricots','Crème à la lavande')}<g transform="transla
 let main=false;const va=v=>{r.value=v;o.style.setProperty('--o',v/100);r.setAttribute('aria-valuetext',v<5?'fermé':v>95?'ouvert':'entrouvert')};
 r.oninput=()=>{main=true;va(+r.value)};va(calme?100:0);let fait=0;
 guette(o,v=>{if(!v||fait++||calme)return;const t0=performance.now()+350,pas=t=>{if(main)return;const u=Math.min(1,Math.max(0,(t-t0)/1500));va(100*(u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2));if(u<1)requestAnimationFrame(pas)};requestAnimationFrame(pas)},.6)}
+
+/* ---------- Le mur d'affiches et la loupe ---------- */
+{const m=$('.mur');if(m){const P=[affiche(),affiche('#ffe26b','#17b28f','#5a2ca8'),affiche('#ffb3cf','#ff7a1a','#123f7a'),affiche('#8fe0cf','#ff5a8c','#5b0c3a'),`<path d="M0 0h420v594H0z" fill="#1f6fe5"/>${plume(-60,1,'#ff3f5e')}${plume(-30,1.05,'#ffd400')}${plume(0,.95,'#fffaf0')}<text x="34" y="92" font-family="Barlow,sans-serif" font-weight="800" font-size="74" fill="#ffd400">PROGRAMME</text><path d="M40 440h330M40 484h270M40 528h300" stroke="#fffaf0" stroke-width="14"/>`,`<path d="M0 0h420v594H0z" fill="#ff5a3d"/><path d="M0 400q105-60 210 0t210 0v194H0z" fill="#ffd400"/><circle cx="210" cy="250" r="120" fill="#fffaf0"/><path d="M130 250h160M210 170v160M153 193l114 114M267 193L153 307" stroke="#ff5a3d" stroke-width="16"/><text x="210" y="520" text-anchor="middle" font-family="Barlow,sans-serif" font-weight="800" font-size="96" fill="#111018">MARCHÉ</text>`];
+let h='<defs>'+P.map((p,i)=>`<g id="af${i}">${p}</g>`).join('')+'</defs><path d="M0 0h1600v760H0z" fill="#5a4034"/>';
+for(let y=0;y<3;y++)for(let x=0;x<8;x++){const n=(x*2+y*3+(x>4))%6,r=((x*37+y*53)%9-4)*.7,X=x*208-40+(y%2)*-60,Y=y*276-52+(x%3)*14;h+=`<g transform="translate(${X} ${Y}) rotate(${r} 105 148) scale(.52)"><path d="M8 12h420v594H8z" fill="#1a0d08" opacity=".45"/><use href="#af${n}"/></g>`}
+m.innerHTML=h+'<path d="M0 0h1600v760H0z" fill="#1a0d08" opacity=".22"/>'}
+/* la loupe montre la trame : le jaune, le rouge et le bleu côte à côte */
+const d=$('.demande .deco');if(d){let t='';for(let y=0;y<13;y++)for(let x=0;x<13;x++){const X=58+x*14+(y%2)*7,Y=12+y*13;t+=`<circle cx="${X}" cy="${Y}" r="${2+((x+y)%5)*.8}" fill="${['#00a5e3','#e6007e','#ffd400'][(x+y*2)%3]}"/>`}
+d.innerHTML=`<clipPath id="lp"><circle cx="140" cy="88" r="72"/></clipPath><path d="M196 140l84 52" stroke="#111018" stroke-width="22" stroke-linecap="round"/><circle cx="140" cy="88" r="84" fill="#111018"/><circle cx="140" cy="88" r="72" fill="#fff"/><g clip-path="url(#lp)" style="mix-blend-mode:multiply">${t}</g><path d="M92 56q14-26 42-30" stroke="#fff" stroke-width="9" stroke-linecap="round" fill="none" opacity=".9"/>`}}

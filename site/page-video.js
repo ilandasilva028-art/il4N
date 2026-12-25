@@ -51,3 +51,23 @@ new ResizeObserver(cale).observe($('.ouv'));document.fonts?.ready.then(cale);
 guette(F,v=>{vu=v;if(v&&lit)anime()},.2);
 if(calme){t=.95;lire(false);mode(1)}else{lire(true);mode(1)}
 window.film={va:(x,i)=>{lire(false);t=x;voulu=e=i;pi(bs[i],bs);sous.hidden=!i;cale();dessine()}}}
+
+/* ---------- Deux pellicules : le même dessin, à plat puis en relief ---------- */
+{const D={croissant:'<path d="M4 66Q4 30 34 22 50 16 66 22 96 30 96 66 90 80 76 72 70 50 50 50 30 50 24 72 10 80 4 66z" fill="#e39a3b"/><path d="M34 22q-6 14 2 30M66 22q6 14-2 30M14 38q4 14 14 22M86 38q-4 14-14 22" stroke="#a85a17" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M42 28q8-3 16 0" stroke="#ffd58a" stroke-width="5" stroke-linecap="round" fill="none"/>',
+fleur:[0,60,120,180,240,300].map(a=>`<ellipse cx="50" cy="22" rx="17" ry="21" transform="rotate(${a} 50 50)" fill="#ff5a8c"/>`).join('')+[30,90,150,210,270,330].map(a=>`<path d="M50 34v-12" transform="rotate(${a} 50 50)" stroke="#c42a60" stroke-width="3"/>`).join('')+'<circle cx="50" cy="50" r="15" fill="#ffd23f"/><circle cx="50" cy="50" r="8" fill="#e8951c"/>',
+cle:'<path d="M38 44L82 88q8 4 12-2t-2-12L50 32q4-18-10-26-8-5-18-2l14 14-4 14-14 4L4 22q-3 10 2 18 10 14 32 4z" fill="#8fa3b8"/><path d="M46 44l36 36" stroke="#dfe8f0" stroke-width="5" stroke-linecap="round"/>',
+peigne:'<path d="M6 26h88q4 0 4 4v14H2V30q0-4 4-4z" fill="#17b3a3"/><path d="M2 42h12v34H2zM20 42h8v34h-8zM34 42h8v34h-8zM48 42h8v34h-8zM62 42h8v34h-8zM76 42h8v34h-8zM88 42h10v34H88z" fill="#17b3a3"/><path d="M10 33h80" stroke="#8fe0cf" stroke-width="4" stroke-linecap="round"/>',
+pizza:'<circle cx="50" cy="50" r="46" fill="#e0a252"/><circle cx="50" cy="50" r="38" fill="#e23f24"/><path d="M30 32q10-10 22-2 12 12-2 18-22 6-20-16zM52 60q14-10 22 2 0 16-16 14-14-4-6-16zM20 56q12-6 18 4 0 12-12 12-12-4-6-16z" fill="#fff0bd"/><circle cx="68" cy="38" r="8" fill="#2a1a3a"/><circle cx="68" cy="38" r="3" fill="#e23f24"/><circle cx="42" cy="78" r="7" fill="#2a1a3a"/><circle cx="42" cy="78" r="3" fill="#e23f24"/><path d="M42 58q-2-14 12-16 6 16-12 16z" fill="#2f8f3e"/>'};
+const F=[['pizza','#228c56'],['fleur','#4a26a0'],['croissant','#1f6fe5'],['peigne','#5b0c3a'],['cle','#ff6b3d']];
+const sombre=(h,f)=>h.replace(/#[0-9a-f]{6}\b|#[0-9a-f]{3}\b/gi,c=>{let x=c.slice(1);if(x.length==3)x=[...x].map(q=>q+q).join('');return'rgb('+[0,2,4].map(i=>parseInt(x.slice(i,i+2),16)*f|0).join(' ')+')'});
+const L=200,H=236,bande=(dedans,son)=>{const n=F.length+1;return`<svg viewBox="0 0 ${n*L} ${H}"><path d="M0 0h${n*L}v${H}H0z" fill="#111018"/><path d="M6 15h${n*L}M6 ${H-15}h${n*L}" stroke="#fff" stroke-width="15" stroke-dasharray="18 15.330"/>${F.map(([k,c],i)=>`<svg x="${i*L+5}" y="32" width="${L-10}" height="${H-64}" viewBox="0 0 190 172"><path d="M0 0h190v172H0z" fill="${c}"/>${dedans(k)}</svg>`).join('')}<svg x="${(n-1)*L+5}" y="32" width="${L-10}" height="${H-64}" viewBox="0 0 190 172"><path d="M0 0h190v172H0z" fill="${son?'#111018':'#ffc93c'}"/>${son?'<g stroke="#ffc93c" stroke-width="9" stroke-linecap="round">'+[22,58,104,70,128,84,46,92,30].map((h,i)=>`<path d="M${23+i*18} ${86-h/2}v${h}"/>`).join('')+'</g>':'<g><text class="bouge" x="95" y="100" text-anchor="middle" font-family="Barlow,sans-serif" font-weight="800" font-size="64" fill="#111018" textLength="166" lengthAdjust="spacingAndGlyphs">OUVERT</text></g>'}</svg></svg>`};
+const plat=k=>`<g transform="translate(95 86) scale(1.260) translate(-50 -50)"><g class="bouge">${D[k]}</g></g>`;
+const N=8,vol=k=>{let h='<ellipse cx="99" cy="118" rx="74" ry="40" fill="#000" opacity=".28"/>';for(let i=0;i<=N;i++)h+=`<g transform="translate(95 ${104-i*2.6}) scale(1.300 .86) translate(-50 -50)"><g class="tr">${i<N?sombre(D[k],.42+i*.03):D[k]}</g></g>`;return h};
+const met=(s,x)=>{const a=$(s),d=$('.defile',a);d.innerHTML=x+x;guette(a,v=>a.classList.toggle('vue',v),.05)};
+met('.plate',bande(plat,0));met('.relief',bande(vol,1))}
+
+/* ---------- Le croquis prend ses couleurs ---------- */
+{const p=$('.esquisse'),bs=$$('.pas button'),c=$('.croquis');
+c.innerHTML=$('.couleur').innerHTML.replace(/ fill="(?!none)[^"]*"/g,' fill="#fffdf6"').replace(/ stroke="[^"]*"/g,' stroke="#55506a"').replace(/ stroke-width="[^"]*"/g,' stroke-width="2.500"').replace(/ opacity="[^"]*"/g,'').replace(/<(path|circle|ellipse)(?![^>]*stroke=)/g,'<$1 stroke="#55506a" stroke-width="2"').replace(/(<text[^>]*?) fill="[^"]*"/g,'$1 fill="#55506a"');
+const va=n=>{p.dataset.e=n;pi(bs[n-1],bs)};let touche=false,fait=0;bs.forEach((b,i)=>b.onclick=()=>{touche=true;va(i+1)});
+if(!calme){va(1);guette(p,v=>{if(v&&!fait++)[2,3].forEach((n,i)=>setTimeout(()=>{if(!touche)va(n)},1700+i*2300))},.5)}}

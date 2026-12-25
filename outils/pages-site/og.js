@@ -1,0 +1,5 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();
+await Promise.all([['site-internet','site',5200],['flyers-menus','flyer',5400],['video','video',600]].map(async([s,n,t])=>{const p=await b.newPage({viewport:{width:1200,height:630}});await p.goto('http://localhost:8765/'+s);
+await p.addStyleTag({content:'.promo,.barre,.mots .btn,.regle,.banc,.sous-t,body:not(.p-vid) .mots p{display:none!important}.ouv>.w{width:calc(100% - 110px)!important}.ouv{height:630px!important;min-height:0!important;max-height:none!important}.plateau{min-height:0!important}.p-vid .banc{display:block!important;visibility:hidden;height:1px;padding:0}'});
+await p.waitForTimeout(t);if(n=='video'){await p.evaluate(()=>film.va(.78,1));await p.waitForTimeout(200)}if(n=='site')await p.evaluate(()=>{const r=document.querySelector('#taille');r.value=0;r.dispatchEvent(new Event('input'))}),await p.waitForTimeout(700);
+await p.screenshot({path:`/home/user/il4N/site/og-${n}.jpg`,type:'jpeg',quality:82})}));await b.close()})()
