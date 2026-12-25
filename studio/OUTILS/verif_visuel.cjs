@@ -49,7 +49,7 @@ const add = (n, t) => res.push([n, t]);
       const cs = getComputedStyle(e);
       const t = [...e.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent.trim()).join(' ').slice(0, 40);
       e.dataset.vv = i;
-      return { i, t, x: rr.left, y: rr.top, w: rr.width, h: rr.height, fs: parseFloat(cs.fontSize), fw: +cs.fontWeight, col: cs.color,
+      return { i, t, x: rr.left, y: rr.top, w: rr.width, h: rr.height, fs: parseFloat(cs.fontSize), fw: +cs.fontWeight, col: e.closest('svg') ? cs.fill : cs.color,
         clip: (e.scrollWidth > e.clientWidth + 2 || e.scrollHeight > e.clientHeight + 2) && /hidden|clip/.test(cs.overflow + cs.overflowX + cs.overflowY) && cs.display !== 'inline' };
     });
     // recouvrement : l'élément tout en haut à 5 points du texte est-il autre chose que le texte lui-même ?
@@ -75,7 +75,7 @@ const add = (n, t) => res.push([n, t]);
     return { bleed, safe, items, imgs, pxmm };
   }, { mode });
 
-  await p.addStyleTag({ content: '*{color:transparent!important;text-shadow:none!important;-webkit-text-stroke:0!important}' });
+  await p.addStyleTag({ content: 'svg text,svg text *{fill:transparent!important;stroke:none!important}*{color:transparent!important;text-shadow:none!important;-webkit-text-stroke:0!important}' });
   const fond = await p.screenshot();
   // 2. Contrastes (couleur du texte vs fond mesuré sur la capture sans texte, lue via un canvas)
   const cp2 = await b.newPage();
