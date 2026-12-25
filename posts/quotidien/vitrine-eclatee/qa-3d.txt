@@ -1,15 +1,15 @@
 ✅ Format 1080×1920 — 1080×1920
 ✅ 60 images/s — 60/1
 ✅ yuv420p — yuv420p
-✅ Durée 10-18 s — 13.50 s
+✅ Durée 10-18 s — 15.40 s
 ✅ Son présent — 
 ✅ Loudness -14 LUFS (±1) — -14.1 LUFS
-✅ Crête ≤ -1 dBTP — -1.3 dBTP
+✅ Crête ≤ -1 dBTP — -1.2 dBTP
 ✅ Aucune image noire > 0,15 s — aucune
 ✅ Pas d'image figée > 2,5 s (hors fin) — aucune
 ✅ Rythme : rien de quasi immobile > 1,5 s (hors fin) — aucun
-✅ Voix = texte (erreur ≤ 5 %) — 0 % · entendu : Que voient vos clients ?  Des morceaux.  Un logo ici, un menu là, pas de site, un pas de côté et tout s'aligne.  Vitrine, menu, site, le même style partout.  On
+✅ Voix = texte (erreur ≤ 5 %) — 0 % · entendu : Que voient vos clients ? Des morceaux, éparpillés.  Un logo ici, un menu là et pas de site.  Faites un pas de côté et là, tout s'aligne.  Votre vitrine, votre m
 ✅ Accroche : voix avant 0,6 s — 0.00 s
-✅ Aucun blanc > 0,9 s dans la voix — plus long 0.36 s à 2.8 s
-✅ Débit ≥ 2,5 mots/s — 3.28 mots/s
+✅ Aucun blanc > 0,9 s dans la voix — plus long 0.36 s à 11.0 s
+✅ Débit ≥ 2,5 mots/s — 3.43 mots/s
 SCORE 14/14
