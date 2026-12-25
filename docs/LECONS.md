@@ -40,3 +40,10 @@ Format : date · contexte · leçon. Ajouter une ligne après chaque retour clie
 - Visuels : lancer `studio/OUTILS/verif_visuel.cjs` + regarder `test-plissement.jpg` + noter la grille `docs/GRILLE-CRITIQUE.md` avant tout envoi. Faux positifs connus : lettres empilées en relief (effet 3D) et cadres transparents sont ignorés ; les SVG n'ont pas de résolution.
 - 2026-12 · Carte « Maxi maquette » (IL4N) : le numéro de téléphone, jaune clair sur violet, n'a que 2,8:1 de contraste (action principale de la carte) → l'éclaircir ou l'encadrer si la carte est réimprimée.
 - 2026-12-21 · Dossier d'un « agent artistique » collé par Ilan (Bil's Hair) : plusieurs faits (téléphone, Instagram, forfait 50 €, 273 avis Google) introuvables sur Planity. Ilan : « Te fie pas à ça » → toujours revérifier les faits d'un dossier collé sur la source (Planity, site officiel) et retirer ce qui n'est pas confirmé.
+
+## 25/12/2026 · Entraînement multi-métiers + Pellegrino v2
+- Ilan veut des supports **uniques à l'image du client** : appliquer `docs/RENDRE-UNIQUE.md` avant toute maquette (exemples : `studio/ENTRAINEMENT/`).
+- Pellegrino : Ilan a demandé l'aperçu **sans filigrane** « IL4N STUDIO ».
+- Une police large (Syne, Chango) déborde vite : rendre le titre seul d'abord, puis fixer son corps.
+- `print-base.css` impose `max-width` aux images : ajouter `max-width:none` pour une photo plus large que la page.
+- Photo trop petite pour un A3 : la passer en trame de points, elle devient nette et a du caractère.

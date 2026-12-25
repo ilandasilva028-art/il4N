@@ -1,0 +1,17 @@
+# Entraînement · 8 commerces imaginaires (25/12/2026)
+`bash faire.sh` régénère et contrôle tout (`bash faire.sh 03` : un seul). Sources : `gen.py`. PDF et aperçus : `rendus/`. Numéros : tranches ARCEP réservées à la fiction.
+
+| Support | Idée tirée du métier | Note grille (auto-évaluation) |
+|---|---|---|
+| 01 Pizzeria, flyer A5 | la pizza est le soleil qui se couche derrière le Ventoux | 9/10 |
+| 02 Boxe, affiche A3 | les trois cordes du ring portent les infos | 9/10 |
+| 03 Menuisier, carte | la carte est un vrai réglet au millimètre, verso en queue d’aronde | 9/10 |
+| 04 Toilettage, post | le regard du chien fait la blague, mousse dessinée | 9/10 |
+| 05 Pisciniste, DL | le mot « plouf » se reflète dans l’eau, étapes = profondeur | 8/10 |
+| 06 Ongles, fidélité | dix visites = dix ongles à vernir au tampon | 8,5/10 |
+| 07 Garage, post | le titre s’écrit dans le faisceau du phare | 9/10 |
+| 08 Bistrot, menu A4 | terrain de pétanque, le cochonnet montre le plat maison | 8/10 |
+
+Alertes de contrôle assumées : 02 (la tête passe devant le titre, voulu), 03 (faux positif : boîte de ligne du nom), 05 (« plouf » 2,6:1 au pire point, corps 65 pt).
+
+Photos (libres, usage commercial) : pizza Joanie Simon, chien Tony Heally, piscine Bernard Hermant, phare Tristan Beischel (Unsplash) ; boxeur : compte Pexels (Pixabay). Polices : Google Fonts (OFL).

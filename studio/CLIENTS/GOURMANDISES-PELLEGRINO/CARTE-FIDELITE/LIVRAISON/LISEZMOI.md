@@ -15,3 +15,4 @@ Repris à l'identique de la carte actuelle : nom, 06 73 61 57 65, e-mail, Instag
 Idée : la carte devient un étal de marché (store rayé cuivre), les cases à tamponner sont le cupcake du client. Recto = la marque, verso = cases + marchés.
 Mêmes infos que la carte actuelle ; QR retiré (@ Instagram écrit en clair) pour agrandir les cases (Ø 9,8 mm).
 Contrôle imprimeur : CONFORME. À valider : récompense de la ★, planning, orthographe.
+- Aperçu v2 à envoyer : **sans filigrane** (demande d'Ilan, 25/12/2026).
