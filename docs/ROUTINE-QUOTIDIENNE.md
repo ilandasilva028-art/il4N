@@ -118,3 +118,6 @@ Ce qui faisait « robot » et bégayer : phrases générées à part puis recoll
 4. Tri : `docs/voix_note.py` ; on jette tout mot faux et tout début coupé, puis on garde le meilleur naturel. Paquet `speechmos` installé avec `--no-deps`.
 5. Montage : `ENTIERE=1 BLANC=.3 TEMPO=1.12 docs/voix_client.py FILM PRISE.wav affichage.txt x` : la prise reste entière, seuls les blancs trop longs sont raccourcis. Puis musique (`kit3d/score.py`) et rendu.
 6. Crédit à garder dans le dépôt : « Voix : Kyutai TTS 1.6B, CC-BY 4.0 ».
+
+## Dialogue à deux voix
+`docs/dire_duo.py texte.txt sortie A+B,A+B graine` : une ligne = une réplique (A commence), une seule prise, les deux voix se répondent vraiment. Bon duo : `unmute-prod-website/fabieng-enhanced-v2.wav` + `unmute-prod-website/developpeuse-3.wav` (enregistrements de Kyutai, CC0). Tempo 1.04 suffit. Les repères automatiques se trompent sur les mots courts : poser `voix.js` et `subs.js` à la main, d'après les silences.

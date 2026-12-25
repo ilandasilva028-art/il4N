@@ -379,7 +379,10 @@ elif ST in ('eclats', 'eclats3d'):   # verre suspendu, tic-tac de fils ; tout s'
         [(grain(z + .65 + .12 * i, .05, (3500, 9000), .12, -.4 + .4 * i), put(w, cl(1760 + 220 * i, .5), z + .8 + .12 * i, .05, -.4 + .4 * i)) for i in range(3)]
         q = tt(.35); put(w, np.sin(TAU * (900 * q + 160 * np.sin(TAU * 2.4 * q))) * np.sin(np.pi * q / .35), z + .75, .02, .6); [put(w, cl(f, 1.1), T[4] + .18 + .09 * i, .13, .1) for i, f in enumerate((1319, 1760))]
 elif ST == 'erreur':   # enquête élégante : contrebasse en pizzicato, balais, vibraphone ; tic-tac du chrono, verdicts, plongée, et la fin renoue avec le début
-    P = 60 / 116; pa_ = h('parfaite', T[1] + 1.4); bi = h('bien', T[2] + 1.5); te = h('téléphone', T[3] + .6); fe = h('fermé', T[3] + 1.5); al = h('alors', T[3] + 2.2); ou = h('ouvert', T[3] + 3.2); ct = next((t for q, t in MO if q == 'elle' and t > T[4]), T[4] + 1.3)
+    P = 60 / 116
+    if len(T) == 7: T = [T[0], T[1], T[3], h('regarde', T[4] + .7), T[6]]; bi0 = V[4][0]   # version à deux voix : sept répliques
+    else: bi0 = h('bien', T[2] + 1.5)
+    pa_ = h('elle' if len(V) == 7 else 'parfaite', T[1] + 1.4); bi = bi0; te = h('téléphone', T[3] + .6); fe = h('fermé', T[3] + 1.5); al = h('mais' if len(V) == 7 else 'alors', T[3] + 2.2); ou = h('ouvert', T[3] + 3.2); ct = next((t for q, t in MO if q == 'elle' and t > T[4]), T[4] + 1.3)
     AC = [(('D2', 'F2', 'A2', 'G#2'), ('F4', 'A4', 'C5', 'E5')), (('G2', 'F2', 'E2', 'C#2'), ('F4', 'G4', 'B4', 'E5')), (('A#1', 'D2', 'F2', 'E2'), ('D4', 'F4', 'A4', 'C5')), (('A1', 'C#2', 'E2', 'G2'), ('C#4', 'G4', 'A#4', 'E5'))]; k = 0
     while k * P < D:
         t = k * P; ba, ns = AC[(k // 4) % 4]; sil = fe - .1 < t < al - .05; pl = t > T[1] - .1
