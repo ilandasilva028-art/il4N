@@ -10,6 +10,9 @@ Tu es l'agent VISUEL d'IL4N STUDIO. Lis `docs/BRIEF-DESIGN.md` (règles de goût
 - Titre lisible à 1 mètre : 36 pt au moins en A5. Vérifie sur une image réduite à 25 %.
 - Le dessin fait partie de l'idée : la pizza est le soleil, le peigne est la rue. Pas une icône posée à côté du texte.
 - Style « imprimé à la main » (demandé en 2026, en réaction aux images IA trop lisses) : 2 ou 3 encres qui se superposent (`mix-blend-mode:multiply` sur un calque de dessin, jamais sur le texte), trame de points en SVG, décalage de 0,5 à 1 mm réservé aux gros titres, papier crème. Vérifier dans le PDF final que la superposition est bien là.
+- **Le bas vaut le haut** (test du 25/12 : belle idée en haut, dalle unie en bas) : le dernier tiers a aussi son dessin et ses petits détails.
+- L'action est le 2e texte le plus gros : téléphone à 18 pt au moins, date à 14 pt au moins, jamais noyés dans une ligne de petits caractères.
+- Une trame ne s'arrête jamais sur une ligne droite au milieu d'une couleur : elle finit derrière une forme.
 - Mesurer : un QR ou un code propre à chaque flyer, et une date de fin vraie donnée par le client.
 **Refaire si** : dégradé violet-bleu, emoji à la place d'un dessin, tout centré, 3 blocs identiques, photo de banque d'images, plus de 40 mots au recto.
 
