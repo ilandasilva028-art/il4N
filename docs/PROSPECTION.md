@@ -1,6 +1,6 @@
 # Prospection IL4N STUDIO : contexte à relire avant toute recherche
 
-Mis à jour le 24/12/2026. Détails dans `reports/cible-client.md` et `reports/playbook-vente.md`.
+Mis à jour le 25/12/2026. Détails dans `reports/cible-client.md` et `reports/playbook-vente.md`.
 
 ## Qui et quoi
 - **Ilan**, graphiste et créateur de sites à Sarrians (84). Site : il4nstudio.netlify.app · Instagram @il4n_studio.
@@ -17,6 +17,15 @@ Mis à jour le 24/12/2026. Détails dans `reports/cible-client.md` et `reports/p
 4. **Restaurants et pizzerias** sur adresse gratuite (eatbu, webself, wixsite, workers.dev).
 
 **À écarter :** franchises et chaînes, entreprises radiées ou en liquidation, sites récents et bien faits, commerces saisonniers fermés l'hiver, prospects qui ont dit « stop ».
+
+## Priorité depuis le 25/12/2026
+1. **Ouvertures récentes avec local d'abord** (moins de 4 mois, 25 km au plus) : `python3 -I outils/prospects/nouveaux.py 120 <fichier hors dépôt>`. Pour chauffagistes et maçons, garder aussi `outils/nouveaux_pros.py` (codes absents du nouvel outil).
+2. **Passage sur place avec UN visuel** au nom du commerce, puis appel. **Le mail vient en dernier.** Ceci remplace la séquence « J0 mail » pour les commerces locaux.
+3. « local » dans l'outil veut dire « métier de boutique », pas « boutique vue » : l'adresse peut être un domicile. Vérifier sur Google Maps avant tout passage.
+4. Vérifier aussi que le nom n'est pas un commerce déjà installé qui change de société.
+5. **Chaque vendredi, 4 nombres :** commerces vus, conversations, « oui, montrez-moi », ventes.
+6. Avant un visuel : lire `docs/GOUT-ILAN.md`.
+7. **Dépôt public :** jamais d'adresse postale, ni de fichier de noms issu du registre.
 
 ## Règles de travail
 - **Jamais d'information inventée** sur un prospect : un défaut cité doit avoir été vu. Dire « je n'ai pas trouvé de site » plutôt que « vous n'avez pas de site ».
