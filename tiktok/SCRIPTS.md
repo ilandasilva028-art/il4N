@@ -21,7 +21,7 @@ Fin : « Rappelle-la. Tant qu'elle décroche. » · Qui tu rappelles ce soir ?
 Voix : Il s'était fait une promesse. / Un an après, il doit s'expliquer. / Trois objectifs. Zéro réussi. [silence] / Il a oublié une ligne. / Les jours où il s'est relevé. / Tu n'as pas tout réussi. Tu as tenu.
 Fin : « Tu as tenu. » · Tu as tenu face à quoi ?
 
-**17 « Il arrive. »** · Choc : on tire la chaise, il la retient d'un coup.
+**17 « Il arrive. »** (faite) · Choc : on tire la chaise, il la retient d'un coup.
 Voix : Touche pas à cette chaise. / Vingt heures. Il arrive. / Vingt-deux heures. Il arrive. / Minuit. Il ne dit plus rien. [silence, il se lève] / La porte s'ouvre. / Tout le monde était parti. Sauf lui.
 Fin : « Qui serait encore là ? » · Écris son prénom.
 

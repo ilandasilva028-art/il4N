@@ -3,7 +3,7 @@ Scripts complets : `SCRIPTS.md`. A = Les silencieux · B = Toi contre toi.
 | Date | 12 h 30 | État | 18 h 30 | État |
 |---|---|---|---|---|
 | 24/12 | 04 La batterie V2 (A) | envoyée | 15 Je te rappelle (A) | envoyée le 24/12 |
-| 25/12 | 16 0 sur 3 (B) | prête, voix femme | 17 « Il arrive. » (A) | à faire |
+| 25/12 | 16 0 sur 3 (B) | en cours de rendu | 17 « Il arrive. » (A) | en cours de rendu |
 | 26/12 | 18 « Demain. » (B) | à faire | 19 « Ça va. » (A) | à faire |
 | 27/12 | 20 « T'y arriveras pas. » (B) | à faire | 21 « Il n'a qu'à m'écrire. » (A) | à faire |
 | 28/12 | 22 « Ça sert à rien. » (B) | à faire | 23 « Me lâche pas ! » (A) | à faire |
@@ -25,6 +25,7 @@ Abandonné (24/12, « nul ») : 14 L'immeuble. À retravailler : 06, 07, 09, 10,
 **14** · Il dit « À quoi bon ? » à tout le monde. Au 4e, personne ne savait pourquoi. Quelle fenêtre on ouvre demain : 1er, 2e, 3e, 5e ou 6e ? 👇 #histoire #émotion #mentalité #pourtoi
 **15** · « Je te rappelle. » Elle attend toujours l'appel. Qui tu rappelles ce soir ? 👇 #maman #famille #émotion #pourtoi
 **16** · Tu n'as pas tout réussi cette année. Mais tu as tenu. Face à quoi ? 👇 #nouvelleannée #mentalité #motivation #pourtoi
+**17** · « Il arrive. » Il l'a répété toute la soirée. Qui garderait ta chaise ? Écris son prénom 👇 #amitié #émotion #loyauté #pourtoi
 
 # Résultats (à remplir à J+2)
 | Vidéo | Série | Vues | % vue en entier | Durée moyenne | Partages | Commentaires | Leçon |

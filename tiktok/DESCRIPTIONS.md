@@ -38,6 +38,24 @@ Trois objectifs. Zéro réussi. Mais il a oublié une ligne.
 Tu as tenu face à quoi, cette année ?
 #Shorts #motivation #nouvelleannée
 
+## 17 · Il arrive
+**TikTok** : « Il arrive. » Il l'a répété toute la soirée. Qui garderait ta chaise ? Écris son prénom 👇 #amitié #émotion #loyauté #pourtoi
+**Instagram** :
+20 h : il arrive.
+22 h : il arrive.
+Minuit : il ne dit plus rien.
+
+Tout le monde était parti. Sauf lui. 🧡
+
+Envoie-la à celui qui t'aurait gardé une place.
+
+#amitié #émotion #meilleurami #animation
+**YouTube, titre** : Il a gardé cette chaise toute la soirée 🪑
+**YouTube, description** :
+Les invités partent un par un. Lui, il attend encore.
+Qui serait encore là pour toi ? Écris son prénom.
+#Shorts #amitié #émotion
+
 ## 04 · La batterie
 **TikTok** : « Et toi, ça va ? » La question qu'on oublie de poser à celui qui dit toujours oui. Écris son prénom 👇 #amitié #émotion #mentalité #pourtoi
 **Instagram** :
