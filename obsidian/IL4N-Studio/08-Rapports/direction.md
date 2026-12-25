@@ -29,7 +29,6 @@ Maquette prête, testée en local, pas en ligne, rien envoyé : Ilan la propose 
 4. **1er janvier** : l'offre de Noël s'éteint seule sur l'ancien site comme sur le nouveau ; vérifier.
 
 ## Décisions d'Ilan en attente
-- **Étiquette « Nouveau : votre vidéo, dès 90 € »** (`site/`, commit 9fe142c) : prête et testée, **pas en ligne** (mise en ligne bloquée par le contrôle automatique le 24/12).
 - Kit Visibilité : **17 € dans les posts, 24 € sur le site** : quel est le bon prix ? 7 posts Facebook repassés en brouillon ; celui de LinkedIn est parti le 23/12 à 18h avec 17 €.
 - Brouillons Buffer du 02/12 : à supprimer ? · Logo 20 € au site ? · Reel animé 25 € ? · **Mails hors Vaucluse de l'outil : arrêter ?** (30 envois le 24/12, dont 9 troisièmes messages ; « tout près de chez vous » écrit à des commerces de Draguignan ou d'Aix) · Clé Buffer « ilan » : expire le 31/12, à renouveler si un outil s'en sert.
 
@@ -66,4 +65,4 @@ Vidéo du jour publiée seule sur Facebook (**réglage pas encore fait** : la t�
 - 24/12 : nouvelle version du site EN LIGNE (accord d'Ilan, déploiement 6b2d87b0fde3a1e28db2ddc4). 8 sections au lieu de 11, un seul bouton « Demander un devis gratuit », nouveautés (vidéos, kits) en haut, prix en grille avec dessins, panier « bon de commande » retiré. « Votre rue » et « Bon à tirer » sont cachées (attribut hidden), pas supprimées. Contrôlé en ligne : fichiers identiques, 106/106. Pas de nouvel envoi réel du formulaire.
 - 25/12 : routine du matin, aucune réponse, aucun envoi. Idées par métier prêtes dans `modeles/idees/` (8 ouvertures interactives + 8 idées écrites). Bilan de la semaine dans `suivi-prospection.md`.
 - 25/12 : audit SEO fait (`reports/audit-seo-2026-12-25.md`). Base technique bonne ; frein : une seule page, sans Carpentras ni Avignon. Ordre conseillé : domaine, profil Graphiste.com, textes, puis 3 pages. Rien modifié sur le site.
-- 25/12 : corrections SEO prêtes dans `site/` (titre, description, villes, animation du nom stabilisée), testées, **pas en ligne** : attend l'accord d'Ilan, avec l'étiquette vidéo.
+- 25/12 : corrections SEO et étiquette « Nouveau : votre vidéo, dès 90 € » **EN LIGNE** (accord d'Ilan, déploiement 6b2e5870af6a6e21c7fedde2, commit 0a423bd). Titre et description Google avec Carpentras, villes citées, animation du nom stabilisée (0,01 au lieu d'environ 0,3 sur grand écran). Vérifié en ligne : 38 fichiers conformes, 106 contrôles sur 106. Pas de vrai envoi du formulaire.
