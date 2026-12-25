@@ -346,7 +346,7 @@ elif ST == 'sitepay':   # guitare pincée et main sur la caisse ; le terrain nu 
     [put(b, pince(hz(n), 1.6, 2), D - 1.0 + .04 * i, .3) for i, n in enumerate(('G2', 'D3', 'G3', 'B3', 'D4', 'G4'))]
 elif ST == 'eclats':   # verre suspendu, tic-tac de fils ; tout s'aligne : l'accord s'ouvre, puis basse et claps
     P = 60 / 108; g_ = lambda m, d, a: next((t for q, t in MO if q.startswith(m) and t >= a), d); MR = g_('des', T[0] + 1.4, 0); PAS = g_('pas', T[1] + 1.7, T[1] + .5); AL = g_('s', T[2] + 1.4, T[2] + .8); ME_ = g_('menu', T[3] + .6, T[3]); SI = g_('site', T[3] + 1.0, T[3]); CT = g_('écrivez', T[4] + 1.2, T[4]); VI = T[3] - .08
-    ver = ('E5', 'B5', 'G5', 'D6', 'F#5', 'A5'); put(b, cordes(hz('E3'), AL + .4), 0, .05, -.3); put(b, cordes(hz('B3'), AL + .4), 0, .035, .3); put(b, sine(hz('E2'), AL), 0, .10)
+    ver = ('E5', 'B5', 'G5', 'D6', 'F#5', 'A5'); put(b, cordes(hz('E3'), AL + .4), 0, .05, -.3); put(b, cordes(hz('B3'), AL + .4), 0, .035, .3); put(b, np.sin(TAU * hz('E2') * tt(AL)) * np.clip((AL - tt(AL)) / .3, 0, 1), 0, .10)
     t, k = .02, 0
     while t < AL - .1: put(b, cl(hz(ver[(k * 5) % 6]), 1.1), t, .10 + .05 * (k % 3 == 0), (-.6, .5, -.2, .7)[k % 4]); grain(t + .13, .015, (3500, 9000), .07, .4); t += P * (.75, .5, 1, .75)[k % 4]; k += 1
     put(w, whoosh(1.1, 200, 2600), 0, .16); boum(.02, .3, 70); [put(w, cl(f, .9), MR + .05 * i, .10, (-.5, .5)[i % 2]) for i, f in enumerate((1319, 988, 1175, 784, 880))]; [pop(h(m, x), f, .2) for m, x, f in (('logo', T[1] + .3, 520), ('menu', T[1] + 1, 600))]; boum(PAS, .3, 62)
