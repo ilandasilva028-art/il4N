@@ -12,6 +12,7 @@ Tiré de ses vrais retours, décembre 2026. En cas de doute, ce fichier passe av
 | « visuellement être choqué » | Une image forte dès la première seconde. |
 | « réduit la taille du site » | Viser 2 Mo au plus, images comprises. |
 | « mettre en avant les nouveautés… montrant ce qui est compris simplement » | Dire clairement ce que le client reçoit. |
+| « Plus de détail et des vrai pizza si possible » (25/12, flyer Chez Coco) | La vraie photo du produit en vedette, détourée ; le décor dessiné autour, avec des petites scènes à découvrir (le chat, le livreur, les cyclistes). |
 
 ## Le test avant de montrer
 1. **Cache le nom** : devine-t-on encore le métier ET que c'est ce commerce-là ? Sinon, recommencer l'idée.

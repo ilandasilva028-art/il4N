@@ -40,6 +40,7 @@ Vidéo du jour publiée seule sur Facebook (**réglage pas encore fait** : la t�
 - Buffer : Facebook et LinkedIn connectés, **Instagram déconnecté**. Sur les 25 derniers posts, les vidéos Facebook touchent souvent 80 à 250 personnes, les images et textes 2 à 23. 0 commentaire.
 
 ## Journal
+- **25/12 (soir)** : flyer d'essai « Chez Coco » refait après retour d'Ilan : vraie photo de pizza (libre, CC BY 2.0, mention sur le flyer), village détaillé. Règle ajoutée à l'agent visuel. Impression réelle non testée.
 - 23/12 : simplification. 8 fichiers d’appels et de suivi fusionnés en 2, 4 anciens prompts et 7 carnets hors Vaucluse archivés, 5 contacts ajoutés à la liste « ne plus contacter ».
 - 23/12 (soir) : site refait dans `site/` : aperçu au nom du prospect (`/?nom=…&metier=…`), bon de commande avec total, 6 styles. Pas encore en ligne.
 - 23/12 (soir, 2) : site enrichi : rue provençale avec enseigne au nom du client et étiquettes à commander, version de nuit, 3 couleurs par métier, rouleau d'imprimerie, lien d'aperçu à copier.
