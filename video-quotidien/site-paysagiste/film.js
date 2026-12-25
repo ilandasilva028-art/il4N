@@ -2,7 +2,7 @@
 import { THREE, W, H, E, alea, rrect, prog, lerp, clamp, bump, font, text, TAU, M } from './lib/kit.js';
 import { SUBS } from './subs.js';
 import { V, MOTS } from './voix.js';
-const T = V.map((v) => v[0]), BL = '#ffffff', LAV = '#cdbcff', dit = (m, d, a = 0) => MOTS.find(([w, t]) => w.startsWith(m) && t >= a)?.[1] ?? d;
+const T = V.map((v) => v[0]), BL = '#ffffff', LAV = '#e4d9ff', dit = (m, d, a = 0) => MOTS.find(([w, t]) => w.startsWith(m) && t >= a)?.[1] ?? d;
 const REG = dit('regardez', T[0] + 0.7) - 0.05, DEF = T[1] - 0.1, JAR = dit('jardin', T[1] + 1.2) - 0.1, POU = dit('pousse', T[1] + 1.6) - 0.08, AVA = T[2] - 0.12, TOUT = dit('tout', T[2] + 1) - 0.05, DEV = T[3] - 0.12, TROIS = dit('trois', T[3] + 0.7) - 0.05, MEM = dit('même', T[3] + 1.7) - 0.05, FIN = T[4] - 0.12, CTA = dit('envoyez', T[4] + 1) - 0.05;
 const COIN = window.COINS ?? [[0.02957, 0.3785], [0.97043, 0.3785], [0.91106, 0.64238], [0.08894, 0.64238]], IM = {}, cache = new Map(), z3 = (i) => String(clamp(Math.round(i), 0, 999)).padStart(3, '0');
 const charge = (n) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => no(new Error('image ' + n)); i.src = n; });
@@ -30,7 +30,7 @@ function ordi(ctx, t, { z, x, y, r = 0, k1, k2 }) {
 }
 const PW = W / 0.19; // pixels par mètre sur la table, vue de dessus
 function tel(ctx, t) {
-  const u = t - DEV, z = 1.42 + 0.07 * u + 0.05 * E.outCubic(prog(t, TROIS, TROIS + 0.6)), r = -0.10 + 0.045 * u; ctx.save(); ctx.translate(W / 2, 985 + 260 * (1 - E.outCubic(prog(t, DEV, DEV + 0.55)))); ctx.rotate(r); ctx.scale(z, z); ctx.drawImage(IM.tel, -W / 2, -H / 2, W, H);
+  const u = t - DEV, z = 1.16 + 0.018 * u + 0.03 * E.outCubic(prog(t, TROIS, TROIS + 0.6)), r = -0.07 + 0.036 * u; ctx.save(); ctx.translate(W / 2, 965 + 130 * (1 - E.outCubic(prog(t, DEV, DEV + 0.55)))); ctx.rotate(r); ctx.scale(z, z); ctx.drawImage(IM.tel, -W / 2, -H / 2, W, H);
   const w = 0.0692 * PW, h = 0.1472 * PW, im = cache.get(mobile(t)); ctx.save(); rrect(ctx, -w / 2, -h / 2, w, h, 0.0098 * PW); ctx.clip(); if (im) ctx.drawImage(im, -w / 2, -h / 2, w, h); ctx.fillStyle = 'rgba(8,10,12,.95)'; rrect(ctx, -w * 0.14, -h / 2 + h * 0.012, w * 0.28, h * 0.022, h * 0.011); ctx.fill(); const g = ctx.createLinearGradient(-w / 2, -h / 2, w / 2, h / 2); g.addColorStop(0, 'rgba(255,240,210,.14)'); g.addColorStop(0.3, 'rgba(255,255,255,0)'); ctx.fillStyle = g; ctx.fillRect(-w / 2, -h / 2, w, h);
   // la touche : un rond net là où le doigt appuie
   [[TROIS + 0.4, 0.592], [TROIS + 0.98, 0.66], [MEM + 0.72, 0.705]].forEach(([a, y]) => { const k = prog(t, a - 0.16, a + 0.3); if (k <= 0 || k >= 1) return; ctx.globalAlpha = 1 - k; ctx.beginPath(); ctx.arc(-w * 0.1, -h / 2 + h * y, w * (0.03 + 0.16 * E.outCubic(k)), 0, TAU); ctx.lineWidth = 3; ctx.strokeStyle = '#6b52a6'; ctx.stroke(); ctx.fillStyle = 'rgba(107,82,166,.28)'; ctx.fill(); }); ctx.restore(); ctx.restore();
@@ -39,7 +39,7 @@ function tel(ctx, t) {
 }
 function titre(ctx, t, t0, t1, y, s, taille, { coul = BL, pas = 0.06, pol = 'Marc', g = 600 } = {}) {
   if (t < t0 || t > t1 + 0.22) return; const f = font(taille, g, pol); ctx.save(); ctx.font = f; const ms = s.split(' '), es = ctx.measureText(' ').width, la = ms.map((m) => ctx.measureText(m).width); let x = W / 2 - (la.reduce((a, b) => a + b, 0) + es * (ms.length - 1)) / 2; const so = E.inCubic(prog(t, t1, t1 + 0.2));
-  ms.forEach((m, i) => { const q = E.outCubic(prog(t, t0 + i * pas, t0 + i * pas + 0.34)); ctx.save(); ctx.beginPath(); ctx.rect(x - 30, y - taille * 1.02, la[i] + 60, taille * 1.36); ctx.clip(); ctx.globalAlpha = q * (1 - so); ctx.shadowColor = 'rgba(10,16,8,.55)'; ctx.shadowBlur = 28; ctx.shadowOffsetY = 3; text(ctx, m, x, y + (1 - q) * taille * 0.9 - so * 24, f, coul, 'left'); ctx.restore(); x += la[i] + es; }); ctx.restore();
+  ms.forEach((m, i) => { const q = E.outCubic(prog(t, t0 + i * pas, t0 + i * pas + 0.34)); ctx.save(); ctx.beginPath(); ctx.rect(x - 30, y - taille * 1.02, la[i] + 60, taille * 1.36); ctx.clip(); ctx.globalAlpha = q * (1 - so); ctx.shadowColor = 'rgba(10,16,8,.8)'; ctx.shadowBlur = 34; ctx.shadowOffsetY = 3; text(ctx, m, x, y + (1 - q) * taille * 0.9 - so * 24, f, coul, 'left'); ctx.restore(); x += la[i] + es; }); ctx.restore();
 }
 function legende(ctx, t) { const g = SUBS.find((s) => t >= s.t0 && t < s.t1); if (!g) return; const f = font(48, 600, 'Int'); ctx.save(); ctx.font = f; const la = g.words.map((w) => ctx.measureText(w.w).width), to = la.reduce((a, b) => a + b, 0) + 14 * (la.length - 1); let x = W / 2 - to / 2; ctx.shadowColor = 'rgba(0,0,0,.95)'; ctx.shadowBlur = 18; ctx.shadowOffsetY = 2; g.words.forEach((w, i) => { ctx.globalAlpha = 0.3 + 0.7 * prog(t, w.a - 0.04, w.a + 0.1); for (let k = 0; k < 2; k++) text(ctx, w.w, x, 1405, f, '#fff', 'left'); x += la[i] + 14; }); ctx.restore(); }
 function init() {
@@ -49,21 +49,21 @@ function init() {
 function plan(ctx, t, n) {
   if (n === 1) return tel(ctx, t);
   const pousse = E.inOutCubic(prog(t, DEF + 0.45, POU + 0.45)), a = E.inOutCubic(prog(t, DEF - 0.1, DEF + 0.8)), b = E.inOutCubic(prog(t, AVA - 0.05, AVA + 0.6)), f = E.inOutSine(prog(t, FIN - 0.1, FIN + 1.6)), s = E.inOutSine(prog(t, FIN + 0.35, FIN + 1.3));
-  if (t < DEV + 0.4) ordi(ctx, t, { z: 1.34 - 0.06 * prog(t, 0, DEF) - 0.18 * a + 0.30 * b + 0.018 * Math.max(0, t - AVA), x: 540 + 22 * Math.sin(t * 0.7) * (1 - 0.6 * b), y: 985 + 25 * a + 25 * b, r: 0.022 * Math.sin(t * 0.9 + 0.6), k1: pousse, k2: 0 });
-  else ordi(ctx, t, { z: 1.22 - 0.12 * f, x: 540 + 14 * Math.sin(t * 0.8), y: 940 - 30 * f, r: -0.016 * Math.cos(t * 0.8), k1: 1, k2: s });
+  if (t < DEV + 0.4) ordi(ctx, t, { z: 1.05 + 0.16 * (1 - E.outCubic(prog(t, -0.25, 1.0))) + 0.035 * E.inOutSine(prog(t, 1.0, DEF)) - 0.035 * a + 0.07 * E.inOutSine(prog(t, JAR, AVA)) * (1 - b) + 0.03 * b + 0.022 * Math.max(0, t - AVA), x: 540 + 9 * Math.sin(t * 0.9), y: 900, r: 0.007 * Math.sin(t * 1.1 + 0.6), k1: pousse, k2: 0 });
+  else ordi(ctx, t, { z: 1.17 - 0.12 * f + 0.012 * Math.max(0, t - FIN - 1.6), x: 540 + 9 * Math.sin(t * 0.8), y: 900, r: -0.007 * Math.cos(t * 0.9), k1: 1, k2: s });
 }
 let autre; const voile = (ctx, a, h) => { const g = ctx.createLinearGradient(0, 0, 0, h); g.addColorStop(0, `rgba(14,22,12,${a})`); g.addColorStop(0.6, `rgba(14,22,12,${a * 0.6})`); g.addColorStop(1, 'rgba(14,22,12,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, h); };
 function draw(ctx, u, t) {
   const n = t < DEV ? 0 : t < FIN ? 1 : 2, d = [0, DEV, FIN][n], k = n ? E.inOutSine(prog(t, d, d + 0.24)) : 1;
   if (k < 1) { plan(ctx, t, n === 1 ? 0 : 1); if (!autre) { const c = document.createElement('canvas'); c.width = W; c.height = H; autre = [c, c.getContext('2d')]; } const [c, g] = autre; g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; plan(g, t, n); ctx.globalAlpha = k; ctx.drawImage(c, 0, 0); ctx.globalAlpha = 1; } else plan(ctx, t, n);
-  voile(ctx, n === 1 ? 0.62 : 0.66, 780); const b = ctx.createLinearGradient(0, 1250, 0, 1560); b.addColorStop(0, 'rgba(14,18,10,0)'); b.addColorStop(0.5, 'rgba(14,18,10,.46)'); b.addColorStop(1, 'rgba(14,18,10,.12)'); ctx.fillStyle = b; ctx.fillRect(0, 1250, W, 670);
+  voile(ctx, n === 1 ? 0.6 : 0.46, 740); const b = ctx.createLinearGradient(0, 1250, 0, 1560); b.addColorStop(0, 'rgba(14,18,10,0)'); b.addColorStop(0.5, n === 1 ? 'rgba(14,18,10,.5)' : 'rgba(14,18,10,.3)'); b.addColorStop(1, 'rgba(14,18,10,.12)'); ctx.fillStyle = b; ctx.fillRect(0, 1250, W, 670);
   titre(ctx, t, -1, DEF, 300, 'Paysagiste ?', 176); titre(ctx, t, REG - 5, DEF, 425, 'Regardez ce site.', 104, { coul: LAV });
   titre(ctx, t, DEF + 0.08, AVA, 290, 'On fait défiler…', 118); titre(ctx, t, JAR, AVA, 435, 'le jardin pousse', 132, { coul: LAV });
   titre(ctx, t, AVA + 0.06, DEV, 300, 'Avant, après', 158); titre(ctx, t, TOUT, DEV, 420, 'Tout le monde comprend', 84, { coul: LAV });
   titre(ctx, t, DEV + 0.08, FIN, 280, 'Le devis ?', 150); titre(ctx, t, TROIS, FIN, 405, 'Trois questions', 126, { coul: LAV });
   titre(ctx, t, FIN + 0.08, 99, 290, 'Vous voulez le vôtre ?', 98); const q = E.outCubic(prog(t, CTA, CTA + 0.4));
   if (q > 0) { ctx.save(); ctx.globalAlpha = q; ctx.translate(540, 395 + 26 * (1 - q)); const p = 1 + 0.014 * Math.sin(t * 4.2); ctx.scale(p, p); rrect(ctx, -440, -62, 880, 116, 58); ctx.fillStyle = '#fff'; ctx.fill(); text(ctx, 'Écrivez-moi SITE en privé', 0, 14, font(58, 800, 'Int'), '#33472a', 'center'); ctx.restore(); titre(ctx, t, CTA + 0.3, 99, 545, 'il4n Studio', 76); }
-  ctx.save(); ctx.shadowColor = '#000'; ctx.shadowBlur = 14; text(ctx, 'Exemple · commerce imaginaire', 540, 1330, font(28, 600, 'Int'), 'rgba(255,255,255,.88)', 'center'); ctx.restore(); legende(ctx, t);
+  ctx.save(); ctx.shadowColor = '#000'; ctx.shadowBlur = 14; text(ctx, 'Exemple · commerce imaginaire', 540, 1348, font(28, 600, 'Int'), 'rgba(255,255,255,.88)', 'center'); ctx.restore(); legende(ctx, t);
 }
 await Promise.all([['avant', 'ordi_avant'], ['apres', 'ordi_apres'], ['soir', 'ordi_soir'], ['tel', 'tel_apres']].map(async ([k, f]) => (IM[k] = await charge(`img/${f}.jpg`))));
 await Promise.all(besoin(0).map(async (n) => cache.set(n, await charge(`seq/${n}.jpg`))));
