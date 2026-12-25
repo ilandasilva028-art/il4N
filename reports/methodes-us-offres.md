@@ -67,5 +67,5 @@ Aucun de ces noms n'est marqué opposé à la prospection au registre (25/12/202
 ### À dire en entrant
 > Bonjour, Ilan, graphiste à Sarrians. Je ne vous prends qu'une minute : j'ai préparé une idée pour la Saint-Valentin, je peux vous la montrer ?
 
-Chez Brume Provençale, montrer leur visuel. Ailleurs, le montrer comme un **exemple** (« une idée faite pour un autre salon ») seulement si Brume Provençale est d'accord ; sinon montrer le dépliant LUZO.
+Chez Brume Provençale et Maison Prana, montrer **leur** visuel (`reports/visuels/`), jamais celui de l'autre. Maison Prana a déjà un site : parler visuels ou vidéo. Ailleurs, montrer le dépliant LUZO.
 Si une cliente est en soin : laisser une carte, demander quand repasser.
