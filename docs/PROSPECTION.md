@@ -4,9 +4,10 @@ Mis à jour le 24/12/2026. Détails dans `reports/cible-client.md` et `reports/p
 
 ## Qui et quoi
 - **Ilan**, graphiste et créateur de sites à Sarrians (84). Site : il4nstudio.netlify.app · Instagram @il4n_studio.
-- Services : sites (création, gestion, hébergement, nom de domaine), logos, flyers, menus, visuels réseaux, **vidéos publicitaires en motion design** (prix à fixer par Ilan).
+- Services : sites (création, gestion, hébergement, nom de domaine), logos, flyers, menus, visuels réseaux, **vidéos publicitaires en motion design** (90 € / 140 €).
 - Zone prioritaire : Sarrians, Carpentras, Orange, Avignon et alentours. France entière possible.
-- **Offre actuelle (Noël) :** site complet **261 €** ; option **100 €** pour que Ilan s'occupe de tout (nom de domaine, hébergement). **À confirmer :** les 100 € sont-ils uniques ou par an ? Date de fin de l'offre ? Les mails actuels **ne citent pas de prix** : ils proposent une maquette gratuite sur un « oui ».
+- **Prix : ceux du site il4nstudio.netlify.app** (relevés le 25/12/2026). Site 290 € (261 € jusqu'au 31/12), option hébergement + .fr + mises à jour 100 € **par an**, vidéo motion 90 €, vidéo 3D + voix off 140 €, menu 39 €, flyer dès 21 €, 5 visuels 59 €, Pack Canva Coiffure 39 €, Kit Visibilité Locale 24 €. Relire le site avant de citer un prix. Pas de prix dans le premier mail, on répond si on demande.
+- **Méthodes par offre, scripts et head spa vérifiés :** `reports/methodes-us-offres.md`. Toujours vérifier l'opposition au registre avant de proposer un nom.
 - Le prix de marché d'un site freelance est de 800 à 3 500 € : le prix de Noël est une accroche, pas un tarif durable.
 
 ## Cible type (à utiliser pour toutes les recherches)

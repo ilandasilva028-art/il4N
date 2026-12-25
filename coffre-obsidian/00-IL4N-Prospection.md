@@ -28,3 +28,4 @@ Dossier à copier tel quel dans ton coffre Obsidian. Les liens `[[ ]]` fonctionn
 - Rien n'est envoyé sans ta validation.
 - Un défaut cité doit avoir été vu par toi.
 - Un « stop » = plus jamais de contact.
+- [[methodes-us-offres]] : méthodes américaines, scripts par offre, head spa vérifiés
