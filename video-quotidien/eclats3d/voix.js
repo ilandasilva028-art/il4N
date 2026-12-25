@@ -1,0 +1,3 @@
+// écrit par docs/voix_montage.py : [début, fin] de chaque phrase, en secondes
+export const V = [[0.1, 1.98], [2.2, 5.54], [5.76, 7.9], [8.12, 11.48], [11.84, 13.9]];
+export const MOTS = [["que", 0.1], ["voient", 0.209], ["vos", 0.4], ["clients", 0.54], ["des", 1.38], ["morceaux", 1.44], ["un", 2.2], ["logo", 2.34], ["ici", 2.62], ["un", 3.64], ["menu", 3.9], ["là", 4.18], ["pas", 4.78], ["de", 4.9], ["site", 5.06], ["un", 5.82], ["pas", 5.9], ["de", 6.04], ["côté", 6.16], ["et", 6.5], ["tout", 7.26], ["s'aligne", 7.448], ["vitrine", 8.12], ["menu", 9.02], ["site:", 9.6], ["le", 10.3], ["même", 10.38], ["style", 10.52], ["partout", 10.86], ["on", 11.86], ["commence", 11.96], ["par", 12.26], ["quoi", 12.46], ["écrivez-moi", 12.753], ["en", 13.34], ["privé", 13.44]];
