@@ -83,7 +83,7 @@ def couverture():
     c = tete(True, 'MES 3 PACKS', OR)
     c += '<div class="a t" style="left:72px;top:160px;font-size:112px;line-height:1.02">Un pack.<br>Un style.</div>'
     c += f'<div class="a s" style="left:76px;top:400px;font-size:74px;color:{OR};white-space:nowrap">Tout assorti.</div>'
-    c += img('post1',582,156,224,-6,2) + img('flyer_recto',814,178,198,7,1) + img('cdv_recto',540,462,270,-5,4,rond=10) + tel(850,440,130,6,6)
+    c += img('post1',582,156,224,-6,2) + img('flyer_recto',814,178,198,7,1) + img('cdv_recto',540,456,270,-5,4,rond=10) + tel(850,440,130,6,6)
     c += exemple(72,650,OR,NUIT,'EXEMPLES · COMMERCES IMAGINAIRES')
     y = 724
     for n, d, p in [('Pack Lancement 360°','flyer, visuels, story, bannière','97 €'),('Pack Artisan','logo, cartes de visite, plaquette','129 €'),('Social Media Kit','posts, carrousels, stories','Sur devis')]:
