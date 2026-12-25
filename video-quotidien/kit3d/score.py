@@ -278,7 +278,7 @@ elif ST == 'demitour':   # poursuite : guitare surf et batterie ; tout s'arrête
     J_ = h('garde', T[4] + 1.1); put(w, whoosh(.4, 400, 3000), T[4] - .15, .25); pop(T[4] + .1, 480, .25); [(pop(J_ - .05 + i * (T[5] - J_) / 3, 620 + 130 * i, .24), grain(J_ - .05 + i * (T[5] - J_) / 3, .04, (1800, 6000), .3)) for i in (1, 2)]
     put(w, whoosh(.6, 300, 3600), T[5] - .25, .26); pop(h('écrivez', T[5] + 1) - .03, 560, .26); put(w, cl(1568, 1.3), h('écrivez', T[5] + 1), .13); tut(D - 1.0, .14)
 elif ST == 'noel25':   # sonnerie affolée, silence, puis boîte à musique, contrebasse pincée et grelots (mélodie originale)
-    P = 60 / 126; PO = h('posiez', T[0] + .6) - .05; J24 = h('vingt', T[1] + 1.1) - .1; NO = T[3] - .08; CT = h('écrivez', T[4] + .9) - .05
+    P = 60 / 126; PO = h('posiez', T[0] + .6) + .06; J24 = h('vingt', T[1] + 1.1) - .1; NO = T[3] - .08; CT = h('écrivez', T[4] + .9) - .05
     def grelot(t, v): q = tt(.22); put(w, sum(np.sin(TAU * f * q + f) for f in (4186, 5274, 6272, 7459)) / 4 * np.exp(-q * 22) + filt(r.standard_normal(len(q)), 'hp', 7000) * np.exp(-q * 40) * .5, t, v, r.uniform(-.4, .4))
     def boite(n, t, v, pan=0): q = tt(1.1); f = hz(n); put(b, (np.sin(TAU * f * q) + .35 * np.sin(TAU * f * 3.01 * q) * np.exp(-q * 9) + .15 * np.sin(TAU * f * 5.4 * q) * np.exp(-q * 20)) * np.exp(-q * 4.2) * np.clip(q / .003, 0, 1), t, v, pan)
     for k in range(int((PO + .1) / .075)): f = (1319, 1568)[k // 2 % 2]; put(w, np.sin(TAU * f * tt(.06)) * np.clip((.06 - tt(.06)) / .015, 0, 1), k * .075, .11, (-.3, .3)[k % 2])

@@ -1,3 +1,3 @@
-// prov
-export const V = [[0.1, 1.8], [2.0, 4.3], [4.5, 6.0], [6.2, 8.4], [8.6, 10.8]];
-export const MOTS = [["et", 0.1], ["si", 0.236], ["vous", 0.372], ["posiez", 0.644], ["le", 1.052], ["téléphone", 1.188], ["la", 2.0], ["boutique", 2.112], ["attendra", 2.561], ["bien", 3.01], ["vingt-quatre", 3.234], ["heures", 3.907], ["profitez", 4.5], ["de", 5.022], ["votre", 5.152], ["famille", 5.478], ["joyeux", 6.2], ["noël", 6.655], ["à", 6.959], ["tous", 7.034], ["les", 7.338], ["commerçants", 7.566], ["et", 8.6], ["en", 8.747], ["janvier", 8.893], ["écrivez-moi", 9.48], ["en", 10.287], ["privé", 10.433]];
+// écrit par docs/voix_montage.py : [début, fin] de chaque phrase, en secondes
+export const V = [[0.1, 1.2], [1.92, 3.92], [4.14, 5.48], [5.7, 7.44], [7.78, 9.6]];
+export const MOTS = [["et", 0.1], ["si", 0.24], ["vous", 0.36], ["posiez", 0.481], ["le", 0.7], ["téléphone", 0.76], ["la", 1.96], ["boutique", 2.08], ["attendra", 2.4], ["bien", 2.8], ["vingt-quatre", 2.963], ["heures", 3.42], ["profitez", 4.14], ["de", 4.56], ["votre", 4.7], ["famille", 4.82], ["joyeux", 5.7], ["noël", 6.08], ["à", 6.48], ["tous", 6.58], ["les", 6.72], ["commerçants", 6.8], ["et", 7.82], ["en", 7.9], ["janvier", 8.02], ["écrivez-moi", 8.537], ["en", 9.1], ["privé", 9.2]];

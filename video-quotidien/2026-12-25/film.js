@@ -4,7 +4,7 @@ import { SUBS } from './subs.js';
 import { V, MOTS } from './voix.js';
 const A = 'Int', B = 'Titre', O = {}, T = V.map((v) => v[0]), DUR = V[4][1] + 1.4;
 const dit = (m, d, a = 0) => MOTS.find(([w, t]) => w.startsWith(m) && t >= a)?.[1] ?? d;
-const POS = dit('posiez', T[0] + 0.6) - 0.05, BOU = T[1] - 0.06, H24 = dit('vingt', T[1] + 1.1) - 0.1, FAM = T[2] - 0.06, NOE = T[3] - 0.08, TOU = dit('à', T[3] + 0.8, T[3]) - 0.05, FIN = T[4] - 0.1, CTA = dit('écrivez', T[4] + 0.9) - 0.05;
+const POS = dit('posiez', T[0] + 0.6) + 0.06, BOU = T[1] - 0.06, H24 = dit('vingt', T[1] + 1.1) - 0.1, FAM = T[2] - 0.06, NOE = T[3] - 0.08, TOU = dit('à', T[3] + 0.8, T[3]) - 0.05, FIN = T[4] - 0.1, CTA = dit('écrivez', T[4] + 0.9) - 0.05;
 const PLANS = [
   { t: -9, d: 0, f: (t) => { const s = 1 - prog(t, POS, POS + 0.2), z = E.outCubic(prog(t, POS, POS + 0.5)); return { p: v3(0.3 * Math.sin(t * 3) + 0.05 * s * Math.sin(t * 60), 1.75 + 0.45 * z, lerp(4.5 - 0.35 * t, 5.2, z)), c: v3(0, 1.45 - 0.2 * z, 0), z: 0.05 * s * Math.sin(t * 9) }; } },
   { t: BOU, d: 0.6, f: (t) => { const q = E.inOutSine(prog(t, BOU - 0.2, FAM + 0.2)); return { p: v3(0.3 - 0.6 * q, 3.2, lerp(0.6, -1.5, q)), c: v3(0, 3.15, -8), z: 0.02 * Math.sin(t * 2) }; } },
@@ -72,6 +72,6 @@ function scene(t) {
 function draw(ctx, u, t) {
   travel(PLANS, t); scene(t); image(ctx, t, { eclat: 0.22, contraste: 2.3, ombre: 'rgba(30,4,12,.5)' }); const HG = lerp(760, 960, prog(t, FIN, FIN + 0.4)), g = ctx.createLinearGradient(0, 0, 0, HG); g.addColorStop(0, 'rgba(40,6,18,.8)'); g.addColorStop(0.6, 'rgba(40,6,18,.42)'); g.addColorStop(1, 'rgba(40,6,18,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, HG); calqueTitres(ctx, t);
   bloc(ctx, t, FIN + 0.12, 320, (c) => text(c, 'Et en janvier', 0, 0, font(160, 400, B), '#fff6e6', 'center')); bloc(ctx, t, CTA, 470, (c) => bouton(c, 'Écrivez-moi en privé', A, '#ffd45a', '#4a0c1c', t, 60)); bloc(ctx, t, CTA + 0.3, 620, (c) => text(c, 'il4n Studio', 0, 0, font(84, 400, B), '#ffd45a', 'center'));
-  if (t > BOU - 0.1 && t < FAM) etiquette(ctx, 'Exemple · commerce imaginaire', A, 'rgba(50,8,22,.84)'); sousTitres(ctx, t, SUBS, { police: A, fond: '#3d0a1a', cle: '#ffd45a' });
+  if (t > BOU + 0.1 && t < FAM) etiquette(ctx, 'Exemple · commerce imaginaire', A, 'rgba(50,8,22,.84)'); sousTitres(ctx, t, SUBS, { police: A, fond: '#3d0a1a', cle: '#ffd45a' });
 }
 M.film({ fonts: [font(100, 600, A), font(100, 800, A), font(100, 400, B)], images: {}, hits: [], samples: flou(PLANS, [POS + 0.1]), init, draw });
