@@ -386,6 +386,8 @@ footer{background:var(--ink);color:#fff;padding-block:0 44px}footer .w{border-to
 footer .w{display:flex;flex-wrap:wrap;gap:14px 34px;align-items:center}
 footer a{padding:8px 0;text-underline-offset:4px}footer p{width:100%;color:#bdb6c3;font-size:15px}
 .pouce{display:none}
+footer .plus{width:100%;display:flex;flex-wrap:wrap;gap:4px 28px}
+.lienp{justify-self:start;color:inherit;font-weight:700;padding:10px 0;text-underline-offset:5px;text-decoration-thickness:2px}.t-site .lienp{grid-column:1/-1;margin-top:-14px}.t-flyer .lienp{margin-bottom:-10px}.infos-v .lienp{margin:-12px 0 -10px}
 
 @media(max-width:1080px){.barre nav{display:none}.prix{grid-template-columns:1fr}.bon{position:static}}
 @media(max-width:860px){

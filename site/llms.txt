@@ -4,6 +4,9 @@
 
 ## Pages
 - [Accueil, offres et tarifs](https://il4nstudio.netlify.app/)
+- [Création de site internet](https://il4nstudio.netlify.app/site-internet)
+- [Flyers et menus](https://il4nstudio.netlify.app/flyers-menus)
+- [Vidéo](https://il4nstudio.netlify.app/video)
 - [Mentions légales](https://il4nstudio.netlify.app/mentions-legales)
 
 ## Tarifs (décembre 2026, TTC, TVA non applicable)

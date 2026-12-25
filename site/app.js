@@ -192,6 +192,9 @@ $('#commerce').addEventListener('input',e=>e.target.dataset.main=1);
 /* Lien personnalisé : /?nom=Chez+Nine&metier=restaurant */
 const q=new URLSearchParams(location.search);
 if(q.get('nom'))champ.value=q.get('nom').slice(0,40);
+/* Depuis une page site, flyers ou vidéo : /?pour=video#contact commence la demande */
+const POUR={site:'un site internet',flyer:'un flyer ou un menu',video:'une vidéo'};
+if(Object.hasOwn(POUR,q.get('pour')||'')){$('#message').value=`Bonjour, je voudrais ${POUR[q.get('pour')]} pour `;$('#commande').value='Demande depuis la page : '+POUR[q.get('pour')]}
 if(q.get('ville'))ville.value=q.get('ville').slice(0,30);
 if(Object.hasOwn(METIERS,q.get('metier')||'')){metier=q.get('metier');choisi=true}
 if(/^[23]$/.test(q.get('encre')))encre=q.get('encre')-1;
