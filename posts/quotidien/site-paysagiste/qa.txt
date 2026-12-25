@@ -1,0 +1,15 @@
+✅ Format 1080×1920 — 1080×1920
+✅ 60 images/s — 60/1
+✅ yuv420p — yuv420p
+✅ Durée 10-18 s — 16.00 s
+✅ Son présent — 
+✅ Loudness -14 LUFS (±1) — -14.0 LUFS
+✅ Crête ≤ -1 dBTP — -2.0 dBTP
+✅ Aucune image noire > 0,15 s — aucune
+✅ Pas d'image figée > 2,5 s (hors fin) — aucune
+✅ Rythme : rien de quasi immobile > 1,5 s (hors fin) — aucun
+✅ Voix = texte (erreur ≤ 5 %) — 0 % · entendu : paysagistes. Regardez ce site, on fait défiler et le jardin pousse. Avant, après, tout le monde  comprend le devis. Trois questions, même sur téléphone. Vous vo
+✅ Accroche : voix avant 0,6 s — 0.00 s
+✅ Aucun blanc > 0,9 s dans la voix — plus long 0.72 s à 0.8 s
+✅ Débit ≥ 2,5 mots/s — 2.81 mots/s
+SCORE 14/14

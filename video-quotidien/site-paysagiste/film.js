@@ -8,7 +8,7 @@ const COIN = window.COINS ?? [[0.02957, 0.3785], [0.97043, 0.3785], [0.91106, 0.
 const charge = (n) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => no(new Error('image ' + n)); i.src = n; });
 // ---- défilement du site : position dans l'accueil (0..159) selon la voix
 const defile = (t) => t < AVA ? 5 * prog(t, 0, DEF) + 71 * E.inOutCubic(prog(t, DEF + 0.1, POU + 0.45)) : 0;
-const site = (t) => { if (t < AVA) return 'h' + z3(defile(t)); if (t < DEV) { const q = prog(t, AVA + 0.1, AVA + 0.62); if (q < 1) return 'd' + z3(29 * q); const g = prog(t, AVA + 0.62, DEV - 0.1); return 'g' + z3(60 * (g < 0.42 ? 0.5 + 0.5 * E.inOutSine(g / 0.42) - 0 : 1 - E.inOutSine((g - 0.42) / 0.58))); } return 'h' + z3(80 + 79 * E.inOutCubic(prog(t, FIN + 0.05, FIN + 1.25))); };
+const site = (t) => { if (t < AVA) return 'h' + z3(defile(t)); if (t < DEV + 0.45) { const q = prog(t, AVA + 0.1, AVA + 0.62); if (q < 1) return 'd' + z3(29 * q); const g = prog(t, AVA + 0.62, DEV - 0.1); return 'g' + z3(60 * (g < 0.42 ? 0.5 + 0.5 * E.inOutSine(g / 0.42) - 0 : 1 - E.inOutSine((g - 0.42) / 0.58))); } return 'h' + z3(80 + 79 * E.inOutCubic(prog(t, FIN + 0.05, FIN + 1.25))); };
 const mobile = (t) => t < DEV + 0.5 ? 'm' + z3(19 * E.inOutSine(prog(t, DEV - 0.1, DEV + 0.5))) : t < TROIS + 0.42 ? 'q0' : t < TROIS + 0.6 ? 'q0b' : t < TROIS + 1.0 ? 'q1' : t < TROIS + 1.18 ? 'q1b' : t < MEM + 0.75 ? 'q2' : 'q3';
 const besoin = (t) => { const l = []; if (t < DEV + 0.4 || t > FIN - 0.1) l.push(site(t)); if (t > DEV - 0.1 && t < FIN + 0.4) l.push(mobile(t)); return l; };
 let R3, sc3, ca3, qu, tx;

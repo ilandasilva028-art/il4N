@@ -28,4 +28,4 @@ Paysagiste ? Fais défiler ce site 🌿 (exemple, commerce imaginaire) #paysagis
 ## LinkedIn
 Un paysagiste vend une transformation. Son site devrait la montrer.
 Ici, le terrain nu devient un jardin pendant qu'on fait défiler la page. Puis trois questions pour demander un devis.
-Site d'exemple, commerce imaginaire. Vous voulez le vôtre ? Écrivez-moi SITE en privé.
+Site d'exemple, commerce imaginaire. Vous voulez le vôtre ? Envoyez-moi SITE en privé.
