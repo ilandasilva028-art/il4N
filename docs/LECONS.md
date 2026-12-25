@@ -47,3 +47,6 @@ Format : date · contexte · leçon. Ajouter une ligne après chaque retour clie
 - Une police large (Syne, Chango) déborde vite : rendre le titre seul d'abord, puis fixer son corps.
 - `print-base.css` impose `max-width` aux images : ajouter `max-width:none` pour une photo plus large que la page.
 - Photo trop petite pour un A3 : la passer en trame de points, elle devient nette et a du caractère.
+- **25/12 · Ilan : « Les flyers sont trop simples, démarque-toi ».** Aplat + formes dessinées + titre = trop simple. Niveau attendu : `studio/ENTRAINEMENT/v2/` (vraies photos montées, titre intégré à la scène, matière, profondeur avant/arrière, un effet spectaculaire lié au métier).
+- Recoloriser une zone (gants rouges) : limiter le masque, ne jamais déborder sur un visage (on aurait dit une blessure).
+- Photos v2 : feu Elisabeth Arnold, braises Patrick Hendry, boxe amir rostami (Unsplash). Marque du pantalon cachée par le papier déchiré.
