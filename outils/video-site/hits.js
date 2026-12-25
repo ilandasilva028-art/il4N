@@ -1,0 +1,12 @@
+const P=60/128,S={B:3.75,C:6.5625,D:8.90625,E:11.25};const H=[];const h=(t,l,s,o)=>H.push({beat:+(t/P).toFixed(2),t,label:l,sfx:s,opts:o||{}});
+h(.05,'téléphone','whoosh',{gain:.3});h(.2,'frappe','type',{n:9,len:.85,gain:.32});
+const fa=(f)=>f/262*(S.B-.21);[112,156,200].forEach((f,i)=>{h(fa(f-0)+.05,'touche','tick',{gain:.3});h(fa(f+9),'métier','pop',{pitch:['D5','F#5','A5'][i],gain:.34})});
+h(2.48,'titre','thud',{gain:.28});h(3.33,'onglet','riser',{len:.0+.4,anchor:'start',gain:.22});
+h(S.B,'site','impact',{gain:.42});h(S.B+.64,'prix','thud+bell',{gain:.3,pitch:'D6'});
+const fb=f=>S.B+f/276*(S.C-S.B-.21);[61,100,139,178].forEach((f,i)=>h(fb(f),'interrupteur','click+tok',{pitch:['D5','E5','F#5','A5'][i],gain:.3}));
+h(S.C-.2,'onglet','whoosh',{gain:.36});h(S.C,'flyer','thud+sub',{gain:.4,len:.5});h(S.C+.62,'prix','thud+bell',{gain:.3,pitch:'E6'});
+const fc=f=>S.C+(f-14)/295*(S.D-S.C-.21);[30,95,160].forEach((f,i)=>h(fc(f+25),'encre','whoosh',{gain:.22,len:.35,pan:[-.3,.3,0][i]}));
+h(S.D-.2,'onglet','whoosh',{gain:.36});h(S.D,'vidéo','thud+sub',{gain:.4,len:.5});h(S.D+.64,'prix','thud+bell',{gain:.3,pitch:'F#6'});
+const fd=f=>S.D+(f-118)/152*1.694;h(fd(152),"croquis","type",{n:5,len:.3,gain:.2});h(fd(210),"couleur","swell",{len:.35,gain:.2});h(fd(222),"couleur","bell",{pitch:"A5",gain:.24});
+h(S.E-.12,'nuit','whoosh',{gain:.4,len:.5});h(S.E+.12,'écran','impact',{gain:.45});h(S.E+.36,'adresse','tick',{gain:.3});h(11.49,'bouton','pop+bell',{pitch:'D6',gain:.32});
+require('fs').writeFileSync('out/reel/hits.json',JSON.stringify(H.map(x=>({...x,t:Math.min(14.5,x.t)}))));
