@@ -1,4 +1,4 @@
-# Musiques originales des vidéos clientes (aucun son protégé). usage : score.py DSP FILM STYLE   (barbier | cour | jardin | dominos | corbeille | rideau | paysage | taille | garcin | rendezvous | chocolats | signal | demitour | noel25)
+# Musiques originales des vidéos clientes (aucun son protégé). usage : score.py DSP FILM STYLE   (barbier | cour | jardin | dominos | corbeille | rideau | paysage | taille | garcin | rendezvous | chocolats | signal | demitour | noel25 | noeltable)
 import sys, re, json, os, numpy as np
 sys.path.insert(0, sys.argv[1]); from dsp import *
 import soundfile as sf
@@ -299,6 +299,27 @@ elif ST == 'noel25':   # sonnerie affolée, silence, puis boîte à musique, con
     for i in range(int((T[2] - J24) / .11)): put(w, filt(r.standard_normal(900), 'bp', (2600, 6500)) * np.exp(-np.arange(900) / 130), J24 + .11 * i, .12, (-.3, .3)[i % 2])
     put(w, whoosh(.45, 400, 2600), T[1] - .22, .2); [pop(T[2] - .1 + .09 * i, 420 + 110 * i, .24) for i in range(4)]; put(w, whoosh(.6, 400, 5200), NO - .15, .22); [put(w, cl((1047, 1319, 1568, 2093, 2637, 3136)[i], 1.3), NO + .1 * i, .1, -.5 + .2 * i) for i in range(6)]; put(w, cl(2093, 1.8), NO + .66, .2); put(w, cl(3136, 1.6), NO + .7, .14)
     put(w, whoosh(.45, 2400, 500), T[4] - .2, .18); pop(CT - .03, 560, .24); put(w, cl(1568, 1.3), CT, .12)
+elif ST == 'noeltable':   # version adulte : vibrations sur le bois, puis piano feutré, cordes graves et feu de bougies (musique originale)
+    P = 60 / 76; PO = h('posiez', T[0] + .6) + .02; J24 = h('vingt', T[1] + 1.1); NO = T[3] - .1; CT = h('écrivez', T[4] + .9)
+    q = tt(PO + .02); put(w, filt(np.tanh(2.5 * np.sin(TAU * 118 * q)) + .25 * r.standard_normal(len(q)), 'bp', (90, 1100)) * np.clip((np.sin(TAU * 1.9 * q) + .25) * 9, 0, 1), 0, .3)
+    [(put(w, cl(1480, .5), t, .06), put(w, cl(1865, .5), t + .07, .05)) for t in (.03, .24, .43)]
+    put(w, whoosh(.42, 1500, 260), PO, .16); boum(PO + .43, .5, 72); grain(PO + .43, .05, (300, 2600), .5); grain(PO + .47, .12, (150, 900), .2)
+    def feutre(n, t, v, pan=0): y = piano(hz(n), 2.8); put(b, filt(y, 'lp', 2300), t, v, pan); grain(t, .018, (500, 1800), v * .05, pan)
+    a = PO + .55; AC = [('D2', ('D3', 'A3', 'F#4', 'A4')), ('B1', ('D3', 'F#3', 'D4', 'F#4')), ('G1', ('D3', 'G3', 'B3', 'D4')), ('A1', ('E3', 'A3', 'C#4', 'E4'))]; ME = {0: 'F#5', 3: 'E5', 4: 'D5', 7: 'A4', 8: 'B4', 11: 'D5', 12: 'E5', 14: 'C#5', 16: 'F#5', 18: 'A5', 20: 'F#5', 23: 'E5', 24: 'D5'}; k = 0
+    while a + k * P / 2 < D - 1.2:
+        t = a + k * P / 2 + r.uniform(-.008, .008); m = (k // 4) % 4; ba, ns = AC[m]
+        if k % 4 == 0: feutre(ba, t, .34, -.15); put(b, cordes(hz(ns[0]), 4 * P / 2 + .9), t, .05, -.3); put(b, cordes(hz(ns[2]), 4 * P / 2 + .9), t, .035, .3)
+        feutre(ns[k % 4], t, .15, (-.25, -.05, .15, .3)[k % 4])
+        if k in ME: feutre(ME[k], t + .012, .24, .15)
+        k += 1
+    [feutre(n, D - 1.25 + .05 * i, .2) for i, n in enumerate(('D2', 'A3', 'D4', 'F#4', 'A4', 'D5'))]
+    q = tt(D); fe = filt(r.standard_normal(len(q)), 'lp', 420) * .05; put(w, fe * np.clip((q - PO) / .8, 0, 1) * (1 - .7 * ((q > T[1]) & (q < T[2]))), 0, .5)
+    for t in np.sort(r.uniform(T[2], D - .6, 26)): grain(t, r.uniform(.006, .02), (1400, 6000), r.uniform(.03, .1), r.uniform(-.5, .5))
+    q = tt(T[2] - T[1] + .2); put(w, filt(r.standard_normal(len(q)), 'bp', (220, 700)) * (.6 + .4 * np.sin(TAU * .6 * q)) * np.clip(q / .3, 0, 1) * np.clip((q[-1] - q) / .3, 0, 1), T[1] - .1, .1)
+    [grain(T[1] + .1 + .6 * i, .05, (1800, 5200), .1 * .6 ** i) for i in range(3)]; grain(J24 - .05, .02, (900, 3800), .5); boum(J24 - .04, .12, 140)
+    put(w, cl(1976, 1.8), T[2] + .15, .07, -.3); put(w, cl(2217, 1.8), T[2] + .24, .06, .3)
+    [(grain(NO + .11 * i, .09, (900, 5200), .16, -.4 + .16 * i), put(w, cl((1175, 1480, 1760, 2349, 2960, 3520)[i], 1.6), NO + .11 * i, .05, -.4 + .16 * i)) for i in range(6)]
+    put(w, cl(1175, 1.6), CT, .07)
 elif ST == 'garcin':   # acoustique tranquille : guitare pincée, piano, cordes ; le mistral se tait quand on change tout
     P = 60 / 84; I = h('change', T[2] + .25); CH = [('C2', ['G3', 'C4', 'E4', 'B4']), ('A2', ['A3', 'C4', 'E4', 'G4']), ('F2', ['A3', 'C4', 'F4', 'G4']), ('G2', ['G3', 'B3', 'D4', 'A4'])]
     q = tt(I + .3); put(b, filt(r.standard_normal(len(q)), 'bp', (300, 1100)) * (.55 + .45 * np.sin(TAU * .8 * q + 1)) * np.clip((q[-1] - q) / .3, 0, 1), 0, .3); f = 900 + 260 * np.sin(TAU * .7 * q) + 90 * np.sin(TAU * 2.3 * q); put(w, np.sin(TAU * np.cumsum(f) / SR) * (.5 + .5 * np.sin(TAU * .8 * q)) * np.clip((q[-1] - q) / .3, 0, 1), 0, .07)
@@ -337,5 +358,5 @@ else:                 # jardin : guitare pincée, marimba, percussions de bois ;
     for i, k in enumerate(('discute', 'découvre', 'partage')): t = h(k, T[3] + i * .7); put(w, cl((1568, 1760, 2093)[i], .8), t + .1, .15); put(w, cl((1318, 1480, 1760)[i], .8), t + .24, .12); put(w, whoosh(.4, 400, 2200), t - .25, .18)   # les tasses se posent
     put(w, whoosh(.6, 3000, 500), T[4] - .25, .2); pop(T[4] + .2, 420, .22); put(w, cl(1568, 1.4), T[4] + .5, .13); pop(T[5], 520, .2)
     for i, n in enumerate(('G3', 'B3', 'D4', 'G4', 'B4')): put(b, pince(hz(n), 1.6, 2), D - 1.7 + i * .05, .42)
-x = b.x[:, :b.n]; x = x + {'barbier': .16, 'cour': .34, 'jardin': .24, 'dominos': .1, 'corbeille': .1, 'rideau': .26, 'paysage': .14, 'rendezvous': .2, 'chocolats': .24, 'signal': .26, 'demitour': .16, 'noel25': .3, 'taille': .1, 'garcin': .12}[ST] * reverb(x, wet=1.)[:, :b.n]; t = np.arange(b.n) / SR; x *= np.clip((D - t) / .45, 0, 1); s = w.x[:, :b.n]; s = s + .2 * reverb(s, wet=1.)[:, :b.n]; s *= np.clip((D - t) / .3, 0, 1)
+x = b.x[:, :b.n]; x = x + {'barbier': .16, 'cour': .34, 'jardin': .24, 'dominos': .1, 'corbeille': .1, 'rideau': .26, 'paysage': .14, 'rendezvous': .2, 'chocolats': .24, 'signal': .26, 'demitour': .16, 'noel25': .3, 'noeltable': .34, 'taille': .1, 'garcin': .12}[ST] * reverb(x, wet=1.)[:, :b.n]; t = np.arange(b.n) / SR; x *= np.clip((D - t) / .45, 0, 1); s = w.x[:, :b.n]; s = s + .2 * reverb(s, wet=1.)[:, :b.n]; s *= np.clip((D - t) / .3, 0, 1)
 sf.write(R + '/audio/music.wav', (x / abs(x).max() * .8).T, SR); sf.write(R + '/audio/sfx.wav', (s / abs(s).max() * .7).T, SR)
