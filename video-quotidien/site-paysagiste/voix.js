@@ -1,2 +1,3 @@
-export const V = [[0.1,2.1],[2.4,4.6],[4.9,7.0],[7.3,9.9],[10.2,13.3]];
-export const MOTS = [["paysagiste",0.1],["regardez",1.0],["on",2.4],["défiler",2.9],["jardin",3.7],["pousse",4.1],["avant",4.9],["tout",5.9],["le",7.3],["trois",8.0],["même",8.8],["vous",10.2],["envoyez-moi",11.4]];
+// écrit par docs/voix_montage.py : [début, fin] de chaque phrase, en secondes
+export const V = [[0.1, 2.62], [2.84, 5.06], [5.28, 7.22], [7.44, 10.12], [10.48, 14.16]];
+export const MOTS = [["paysagiste", 0.1], ["regardez", 1.6], ["ce", 2.12], ["site", 2.26], ["on", 2.84], ["fait", 2.96], ["défiler", 3.31], ["et", 3.94], ["le", 4.16], ["jardin", 4.32], ["pousse", 4.56], ["avant", 5.3], ["après:", 5.68], ["tout", 6.32], ["le", 6.48], ["monde", 6.58], ["comprend", 6.68], ["le", 7.44], ["devis", 7.54], ["trois", 8.3], ["questions", 8.54], ["même", 9.16], ["sur", 9.38], ["téléphone", 9.56], ["vous", 10.48], ["voulez", 10.58], ["le", 10.76], ["vôtre", 10.84], ["envoyez-moi", 11.456], ["le", 12.38], ["mot", 12.52], ["site", 12.66], ["en", 13.06], ["privé", 13.72]];
