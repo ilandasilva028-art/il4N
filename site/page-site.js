@@ -29,7 +29,7 @@ r.addEventListener('input',()=>{prend();pose()});r.addEventListener('keydown',pr
 let x0=null,v0;sc.addEventListener('pointerdown',e=>{prend();x0=e.clientX;v0=+r.value;sc.setPointerCapture(e.pointerId)});
 sc.addEventListener('pointermove',e=>{if(x0==null)return;r.value=v0-(e.clientX-x0)/sc.clientWidth*130;pose()});
 ['pointerup','pointercancel'].forEach(t=>sc.addEventListener(t,()=>x0=null));
-new ResizeObserver(pose).observe(sc);pose();
+new ResizeObserver(pose).observe(sc);pose();requestAnimationFrame(()=>app.classList.add('pret'));
 /* Une seule fois à l'arrivée : ordinateur, téléphone, puis la main au visiteur */
 if(!calme){const d=performance.now()+1300,pas=t=>{if(main)return;const u=Math.min(1,Math.max(0,(t-d)/2600));r.value=100*(u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2);pose();if(u<1)requestAnimationFrame(pas)};requestAnimationFrame(pas)}}
 

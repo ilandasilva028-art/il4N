@@ -1,6 +1,10 @@
 /* Pages site-internet, flyers-menus et video : s'ajoute à style.css */
 .ouv{position:relative;isolation:isolate;overflow:hidden;background:var(--fond);color:var(--encre);height:calc(100svh - 109px);min-height:620px;max-height:960px}
 .ouv>.w{height:100%;display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:0 clamp(28px,4vw,64px);padding-block:clamp(24px,3.4vw,48px)}
+/* Le temps que la police arrive : même largeur, donc rien ne saute */
+@font-face{font-family:ReserveT;src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Roboto Bold"),local("Roboto");size-adjust:121%;ascent-override:73%;descent-override:18%;line-gap-override:0%}
+@font-face{font-family:ReserveP;src:local("Arial"),local("ArialMT"),local("Liberation Sans"),local("Roboto");size-adjust:99%}
+.ouv h1{font-family:Archivo,ReserveT,sans-serif}.mots p{font-family:Archivo,ReserveP,sans-serif}
 .ouv h1{font-size:clamp(2rem,1.2rem + 2.7vw,3.7rem);line-height:1.16;letter-spacing:-.03em;font-stretch:114%}
 .ouv h1 span{background:var(--ink);color:#fff;padding:.02em .24em .08em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .mots{align-self:center;display:grid;gap:22px;justify-items:start;position:relative;z-index:2}
@@ -32,6 +36,7 @@ input::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:var(
 .p-site .ouv{--fond:#17b3a3;--encre:#08302c}
 .p-site .ouv::before{content:"";position:absolute;inset:auto -10% -34% 30%;height:88%;z-index:-1;border-radius:50%;background:#0f9c8e}
 .scene-ap{position:relative;min-height:0;touch-action:pan-y;cursor:ew-resize}
+.scene-ap .app{animation:montre 0s 2.5s both}.scene-ap .app.pret{animation:none}@keyframes montre{from{visibility:hidden}to{visibility:visible}}
 .app{position:absolute;left:50%;top:50%;transform-origin:0 0;user-select:none;-webkit-user-select:none}
 .coque{position:absolute;inset:-14px;background:#111018;border-radius:var(--ray,20px);box-shadow:0 40px 60px -26px #06332faa}
 .socle{position:absolute;left:-9%;right:-9%;top:calc(100% + 12px);height:26px;background:#d8d3e2;border-radius:4px 4px 26px 26px}
