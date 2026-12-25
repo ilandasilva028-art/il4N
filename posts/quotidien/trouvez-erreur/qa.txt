@@ -1,15 +1,15 @@
 ✅ Format 1080×1920 — 1080×1920
 ✅ 60 images/s — 60/1
 ✅ yuv420p — yuv420p
-✅ Durée 10-18 s — 13.80 s
+✅ Durée 10-18 s — 14.21 s
 ✅ Son présent — 
-✅ Loudness -14 LUFS (±1) — -14.3 LUFS
+✅ Loudness -14 LUFS (±1) — -14.1 LUFS
 ✅ Crête ≤ -1 dBTP — -1.9 dBTP
 ✅ Aucune image noire > 0,15 s — aucune
 ✅ Pas d'image figée > 2,5 s (hors fin) — aucune
 ✅ Rythme : rien de quasi immobile > 1,5 s (hors fin) — aucun
-✅ Voix = texte (erreur ≤ 5 %) — 0 % · entendu : il y a une erreur dans cette boutique.  Vous la voyez, l'enseigne, non, elle est parfaite.  Les prix, non plus, ils sont bien affichés.  Regardez son téléphone,
+✅ Voix = texte (erreur ≤ 5 %) — 5 % · entendu : Il y a une erreur dans cette boutique, tu la vois ?  Euh... l'enseigne ?  Non, elle est parfaite.  Les prix, alors ?  Non plus.  Regarde son téléphone.  Fermez,
 ✅ Accroche : voix avant 0,6 s — 0.00 s
-✅ Aucun blanc > 0,9 s dans la voix — plus long 0.34 s à 3.5 s
-✅ Débit ≥ 2,5 mots/s — 3.50 mots/s
+✅ Aucun blanc > 0,9 s dans la voix — plus long 0.38 s à 3.0 s
+✅ Débit ≥ 2,5 mots/s — 3.38 mots/s
 SCORE 14/14
