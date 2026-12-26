@@ -14,3 +14,8 @@ video-quotidien/*/audio/mix.wav
 video-quotidien/garcin/
 studio/VIDEOS-3D/garcin/
 video-quotidien/*/seq/
+
+# série espace : musique et bruitages refaits par kit3d/score.py
+video-quotidien/cosmos-*/audio/music.wav
+video-quotidien/cosmos-*/audio/sfx.wav
+video-quotidien/cosmos-*/audio/mix.wav
