@@ -39,3 +39,10 @@ Installer ou désactiver des plugins sur ton PC, ni modifier tes réglages. Je t
 
 ## Design IA (12/12/2026)
 Voir `docs/STACK-DESIGN-IA.md` : MotionSites/AI Studio écartés (payant ou inadapté), Nano Banana pour fonds/textures, maquette cinématique `demos/cinematique/`.
+
+## Ressources design reçues le 26/12 (vérifiées par recherche)
+- **animejs.com** : animations, gratuit (MIT). Pour un effet difficile à faire à la main ; fichier copié dans le site, pas de chargement externe.
+- **21st.dev** : composants React ; gratuit limité (2 copies par jour), payant ensuite. Idées seulement, nos sites sont en HTML simple.
+- **ui.shadcn.com** : composants React, pas adaptés à nos sites.
+- **minimal.gallery** : inspiration épurée, à l'opposé du goût d'Ilan (coloré, détaillé).
+- **sceneai.art** : prompts, annoncé payant par un annuaire : ne pas acheter. **vibeprompts.dev** : introuvable en recherche.
