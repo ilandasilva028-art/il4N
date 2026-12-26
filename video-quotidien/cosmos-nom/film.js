@@ -8,7 +8,7 @@ import { U, G as GL } from './glyphes.js';
 const { N, pic, AR } = C, T = V.map((v) => v[0]), DUR = 14.5, dit = (m, d, a = 0) => MOTS.find(([w, t]) => w.startsWith(m) && t >= a - 0.05)?.[1] ?? d;
 const HOP = T[1] - 0.04, FLY = dit('flyer', 3.6) - 0.14, SIT = dit('site', 4.4) - 0.14, CAR = dit('carte', 5) - 0.14, DES = dit('dessine', 6.8) - 0.12, MEN = T[4] - 0.08, AFF = dit('affiches', 8.6) - 0.06, VID = dit('vidéos', 9.1) - 0.06, TOUT = dit('tout', 9.9) - 0.05, ECR = dit('écrivez', 11.6) - 0.1, FINT = T[5] - 0.16, tk = (i) => -0.32 + i * 0.158;
 const TITRES = [['Tapez votre nom', 300, 104, -9, HOP - 0.1], ['Votre affiche', 300, 122, T[1] + 0.12, FLY - 0.2], ['Votre flyer', 300, 134, FLY, SIT - 0.1], ['Votre site', 300, 134, SIT, CAR - 0.1], ['Votre carte', 300, 134, CAR, T[3] - 0.24], ['Ça vous plaît ?', 270, 112, T[3] - 0.02, MEN - 0.2], ['Je dessine la vraie', 398, 84, DES, MEN - 0.2, N.sable], ['Je m’occupe de tout', 290, 90, MEN + 0.1, FINT - 0.16], ['Écrivez votre nom', 262, 92, FINT + 0.14, 99], ['Essayez, c’est gratuit', 380, 78, FINT + 0.4, 99, N.sable]];
-let S, IM, TX = {}, NOM = [], BARRE, AST, ETO, SOL, SL, LEV, MONO, FEU = {}, TEL, PAN = [], POU;
+let VL, HY, GAL, S, IM, TX = {}, NOM = [], BARRE, AST, ETO, SOL, SL, LEV, MONO, FEU = {}, TEL, PAN = [], POU;
 
 function panneau(titre, prix, im, rot) { return toile(940, 600, (g) => {
   const q = g.createLinearGradient(0, 0, 940, 600); q.addColorStop(0, '#14161e'); q.addColorStop(1, '#090a0e'); g.fillStyle = q; g.fillRect(0, 0, 940, 600); g.strokeStyle = 'rgba(216,168,104,.13)'; g.lineWidth = 2; for (let x = 94; x < 940; x += 94) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, 600); g.stroke(); } for (let y = 100; y < 600; y += 100) { g.beginPath(); g.moveTo(0, y); g.lineTo(940, y); g.stroke(); }
@@ -16,7 +16,8 @@ function panneau(titre, prix, im, rot) { return toile(940, 600, (g) => {
   g.fillStyle = N.ivoire; g.font = AR(74, 680); g.fillText(titre, 46, 108); const [d, p] = prix; g.fillStyle = N.sable; g.font = AR(126, 760); g.fillText(p, 42, 548); if (d) { g.fillStyle = N.ivoire; g.font = AR(46, 600); g.fillText(d, 48, 430); } }); }
 const ctxt = (w, h, f) => { const c = document.createElement('canvas'); c.width = w; c.height = h; f(c.getContext('2d')); return c; };
 function init() {
-  S = C.espace({ expo: 1.1 }); S.environmentIntensity = 1.15; ETO = C.etoiles(1700); S.add(ETO);
+  S = C.espace({ expo: 1.1 }); S.environmentIntensity = 1.15; ETO = C.etoiles(1700); S.add(ETO); VL = C.voieLactee(-0.6, 0.6); HY = C.hyper(); GAL = C.galaxie(); GAL.position.set(8, 9, -88); GAL.rotation.set(-0.95, 0.35, 0.2); S.add(VL, HY, GAL);
+  X.sauts = [[-0.7, 1.5, 0.7], [HOP - 0.12, 0.95, 1], [T[3] - 0.45, 0.8, 0.7], [MEN - 0.35, 0.7, 0.7], [FINT - 0.3, 0.9, 1]]; C.vols([{ t: HOP - 0.1, d: 1.5, a: 0.42, z: -5, h: 1.6, r: 0.06 }, { t: FLY, d: 1.9, a: -0.34, h: -1.4 }, { t: T[3] - 0.2, d: 2.4, a: 0.36, z: -4.5, r: -0.04 }, { t: MEN, d: 1.5, a: -0.4, h: 2.4, z: -2 }, { t: VID, d: 1.4, a: 0.32, h: -1.2 }, { t: FINT - 0.2, d: 1.8, a: 0.4, z: -5, r: 0.05 }]); X.roches = [[-0.5, 1.5, 0], ...[HOP, T[3], MEN, FINT].map((t, i) => [t - 0.25, 1.1, i + 1])].flatMap(([t, d, i]) => [{ t, d, x0: i % 2 ? 980 : 100, y0: 1640, x1: i % 2 ? 1700 : -620, y1: 2350, s: 760, i }]);
   SL = new THREE.DirectionalLight('#ffe2b8', 2.2); S.add(SL, SL.target); SOL = soleil('#fff1dc', 2.4, [-8, 9, 13], 12); S.add(new THREE.HemisphereLight('#b9c0d6', '#15110c', 0.35));
   AST = C.astre(34); AST.position.set(0, -40.5, -22); S.add(AST); LEV = groupe(lueur('#ffd9a0', 26, 0.55), lueur('#fff3dd', 7, 1)); S.add(LEV);
   for (const k of ['t00', 't12', 'm1', 'm2', 'm3', 'm5']) TX[k] = C.texC(C.deuxTons(IM[k], 903, 1806)); 
@@ -33,7 +34,7 @@ function init() {
 }
 const PAS = (MEN - 0.22 - (T[3] + 0.05)) / 4, coup = (k) => T[3] + 0.05 + k * PAS, ECR_ = ['t12', 'm1', 'm2', 'm3', 'm5'];
 function animer(t) {
-  const m = X.cam, recul = E.inOutCubic(prog(t, HOP - 0.05, HOP + 0.7)); m.position.set(0.9 * Math.sin(t * 0.5) + 1.6 * pic(t, T[2] - 0.3, T[3]), 0.5 * Math.sin(t * 0.7), 29.5 - 1.2 * (1 - recul) - 0.6 * pic(t, HOP - 0.05, HOP + 0.5)); m.lookAt(0, 0, 0); m.rotation.z += 0.02 * Math.sin(t * 0.6) + 0.035 * pic(t, HOP, HOP + 0.5); m.updateProjectionMatrix();
+  C.camera(t); HY.userData.maj(t); GAL.userData.maj(t); X.pSol = LEV.position; VL.rotation.z = -0.6 + t * 0.008;
   // l'astre tourne ; le soleil se lève tout au long du film
   const lev = E.inOutCubic(prog(t, 0, 1.2)) * 0.22 + 0.3 * E.outCubic(prog(t, HOP, HOP + 1)) + 0.48 * E.inOutCubic(prog(t, FINT - 0.2, FINT + 1.6)); AST.userData.sol.rotation.set(0, 0.4 + t * 0.045, 0); AST.position.y = -40.5 - 1.6 * prog(t, HOP, HOP + 1) + 2.2 * E.inOutCubic(prog(t, FINT - 0.2, FINT + 1.2)); const sx = lerp(-9, 3.2, lev), sy = lerp(-9.5, -4.4, lev); LEV.position.set(sx, sy, -26); LEV.children[0].material.opacity = 0.18 + 0.6 * lev; LEV.children[1].material.opacity = 0.25 + 0.75 * lev; LEV.scale.setScalar(0.8 + 0.5 * lev); SL.position.set(sx * 3, sy + 14, -30); SL.intensity = 1.5 + 5 * lev; AST.userData.air.material.uniforms.L.value.set(sx * 0.12, 0.9, -0.55); AST.userData.air.material.uniforms.F.value = 0.7 + 1.5 * lev; S.environmentRotation.set(0, t * 0.55, 0); ETO.rotation.z = t * 0.012; ETO.position.z = 5 * prog(t, 0, DUR);
   // 1. le curseur écrit : chaque lettre jaillit du fond et se verrouille
