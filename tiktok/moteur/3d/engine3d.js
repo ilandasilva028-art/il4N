@@ -1,7 +1,7 @@
 /* Moteur 3D « Toi contre toi » : mêmes bonshommes, mêmes poses (E.P), en volume. three.js (MIT), rendu sur le processeur, 0 €.
    Repère : x à droite, y en haut, z vers la caméra. 1 bonhomme = 2 unités de haut. Voir videos/18-demain/scene.js. */
 window.E3=(()=>{const T=THREE,{lerp,clamp,rnd,mix}=E,V=(x,y,z)=>new T.Vector3(x,y,z),UP=V(0,1,0),H=2;
-const R=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});R.setPixelRatio(1);R.setSize(1080,1920,false);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFShadowMap;R.toneMapping=T.ACESFilmicToneMapping;R.setClearColor(0,0);
+const R=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});R.localClippingEnabled=true;R.setPixelRatio(1);R.setSize(1080,1920,false);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFShadowMap;R.toneMapping=T.ACESFilmicToneMapping;R.setClearColor(0,0);
 const scene=new T.Scene(),cam=new T.PerspectiveCamera(40,1080/1920,.1,140);
 scene.environment=new T.PMREMGenerator(R).fromScene(new T.RoomEnvironment(),.04).texture;scene.fog=new T.Fog('#888',14,60);
 const soleil=new T.DirectionalLight('#fff',3);soleil.castShadow=true;soleil.shadow.mapSize.set(2048,2048);Object.assign(soleil.shadow.camera,{left:-9,right:9,top:12,bottom:-7,near:1,far:60});soleil.shadow.radius=5;soleil.shadow.bias=-.0006;soleil.shadow.normalBias=.03;scene.add(soleil,soleil.target);
@@ -75,4 +75,6 @@ const ecran=v=>{const p=v.clone().project(cam);return[(p.x+1)*540,(1-p.y)*960,p.
 const bl=document.createElement('canvas');bl.width=135;bl.height=240;const bx=bl.getContext('2d');
 /* rend la 3D sur le ciel, puis ajoute un halo doux autour des lumières */
 function rendre(a,halo=.35){const X=E.X,g=X.createLinearGradient(0,0,0,1150);g.addColorStop(0,a.haut);g.addColorStop(1,a.bas);X.fillStyle=g;X.fillRect(0,0,1080,1920);if(a.avant)a.avant(X);R.render(scene,cam);X.drawImage(R.domElement,0,0);if(halo){bx.filter='brightness(.52) contrast(3.6) blur(3px)';bx.drawImage(E.C.canvas,0,0,135,240);bx.filter='none';X.save();X.globalCompositeOperation='lighter';X.globalAlpha=halo;X.imageSmoothingQuality='high';X.drawImage(bl,0,0,1080,1920);X.restore()}}
-return{T,V,R,scene,cam,mat,maille,semis,perso,rocher,etiquette,jardin,haut,AMB,lumiere,ecran,rendre}})();
+/* cache le décor trop près de l'objectif (clôture, herbe) sans couper le sol : coupe(distance) ; coupe(0) = rien */
+let plan=null;function coupe(d){if(!plan){plan=new T.Plane(V(0,0,1),1e6);scene.traverse(o=>{if(o.isMesh&&!(o.material.map&&o.geometry.type==='PlaneGeometry'))[].concat(o.material).forEach(m=>m.clippingPlanes=[plan])})}if(!d){plan.normal.set(0,0,1);plan.constant=1e6;return}cam.getWorldDirection(plan.normal);plan.constant=-(cam.position.dot(plan.normal)+d)}
+return{T,V,R,scene,cam,mat,maille,semis,perso,rocher,etiquette,jardin,haut,AMB,lumiere,ecran,rendre,coupe}})();

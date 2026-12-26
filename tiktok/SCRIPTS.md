@@ -29,9 +29,9 @@ Fin : « Qui serait encore là ? » · Écris son prénom.
 Voix : Ça devait prendre cinq minutes. / Lundi, c'était un caillou. / Il a dit : demain. / Il a dit : demain. / Demain est arrivé. Il était énorme. [silence, il fuit, puis fait face] / Le caillou n'a jamais été lourd. / C'est l'attente qui pèse.
 Fin : « C'est l'attente qui pèse. » · Tu repousses quoi ?
 
-**19 « Ça va. »** · Choc : le masque se fend.
-Voix : Il ment depuis ce matin. / Au travail : ça va. / Au téléphone : ça va. / Dans le miroir… [silence, le masque tombe] / Un seul a posé la question deux fois. / C'est comme ça qu'on sauve une soirée.
-Fin : « Ça va ? … Non, vraiment. » · Tu la poses à qui ?
+**19 « Ça va. »** (faite en 3D) · Choc : en gros plan, son masque souriant tient avec du scotch, un bout se décolle.
+Voix : Son sourire tient avec du scotch. / Huit heures. Il dit : ça va. / Midi. Il dit : ça va. / Vingt heures. Personne n'attend la réponse. [silence, Orange passe, s'arrête, revient : « Non. Vraiment ? », le masque tombe] / Un seul est revenu sur ses pas. / Demande toujours deux fois.
+Fin : « Demande deux fois. » · Tu penses à qui, là ?
 
 **20 « T'y arriveras pas. »** · Choc : une brique le touche.
 Voix : Garde bien cette brique. / T'y arriveras pas. Une brique. / Laisse tomber. Une brique. / Pour qui tu te prends ? Une brique. [silence, il empile] / Ils voulaient l'enterrer. / Ils ont fait l'escalier.

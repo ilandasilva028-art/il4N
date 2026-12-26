@@ -74,6 +74,25 @@ Il a dit « Demain ». Puis encore « Demain ». Le caillou a grossi, pas le tra
 Et toi, tu repousses quoi ?
 #Shorts #motivation #procrastination
 
+## 19 · Ça va
+**TikTok** : Il dit « Ça va » toute la journée. Regarde ce qui se décolle à chaque fois. À qui tu demandes deux fois ce soir ? 👇 #amitié #émotion #mentalité #pourtoi
+**Instagram** :
+8 h : ça va.
+Midi : ça va.
+20 h : ça va.
+
+Personne n'a attendu la réponse.
+Sauf un, qui est revenu sur ses pas. 🧡
+
+Tu penses à qui, là ? Envoie-lui.
+
+#amitié #émotion #bienveillance #animation
+**YouTube, titre** : Son sourire tient avec du scotch… 🎭
+**YouTube, description** :
+Toute la journée, on lui demande « Ça va ? » sans attendre la réponse. Un seul est revenu.
+À qui tu vas demander deux fois ?
+#Shorts #amitié #émotion
+
 ## 04 · La batterie
 **TikTok** : « Et toi, ça va ? » La question qu'on oublie de poser à celui qui dit toujours oui. Écris son prénom 👇 #amitié #émotion #mentalité #pourtoi
 **Instagram** :

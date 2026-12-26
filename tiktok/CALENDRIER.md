@@ -4,7 +4,7 @@ Scripts complets : `SCRIPTS.md`. A = Les silencieux · B = Toi contre toi.
 |---|---|---|---|---|
 | 24/12 | 04 La batterie V2 (A) | envoyée | 15 Je te rappelle (A) | envoyée le 24/12 |
 | 25/12 | 16 0 sur 3 (B) | envoyée le 25/12 | 17 « Il arrive. » (A) | envoyée le 25/12 |
-| 26/12 | 18 « Demain. » (B) | version 3D en cours | 19 « Ça va. » (A) | à faire |
+| 26/12 | 18 « Demain. » (B) | version 3D, envoyée le 26/12 | 19 « Ça va. » (A) | 3D, envoyée le 26/12 |
 | 27/12 | 20 « T'y arriveras pas. » (B) | à faire | 21 « Il n'a qu'à m'écrire. » (A) | à faire |
 | 28/12 | 22 « Ça sert à rien. » (B) | à faire | 23 « Me lâche pas ! » (A) | à faire |
 | 29/12 | 24 « Qu'est-ce qu'on va dire ? » (B) | à faire | 25 « C'est rien. » (A) | à faire |

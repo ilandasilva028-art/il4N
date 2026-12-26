@@ -80,3 +80,5 @@ Modèle : `videos/18-demain/scene.js`. Moteur : `moteur/3d/engine3d.js` + three.
 - Décor prêt : `E3.jardin()` (maison, chemin, clôture, arbres, lampadaire, nuages). Ambiances `AMB` : matin, soir, nuit, lever du jour.
 - 3 choses qui font la qualité : la caméra bouge et change d'angle, la lumière change avec l'histoire, l'accroche fonce vers la caméra.
 - `fps:30` (environ 6 min de rendu). Ne pas générer de voix en même temps. Avant le rendu : regarder 32 images serrées autour des changements de caméra (objets coupés, bonshommes dans le décor).
+- Contrôler les images ENTIÈRES (1080×1920), jamais recadrées : le 26/12, un sol coupé en bas de la 18 était passé inaperçu. Objet gênant trop près de l'objectif : `E3.coupe(distance)`, pas `cam.near`.
+- Deuxième décor prêt : l'arrêt de bus de `videos/19-ca-va/scene.js` (passants, pluie, horloge, masque).
