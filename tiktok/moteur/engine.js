@@ -93,9 +93,10 @@ function bulle(s,x,y,k,o={}){if(k<=0)return;const sz=o.sz||48;C.save();C.transla
 const ap=(t,a,b=99)=>outBack(seg(t,a,a+.22))*(1-S(seg(t,b-.14,b)));
 const bloc=(t,a,b,f)=>{if(t>=a&&t<b){X.save();X.globalAlpha=b<90?1-S(seg(t,b-.13,b)):1;f(a?outBack(seg(t,a,a+.25)):1);X.restore()}};
 /* sous-titres mot à mot (window.MOTS = mots.json, fait par moteur/mots.py) : la phrase en cours, le mot dit en couleur */
-function soustitres(t,y,o={}){const M=window.MOTS||[],p=M.find(p=>t>=p.a-.04&&t<p.b+(o.reste??.25));if(!p)return;const sz=o.sz||62;C.save();C.font=`900 ${sz}px Inter`;C.letterSpacing=(-sz*.02)+'px';const e=sz*.27,W1=o.l||900,L=[[]];let c=0;
- for(const m of p.mots){const w=C.measureText(m.m).width;if(c&&c+w>W1){L.push([]);c=0}L.at(-1).push({...m,w});c+=w+e}
- L.forEach((l,i)=>{let x=W/2-(l.reduce((s,m)=>s+m.w,0)+e*(l.length-1))/2;for(const m of l){const on=t>=m.a-.03&&t<m.b+.02,k=t<m.a-.03?0:1;const g=on?1+.10*Math.sin(Math.PI*clamp((t-m.a+.03)/.2)):1;texte(m.m,x+m.w/2,y+i*sz*1.12,sz,on?(o.col||'#ffcf4a'):BLANC,{k:g,a:k?1:.32});x+=m.w+e}});C.restore()}
+function soustitres(t,y,o={}){const M=window.MOTS||[],p=M.find(p=>t>=p.a-.04&&t<p.b+(o.reste??.25));if(!p)return;const sz=o.sz||62;C.save();C.font=`900 ${sz}px Inter`;C.letterSpacing=(-sz*.02)+'px';const e=sz*.27,W1=o.l||900,L=[[]];const A=p.mots.map(m=>({...m,m:m.m.replace(/'/g,'’')}));A.forEach(m=>m.w=C.measureText(m.m).width);const som=l=>l.reduce((s,m)=>s+m.w+e,-e);
+ // trop long : on coupe en 2 lignes équilibrées, de préférence après un point ou une virgule
+ if(som(A)<=W1)L[0]=A;else{let k=1,best=1e9;for(let i=1;i<A.length;i++){const n=Math.max(som(A.slice(0,i)),som(A.slice(i))),v=n+(n>W1?1e4:0)-(/[.,:]$/.test(A[i-1].m)?sz*6:0);if(v<best){best=v;k=i}}L[0]=A.slice(0,k);L[1]=A.slice(k)}
+ L.forEach((l,i)=>{let x=W/2-(l.reduce((s,m)=>s+m.w,0)+e*(l.length-1))/2;for(const m of l){const on=t>=m.a-.03&&t<m.b-.03,k=t<m.a-.03?0:1;const g=on?1+.10*Math.sin(Math.PI*clamp((t-m.a+.03)/.2)):1;texte(m.m,x+m.w/2,y+i*sz*1.12,sz,on?(o.col||'#ffcf4a'):BLANC,{k:g,a:k?1:.32});x+=m.w+e}});C.restore()}
 function signature(){texte('TOI CONTRE TOI',W/2,1478,22,BLANC,{mono:1,a:.38,esp:7})}
 function grain(t){X.save();X.globalAlpha=.05;for(let i=0;i<260;i++){const a=rnd(i+Math.floor(t*24)*3.1),b=rnd(i*2.3+Math.floor(t*24));X.fillStyle=i%2?'#fff':'#000';X.fillRect(a*W,b*H,2.5,2.5)}X.restore();const g=X.createRadialGradient(W/2,H*.42,500,W/2,H*.45,1250);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.6)');X.fillStyle=g;X.fillRect(0,0,W,H)}
 window.E={W,H,X,soustitres,bulle,ap,bloc,get C(){return C},avec,BLEU,ORANGE,BLANC,NUIT,clamp,lerp,seg,S,out,inn,outBack,rnd,hexa,mix,P,mel,suite,perso,fond,lueur,projecteur,panneau,doux,sol,texte,ligne,pastille,calendrier,fin,signature,grain};

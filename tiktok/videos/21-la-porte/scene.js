@@ -44,7 +44,7 @@ dessine(t){const X=E.X,ov=outBack(seg(t,OUVRE,OUVRE+.7))*.98,lum=S(seg(t,OUVRE,O
  const fente=t<J1?.10:t<J100?.16:t<J1000?.38:t<TOMBE?.62:lerp(.62,.30,triste);
  E.fond(mix(mix('#2a3464','#12172e',triste),'#7a5236',lum),mix('#0b0e1c','#2a1a18',lum));X.save();
  const re=S(seg(t,REC-.25,REC+.4)),z0=lerp(1.50,1.38,S(t/REC)),zt=S(seg(t,TRACE-.9,TRACE+.4))*(1-S(seg(t,DEBOUT,DEBOUT+.6))),zf=S(seg(t,OUVRE+.2,24)),z=lerp(z0,1,re)+.42*zt+.07*zf,px=lerp(600,lerp(540,620,zt),re),py=lerp(960,lerp(1130,1190,zt),re),q=t<.02?1:ch;
- X.translate(lerp(540,px,re)+Math.sin(t*88)*13*q,lerp(960,lerp(1130,1030,zt),re)+Math.cos(t*71)*10*q);X.scale(z,z);X.translate(-px,-py);
+ X.translate(lerp(540,px,re)+Math.sin(t*88)*13*q,lerp(960,lerp(1130,1165,zt),re)+Math.cos(t*71)*10*q);X.scale(z,z);X.translate(-px,-py);
  mur(t,lum);X.fillStyle=mix('#0a0d1a','#1c1110',lum);X.fillRect(-500,SOL,2100,900);
  E.projecteur(430,-80,SOL+20,760,'#ffd9a0',.19);
  // rayons quand la porte s'ouvre

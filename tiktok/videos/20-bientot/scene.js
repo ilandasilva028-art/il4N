@@ -29,7 +29,7 @@ const boutique=(t,on)=>{const C=E.C,ouv=S(seg(t,LEVE,LEVE+.55)),ch=t<.5?Math.exp
 /* stand d'ORANGE : une table, un carton écrit au feutre */
 const stand=(t)=>{const C=E.C,k=t<J2-.2?0:outBack(seg(t,J2-.2,J2+.12));if(k<=0)return;C.save();C.translate(XT,SOL);C.scale(1,k);C.translate(-XT,-SOL);
  trait([[XT-82,SOL-150],[XT-96,SOL-4]],12,'#7d5a45');trait([[XT+82,SOL-150],[XT+96,SOL-4]],12,'#7d5a45');boite(XT-112,SOL-168,224,20,8,'#b98a66');
- C.save();C.translate(XT,SOL-98);C.rotate(-.045+(t<J2+.8?.12*Math.sin((t-J2)*20)*Math.exp(-(t-J2)*5):0));boite(-98,-48,196,92,4,'#c89a6a');C.fillStyle='rgba(120,78,44,.35)';C.fillRect(-98,-6,196,3);C.save();C.rotate(.02);E.texte('CRÊPES',0,-4,45,'#2a1a12',{});C.restore();C.restore();
+ C.save();C.translate(XT,SOL-98);C.rotate(-.045+(t<J2+.8?.12*Math.sin((t-J2)*20)*Math.exp(-(t-J2)*5):0));boite(-98,-48,196,92,4,'#c89a6a');C.fillStyle='rgba(120,78,44,.35)';C.fillRect(-98,-6,196,3);C.save();C.rotate(.02);C.font='900 45px Inter';C.letterSpacing='-1px';C.textAlign='center';C.textBaseline='middle';C.fillStyle='#2a1a12';C.fillText('CRÊPES',0,-3);C.restore();C.restore();
  for(let i=0;i<3;i++){C.fillStyle='#0a0c15';C.beginPath();C.ellipse(XT-40,SOL-176-i*7,46,9,0,0,7);C.fill();C.fillStyle=i%2?'#f1c77e':'#e3ad5c';C.beginPath();C.ellipse(XT-40,SOL-177-i*7,42,6,0,0,7);C.fill()}
  for(let i=0;i<4;i++){const u=(t*.6+i/4)%1;C.strokeStyle=`rgba(255,255,255,${.22*Math.sin(Math.PI*u)})`;C.lineWidth=6;C.beginPath();C.moveTo(XT-55+i*10,SOL-200-u*70);C.quadraticCurveTo(XT-45+i*10+8*Math.sin(t*3+i),SOL-215-u*70,XT-55+i*10,SOL-232-u*70);C.stroke()}
  C.restore()};
@@ -41,7 +41,7 @@ window.FILM={duree:22.2,bpm:118,couverture:1.6,ambiance:{racine:55,drop:REC,calm
 sons:[{t:0,type:'choc',g:.95},{t:.02,type:'pose',g:.9},{t:.12,type:'pose',g:.5},{t:.3,type:'tic',g:.5},{t:.45,type:'tic',g:.4},{t:REC-.25,type:'souffle',g:.4},{t:4.0,type:'pop',g:.35},{t:J2-.15,type:'pose',g:.7},{t:J2+.15,type:'pose',g:.4},{t:6.5,type:'pop',g:.35},...[8.5,9.15,9.8].map(t=>({t,type:'pop',g:.4})),{t:OUI+.1,type:'cloche',g:.55},{t:J30,type:'souffle',g:.35},...[12.15,12.75,13.35].map(t=>({t,type:'tic',g:.7})),...[14,14.2].map(t=>({t,type:'pas',g:.5})),{t:Q1,type:'pop',g:.5},{t:VIDE,type:'pop',g:.35},{t:MORT,type:'eteint',g:.7},{t:MORT+.02,type:'tic',g:.8},...[17.1,17.35,17.6,17.85].map(t=>({t,type:'pas',g:.45})),{t:18.35,type:'cloche',g:.35},{t:LEVE,type:'souffle',g:.6},{t:LEVE+.5,type:'choc',g:.6},{t:LEVE+.55,type:'cloche',g:.5},{t:20.35,type:'pop',g:.45}],
 dessine(t){tt=t;const X=E.X,noir=S(seg(t,MORT,MORT+.12))*(1-S(seg(t,LEVE+.1,LEVE+.6))),ch=S(seg(t,LEVE+.1,LEVE+.8)),nuit=t<J2?.75:t<J7?.35:t<J30?.35+.5*S(seg(t,J7,J30)):.9;
  E.fond(mix(mix('#3b4a86','#171d3a',nuit),'#5b4152',ch*.8),'#0b0e1c');X.save();
- const re=S(seg(t,REC-.3,REC+.35)),z0=1.62-.10*S(t/2.8),zc=1.16*S(seg(t,CL,CL+.5))*(1-S(seg(t,PART,PART+.6))),z=lerp(z0,1,re)+.16*zc/1.16,px=lerp(285,lerp(540,185,zc/1.16),re),py=lerp(1010,1130,re),sc=t<.4?Math.sin(t*75)*14*Math.exp(-t*11):0;
+ const re=S(seg(t,REC-.3,REC+.35)),z0=1.62-.10*S(t/2.8),zc=1.16*S(seg(t,CL,CL+.5))*(1-S(seg(t,PART,PART+.6))),z=lerp(z0,1,re)+.09*zc/1.16,px=lerp(285,lerp(540,185,zc/1.16),re),py=lerp(1010,1130,re),sc=t<.4?Math.sin(t*75)*14*Math.exp(-t*11):0;
  X.translate(lerp(540,px,re)+sc*.4,lerp(1000,py,re)+sc);X.scale(z,z);X.translate(-px,-py);
  rue(nuit);const br=X.createLinearGradient(0,SOL-330,0,SOL);br.addColorStop(0,'rgba(11,14,28,0)');br.addColorStop(1,'rgba(11,14,28,.72)');X.fillStyle=br;X.fillRect(-400,SOL-330,1900,340);X.fillStyle='#0a0d1a';X.fillRect(-400,SOL,1900,900);
  E.projecteur(800,-80,SOL+20,560,'#ffd9a0',t>J2?.20:.06);E.projecteur(270,-80,SOL+20,620,'#a9c8ff',.13);
@@ -91,4 +91,4 @@ dessine(t){tt=t;const X=E.X,noir=S(seg(t,MORT,MORT+.12))*(1-S(seg(t,LEVE+.1,LEVE
  b(REC+.1,CL-.1,k=>E.texte('JOUR '+jour(t),540,215,138,OR,{k}));
  b(FIN,99,k=>{E.texte('Ouvre moche.',540,205,128,BLANC,{k});const j=outBack(seg(t,20.25,20.5));if(j>0)E.texte('Mais ouvre.',540,342,128,OR,{k:j})});b(21.0,99,k=>E.texte('Toi, tu attends quoi ?',540,462,58,BLANC,{poids:700,k}));
  if(t>REC&&t<FIN-.05)E.soustitres(t,t<CL-.1?352:270,{sz:t<CL-.1?60:86,reste:.3});
- E.signature();E.grain(t)}}})();
+ if(t<CL||t>PART+.5)E.signature();E.grain(t)}}})();
