@@ -1,9 +1,9 @@
-# 26/12 : Vos vœux, déjà oubliés ?
+# 26/12 : Vos cartes de vœux, déjà oubliées ?
 Vidéo : `final.mp4` (voix provisoire). **À valider par Ilan, rien n'est publié.** « La Fauvette » est une boutique imaginaire, mention à l'écran.
 Prix vu sur le site le 26/12 : visuel réseaux 15 €.
 
 ## Facebook
-Vos vœux, déjà oubliés ? 💌
+Vos cartes de vœux, déjà oubliées ? 💌
 
 En janvier, vos clients reçoivent plein de « Meilleurs vœux ». Tous pareils.
 Montrez plutôt ce qu'ils connaissent : votre boutique, votre équipe, votre nom.
@@ -18,7 +18,7 @@ Et vous, vous souhaitez la bonne année à vos clients ? Oui ou non ? 👇
 #vœux2027 #commercelocal #Vaucluse #Sarrians #Carpentras
 
 ## Instagram (compte à reconnecter dans Buffer)
-Vos vœux, déjà oubliés ? 💌
+Vos cartes de vœux, déjà oubliées ? 💌
 
 Votre boutique. Votre équipe. Votre nom. Ça, on le garde.
 Visuel de vœux pour vos réseaux : 15 €. Écrivez-moi en privé.

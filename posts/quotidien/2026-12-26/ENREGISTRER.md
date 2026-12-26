@@ -1,7 +1,7 @@
 # Enregistrer votre voix pour la vidéo du 26/12 (2 minutes)
 Téléphone à 20 cm, pièce calme, debout, énergique. Lisez le texte **2 fois en entier**, 1 seconde entre les phrases.
 
-> Vos vœux, déjà oubliés ?
+> Vos cartes de vœux, déjà oubliées ?
 > En janvier, vos clients en reçoivent plein.
 > Montrez votre boutique, votre équipe, votre nom.
 > Ça, on le garde.
