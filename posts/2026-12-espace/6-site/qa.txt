@@ -1,0 +1,15 @@
+✅ Format 1080×1920 — 1080×1920
+✅ 60 images/s — 60/1
+✅ yuv420p — yuv420p
+✅ Durée 10-18 s — 13.42 s
+✅ Son présent — 
+✅ Loudness -14 LUFS (±1) — -14.3 LUFS
+✅ Crête ≤ -1 dBTP — -2.0 dBTP
+✅ Aucune image noire > 0,15 s — aucune
+✅ Pas d'image figée > 2,5 s (hors fin) — aucune
+✅ Rythme : rien de quasi immobile > 1,5 s (hors fin) — aucun
+✅ Voix = texte (erreur ≤ 5 %) — 0 % · entendu : Un client cherche vos horaires.  Il ne trouve rien.  Alors il file chez le voisin.  Avec un site, il vous trouve tout de suite.  Vos horaires, vos prix, votre a
+✅ Accroche : voix avant 0,6 s — 0.00 s
+✅ Aucun blanc > 0,9 s dans la voix — plus long 0.38 s à 6.2 s
+✅ Débit ≥ 2,5 mots/s — 3.46 mots/s
+SCORE 14/14
