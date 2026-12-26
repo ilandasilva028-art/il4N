@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>L’Onde · Head spa à Carpentras (maquette)</title>
+<meta name="description" content="L’Onde, head spa à Carpentras : l’eau tiède en halo, les mains, la vapeur. Maquette d’un commerce imaginaire.">
+<meta name="theme-color" content="#06363b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2306363b'/%3E%3Cellipse cx='16' cy='16' rx='11' ry='5' fill='none' stroke='%23ffd9c4' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="preload" href="Gloock-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Gloock;src:url(Gloock-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Instr;src:url(InstrumentSans-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Instr;font-weight:700;src:url(InstrumentSans-Bold.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{background:#06151f;-webkit-text-size-adjust:100%}
+body{font:17px/1.45 Instr,system-ui,sans-serif;color:#fff3e8;overflow-x:hidden}
+.scene{position:relative;height:100vh;height:100svh;min-height:600px;overflow:hidden;background:#06262f center/cover no-repeat;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none}
+.gl canvas{opacity:1}
+#haut{background-image:url(poster-haut-tel.webp)}
+#halo{background-image:url(poster-halo-tel.webp)}
+.lieu{position:absolute;z-index:1;left:6vw;top:max(22px,env(safe-area-inset-top));font-size:14px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;text-shadow:0 1px 8px #021a20}
+h1{position:absolute;z-index:1;left:4.5vw;top:62px;font:400 28vw/1 Gloock,Georgia,serif;letter-spacing:-.035em;white-space:nowrap;text-shadow:0 2px 24px #02121888}
+.gl h1{color:transparent;text-shadow:none}
+@media (prefers-reduced-motion:no-preference){.gl .mot small{visibility:visible}}
+.mot{position:absolute;z-index:1;left:6vw;right:6vw;bottom:calc(98px + env(safe-area-inset-bottom));text-align:center;font:400 clamp(23px,6.6vw,30px)/1.18 Gloock,Georgia,serif;text-shadow:0 0 6px #021018,0 2px 18px #021018}
+.mot small{visibility:hidden;display:block;margin-top:8px;font:700 14px/1.4 Instr,sans-serif;letter-spacing:.06em;color:#9df0e4}
+.reserver{position:fixed;z-index:5;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;justify-content:center;min-width:min(330px,86vw);height:60px;border-radius:40px;background:linear-gradient(100deg,#ffe3c9,#ffb59a 55%,#ff8d7a);color:#2b0710;font:700 18px/1 Instr,sans-serif;letter-spacing:.04em;text-decoration:none;box-shadow:0 10px 34px #ff6a5a55,inset 0 1px 0 #fff;transition:transform .2s ease-out,box-shadow .2s ease-out}
+.reserver:hover{box-shadow:0 14px 44px #ff6a5a88,inset 0 1px 0 #fff;transform:translateX(-50%) translateY(-2px)}
+a:focus-visible,button:focus-visible{outline:3px solid #9df0e4;outline-offset:3px}
+.pause{position:absolute;z-index:2;right:12px;top:10px;width:44px;height:44px;border:0;border-radius:50%;background:#02121855;color:#fff3e8;cursor:pointer}
+.pause::before{content:"";position:absolute;left:16px;top:15px;width:4px;height:14px;border-left:4px solid;border-right:4px solid;width:12px}
+.pause[aria-pressed=true]::before{border:solid transparent;border-width:8px 0 8px 13px;border-left-color:currentColor;width:0;height:0;left:17px;top:14px}
+h2{position:absolute;z-index:1;left:6vw;right:6vw;top:7svh;text-align:center;font:400 clamp(46px,13.4vw,64px)/.98 Gloock,Georgia,serif;letter-spacing:-.02em;text-shadow:0 0 8px #022531,0 4px 30px #022531}
+.gestes{position:absolute;z-index:1;left:6vw;right:6vw;bottom:calc(140px + env(safe-area-inset-bottom));list-style:none;display:flex;justify-content:center;gap:6px 12px;flex-wrap:wrap;font:400 clamp(16px,4.9vw,21px)/1.3 Gloock,Georgia,serif;text-shadow:0 0 6px #021a24,0 2px 14px #021a24}
+.gestes li+li::before{content:"";display:inline-block;width:7px;height:7px;margin:0 12px 3px 0;border-radius:50%;background:#ffb59a}
+.infos{position:absolute;z-index:1;left:4vw;right:4vw;bottom:calc(96px + env(safe-area-inset-bottom));text-align:center;font-size:14px;line-height:1.35;color:#d9fff8;text-shadow:0 0 6px #021a24,0 1px 10px #021a24}
+dialog{margin:auto;width:min(380px,90vw);border:1px solid #ffb59a66;border-radius:24px;padding:28px;background:#082b31;color:#fff3e8}
+dialog::backdrop{background:#02121899;backdrop-filter:blur(6px)}
+dialog h3{font:400 34px/1.1 Gloock,serif;margin-bottom:14px}
+dialog p{margin-bottom:12px}
+dialog button{width:100%;height:50px;border-radius:30px;border:1px solid #ffb59a;background:none;color:inherit;font:700 16px Instr,sans-serif;cursor:pointer}
+@media (orientation:landscape) and (min-width:700px){
+ #haut{background-image:url(poster-haut-ord.webp)}
+ #halo{background-image:url(poster-halo-ord.webp)}
+ .lieu{left:6vw;top:40px}
+ .pause{right:24px;top:24px}
+ h1{left:5.4vw;top:24vh;font-size:min(15.5vw,29vh)}
+ .mot{left:6vw;right:auto;top:calc(24vh + min(15.5vw,29vh) + 26px);bottom:auto;text-align:left;font-size:clamp(26px,2.5vw,40px);max-width:36vw}
+ .reserver{left:6vw;bottom:9vh;transform:none;min-width:280px}
+ .reserver:hover{transform:translateY(-2px)}
+ h2{left:6vw;right:auto;top:24vh;text-align:left;font-size:min(8vw,15vh)}
+ .gestes{left:6vw;right:auto;top:60vh;bottom:auto;justify-content:flex-start;flex-direction:column;gap:6px;font-size:28px}
+ .gestes li+li::before{display:none}
+ .infos{left:auto;right:3vw;bottom:22px;text-align:right;max-width:52vw}
+}
+</style>
+</head>
+<body>
+<main>
+<section class="scene" id="haut" data-scene aria-label="Une mèche cuivrée traverse le halo d’eau">
+ <canvas aria-hidden="true"></canvas>
+ <p class="lieu">Head spa · Carpentras</p>
+ <h1>L’Onde</h1>
+ <p class="mot">L’eau tourne.<br>Vous ne faites rien.<small>Passez le doigt dans les cheveux</small></p>
+ <button class="pause" type="button" aria-pressed="false" aria-label="Arrêter l’eau" hidden></button>
+</section>
+<section class="scene" id="halo" data-scene aria-labelledby="t2">
+ <canvas aria-hidden="true"></canvas>
+ <h2 id="t2">Fermez<br>les yeux.</h2>
+ <ul class="gestes"><li>L’eau tiède</li><li>Les mains</li><li>La vapeur</li></ul>
+ <p class="infos" id="infos">Prix, horaires, adresse, téléphone : à compléter.<br>L’Onde est un commerce imaginaire (maquette).</p>
+</section>
+</main>
+<a class="reserver" href="#infos">Réserver</a>
+<dialog aria-labelledby="t3">
+ <h3 id="t3">Réserver</h3>
+ <p>Téléphone : à compléter<br>Adresse : à compléter, Carpentras<br>Horaires : à compléter<br>Tarifs : à compléter</p>
+ <p>L’Onde est un commerce imaginaire : ceci est une maquette.</p>
+ <form method="dialog"><button>Fermer</button></form>
+</dialog>
+<script>
+/*APP*/
+</script>
+</body>
+</html>
