@@ -28,3 +28,8 @@ Machine : 4 cœurs, pas de carte graphique. « Essayé » = lancé ici, sur le t
 
 ## Séquence
 72 images en 720×1280 (14 échantillons) : 29 min pour 3 s de vidéo, agrandies ensuite en 1080×1920. À réserver aux plans forts.
+
+## Première vidéo complète (flyer, posts/2026-12-espace/7-flyer-blender)
+- Accroche et prix faits dans Blender (`docs/blender_flyer.py`, textures par `docs/blender_textures.cjs`) : 108 images en 864×1536, 10 échantillons, environ 30 s chacune. Le reste est notre moteur habituel.
+- Voix : VoxCPM2, timbre actuel en référence, « ton dynamique et souriant ». Couper la respiration du début (0,5 s ici).
+- Contrôle 14/14.
