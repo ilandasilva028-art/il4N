@@ -5,7 +5,7 @@ import * as C from './lib/cosmos.js';
 import { SUBS } from './subs.js';
 import { V, MOTS } from './voix.js';
 import { U, G as GL } from './glyphes.js';
-const { N, pic, AR } = C, T = V.map((v) => v[0]), DUR = 14.5, dit = (m, d, a = 0) => MOTS.find(([w, t]) => w.startsWith(m) && t >= a - 0.05)?.[1] ?? d;
+const { N, pic, AR } = C, T = V.map((v) => v[0]), DUR = V.at(-1)[1] + 1.6, dit = (m, d, a = 0) => MOTS.find(([w, t]) => w.startsWith(m) && t >= a - 0.05)?.[1] ?? d;
 const HOP = T[1] - 0.04, FLY = dit('flyer', 3.6) - 0.14, SIT = dit('site', 4.4) - 0.14, CAR = dit('carte', 5) - 0.14, DES = dit('dessine', 6.8) - 0.12, MEN = T[4] - 0.08, AFF = dit('affiches', 8.6) - 0.06, VID = dit('vidéos', 9.1) - 0.06, TOUT = dit('tout', 9.9) - 0.05, ECR = dit('écrivez', 11.6) - 0.1, FINT = T[5] - 0.16, tk = (i) => -0.32 + i * 0.158;
 const TITRES = [['Tapez votre nom', 300, 104, -9, HOP - 0.1], ['Votre affiche', 300, 122, T[1] + 0.12, FLY - 0.2], ['Votre flyer', 300, 134, FLY, SIT - 0.1], ['Votre site', 300, 134, SIT, CAR - 0.1], ['Votre carte', 300, 134, CAR, T[3] - 0.24], ['Ça vous plaît ?', 270, 112, T[3] - 0.02, MEN - 0.2], ['Je dessine la vraie', 398, 84, DES, MEN - 0.2, N.sable], ['Je m’occupe de tout', 290, 90, MEN + 0.1, FINT - 0.16], ['Écrivez votre nom', 262, 92, FINT + 0.14, 99], ['Essayez, c’est gratuit', 380, 78, FINT + 0.4, 99, N.sable]];
 let VL, HY, GAL, S, IM, TX = {}, NOM = [], BARRE, AST, ETO, SOL, SL, LEV, MONO, FEU = {}, TEL, PAN = [], POU;

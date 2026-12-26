@@ -511,6 +511,9 @@ elif ST == 'cosmos':   # série « espace » : nappe profonde, pulsation grave, 
     for i, t in enumerate(C.get('frappes', [])): put(w, whoosh(.32, 320, 3400), t - .2, .24, (-.4, .4)[i % 2]); boum(t + .05, .48, 74); grain(t + .06, .045, (380, 2600), .3, (-.3, .3)[i % 2]); put(w, cl(880 * 2 ** ((0, 3, 5, 7, 10, 12)[i % 6] / 12), 1.3), t + .07, .07, (.4, -.4)[i % 2])
     for i, (t, d) in enumerate(C.get('balais', [])): put(w, whoosh(d, 700, 7000), t, .22, (-.6, .6)[i % 2]); q = tt(d); put(w, np.sin(TAU * (180 * q + 130 * q * q)) * np.sin(np.pi * q / d), t, .05)
     for i, t in enumerate(C.get('touches', [])): grain(t, .018, (1400, 5200), .3, .3 * math.sin(i * 2)); boum(t + .003, .26, 108); put(w, cl(1174 * 2 ** ((0, 3, 5, 7, 10)[i % 5] / 12), .5), t + .01, .04)
+    for i, (t, d, f) in enumerate(C.get('sauts', [])):   # vitesse lumière : souffle qui monte, sifflement qui descend, chute grave
+        if t < 0: continue
+        q = tt(d); e = np.sin(np.pi * q / d) ** 2; put(w, whoosh(d, 240, 8600), t, .24 * f, (-.7, .7)[i % 2]); put(w, np.sin(TAU * (520 * q - 210 * q * q / d)) * e, t, .035 * f, (.7, -.7)[i % 2]); q = tt(.9); put(w, np.sin(TAU * (92 * q - 32 * q * q)) * np.exp(-q * 3.2) * np.clip(q / .012, 0, 1), t + d * .55, .34 * f)
     if 'appel' in C: boum(C['appel'], .55, 66); [put(w, cl(f, 1.9), C['appel'] + .05 + .06 * i, .1) for i, f in enumerate((1174, 1480, 1760, 2349))]
 else:                 # jardin : guitare pincée, marimba, percussions de bois ; chaque feuille a sa note
     P = 60 / 108; I = T[2]; CH = [('G2', ['G3', 'B3', 'D4', 'F#4']), ('E2', ['G3', 'B3', 'E4', 'F#4']), ('C2', ['G3', 'C4', 'E4', 'B4']), ('D2', ['A3', 'D4', 'F#4', 'E4'])]; n0 = -int(np.ceil(I / (4 * P)))
