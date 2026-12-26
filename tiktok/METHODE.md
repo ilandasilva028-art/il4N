@@ -82,3 +82,4 @@ Modèle : `videos/18-demain/scene.js`. Moteur : `moteur/3d/engine3d.js` + three.
 - `fps:30` (environ 6 min de rendu). Ne pas générer de voix en même temps. Avant le rendu : regarder 32 images serrées autour des changements de caméra (objets coupés, bonshommes dans le décor).
 - Contrôler les images ENTIÈRES (1080×1920), jamais recadrées : le 26/12, un sol coupé en bas de la 18 était passé inaperçu. Objet gênant trop près de l'objectif : `E3.coupe(distance)`, pas `cam.near`.
 - Deuxième décor prêt : l'arrêt de bus de `videos/19-ca-va/scene.js` (passants, pluie, horloge, masque).
+- **Niveau de détail (Ilan, 26/12)** : le moteur donne tout seul visages (bouche, iris, paupières), cheveux, sweat à capuche, baskets, ciel nuageux et ombres de contact. Réglages : `pose(…,{sourire:-1…1, bouche:0…1, poing:1})` (poing = tient un objet) ; ambiance `nuages:0…1` et `clairN` (blancheur) ; `E3.temps(t)` fait avancer le ciel. Rendu d'environ 10 min par vidéo.

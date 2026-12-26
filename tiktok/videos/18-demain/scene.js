@@ -1,13 +1,13 @@
 /* 18 · Demain (3D) : un caillou grossit à chaque « Demain. », puis il le poursuit. Son étiquette ne change jamais : « 5 min ». */
 (()=>{const {BLEU,ORANGE,BLANC,seg,S,out,inn,outBack,lerp,rnd,P,mel,ap,clamp}=E,{V}=E3,PI=Math.PI,ROUGE='#ff5f57';
 const L=2.1,M=5.45,N=8.05,ROULE=10.55,STOP=12.75,CASSE=13.4,TOMBE=13.9,FIN=15.85,ZF=8.5;
-const LUNDI={haut:'#2467b5',bas:'#bfe0ee',soleil:'#fff0d2',int:2.35,dir:[-7,10,7],ciel:'#cfe6ff',sol:'#7d8a55',hemi:.7,contre:'#bfe0ff',ci:.7,pres:20,loin:75,env:.25,expo:.88},
-MARDI={haut:'#3b3f86',bas:'#ffb27a',soleil:'#ffb066',int:2.7,dir:[9,5.5,6],ciel:'#ffc9a0',sol:'#6d5a48',hemi:.8,contre:'#ff9d6b',ci:1.1,pres:18,loin:65,env:.28,expo:.92},
-MERCREDI={haut:'#0f1230',bas:'#6d4a7d',soleil:'#b9b4ff',int:1.9,dir:[-6,9,7],ciel:'#8d8fd0',sol:'#2c2a40',hemi:.75,contre:'#ff8a5c',ci:2.6,pres:14,loin:52,env:.22,expo:.95},
-MATIN={haut:'#4a5fae',bas:'#ffd09a',soleil:'#ffe0a8',int:2.4,dir:[7,7,8],ciel:'#ffe6c8',sol:'#8a7650',hemi:.7,contre:'#ffb46b',ci:1.6,pres:20,loin:75,env:.25,expo:.98};
+const LUNDI={haut:'#2467b5',bas:'#bfe0ee',soleil:'#fff0d2',int:2.35,dir:[-7,10,7],ciel:'#cfe6ff',sol:'#7d8a55',hemi:.7,contre:'#bfe0ff',ci:.7,pres:20,loin:75,env:.25,expo:.92,nuages:.47,clairN:.75},
+MARDI={haut:'#3b3f86',bas:'#ffb27a',soleil:'#ffb066',int:2.7,dir:[9,5.5,6],ciel:'#ffc9a0',sol:'#6d5a48',hemi:.8,contre:'#ff9d6b',ci:1.1,pres:18,loin:65,env:.28,expo:.94,nuages:.55,clairN:.30},
+MERCREDI={haut:'#0f1230',bas:'#6d4a7d',soleil:'#b9b4ff',int:1.9,dir:[-6,9,7],ciel:'#8d8fd0',sol:'#2c2a40',hemi:.75,contre:'#ff8a5c',ci:2.6,pres:14,loin:52,env:.24,expo:1.02,nuages:.50,clairN:.10},
+MATIN={haut:'#4a5fae',bas:'#ffd09a',soleil:'#ffe0a8',int:2.4,dir:[7,7,8],ciel:'#ffe6c8',sol:'#8a7650',hemi:.7,contre:'#ffb46b',ci:1.6,pres:20,loin:75,env:.25,expo:.98,nuages:.52,clairN:.45};
 let O=null;const monde=()=>{const D=E3.jardin(),b=E3.perso('#4390f8',{cote:1}),o=E3.perso('#ff7a12',{cote:-1}),r=E3.rocher(),e=E3.etiquette('5 min'),p=E3.rocher();p.fis.visible=false;
- const g=new E3.T.IcosahedronGeometry(1,1),q=g.attributes.position;for(let i=0;i<q.count;i++){const x=q.getX(i),y=q.getY(i),z=q.getZ(i),k=1+.28*Math.sin(x*4+y*3)+.16*Math.sin(z*6+x);q.setXYZ(i,x*k,y*k*.8,z*k)}g.computeVertexNormals();
- const ec=E3.semis(g,E3.mat('#fff',{flatShading:true}),64,i=>E.mix('#666b80','#a9acba',rnd(i)));ec.castShadow=true;
+ const g=new E3.T.IcosahedronGeometry(1,7),q=g.attributes.position;for(let i=0;i<q.count;i++){const x=q.getX(i),y=q.getY(i),z=q.getZ(i),k=1+.24*Math.sin(x*4+y*3)+.14*Math.sin(z*6+x)+.05*Math.sin(x*11+z*9);q.setXYZ(i,x*k,y*k*.8,z*k)}g.computeVertexNormals();g.setAttribute('color',new E3.T.Float32BufferAttribute(new Float32Array(q.count*3).fill(1),3));
+ const ec=E3.semis(g,E3.pierreMat,64,i=>E.mix('#666b80','#a9acba',rnd(i)));ec.castShadow=true;
  const fe=new E3.T.PlaneGeometry(.16,.09);const feu=E3.semis(fe,new E3.T.MeshStandardMaterial({color:'#fff',side:2,roughness:.9}),46,i=>['#d98a3d','#c9572e','#e0b04a'][i%3],false);
  const ec2=new E3.T.PointLight('#ffc766',0,14,1.4);E3.scene.add(ec2);return{D,b,o,r,e,p,ec,feu,flash:ec2,d:new E3.T.Object3D()}};
 const ang=(a,b,k)=>a+(b-a)*k;
@@ -28,7 +28,7 @@ dessine(t){if(!O)O=monde();const{D,b,o,r,e,p,ec,feu,flash,d}=O,X=E.X,cam=E3.cam;
   if(hook&&tt>1.5){const k=S(seg(tt,1.5,1.95));bx-=2.6*k;by+=.7*Math.sin(PI*k);pb=mel(pb,{...P.lance,lean:.75,m1:[.42,.75],m2:[.40,.62]},k)}
   secoue=(hook?imp(0,.20)+imp(.72,.10)+imp(1.44,.12):imp(ROULE,.07)+imp(ROULE+.72,.06)+imp(ROULE+1.44,.06)+imp(STOP,.10));
   const cz=hook?bz+lerp(5.0,5.6,seg(tt,0,1.4))-(tt>1.45?0:0):bz+lerp(9.4,6.1,S(seg(tt,0,.7)));cam.position.set(hook?lerp(.45,.05,seg(tt,0,2)):lerp(0,.9,S(seg(tt,0,.7))),hook?.75:lerp(1.35,.9,S(seg(tt,0,.7))),cz);cible=[hook?.12:.05,hook?2.25:lerp(1.95,2.15,S(seg(tt,0,.7))),bz-1.4];fov=hook?46:lerp(40,45,S(seg(tt,0,.7)));
-  vo=!hook;if(!hook){const f=S(seg(t,STOP-.2,STOP+.1));ox=lerp(1.0,1.45,f);oz=bz+.15;bx-=.18*(1-f);yo=lerp(-PI/2-.18,PI/2+.35,f);po=mel(P.marche(ph+.4,{amp:.19,penche:.16,course:1,leve:.13}),{...P.debout,head:-.1},f);ho=.5;tag=[lerp(.30,-1.75,f),tag[1]+lerp(.55,-.05,f),lerp(tag[2],rz+2.0,f)]}
+  vo=!hook;if(!hook){const f=S(seg(t,STOP-.2,STOP+.1));ox=lerp(1.0,1.45,f);oz=bz+.15;bx-=.18*(1-f);yo=lerp(-PI/2-.18,PI/2+.35,f);po=mel(P.marche(ph+.4,{amp:.19,penche:.16,course:1,leve:.13}),{...P.debout,head:-.1},f);ho=.5;tag=[lerp(-.30,-1.75,f),tag[1]+lerp(.55,-.05,f),lerp(tag[2],rz+2.0,f)]}
   if(t>=STOP-.25){ // il s'arrête et fait face
    const k=S(seg(t,STOP-.25,STOP+.02));yb=lerp(yb,PI/2-.0,k);const stop={...P.tend,lean:.10,head:-.12,m1:[.36,.66],m2:[-.06,.42],p1:[.14,0],p2:[-.14,0]};pb=mel(pb,stop,k);by*=1-k;hb=lerp(-1,1,k);ecq=1-k;rg*=1-k;bx=lerp(bx,-.05,k);
    const c=S(seg(t,STOP-.3,STOP+.45)),a=lerp(0,-1.02,c);const dist=lerp(6.1,7.9,c);;cam.position.set(lerp(.9,Math.sin(a)*dist+.25,c),lerp(.9,1.25,c),bz-.9+Math.cos(a)*dist);cible=[lerp(.05,-.1,c),2.0,bz-lerp(1.4,1.25,c)];fov=lerp(45,44,c)}
@@ -41,7 +41,7 @@ dessine(t){if(!O)O=monde();const{D,b,o,r,e,p,ec,feu,flash,d}=O,X=E.X,cam=E3.cam;
   po=mel(po,{...P.tend,lean:.22,head:.25,m1:[.30,.36]},v(2.4,4.2));po=mel(po,{...P.tend,lean:.06,head:.05,m1:[.32,.56]},v(5.7,7.0));ho=v(5.7,7.6)*-.4;
   if(j===2){const k=S(seg(t,N,N+.2));pb=mel(pb,{...P.debout,lean:-.20,head:-.55,hy:.41,m1:[.13,.60],m2:[.09,.56],p1:[.12,0],p2:[-.10,0]},k);hb=-k;ecq=k;po=mel(po,{...P.debout,lean:-.12,head:-.55},k);ho=-k*.7;yb=lerp(-.55,.35,k);yo=lerp(PI+.55,PI-.35,k);
    const f=S(seg(t,10.15,ROULE));yb=lerp(yb,-PI/2,f);pb=mel(pb,{...P.debout,lean:.1,head:-.05,m1:[.12,.55],m2:[-.1,.5]},f);bx=lerp(bx,-1.35,f);bz=lerp(bz,2.0,f)}
-  tag=j===0?[.62,.60,.12]:[lerp(.2,.28,seg(R,.66,1.6)),R*1.52,R*1.27+rz+.05];tr=j===0?-.12:0;
+  tag=j===0?[.62,.74,.12]:[lerp(.2,.28,seg(R,.66,1.6)),R*1.52,R*1.27+rz+.05];tr=j===0?-.12:0;
   secoue=imp(L,.0)+imp(M,.05)+imp(N,.16);const s=seg(t,j0,[M,N,ROULE][j]);const plan=[[[1.1,2.0,8.6],[.3,1.9,8.9]],[[-1.2,1.7,9.1],[-.3,1.6,8.8]],[[.8,.8,10.6],[0,1.35,11.2]]][j].map(q=>V(...q));cam.position.lerpVectors(plan[0],plan[1],S(s));cible=[0,j===2?2.15:1.85,0]}
  // --- finale
  const fin=t>=CASSE;if(fin){const k=S(seg(t,CASSE+.5,TOMBE+.75));yb=lerp(PI/2,-.62,k);bx=lerp(-.05,-.55,k);const tient={...P.debout,lean:.02,head:.16,m1:[.30,.56],m2:[-.04,.41]};pb=mel(pb,mel(tient,{...tient,head:-.02,m1:[.30,.60]},S(seg(t,14.9,15.3))),S(seg(t,CASSE+.15,CASSE+.5)));hb=lerp(1,.15,k);ecq=.5*S(seg(t,14.3,14.6));rg=-.35*S(seg(t,15.3,15.7));
@@ -74,7 +74,7 @@ dessine(t){if(!O)O=monde();const{D,b,o,r,e,p,ec,feu,flash,d}=O,X=E.X,cam=E3.cam;
  if(fin&&t<CASSE+.5){X.fillStyle=`rgba(255,238,200,${.75*(1-S(seg(t,CASSE,CASSE+.45)))})`;X.fillRect(0,0,1080,1920)}
  if(hook){const f=S(seg(t,L-.16,L));X.fillStyle=`rgba(6,7,14,${f})`;X.fillRect(0,0,1080,1920)}else{const f=1-S(seg(t,L,L+.22));if(f>0){X.fillStyle=`rgba(255,250,235,${f*.9})`;X.fillRect(0,0,1080,1920)}}
  // lisibilité du titre
- const g=X.createLinearGradient(0,0,0,560);g.addColorStop(0,'rgba(8,10,24,.72)');g.addColorStop(.65,'rgba(8,10,24,.40)');g.addColorStop(1,'rgba(8,10,24,0)');X.fillStyle=g;X.fillRect(0,0,1080,560);const g2=X.createLinearGradient(0,1430,0,1920);g2.addColorStop(0,'rgba(6,7,14,0)');g2.addColorStop(1,'rgba(6,7,14,.72)');X.fillStyle=g2;X.fillRect(0,1430,1080,490);
+ const g=X.createLinearGradient(0,0,0,560);g.addColorStop(0,'rgba(8,10,24,.58)');g.addColorStop(.65,'rgba(8,10,24,.26)');g.addColorStop(1,'rgba(8,10,24,0)');X.fillStyle=g;X.fillRect(0,0,1080,560);const g2=X.createLinearGradient(0,1430,0,1920);g2.addColorStop(0,'rgba(6,7,14,0)');g2.addColorStop(1,'rgba(6,7,14,.72)');X.fillStyle=g2;X.fillRect(0,1430,1080,490);
  const qb=E3.ecran(b.tete()),qo=vo?E3.ecran(o.tete()):0,B={col:'#cfe3ff'};
  if(!hook){E.bulle('Tu le ramasses ?',qo[0],qo[1]-12,ap(t,2.45,5.1),{sz:46});E.bulle('Demain.',qb[0],qb[1]-12,ap(t,4.1,M-.1),{...B,sz:60});E.bulle('Et maintenant ?',qo[0],qo[1]-12,ap(t,5.75,7.5),{sz:46});E.bulle('Demain.',qb[0],qb[1]-12,ap(t,6.4,N-.1),{...B,sz:60});
   if(t>11.2&&t<12.6)E.bulle('Arrête de fuir !',qo[0],qo[1]-12,ap(t,11.25,12.5),{sz:54});E.bulle('C’était que ça ?',qb[0],qb[1]-12,ap(t,15.0),{...B,sz:52})}
