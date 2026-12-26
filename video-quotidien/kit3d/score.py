@@ -514,6 +514,14 @@ elif ST == 'cosmos':   # série « espace » : nappe profonde, pulsation grave, 
     for i, (t, d, f) in enumerate(C.get('sauts', [])):   # vitesse lumière : souffle qui monte, sifflement qui descend, chute grave
         if t < 0: continue
         q = tt(d); e = np.sin(np.pi * q / d) ** 2; put(w, whoosh(d, 240, 8600), t, .24 * f, (-.7, .7)[i % 2]); put(w, np.sin(TAU * (520 * q - 210 * q * q / d)) * e, t, .035 * f, (.7, -.7)[i % 2]); q = tt(.9); put(w, np.sin(TAU * (92 * q - 32 * q * q)) * np.exp(-q * 3.2) * np.clip(q / .012, 0, 1), t + d * .55, .34 * f)
+    if 'froisse' in C:   # le papier se froisse : craquements serrés, de plus en plus denses, puis plus graves
+        t0, t1 = C['froisse']
+        for i in range(90): k = r.random() ** .8; grain(t0 + (t1 - t0) * k, r.uniform(.006, .03), (1500 + 1200 * (1 - k), 9500), r.uniform(.12, .42), r.uniform(-.6, .6))
+        put(w, whoosh(t1 - t0 + .1, 1800, 5200), t0, .12)
+    for t, f in C.get('poubelle', []):   # la boule cogne le métal : partiels désaccordés, papier, choc grave
+        q = tt(1.1); put(w, sum(a_ * np.sin(TAU * fr * q + fr) * np.exp(-q * de) for fr, a_, de in ((183, .9, 6), (311, .7, 7), (487, .6, 9), (742, .45, 11), (1129, .35, 14), (1713, .22, 19), (2590, .15, 26))) * np.clip(q / .002, 0, 1), t, .3 * f, .1); boum(t, .8 * f, 88); [grain(t + .012 * i, .02, (1400, 7000), .35 * f, .2) for i in range(5)]
+    if 'choc' in C:   # « 21 € » s'écrase sur la Lune : sous-grave, poussière, or qui résonne
+        t = C['choc']; boum(t, 1.15, 44); grain(t + .01, .4, (200, 1500), .34, 0); [put(w, cl(f, 2.2), t + .02, .1, (-.4, .4, 0)[i]) for i, f in enumerate((587, 1174, 1760))]; put(w, whoosh(.45, 5200, 260), t - .42, .3)
     if 'appel' in C: boum(C['appel'], .55, 66); [put(w, cl(f, 1.9), C['appel'] + .05 + .06 * i, .1) for i, f in enumerate((1174, 1480, 1760, 2349))]
 else:                 # jardin : guitare pincée, marimba, percussions de bois ; chaque feuille a sa note
     P = 60 / 108; I = T[2]; CH = [('G2', ['G3', 'B3', 'D4', 'F#4']), ('E2', ['G3', 'B3', 'E4', 'F#4']), ('C2', ['G3', 'C4', 'E4', 'B4']), ('D2', ['A3', 'D4', 'F#4', 'E4'])]; n0 = -int(np.ceil(I / (4 * P)))

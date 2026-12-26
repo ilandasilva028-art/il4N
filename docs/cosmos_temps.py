@@ -15,6 +15,7 @@ for f in sys.argv[1:] or ['nom','logo','flyer','menu','insta','site']:
     if f=='nom':
         H=T[1]-.04; ME=T[4]-.08; fi=T[5]-.16; vi=d('vidéos',9.1)-.06; pa=(ME-.22-(T[3]+.05))/4; C={"but":H,"fin":fi,"appel":d('écrivez',11.6)-.1,"bpm":112,"touches":[.05]+[max(.05,-.32+i*.158) for i in range(11)],"frappes":[d('flyer',3.6)-.14,d('site',4.4)-.14,d('carte',5)-.14,ME,d('affiches',8.6,T[4])-.06,vi,vi+.2,vi+.34,vi+.48],"balais":[[T[3]+.05+k*pa,pa*.95] for k in range(4)]}
     if f=='flyer': C["touches"]=[.03*i+.04 for i in range(0,38,3)]+C["touches"]
+    if f=='flyer': po=d('poubelle',T[0]+1.2,T[0])+.12; k=po/34.5; C|={"froisse":[11*k,26*k],"poubelle":[[po,1],[po+.34,.4]],"choc":C["frappes"][4]}; C["touches"]=[]; C["frappes"]=C["frappes"][:4]+[C["frappes"][4]-.02]
     g=lambda k: C["frappes"][k]
     C["sauts"]={'nom':lambda:[[C["but"]-.12,.95,1],[T[3]-.45,.8,.7],[T[4]-.43,.7,.7],[fi-.3,.9,1]],'logo':lambda:[[T[2]-.26,1.1,1.1],[T[3]-.4,.7,.6],[T[4]-.43,.7,.7],[fi-.3,.9,1]],'flyer':lambda:[[T[2]-.11,1.1,.6],[T[3]-.26,.9,1],[T[4]-.31,.8,.8],[fi-.3,.9,1]],'menu':lambda:[[T[2]-.26,.9,.8],[C["but"]+.1,.8,.8],[T[4]-.31,.8,.8],[fi-.3,.9,1]],'insta':lambda:[[C["balais"][0][0]-.05,.9,.8],[C["but"]-.1,.9,1],[T[3]-.31,.8,.8],[fi-.3,.9,1]],'site':lambda:[[T[2]-.21,.8,.5],[C["but"]-.1,1,.9],[T[4]-.33,.7,.6],[fi-.3,.9,1]]}[f]()
     r=lambda x: round(max(0,x),3) if isinstance(x,(int,float)) else [r(y) for y in x]
