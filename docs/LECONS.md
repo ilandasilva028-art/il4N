@@ -52,3 +52,4 @@ Format : date · contexte · leçon. Ajouter une ligne après chaque retour clie
 - 2026-12-24 · Voix TikTok : bégaiements et bouts de mots = défaut de Chatterbox **v2**. Passer à la **v3** (gratuite, MIT) ; VoxCPM2 (gratuit, Apache-2.0) pour un ton dynamique piloté.
 - 2026-12-24 · Voix TikTok : clones de la voix d'Ilan jugés « bof » → narrateurs inventés (`tiktok/narrateurs/`), attendre son choix. Toujours vérifier la licence du **modèle**, pas seulement du code.
 - 2026-12-24 · TikTok : voix officielle choisie = la narratrice « Femme intime » (inventée). La garder dans toutes les vidéos.
+- 2026-12-26 · TikTok : Ilan demande « plus de détails, meilleure accroche et de la 3D » sur « Demain. » → passer en vraie 3D (`tiktok/moteur/3d/`), décor complet, caméra qui bouge, accroche en mouvement vers la caméra. Attendre son avis avant de refaire les anciennes.

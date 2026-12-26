@@ -57,7 +57,7 @@ Qui serait encore là pour toi ? Écris son prénom.
 #Shorts #amitié #émotion
 
 ## 18 · Demain
-**TikTok** : « Demain. » Regarde bien l'étiquette, elle ne change jamais. Tu repousses quoi, toi ? 👇 #procrastination #motivation #mentalité #pourtoi
+**TikTok** : Ça devait prendre 5 minutes. Regarde bien l'étiquette, elle ne change jamais. Tu repousses quoi, toi ? 👇 #procrastination #motivation #mentalité #pourtoi
 **Instagram** :
 Lundi : un caillou.
 Mardi : une pierre.
@@ -68,7 +68,7 @@ L'étiquette, elle, disait toujours 5 minutes.
 Tu repousses quoi en ce moment ? 👇
 
 #procrastination #motivation #discipline #animation
-**YouTube, titre** : Lundi, c'était juste un caillou… 🪨
+**YouTube, titre** : Ça devait prendre 5 minutes… 🪨
 **YouTube, description** :
 Il a dit « Demain ». Puis encore « Demain ». Le caillou a grossi, pas le travail.
 Et toi, tu repousses quoi ?

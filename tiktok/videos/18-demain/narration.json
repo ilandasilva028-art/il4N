@@ -1,6 +1,7 @@
-[{"t":0.05,"max":1.8,"texte":"Lundi, c'était un caillou."},
-{"t":3.0,"max":4.5,"texte":"Il a dit : demain."},
-{"t":5.6,"max":7.1,"texte":"Il a dit : demain."},
-{"t":7.5,"max":10.2,"texte":"Demain est arrivé. Il était énorme."},
-{"t":12.75,"max":14.8,"texte":"Le caillou n'a jamais été lourd."},
-{"t":15.1,"max":17.5,"texte":"C'est l'attente qui pèse."}]
+[{"t":0.05,"max":2.0,"texte":"Ça devait prendre cinq minutes."},
+{"t":2.2,"max":3.9,"texte":"Lundi, c'était un caillou."},
+{"t":4.05,"max":5.3,"texte":"Il a dit : demain."},
+{"t":6.35,"max":7.7,"texte":"Il a dit : demain."},
+{"t":8.15,"max":10.6,"texte":"Demain est arrivé. Il était énorme."},
+{"t":13.75,"max":15.6,"texte":"Le caillou n'a jamais été lourd."},
+{"t":15.9,"max":18.0,"texte":"C'est l'attente qui pèse."}]

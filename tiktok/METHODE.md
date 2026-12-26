@@ -73,3 +73,10 @@ Résultats : captures d'écran des statistiques TikTok envoyées par Ilan (ou ch
 
 ## Argent
 Programme de récompenses TikTok : vidéos **> 1 min**, 10 000 abonnés, 100 000 vues sur 30 jours (selon des guides tiers, à vérifier dans TikTok Studio). Donc : d'abord grandir avec du 15 s, tester la minute seulement ensuite.
+
+## Version 3D (demandée par Ilan le 26/12 : « plus de détails, meilleure accroche et de la 3D »)
+Modèle : `videos/18-demain/scene.js`. Moteur : `moteur/3d/engine3d.js` + three.js (MIT, gratuit). Une scène qui utilise `E3` le charge toute seule.
+- Mêmes bonshommes et mêmes poses (`E.P`), en volume : `E3.perso(couleur).pose(pose,x,y,z,angle,{humeur,regard,ecarquille})`. Humeur -1 = apeuré, 1 = décidé.
+- Décor prêt : `E3.jardin()` (maison, chemin, clôture, arbres, lampadaire, nuages). Ambiances `AMB` : matin, soir, nuit, lever du jour.
+- 3 choses qui font la qualité : la caméra bouge et change d'angle, la lumière change avec l'histoire, l'accroche fonce vers la caméra.
+- `fps:30` (environ 6 min de rendu). Ne pas générer de voix en même temps. Avant le rendu : regarder 32 images serrées autour des changements de caméra (objets coupés, bonshommes dans le décor).
