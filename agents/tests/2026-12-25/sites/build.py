@@ -80,7 +80,7 @@ def use_boule(fid, x=0, y=0, k=1, cls=""):
     return f'<g transform="translate({x} {y}) scale({k})"><g class="{cls}"><use href="#s-{fid}"/></g></g>'
 
 # ---------- 1. haut de page : le mistral, la colline de lavande, le cornet ----------
-DEFAUT = ["pistache", "fraise"]
+DEFAUT = ["pistache", "fraise", "lavande"]
 def vent():
     h = hasard(5); s = ""
     for i in range(7):
@@ -98,7 +98,9 @@ def feuilles():
     return s
 
 def colline():
-    h = hasard(21); s = ""
+    h = hasard(21)
+    s = ('<path d="M330 170C520 140 610 46 706 34C742 28 770 40 800 58C880 108 960 130 1090 160V230H330Z" fill="#7486c6"/>'
+         '<path d="M640 74C668 50 688 36 706 34C742 28 770 40 800 58l22 14l-24-5l-14 13l-18-16l-20 17l-14-14Z" fill="#fff6e4"/>')
     for k, (y0, col, rang) in enumerate([(120, "#7a5cc0", 6), (150, "#6a4aae", 8), (186, "#5b3d9c", 10)]):
         s += f'<path d="M0 {y0+30}C200 {y0-24} 380 {y0+6} 600 {y0-10}S1000 {y0-26} 1200 {y0+10}V230H0Z" fill="{["#9d82d6","#8a6cc8","#6f4fb4"][k]}"/>'
         for r in range(rang):
@@ -106,6 +108,9 @@ def colline():
                 x = (j + h(0, .8)) * (1200 / (24 if k < 2 else 30)); y = y0 + 20 + r * 11 + k * 6
                 if k == 2: y += 14
                 s += f'<path class="lv" style="--d:{h(0,4):.1f}s" d="M{x:.0f} {y:.0f}l{h(-2,2):.1f}-{9+k*4}" stroke="{col}" stroke-width="{3+k}" stroke-linecap="round"/>' if (j + r) % 2 == 0 else ""
+    for x, y, k in [(236, 150, 1), (262, 156, .72), (968, 142, .9), (992, 150, 1.15), (1018, 146, .7), (452, 168, .8)]:
+        s += f'<g transform="translate({x} {y}) scale({k})"><g class="cypres"><path d="M0 0C-13-8-11-48 0-78C11-48 13-8 0 0Z" fill="#2f5d46"/></g></g>'
+    s += ('<g transform="translate(874 134)"><rect width="62" height="34" fill="#ffe6bd"/><path d="M-6 2L31-18L68 2Z" fill="#d9573a"/><rect x="9" y="12" width="10" height="12" fill="#2b6cc4"/><rect x="40" y="10" width="11" height="24" fill="#8a4a2a"/><rect x="44" y="-18" width="8" height="12" fill="#a8401f"/></g>')
     # manche à air
     s += ('<g transform="translate(120 100)"><rect x="-2" y="0" width="4" height="120" fill="#3a2a22"/><g class="manche"><path d="M2 6h70l-8 22h-62Z" fill="#ff8a3c"/>'
           '<path d="M24 6l-4 22M44 6l-4 22M62 8l-4 20" stroke="#fff" stroke-width="7" opacity=".9"/><ellipse cx="2" cy="17" rx="3" ry="11" fill="#3a2a22"/></g></g>')
@@ -118,10 +123,12 @@ CHIPS = "".join(
 def scoops_defaut():
     return "".join(f'<g class="b" data-p="{p}" transform="translate(0 {-24 - i*56})"><g class="bi"><use href="#s-{p}"/></g></g>' for i, p in enumerate(DEFAUT))
 
+def rayons(n, r, L, coul, ep):
+    return "".join(f'<path d="M0-{r}v-{L}" stroke="{coul}" stroke-width="{ep}" stroke-linecap="round" transform="rotate({a*360/n:.1f})"/>' for a in range(n))
+
 HERO = f'''
 <section class="haut" id="haut" aria-labelledby="t">
  <svg class="ciel" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-  <g class="soleil" transform="translate(1030 110)"><g class="rayons">{"".join(f'<path d="M0-78v-26" stroke="#ffd45a" stroke-width="7" stroke-linecap="round" transform="rotate({a*30})"/>' for a in range(12))}</g><circle r="58" fill="#ffd45a"/><circle r="46" fill="#ffe58a"/></g>
   <g class="nuages"><path class="nu" d="M120 120h130a24 24 0 0 0 0-48a34 34 0 0 0-64-8a28 28 0 0 0-66 56Z" fill="#fff" opacity=".85"/><path class="nu n2" d="M640 70h96a18 18 0 0 0 0-36a26 26 0 0 0-48-6a22 22 0 0 0-48 42Z" fill="#fff" opacity=".7"/></g>
   {vent()}{feuilles()}
  </svg>
@@ -132,16 +139,17 @@ HERO = f'''
    <p class="metier">Glacier artisanal à <b>Carpentras</b></p>
   </div>
   <figure class="cornet-scene" aria-label="Un cornet qui se garnit de boules quand on touche un parfum">
-   <svg viewBox="0 40 320 400" role="img" aria-labelledby="cn"><title id="cn">Cornet de glace, avec les boules choisies</title>
+   <svg viewBox="0 36 320 404" role="img" aria-labelledby="cn"><title id="cn">Cornet de glace, avec les boules choisies</title>
+    <g transform="translate(160 194)"><g class="rayons">{rayons(16, 128, 24, "#ffe58a", 8)}</g><circle r="114" fill="#ffd45a"/><circle r="92" fill="#ffe58a"/></g>
     <ellipse cx="160" cy="424" rx="64" ry="9" fill="#1b2540" opacity=".18"/>
-    <g class="balance"><g transform="translate(160 250)"><use href="#cornet" x="-60" y="-10" width="120" height="170"/><g id="pile">{scoops_defaut()}</g></g></g>
+    <g class="balance"><g transform="translate(160 250)"><use href="#cornet" x="-60" y="-10" width="120" height="170"/><g id="pile">{scoops_defaut()}</g><g id="vol" aria-hidden="true"></g></g></g>
    </svg>
   </figure>
   <div class="choix">
    <p class="invite" id="invite">Touchez un parfum. Le mistral n’en porte que trois.</p>
    <ul class="chips" aria-labelledby="invite">{CHIPS}</ul>
    <a class="btn" href="#passer">Réserver mon cornet</a>
-   <p class="resume" id="resume" aria-live="polite">Mon cornet : 2 boules, Pistache et Fraise</p>
+   <p class="resume" id="resume" aria-live="polite">Mon cornet : 3 boules, Pistache, Fraise et Lavande</p>
   </div>
  </div>
 </section>'''
@@ -168,7 +176,7 @@ def bac(i, fid):
 
 FANIONS = "".join(f'<path d="M{20+i*38} 8l15 0l-7.5 22Z" fill="{["#ff7b95","#ffe15a","#a6d36b","#fff","#b79be0","#ffb066"][i%6]}"/>' for i in range(30))
 VITRINE = f'''
-<section class="sec vitrine scene" id="parfums" aria-labelledby="t2">
+<section class="sec vitrine scene coule" id="parfums" aria-labelledby="t2">
  <svg class="guirlande" viewBox="0 0 1160 44" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path d="M0 6Q290 30 580 6T1160 6" stroke="#1b2540" stroke-width="2" fill="none"/><g class="fan">{FANIONS}</g></svg>
  <div class="in">
   <h2 id="t2" class="arrive">La vitrine</h2>
@@ -188,39 +196,61 @@ def mini(boules):
 
 TAILLES = [("Une boule", ["fraise"]), ("Deux boules", ["pistache", "citron"]), ("Trois boules", ["chocolat", "melon", "lavande"])]
 CORNETS = f'''
-<section class="sec cornets scene" id="cornets" aria-labelledby="t3">
+<section class="sec cornets scene coule" id="cornets" aria-labelledby="t3">
  <div class="in">
   <h2 id="t3" class="arrive">Un, deux ou trois</h2>
   <p class="lead arrive" style="--n:1">Le prix suit le nombre de boules.</p>
-  <ul class="trois">{"".join(f'<li class="carte arrive" style="--n:{i+2}"><svg viewBox="0 0 120 214" aria-hidden="true"><g class="penche" style="animation-delay:-{i*1.3}s">{mini(b)}</g></svg><div class="bois" aria-hidden="true"><i></i></div><div class="etiq" style="animation-delay:-{i*.9}s"><h3>{t}</h3><p class="prix"><b class="ac">prix à compléter</b></p></div></li>' for i, (t, b) in enumerate(TAILLES))}</ul>
+  <ul class="trois">{"".join(f'<li class="carte c{i}" style="--k:{i}"><h3>{t}</h3><svg viewBox="0 -14 120 228" aria-hidden="true"><g class="penche" style="animation-delay:-{i*1.3}s">{mini(b)}</g></svg><div class="bois" aria-hidden="true"><i></i></div><div class="etiq" style="animation-delay:-{i*.9}s"><p class="prix"><b class="ac">prix à compléter</b></p></div></li>' for i, (t, b) in enumerate(TAILLES))}</ul>
   <p class="note arrive">Pot à emporter, coupe, allergènes : <b class="ac">à compléter</b> avec le glacier.</p>
  </div>
 </section>'''
 
-# ---------- 4. ça fond : le soleil, la cigale, les tomettes ----------
-def tomettes():
+# ---------- 4. le moment fort : ça fond, puis le mistral se lève ----------
+def sol():
     s = ""
-    for r in range(4):
-        for c in range(14):
-            x = c * 34 + (17 if r % 2 else 0) - 17; y = 262 + r * 14
-            s += f'<path d="M{x} {y}l17-7l17 7l-17 7Z" fill="{["#c8512f","#d9683f","#bf4a2a"][(r*5+c)%3]}" stroke="#8d3419" stroke-width="1"/>'
+    for r in range(6):
+        for c in range(-22, 36):
+            x = c * 34 + (17 if r % 2 else 0); y = 372 + r * 14
+            s += f'<path d="M{x} {y}l17-7l17 7l-17 7Z" fill="{["#c8512f","#d9683f","#bf4a2a"][(r*5+c)%3]}"/>'
     return s
 
+def rafales():
+    h = hasard(17); s = ""
+    for i in range(9):
+        y = 30 + i * 36 + h(-10, 10); x = h(-260, 180); L = h(220, 380)
+        s += f'<path d="M{x:.0f} {y:.0f}c{L*.3:.0f}-22 {L*.55:.0f}-18 {L*.8:.0f}-4s{L*.24:.0f} 8 {L*.2:.0f}-14s-30-12-24 6" fill="none" stroke="#fff" stroke-width="{h(3,6):.1f}" stroke-linecap="round" opacity="{h(.55,.9):.2f}"/>'
+    return s
+
+def nuee():
+    h = hasard(41); s = ""
+    for i in range(34):
+        x, y, a = h(-120, 420), h(20, 360), h(0, 180)
+        c = ["#e9a63a", "#6f4bb3", "#4c7a2a", "#b79be0", "#c98a22"][i % 5]
+        s += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{h(6,11):.0f}" ry="{h(2.4,4.5):.1f}" fill="{c}" transform="rotate({a:.0f} {x:.0f} {y:.0f})"/>'
+    return s
+
+def pile_fixe(ident):
+    return f'<g id="{ident}">{scoops_defaut()}</g>'
+
 FOND = f'''
-<section class="sec fond scene" id="fond" aria-labelledby="t4">
- <div class="in duo">
-  <div class="txt"><h2 id="t4" class="arrive">Ça fond</h2><p class="lead arrive" style="--n:1">Dehors, le soleil de Carpentras ne vous attendra pas.</p><p class="gros arrive" style="--n:2">Mangez-la avant la cigale.</p></div>
-  <svg class="soleil-fond arrive" style="--n:3" viewBox="0 0 400 330" role="img" aria-label="Un soleil à lunettes noires, une boule qui fond sur les tomettes et une cigale qui chante">
-   <g transform="translate(86 78)"><g class="rayons lent">{"".join(f'<path d="M0-64v-24" stroke="#fff3b0" stroke-width="8" stroke-linecap="round" transform="rotate({a*22.5})"/>' for a in range(16))}</g><circle r="52" fill="#ffd45a"/><rect x="-36" y="-14" width="30" height="20" rx="8" fill="#1b2540"/><rect x="6" y="-14" width="30" height="20" rx="8" fill="#1b2540"/><path d="M-6-6h12" stroke="#1b2540" stroke-width="4"/><path d="M-22 22q22 18 44 0" stroke="#1b2540" stroke-width="5" fill="none" stroke-linecap="round"/><ellipse cx="-30" cy="-8" rx="8" ry="3" fill="#fff" opacity=".35"/></g>
-   <path d="M0 262h400v70H0Z" fill="#a8401f"/>{tomettes()}
-   <ellipse class="flaque" cx="268" cy="298" rx="46" ry="9" fill="#ff7b95" opacity=".85"/>
-   <g transform="translate(268 168) scale(.8)"><use href="#cornet" x="-60" y="-10" width="120" height="170"/></g>
-   <g transform="translate(268 142)"><g class="fondre"><use href="#s-fraise"/></g></g>
-   <path class="g g1" d="M236 156v26" stroke="#ff7b95" stroke-width="9" stroke-linecap="round"/><path class="g g2" d="M270 160v36" stroke="#ff7b95" stroke-width="9" stroke-linecap="round"/><path class="g g3" d="M300 156v20" stroke="#ff7b95" stroke-width="9" stroke-linecap="round"/>
-   <g transform="translate(26 218)"><path d="M0 40q50-8 110-30" stroke="#6a4a2a" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M30 28l-14-12M70 20l6-18M92 14l18-6" stroke="#4c7a2a" stroke-width="3" stroke-linecap="round"/>
-    <g transform="translate(62 12)"><g class="cigale"><ellipse rx="22" ry="9" fill="#5b6b2a"/><circle cx="-22" cy="-1" r="7" fill="#4a5822"/><circle cx="-25" cy="-3" r="2" fill="#fff"/><g class="ailes"><path d="M-8-4q18-20 36-4q-6 14-34 8Z" fill="#fff" opacity=".7" stroke="#9aa86a"/></g></g>
-     <g class="son" fill="none" stroke="#1b2540" stroke-width="2.4" stroke-linecap="round"><path d="M-40-14q-8 8 0 16"/><path d="M-50-20q-14 14 0 28"/></g></g></g>
-  </svg>
+<section class="souffle scene" id="mistral" aria-labelledby="t4">
+ <div class="pin">
+  <div class="fond-in">
+   <div class="txt"><h2 id="t4"><span class="pench">Ça fond.</span> <span class="pench p2">Puis le mistral.</span></h2><p class="gros">Tenez bon votre cornet.</p></div>
+   <svg class="tableau" viewBox="0 0 400 440" role="img" aria-label="Votre cornet fond au soleil, puis le mistral emporte le parasol, le chapeau, le journal et la boule du dessus">
+    <g transform="translate(62 70)"><g class="astre"><g class="rayons lent">{rayons(14, 50, 20, "#fff3b0", 7)}</g><circle r="40" fill="#ffd45a"/><circle cx="-14" cy="-5" r="5" fill="#1b2540"/><circle cx="14" cy="-5" r="5" fill="#1b2540"/><g class="lunettes"><rect x="-29" y="-12" width="24" height="16" rx="7" fill="#1b2540"/><rect x="5" y="-12" width="24" height="16" rx="7" fill="#1b2540"/><path d="M-5-6h10" stroke="#1b2540" stroke-width="3"/></g><path d="M-17 15q17 14 34 0" stroke="#1b2540" stroke-width="4" fill="none" stroke-linecap="round"/></g></g>
+    <path d="M-700 370h1800v400H-700Z" fill="#a8401f"/>{sol()}
+    <g class="vent">{rafales()}</g><g class="nuee">{nuee()}</g>
+    <g transform="translate(330 372)"><g class="parasol"><path d="M0 0L-14-190" stroke="#6a4a2a" stroke-width="7" stroke-linecap="round"/><g transform="translate(-14 -190) rotate(12)"><path d="M-92 6C-86-62 86-62 92 6Z" fill="#2b6cc4"/><path d="M-56 6C-52-44-22-48 0-48C-18-30-22-12-20 6ZM20 6C22-12 18-30 0-48C22-48 52-44 56 6Z" fill="#fff6e4"/><path d="M-92 6a18 12 0 0 0 36 0a19 12 0 0 0 38 0a19 12 0 0 0 38 0a19 12 0 0 0 36 0a18 12 0 0 0 36 0" fill="#fff6e4" stroke="#2b6cc4" stroke-width="3"/><circle cy="-50" r="6" fill="#d9573a"/></g></g></g>
+    <ellipse class="flaque" cx="196" cy="398" rx="84" ry="12" fill="#ff7b95"/>
+    <g transform="translate(196 220) scale(1.14)"><g class="plie"><use href="#cornet" x="-60" y="-10" width="120" height="170"/><g class="fondre">{pile_fixe("pile2")}</g>
+      <path class="g g1" d="M-32-6v28" stroke="#ff7b95" stroke-width="9" stroke-linecap="round"/><path class="g g2" d="M6-4v46" stroke="#ff7b95" stroke-width="9" stroke-linecap="round"/><path class="g g3" d="M34-6v20" stroke="#ff7b95" stroke-width="9" stroke-linecap="round"/></g></g>
+    <g transform="translate(316 92) rotate(24)"><g class="chapeau"><ellipse rx="46" ry="11" fill="#e9b75c"/><path d="M-24-1C-22-36 22-36 24-1Z" fill="#f4cd7c"/><path d="M-24-7h48" stroke="#d9573a" stroke-width="8"/></g></g>
+    <g transform="translate(300 212) rotate(-18)"><g class="journal"><path d="M-30-20q30-10 60 0v38q-30-8-60 0Z" fill="#fff" stroke="#1b2540" stroke-width="2"/><path d="M-22-12h44M-22-4h18M-22 4h18M4-4h18M4 4h18" stroke="#1b2540" stroke-width="2.4" opacity=".65"/></g></g>
+    <g transform="translate(96 168) rotate(30)"><g class="serviette"><path d="M-14-14q14 8 28 0q-6 14 0 28q-14-8-28 0q6-14 0-28Z" fill="#fff6e4"/></g></g>
+    <g transform="translate(26 350)"><path d="M-40 34q50-6 112-28" stroke="#6a4a2a" stroke-width="7" stroke-linecap="round" fill="none"/><g transform="translate(36 6)"><g class="cramponne"><g class="cigale"><ellipse rx="22" ry="9" fill="#5b6b2a"/><circle cx="-22" cy="-1" r="7" fill="#4a5822"/><circle cx="-25" cy="-3" r="2" fill="#fff"/><g class="ailes"><path d="M-8-4q18-20 36-4q-6 14-34 8Z" fill="#fff" opacity=".75" stroke="#9aa86a"/></g></g></g></g></g>
+   </svg>
+  </div>
  </div>
 </section>'''
 
@@ -229,7 +259,7 @@ RAYURES = "".join(f'<path d="M{40+i*40} 128h40l-6 46h-34Z" fill="{["#2b6cc4","#f
 FESTON = "".join(f'<path d="M{40+i*40} 174a20 12 0 0 0 40 0Z" fill="{["#2b6cc4","#fff6e4"][i%2]}"/>' for i in range(8))
 VITRES = f'<g transform="translate(86 212)"><rect width="120" height="80" rx="4" fill="#cfe9f7" stroke="#1b2540" stroke-width="4"/><rect x="8" y="58" width="104" height="6" fill="#8a6a3a"/>' + "".join(f'<g transform="translate({22+i*38} 50) scale(.3)"><use href="#s-{f}"/></g>' for i, f in enumerate(["fraise","citron","pistache"])) + '<path d="M14 14l26 26M30 10l30 30" stroke="#fff" stroke-width="5" opacity=".6"/></g>'
 DEVANTURE = f'''
-<section class="sec devant scene" id="devanture" aria-labelledby="t5">
+<section class="sec devant scene coule" id="devanture" aria-labelledby="t5">
  <div class="in duo inv">
   <svg class="facade arrive" viewBox="0 0 400 360" role="img" aria-label="La devanture de Glaces Mistral : store rayé bleu et crème, vitrine, vélo, chat sur le toit">
    <rect x="0" y="330" width="400" height="30" fill="#6b5a82"/><path d="M0 330h400" stroke="#4a3b60" stroke-width="3"/>
@@ -238,8 +268,8 @@ DEVANTURE = f'''
    <path d="M30 40l10-24h260l10 24Z" fill="#d9573a"/><g class="chat" transform="translate(236 8)"><path d="M0 12q-4-16 10-14q14-2 10 14Z" fill="#3a3a52"/><path d="M2 0l-2-9l7 5M18 0l2-9l-7 5" fill="#3a3a52"/><circle cx="6" cy="6" r="1.6" fill="#ffd45a"/><circle cx="14" cy="6" r="1.6" fill="#ffd45a"/><path class="queue" d="M20 14q16 0 14-12" stroke="#3a3a52" stroke-width="4" fill="none" stroke-linecap="round"/></g>
    <rect x="52" y="60" width="236" height="46" rx="8" fill="#1b2540"/><text x="170" y="94" text-anchor="middle" font-family="Shrikhand,serif" font-size="27" fill="#ffd45a">Glaces Mistral</text>
    {RAYURES}{FESTON}{VITRES}
-   <g transform="translate(228 216)"><rect width="62" height="114" rx="4" fill="#2b6cc4" stroke="#1b2540" stroke-width="4"/><circle cx="50" cy="60" r="4" fill="#ffd45a"/><rect x="10" y="12" width="42" height="48" rx="3" fill="#cfe9f7" opacity=".85"/></g>
-   <g class="pancarte" transform="translate(259 244)"><path d="M0 0v10" stroke="#1b2540" stroke-width="2"/><rect x="-27" y="10" width="54" height="30" rx="5" fill="#fff6e4" stroke="#1b2540" stroke-width="2.4"/><text y="22" text-anchor="middle" font-family="Familjen Grotesk,sans-serif" font-weight="700" font-size="9" fill="#1b2540">HORAIRES</text><text y="34" text-anchor="middle" font-family="Familjen Grotesk,sans-serif" font-weight="700" font-size="8" fill="#b23a1a">À COMPLÉTER</text></g>
+   <g transform="translate(228 216)"><rect width="62" height="114" rx="4" fill="#ffd98a" stroke="#1b2540" stroke-width="4"/><path d="M6 62h50M6 88h50" stroke="#a8401f" stroke-width="5"/><circle cx="20" cy="53" r="9" fill="#ff7b95"/><circle cx="42" cy="53" r="9" fill="#a6d36b"/><circle cx="31" cy="79" r="9" fill="#b79be0"/>
+    <g class="battant"><rect width="62" height="114" rx="3" fill="#2b6cc4" stroke="#1b2540" stroke-width="3"/><circle cx="50" cy="66" r="4" fill="#ffd45a"/><rect x="10" y="12" width="42" height="42" rx="3" fill="#cfe9f7"/></g></g>
    <g transform="translate(14 238)"><rect x="0" y="0" width="64" height="92" rx="3" fill="#2f3b56" stroke="#8a6a3a" stroke-width="5"/><text x="32" y="28" text-anchor="middle" font-family="Familjen Grotesk,sans-serif" font-weight="700" font-size="7" fill="#fff">Aujourd’hui</text><path d="M10 40h44M10 52h38M10 64h44" stroke="#fff" stroke-width="2" stroke-dasharray="3 4" opacity=".7"/><path d="M12-0l-8 100M52 0l8 100" stroke="#8a6a3a" stroke-width="4"/></g>
    <g transform="translate(112 298) scale(.78)"><circle cx="0" cy="22" r="16" fill="none" stroke="#1b2540" stroke-width="3"/><circle cx="70" cy="22" r="16" fill="none" stroke="#1b2540" stroke-width="3"/><path d="M0 22l24-30h28l18 30M24-8l10 30h-34M14-14h14" stroke="#d9573a" stroke-width="3.4" fill="none" stroke-linejoin="round"/><rect x="56" y="-26" width="26" height="16" rx="3" fill="#b79be0"/><path d="M60-26l4-12M70-26l0-14M78-26l-4-10" stroke="#6f4bb3" stroke-width="2.6"/></g>
   </svg>
@@ -271,11 +301,11 @@ PIED = f'''
  <svg class="rue" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
   <defs><linearGradient id="gn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1330"/><stop offset="1" stop-color="#2a2f6a"/></linearGradient><radialGradient id="gl"><stop offset="0" stop-color="#ffe9a0" stop-opacity=".85"/><stop offset="1" stop-color="#ffe9a0" stop-opacity="0"/></radialGradient></defs>
   <rect width="1200" height="420" fill="url(#gn)"/>{nuit()}
-  <g transform="translate(760 76)"><circle r="42" fill="#fff6d6"/><circle cx="-12" cy="-8" r="8" fill="#eadfb4"/><circle cx="14" cy="12" r="6" fill="#eadfb4"/><circle cx="8" cy="-18" r="4" fill="#eadfb4"/></g>
+  <g transform="translate(760 132)"><circle r="42" fill="#fff6d6"/><circle cx="-12" cy="-8" r="8" fill="#eadfb4"/><circle cx="14" cy="12" r="6" fill="#eadfb4"/><circle cx="8" cy="-18" r="4" fill="#eadfb4"/></g>
   <path class="filante" d="M140 40l-70-26" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
   
-  <g transform="translate(560 130)"><rect x="-120" y="40" width="240" height="190" fill="#1b2540" stroke="#3a4a8a" stroke-width="4"/><rect x="-100" y="0" width="200" height="50" rx="6" fill="#0b1026" stroke="#3a4a8a" stroke-width="3"/>
-   <text class="neon" x="0" y="38" text-anchor="middle" font-family="Shrikhand,serif" font-size="32" fill="#ffd45a">Glaces Mistral</text>
+  <g transform="translate(560 130)"><rect x="-126" y="40" width="252" height="190" fill="#1b2540" stroke="#3a4a8a" stroke-width="4"/><rect x="-138" y="-2" width="276" height="54" rx="8" fill="#0b1026" stroke="#3a4a8a" stroke-width="3"/>
+   <text class="neon" textLength="244" lengthAdjust="spacingAndGlyphs" x="0" y="37" text-anchor="middle" font-family="Shrikhand,serif" font-size="32" fill="#ffd45a">Glaces Mistral</text>
    <g transform="translate(-90 70)"><rect width="76" height="110" rx="3" fill="#ffe9a0" opacity=".9"/><circle cx="38" cy="54" r="64" fill="url(#gl)"/></g>
    <rect x="22" y="120" width="76" height="110" rx="3" fill="#2b6cc4"/><circle cx="86" cy="178" r="4" fill="#ffd45a"/>
   </g>
@@ -288,15 +318,26 @@ PIED = f'''
   <h2 id="t6">Dites-le au comptoir</h2>
   <div class="ticket">
    <p class="t-tit">Mon cornet</p>
-   <p class="t-corps" id="ticket">2 boules : Pistache et Fraise</p>
+   <p class="t-corps" id="ticket">3 boules : Pistache, Fraise et Lavande</p>
    <p class="t-bas">Montrez cet écran, ou lisez-le à voix haute.</p>
   </div>
-  <a class="btn" href="#passer" id="btn-pied">Réserver mon cornet</a>
+  <button type="button" class="btn ouvrir" hidden>Réserver mon cornet</button>
   <p class="appelle">Téléphone : <b class="ac">à compléter</b> · le bouton appellera ce numéro.</p>
   <ul class="liens"><li>Adresse : <b class="ac">à compléter</b>, Carpentras</li><li>Instagram : <b class="ac">à compléter</b></li><li>Allergènes : <b class="ac">à compléter</b></li></ul>
   <p class="mention"><strong>Commerce imaginaire.</strong> Page d’essai dessinée par <a href="https://il4nstudio.netlify.app">IL4N STUDIO</a> : aucun glacier, aucune vente, aucun avis. Prix, horaires, adresse et téléphone sont à compléter avec le vrai commerçant.</p>
  </div>
+ <svg class="geant" viewBox="0 0 1200 250" aria-hidden="true"><text x="600" y="205" text-anchor="middle" textLength="1160" lengthAdjust="spacingAndGlyphs" font-family="Shrikhand,serif" font-size="230" fill="#ffd45a">Mistral</text></svg>
 </footer>'''
+
+FICHE = f'''
+<dialog id="fiche" aria-labelledby="ft">
+ <form method="dialog"><button class="fermer" aria-label="Fermer">×</button></form>
+ <h2 id="ft">Mon cornet</h2>
+ <svg viewBox="-70 -200 140 370" aria-hidden="true"><use href="#cornet" x="-60" y="-10" width="120" height="170"/>{pile_fixe("pile3")}</svg>
+ <p class="f-corps" id="fiche-texte">3 boules : Pistache, Fraise et Lavande</p>
+ <p>Montrez cet écran au comptoir.</p>
+ <p>Téléphone : <b class="ac">à compléter</b><br><small>Une fois donné, ce bouton appellera le glacier.</small></p>
+</dialog>'''
 
 CSS = r"""
 @font-face{font-family:Shrikhand;src:url(fonts/shrikhand-latin-400-normal.woff2) format("woff2");font-display:swap}
@@ -356,11 +397,12 @@ h1,h2,h3{font-family:Shrikhand,ReserveT,serif;font-weight:400;margin:0}
 .bacs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:4px 6px}
 @media(min-width:760px){.bacs{grid-template-columns:repeat(6,1fr)}}
 .bac{width:100%;background:none;border:0;cursor:pointer;color:var(--nuit);display:grid;justify-items:center;padding:0 0 8px;min-height:48px;border-radius:14px}
-.bac svg{width:100%;max-width:130px;transition:transform .18s}.bac:hover svg,.bac:focus-visible svg{transform:translateY(-6px) rotate(-2deg)}
+.bac svg{width:100%;max-width:168px;transition:transform .18s}.bac:hover svg,.bac:focus-visible svg{transform:translateY(-6px) rotate(-2deg)}
 .bac:active svg{transform:translateY(2px)}
 .bac .nom{font-weight:700;font-size:1.05rem}
 .bosse{transform-box:fill-box;transform-origin:bottom}
 .verre{position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,rgba(255,255,255,.55) 0 12%,transparent 12% 20%,rgba(255,255,255,.3) 20% 24%,transparent 24%);pointer-events:none}
+@media(min-width:1000px){.vitrine .in{max-width:1180px}.comptoir{padding:38px 18px 14px}.bac .nom{font-size:1.25rem}}
 /* 3 cornets */
 .cornets{background:var(--jaune)}
 .trois{list-style:none;margin:0;padding:0;display:grid;gap:30px}
@@ -374,29 +416,15 @@ h1,h2,h3{font-family:Shrikhand,ReserveT,serif;font-weight:400;margin:0}
 .etiq:before{content:"";position:absolute;left:50%;top:0;width:2px;height:20px;background:var(--nuit)}
 .etiq>*{background:var(--creme);border-left:3px solid var(--nuit);border-right:3px solid var(--nuit)}.etiq h3{border-top:3px solid var(--nuit);border-radius:14px 14px 0 0;padding:6px 18px 0}.etiq .prix{border-bottom:3px solid var(--nuit);border-radius:0 0 14px 14px;padding:2px 18px 8px;margin:0}
 .penche{transform-origin:60px 205px;transform-box:view-box;animation:vent 4s ease-in-out infinite}
-/* 4 fond */
-.fond{background:#ff9466;overflow:hidden}
-.duo{display:grid;gap:22px;align-items:center}@media(min-width:760px){.duo{grid-template-columns:1fr 1fr}.duo.inv .facade{order:0}}
-.gros{font-family:Shrikhand,ReserveT,serif;font-size:clamp(1.7rem,7vw,2.6rem);line-height:1.1;margin:.2em 0 0;color:var(--nuit)}
-.soleil-fond,.facade{width:100%;max-width:460px;justify-self:center}
-.fondre{transform-box:fill-box;transform-origin:bottom;animation:fond 5s ease-in-out infinite alternate}
-@keyframes fond{from{transform:scale(1,1)}to{transform:scale(1.04,.86)}}
-.g{transform-box:fill-box;transform-origin:top;animation:coule 5s ease-in infinite alternate}.g2{animation-delay:-1.6s}.g3{animation-delay:-3s}
-@keyframes coule{from{transform:scaleY(.25)}to{transform:scaleY(1.2)}}
-.flaque{transform-box:fill-box;transform-origin:center;animation:flaque 5s ease-in infinite alternate}
-@keyframes flaque{from{transform:scaleX(.5)}to{transform:scaleX(1.2)}}
-.ailes{transform-box:fill-box;transform-origin:left;animation:vibre .14s linear infinite alternate}
-@keyframes vibre{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
-.son{animation:chante 1.4s ease-out infinite}
-@keyframes chante{0%{opacity:0;transform:translateX(8px)}50%{opacity:1}100%{opacity:0;transform:translateX(-8px)}}
+.duo{display:grid;gap:22px;align-items:center}@media(min-width:760px){.duo{grid-template-columns:1fr 1fr}}
+.gros{font-family:Shrikhand,ReserveT,serif;font-size:clamp(1.6rem,6vw,2.4rem);line-height:1.1;color:var(--nuit)}
+.facade{width:100%;max-width:460px;justify-self:center}
 /* 5 devanture */
 .devant{background:var(--lav)}
 .infos{margin:0;display:grid;gap:10px}.infos div{background:var(--creme);border:3px solid var(--nuit);border-radius:14px;padding:8px 14px}
 .infos dt{font-weight:700;font-size:.9rem;text-transform:uppercase;letter-spacing:.06em}.infos dd{margin:0;font-size:1.15rem}
 .chat .queue{transform-box:fill-box;transform-origin:left bottom;animation:queue 1.8s ease-in-out infinite alternate}
 @keyframes queue{from{transform:rotate(-14deg)}to{transform:rotate(18deg)}}
-.pancarte{transform-origin:259px 244px;transform-box:view-box;animation:bal 3s ease-in-out infinite alternate}
-@keyframes bal{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
 .arbre{transform-origin:352px 330px;transform-box:view-box;animation:vent 5s ease-in-out infinite}
 /* 6 pied */
 .nuit{position:relative;background:#2a2f6a;color:#fff}
@@ -416,34 +444,113 @@ h1,h2,h3{font-family:Shrikhand,ReserveT,serif;font-weight:400;margin:0}
 @keyframes filer{0%{opacity:0;transform:translate(0,0)}94%{opacity:0;transform:translate(0,0)}96%{opacity:1}100%{opacity:0;transform:translate(620px,240px)}}
 .yeux{animation:clin 6s steps(1) infinite}@keyframes clin{0%,92%,100%{opacity:1}94%{opacity:0}}
 a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px var(--nuit)}
+
+/* coulures entre les parties : la couleur du dessus coule sur celle du dessous */
+.coule{z-index:2}.coule:after{content:"";position:absolute;left:0;right:0;top:calc(100% - 1px);height:46px;background:var(--c);pointer-events:none;
+ -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='46'%3E%3Cpath d='M0 0H240V6C228 6 226 12 224 20S208 30 206 18S198 6 184 7S172 40 158 40S146 14 134 9S112 6 106 14S92 24 88 14S76 6 64 8S56 30 44 30S34 6 18 6H0Z'/%3E%3C/svg%3E") repeat-x;
+ mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='46'%3E%3Cpath d='M0 0H240V6C228 6 226 12 224 20S208 30 206 18S198 6 184 7S172 40 158 40S146 14 134 9S112 6 106 14S92 24 88 14S76 6 64 8S56 30 44 30S34 6 18 6H0Z'/%3E%3C/svg%3E") repeat-x}
+.vitrine{--c:var(--creme)}.cornets{--c:var(--jaune);z-index:3}.devant{--c:var(--lav)}
+/* haut : grand cornet */
+.cornet-scene svg{overflow:visible;width:100%}
+.cornet-scene{width:max(150px,min(66vw,252px,calc((100svh - 440px)*.8)))}
+.cypres{transform-box:fill-box;transform-origin:bottom;animation:vent 4s ease-in-out infinite}
+@media(max-width:759px){.choix .btn{display:none}.haut-in{padding-bottom:30px}.coll{height:30%}}
+@media(min-width:900px){.haut{min-height:min(900px,calc(100svh - 46px))}.haut-in{max-width:1280px;grid-template-columns:1fr 1fr;padding:24px 34px 150px;min-height:inherit;align-content:center}
+ .titre{font-size:clamp(6rem,11.5vw,10.5rem)}.metier{font-size:1.5rem}.cornet-scene{width:min(46vw,620px,calc((100svh - 130px)*.79));min-width:340px}.coll{height:44%;max-height:330px}}
+.haut-in{grid-template-columns:minmax(0,1fr)}.chips{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(min-width:900px){.haut-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:360px){.chip{font-size:.875rem;gap:4px;padding:6px 3px}.chip i{width:14px;height:14px}.haut-in{padding-left:12px;padding-right:12px}.bandeau{font-size:.875rem}}
+@media(max-width:759px) and (max-height:720px){.titre{font-size:2.7rem}.metier{margin-top:4px;font-size:1rem}.haut-in{padding-top:8px}.cornet-scene{width:150px}.choix{gap:6px}.invite{font-size:.875rem}.chip{min-height:42px;padding-top:3px;padding-bottom:3px}.resume{font-size:.875rem;border-radius:12px}}
+.fiche-pad,dialog h2{padding:0 44px}
+/* cartes qui s'empilent */
+.carte{border:4px solid var(--nuit);border-radius:28px;padding:10px 12px 18px;box-shadow:0 -6px 18px rgba(27,37,64,.16);align-content:start}
+.carte h3{font-size:1.7rem;margin-bottom:6px}.c0{background:#ffc2cf}.c1{background:#d4efab}.c2{background:#d9c9f7}
+.etiq h3{display:none}.etiq .prix{border-top:3px solid var(--nuit);border-radius:14px;padding:8px 18px}
+.carte svg{width:min(46vw,190px,30svh)}
+@media(max-width:699px){.carte{position:sticky;top:calc(10px + var(--k)*54px)}.trois{gap:44px}}
+@media(min-width:700px){.carte svg{width:min(100%,210px)}}
+/* 4 le mistral : sans animation au défilement, un tableau fixe et complet */
+.souffle{background:#ff9466;position:relative;view-timeline:--mistral block}
+.pin{overflow:hidden;background:#ff9466;padding:66px 18px 0;display:grid}
+.fond-in{max-width:1280px;width:100%;margin:auto;display:grid;gap:6px;align-content:end;min-height:0}
+.souffle h2{font-size:clamp(2.6rem,11vw,5.6rem);line-height:1}.pench{display:block;transform-origin:left bottom}.p2{color:var(--creme);text-shadow:0 4px 0 var(--nuit)}
+.souffle .gros{margin:.4em 0 0}
+.tableau{width:108%;max-width:640px;justify-self:center;overflow:visible;margin-bottom:-6px}
+@media(max-width:899px){.fond-in{max-width:640px;margin-bottom:0}.pin{padding-top:40px;padding-bottom:110px}.fond-in{align-self:center;align-content:center}}
+@media(min-width:900px){.pin{padding-bottom:0}.fond-in{grid-template-columns:.8fr 1.2fr;align-items:center;align-content:end}.tableau{width:100%;max-width:820px;max-height:calc(100svh - 120px)}.souffle h2{font-size:clamp(4rem,6.6vw,6.6rem)}}
+.lunettes{transform-box:fill-box;transform-origin:center}.nuee{opacity:.95}
+.flaque{transform-box:fill-box;transform-origin:center;opacity:.85}
+.fondre,.g,.plie,.astre,.parasol,.cramponne{transform-box:fill-box}.fondre,.parasol{transform-origin:bottom}.g{transform-origin:top}.plie{transform:rotate(7deg);transform-origin:50% 100%}.astre{transform-origin:center}
+.ailes{transform-box:fill-box;transform-origin:left;animation:vibre .14s linear infinite alternate}
+@keyframes vibre{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+@supports (animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+ .souffle{height:300vh}.pin{position:sticky;top:0;height:100vh;height:100svh;box-sizing:border-box}
+ .pin,.pin .pench,.tableau .astre,.tableau .vent,.tableau .nuee,.tableau .lunettes,.tableau .parasol,.tableau .chapeau,.tableau .journal,.tableau .serviette,.tableau .flaque,.tableau .g,.tableau .fondre,.tableau .plie,.tableau .cramponne,#pile2 .b:last-child .bi,.souffle .gros{animation:1s linear both;animation-timeline:--mistral;animation-range:contain 0% contain 100%}
+ .pin{animation-name:ciel}.pin .pench{animation-name:plier}.pin .p2{animation-name:arrive2}.souffle .gros{animation-name:tard}
+ .tableau .astre{animation-name:astre}.tableau .vent{animation-name:vente}.tableau .parasol{animation-name:parasol}.tableau .chapeau{animation-name:chapeau}.tableau .journal{animation-name:journal}.tableau .serviette{animation-name:serviette}
+ .tableau .nuee{animation-name:nuee}.tableau .lunettes{animation-name:lunettes}
+ .tableau .flaque{animation-name:flaque}.tableau .g{animation-name:coule}.tableau .fondre{animation-name:fond}.tableau .plie{animation-name:plie}.tableau .cramponne{animation-name:crampe}#pile2 .b:last-child .bi{animation-name:adieu}
+ .battant{animation:ouvre 1s linear both;animation-timeline:view();animation-range:entry 70% cover 55%}
+ .geant{animation:monte 1s linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+}}
+@keyframes ciel{0%,30%{background-color:#ffb24d}46%{background-color:#ff9466}58%{background-color:#ffd9a0}66%{background-color:#d6ecf2}80%,100%{background-color:#63b4ea}}
+@keyframes plier{0%,48%{transform:none}62%{transform:skewX(-16deg)}72%{transform:skewX(-7deg)}84%,100%{transform:skewX(-13deg)}}
+@keyframes arrive2{0%,38%{opacity:0;transform:translateX(-110%) skewX(-30deg)}55%{opacity:1;transform:skewX(-16deg)}100%{opacity:1;transform:skewX(-6deg)}}
+@keyframes tard{0%,62%{opacity:0;transform:translateY(20px)}76%,100%{opacity:1;transform:none}}
+@keyframes astre{0%{transform:scale(.8)}42%{transform:scale(1.35)}100%{transform:scale(.85)}}
+@keyframes vente{0%,40%{opacity:0;transform:translateX(-620px)}55%{opacity:1}100%{opacity:1;transform:translateX(420px)}}
+@keyframes parasol{0%,45%{transform:none}55%{transform:rotate(-9deg)}60%{transform:rotate(4deg)}68%{transform:rotate(20deg)}100%{transform:translate(260px,-300px) rotate(170deg)}}
+@keyframes chapeau{0%,42%{transform:translate(-40px,331px) rotate(-24deg)}50%{transform:translate(-38px,301px) rotate(-40deg)}72%{transform:none}100%{transform:translate(330px,-120px) rotate(420deg)}}
+@keyframes journal{0%,48%{transform:translate(-26px,176px) rotate(18deg)}70%{transform:none}100%{transform:translate(360px,-90px) rotate(560deg)}}
+@keyframes serviette{0%,44%{transform:translate(69px,191px) rotate(-30deg)}68%{transform:none}100%{transform:translate(520px,40px) rotate(720deg)}}
+@keyframes nuee{0%,46%{opacity:0;transform:translateX(-700px)}55%{opacity:1}100%{opacity:1;transform:translate(560px,-70px)}}
+@keyframes lunettes{0%,60%{transform:none}68%{transform:translate(8px,-26px) rotate(-18deg)}100%{transform:translate(440px,-20px) rotate(500deg)}}
+@keyframes flaque{0%{transform:scaleX(.05)}55%,100%{transform:scaleX(1.25)}}
+@keyframes coule{0%{transform:scaleY(.1)}45%{transform:scaleY(1.35)}70%,100%{transform:scaleY(1.1) skewX(-24deg)}}
+@keyframes fond{0%{transform:none}45%,100%{transform:scale(1.07,.9)}}
+@keyframes plie{0%,45%{transform:none}58%{transform:rotate(13deg)}66%{transform:rotate(6deg)}80%,100%{transform:rotate(15deg)}}
+@keyframes crampe{0%,50%{transform:none}62%{transform:rotate(-28deg)}74%{transform:rotate(8deg)}86%,100%{transform:rotate(-34deg)}}
+@keyframes adieu{0%,64%{transform:none}72%{transform:translate(14px,-18px) rotate(14deg)}100%{transform:translate(290px,-190px) rotate(420deg)}}
+/* porte, nom géant, fiche */
+.battant{transform:scaleX(.5);transform-origin:0 0}
+@keyframes ouvre{from{transform:none}to{transform:scaleX(.16)}}
+.geant{display:block;width:100%;height:auto;margin-bottom:-2px;overflow:hidden}
+@keyframes monte{from{transform:translateY(60%)}to{transform:none}}
+.nuit{overflow:hidden}@media(max-width:759px){body{padding-bottom:0}.nuit{padding-bottom:74px}}.pied-in{padding-bottom:26px!important}.geant{opacity:.95}
+dialog{border:4px solid var(--nuit);border-radius:24px;background:var(--creme);color:var(--nuit);width:min(92vw,360px);text-align:center;padding:22px 18px 20px}
+dialog::backdrop{background:rgba(13,19,48,.72)}dialog h2{font-size:2rem}dialog svg{height:min(30svh,230px);margin:8px auto;width:auto}
+dialog p{margin:8px 0 0}.f-corps{font-family:Shrikhand,ReserveT,serif;font-size:1.4rem;line-height:1.15}
+.fermer{position:absolute;right:8px;top:8px;width:48px;height:48px;border-radius:50%;border:3px solid var(--nuit);background:#fff;font-size:1.6rem;cursor:pointer;line-height:1}
 @media(prefers-reduced-motion:reduce){.f,.v{display:none}}
 """
 
 JS = r"""
 const B=Briques,$=i=>document.getElementById(i);
-const PARF={%PARF%};const pile=$('pile'),NS='http://www.w3.org/2000/svg';
-let choix=[...pile.querySelectorAll('.b')].map(g=>g.dataset.p);
-const nom=p=>PARF[p],liste=a=>a.length?a.map(nom).reduce((s,x,i,t)=>s+(i?(i==t.length-1?' et ':', '):'')+x,''):'';
+const PARF={%PARF%},NS='http://www.w3.org/2000/svg',PILES=['pile','pile2','pile3'].map($),vol=$('vol');
+let choix=[...$('pile').children].map(g=>g.dataset.p);
+const liste=a=>a.map(p=>PARF[p]).reduce((s,x,i,t)=>s+(i?(i==t.length-1?' et ':', '):'')+x,'');
 const pos=i=>-24-i*56;
-function texte(){const n=choix.length;return n?`${n} boule${n>1?'s':''} : ${liste(choix)}`:'cornet vide : touchez un parfum'}
-function maj(){$('resume').textContent='Mon cornet : '+(choix.length?`${choix.length} boule${choix.length>1?'s':''}, ${liste(choix)}`:'vide, touchez un parfum');
- $('ticket').textContent=texte();document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',choix.includes(c.dataset.p)))}
-function pousse(p){const g=document.createElementNS(NS,'g');g.setAttribute('class','b');g.dataset.p=p;g.setAttribute('transform',`translate(0 ${pos(choix.length-1)})`);
- const i=document.createElementNS(NS,'g');i.setAttribute('class','bi');const u=document.createElementNS(NS,'use');u.setAttribute('href','#s-'+p);i.append(u);g.append(i);pile.append(g);
- if(!B.calme&&i.animate)i.animate([{transform:'translateY(-170px)',opacity:0},{transform:'translateY(6px)',opacity:1,offset:.6},{transform:'translateY(-4px)',offset:.8},{transform:'none'}],{duration:480,easing:'ease-out'})}
-function emporte(g){if(B.calme||!g.animate){g.remove();return}const i=g.firstChild;const a=i.animate([{transform:'none',opacity:1},{transform:'translate(260px,-70px) rotate(240deg)',opacity:0}],{duration:620,easing:'ease-in'});a.onfinish=()=>g.remove()}
-function ajoute(p){if(choix.includes(p)){const k=choix.indexOf(p);choix.splice(k,1);const sort=[...pile.querySelectorAll('.b:not([data-parti])')][k];sort.dataset.parti=1;emporte(sort);
-  setTimeout(()=>{[...pile.querySelectorAll('.b:not([data-parti])')].forEach((g,j)=>g.setAttribute('transform',`translate(0 ${pos(j)})`))},B.calme?0:80);maj();return}
- if(choix.length>=3){const top=choix.pop();const dernier=[...pile.querySelectorAll('.b:not([data-parti])')].at(-1);dernier.dataset.parti=1;emporte(dernier);$('invite').textContent='Le mistral a emporté la boule '+nom(top)+' !'}
- else $('invite').textContent='Touchez un parfum. Le mistral n’en porte que trois.';
- choix.push(p);const garde=[...pile.querySelectorAll('.b:not([data-parti])')];garde.forEach((g,j)=>g.setAttribute('transform',`translate(0 ${pos(j)})`));
- const reste=pile.querySelector('.b[data-parti]');
- const poser=()=>{pousse(p);maj()};reste&&!B.calme?setTimeout(poser,260):poser()}
-document.querySelectorAll('.chip,.bac').forEach(b=>b.addEventListener('click',()=>{ajoute(b.dataset.p);if(b.classList.contains('bac')){$('haut').scrollIntoView({behavior:B.calme?'auto':'smooth',block:'start'})}}));
-pile.addEventListener('click',e=>{const g=e.target.closest('.b');if(g)ajoute(g.dataset.p)});
-maj();
+const texte=()=>{const n=choix.length;return n?`${n} boule${n>1?'s':''} : ${liste(choix)}`:'cornet vide : touchez un parfum'};
+function boule(p,i){const g=document.createElementNS(NS,'g'),bi=document.createElementNS(NS,'g'),u=document.createElementNS(NS,'use');g.setAttribute('class','b');g.dataset.p=p;g.setAttribute('transform',`translate(0 ${pos(i)})`);bi.setAttribute('class','bi');u.setAttribute('href','#s-'+p);bi.append(u);g.append(bi);return g}
+/* le dessin et le texte sortent toujours de la même liste */
+function dessine(){PILES.forEach(x=>x.replaceChildren(...choix.map(boule)));
+ $('resume').textContent='Mon cornet : '+(choix.length?`${choix.length} boule${choix.length>1?'s':''}, ${liste(choix)}`:'vide, touchez un parfum');
+ $('ticket').textContent=$('fiche-texte').textContent=texte();document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',choix.includes(c.dataset.p)))}
+/* les animations ne sont qu'un habillage */
+const anime=(e,k,o)=>!B.calme&&e.animate?e.animate(k,o):null;
+function envole(p,i){const g=boule(p,i);const a=anime(g.firstChild,[{transform:'none',opacity:1},{transform:'translate(300px,-90px) rotate(280deg)',opacity:0}],{duration:650,easing:'ease-in',fill:'forwards'});if(!a)return;while(vol.children.length>3)vol.firstChild.remove();vol.append(g);a.onfinish=()=>g.remove()}
+function ajoute(p){const k=choix.indexOf(p);let parti,place;
+ if(k>=0){parti=p;place=k;choix.splice(k,1)}else{if(choix.length>=3){parti=choix.pop();place=2}choix.push(p)}
+ dessine();if(parti)envole(parti,place);
+ if(k<0)anime($('pile').lastChild.firstChild,[{transform:'translateY(-170px)',opacity:0},{transform:'translateY(6px)',opacity:1,offset:.6},{transform:'translateY(-4px)',offset:.8},{transform:'none'}],{duration:480,easing:'ease-out'});
+ $('invite').textContent=k<0&&parti?'Le mistral a emporté la boule '+PARF[parti]+' !':'Touchez un parfum. Le mistral n’en porte que trois.'}
+document.querySelectorAll('.chip,.bac').forEach(b=>b.addEventListener('click',()=>{ajoute(b.dataset.p);if(b.classList.contains('bac'))$('haut').scrollIntoView({behavior:B.calme?'auto':'smooth',block:'start'})}));
+$('pile').addEventListener('click',e=>{const g=e.target.closest('.b');if(g)ajoute(g.dataset.p)});
+/* un seul bouton d'action : la fiche à montrer au comptoir */
+const fiche=$('fiche');
+if(fiche.showModal){document.querySelectorAll('a.btn[href="#passer"],.ouvrir').forEach(b=>{b.hidden=false;b.addEventListener('click',e=>{e.preventDefault();fiche.showModal()})});fiche.addEventListener('click',e=>e.target===fiche&&fiche.close())}
+dessine();
 B.pause($('pause'));B.reveiller('section,footer','.scene');
-{const h=document.querySelector('#etat');/* horaires : à compléter, donc pas de statut affiché */ }
 """
 
 def build():
@@ -462,6 +569,7 @@ def build():
 <div class="bandeau"><span><strong>Commerce imaginaire</strong> · maquette IL4N STUDIO</span><button type="button" id="pause" aria-label="Mettre les animations en pause">Pause</button></div>
 <main>{HERO}{VITRINE}{CORNETS}{FOND}{DEVANTURE}</main>
 {PIED}
+{FICHE}
 <div class="bas"><a class="btn" href="#passer">Réserver mon cornet</a></div>
 <script src="briques.js"></script><script>{js}</script></body></html>'''
     open(OUT, "w", encoding="utf-8").write(head)

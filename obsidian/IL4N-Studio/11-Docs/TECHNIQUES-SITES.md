@@ -46,7 +46,16 @@ Un seul grand geste par site. Les autres parties ont chacune **leur petit dessin
 4. Changer la partie la plus faible, refaire 1 et 2.
 5. Après mise en ligne (accord d'Ilan) : comparer les fichiers en ligne au dossier, puis une vraie demande envoyée ET reçue. Regarder aussi le dossier Spam de Netlify Forms.
 
-## 6. Pièges déjà payés
+## 6. Passer de « bien » à « extraordinaire » (essayé sur le glacier, `agents/tests/2026-12-25/sites/build.py`)
+- **Un moment fort au défilement, sans JavaScript** : section de 300vh avec `view-timeline:--nom`, enfant `position:sticky;height:100svh`, chaque objet du dessin reçoit `animation-timeline:--nom;animation-range:contain 0% contain 100%`. Tout mettre dans `@supports (animation-timeline:view())` + `prefers-reduced-motion:no-preference`. Sans cela : un tableau fixe déjà complet. Écrire `animation-timeline` APRÈS `animation`.
+- **Le moment fort reprend le choix du visiteur** (son cornet, son gâteau) : toutes les copies du dessin sont redessinées depuis la même liste.
+- **Cartes qui s'empilent** (téléphone) : `position:sticky;top:calc(10px + var(--k)*54px)`, le titre en haut de chaque carte reste lisible.
+- **Coulures entre deux parties** : un `::after` de 46 px, couleur de la partie, découpé par un `mask` SVG répété.
+- **Nom géant en pied de page** : `<text textLength>` sur toute la largeur.
+- **Haut sur ordinateur** : l'objet du métier haut de 80 % de l'écran, un grand disque derrière, le titre à 10rem, un repère local vrai à l'horizon.
+- Repéré sur Awwwards (rien copié) : Gelato La Boca, site du jour 02/11/2024, cartes en couches et grand pied de page (awwwards.com/sites/gelato-la-boca) ; animations au défilement : infoq.com/news/2026/12/firefox-159-scroll-animations.
+
+## 7. Pièges déjà payés
 - Geste + `setTimeout` : si on touche vite, le dessin et le texte se séparent (boules empilées au même endroit, glacier du 26/12). Changer la liste d'abord, puis **redessiner tout depuis la liste** ; l'animation n'est qu'un habillage.
 - « 0 RATÉ » ne juge pas le dessin. Regarder les bords de chaque dessin : rien de coupé, enseigne plus large que ses lettres, titre qui ne mord pas sur le décor.
 - Un bouton doit mener à une action, même en maquette. Sans numéro : une petite fiche « à compléter », pas un lien vers la partie où l'on est déjà.
