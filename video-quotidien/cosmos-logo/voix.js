@@ -1,0 +1,3 @@
+// prise entière, débuts calés sur le son
+export const V = [[0.1, 1.06], [1.32, 2.16], [2.42, 3.72], [4.22, 6.06], [6.28, 8.96], [9.2, 10.18]];
+export const MOTS = [["votre", 0.1], ["logo", 0.4], ["est", 0.6], ["flou", 0.8], ["regardez-le", 1.32], ["de", 1.8], ["près", 1.92], ["je", 2.42], ["le", 2.54], ["redessine", 2.66], ["trait", 3.248], ["par", 3.52], ["trait", 3.59], ["net", 4.22], ["sur", 4.4], ["une", 4.74], ["carte", 4.88], ["net", 5.36], ["sur", 5.43], ["un", 5.6], ["camion", 5.74], ["logo", 6.28], ["cartes", 6.706], ["et", 7.14], ["plaquette:", 7.42], ["cent", 8.021], ["vingt-neuf", 8.252], ["euros", 8.76], ["écrivez-moi", 9.2], ["en", 9.71], ["privé", 9.827]];
