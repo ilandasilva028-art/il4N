@@ -84,3 +84,8 @@ Modèle : `videos/18-demain/scene.js`. Moteur : `moteur/3d/engine3d.js` + three.
 - Deuxième décor prêt : l'arrêt de bus de `videos/19-ca-va/scene.js` (passants, pluie, horloge, masque).
 - **Niveau de détail (Ilan, 26/12)** : le moteur donne tout seul visages (bouche, iris, paupières), cheveux, sweat à capuche, baskets, ciel nuageux et ombres de contact. Réglages : `pose(…,{sourire:-1…1, bouche:0…1, poing:1})` (poing = tient un objet) ; ambiance `nuages:0…1` et `clairN` (blancheur) ; `E3.temps(t)` fait avancer le ciel. Rendu d'environ 10 min par vidéo.
 - **Univers « espace » (Ilan, 26/12)** : `moteur/3d/espace.js` → `ESPACE.perso()` (combinaison, casque), `ESPACE.base()` (sol lunaire, dômes, fusée, serre, antenne), `ESPACE.rover()`, `ESPACE.ciel()` (nébuleuses, Terre, planète à anneaux). Modèle : `videos/19-ca-va-espace/scene.js`. Même histoire et même voix qu'une version terrestre, seul le décor change.
+
+### Voix : réglages retenus le 26/12 (vidéos 20 et 21)
+- Prises `fidele` avec `PAS=20` : ressemblance 0,95 à 0,96. Les prises « (ton …) » changent le timbre (0,77 à 0,89) : ne pas les utiliser.
+- Dernier mot souvent coupé en fin de prise : contrôler sa durée (moins de 0,3 s = suspect). Refaire les dernières phrases seules (`phrases=6-7`) et donner cette prise en premier à `voix.py caler`.
+- Après `caler`, lancer `mots.py` (sous-titres mot à mot). Dans `narration.json`, `"saute":2` cache les mots déjà écrits en titre (« Jour un »).
