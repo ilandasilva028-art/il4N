@@ -400,6 +400,29 @@ elif ST == 'erreur':   # enquête élégante : contrebasse en pizzicato, balais,
     for c in (pa_, bi, ou): [put(w, cl(f, 1.2), c + .08 * i, .11, .15) for i, f in enumerate((1175, 1568))]; pop(c, 620, .2)
     boum(fe, .75, 58); q = tt(.5); [put(w, np.sign(np.sin(TAU * f * q)) * np.exp(-q * 7) * np.clip(q / .004, 0, 1), fe + g, .06) for f in (147, 156) for g in (0, .16)]; put(w, whoosh(.35, 3000, 200), fe - .3, .25)
     pop(ct - .3, 700, .24); put(w, whoosh(1.0, 180, 6200), D - 1.0, .5); [grain(D - .5 + .022 * i, .012, (1600 + 150 * i, 6500), .1) for i in range(16)]
+elif ST == 'monsite':   # électro-funk claire : clavier mécanique, puis tout s'ouvre ; un trait de crayon par métier, six tuiles qui claquent
+    P = 60 / 126; ho = T[1] - .04; fl, si, ca = h('flyer', T[2] + .3) - .1, h('site', T[2] + 1) - .1, h('carte', T[2] + 1.7) - .1; me = T[4] - .08; ec = h('écrivez', T[5] + 1.3) - .1; fi = T[5] - .16; af = h('affiches', T[4] + .6) - .06; af = af if af > T[4] else T[4] + .6; vi = h('vidéos', T[4] + 1.2) - .06
+    AC = [('D2', ('F#4', 'A4', 'D5')), ('B1', ('F#4', 'B4', 'D5')), ('G1', ('G4', 'B4', 'E5')), ('A1', ('E4', 'A4', 'C#5'))]; a = ho - 16 * P; k = 0
+    while a + k * P / 2 < D - .5:
+        t = a + k * P / 2; ba, ns = AC[(k // 8) % 4]; pl = t > ho - .01
+        if t >= 0:
+            if not pl:
+                if k % 2 == 0: boum(t, .14, 60)
+                put(b, pince(hz(ns[k % 3]), .16, 12), t, .14, (-.4, .4)[k % 2])
+            else:
+                if k % 2 == 0: boum(t, .3, 62)
+                if k % 4 == 2: put(b, clap(True), t, .17)
+                put(b, basse(hz(ba) * (2, 2, 4, 2, 3, 2, 4, 3)[k % 8] / (1 if hz(ba) < 70 else 2), P * .36), t, .32); grain(t + P / 4, .018, (7500, 13000), .07, .3)
+                if k % 8 in (1, 3, 6): [put(b, orgue(hz(n), P * .34), t, .085, q) for n, q in zip(ns, (-.5, 0, .5))]
+                if k % 8 in (0, 3, 5): put(b, cl(hz(ns[(k // 3) % 3]) * 2, .5), t, .06, .4)
+        k += 1
+    for i in range(11): t = .04 + i * ((T[1] - .42) / 11); grain(t, .016, (1800, 6500), .55, -.5 + .1 * i); boum(t + .004, .16, 165); pop(t + .02, 420 + 46 * i, .07)
+    put(w, whoosh(.45, 300, 6000), ho - .3, .4); boum(ho + .02, .85, 70); grain(ho + .02, .12, (500, 7000), .4); [put(w, cl(f, 1.4), ho + .06 + .06 * i, .12) for i, f in enumerate((1174, 1480, 1760, 2349))]; [grain(ho + .1 + .05 * i, .02, (1200, 6000), .16, .8 * math.sin(i * 3)) for i in range(11)]
+    for i, c in enumerate((fl, si, ca)): put(w, whoosh(.3, 500, 4200), c - .16, .26, (-.5, .5, 0)[i]); pop(c + .1, 520 + 120 * i, .2); grain(c + .14, .04, (700, 4200), .4, (-.5, .5, 0)[i])
+    c0 = T[3] + .12; pa = (me - .12 - c0) / 4; put(w, whoosh(.4, 300, 3000), T[3] - .35, .24)
+    for i in range(4): put(w, whoosh(pa * .9, 1400, 6500), c0 + i * pa, .2, (-.4, .4)[i % 2]); [grain(c0 + i * pa + .022 * q, .02, (2400, 8000), .2, (-1, 1)[i % 2] * (.5 - q / 12)) for q in range(12)]; pop(c0 + (i + .5) * pa, 620 + 110 * i, .12)
+    for i, c in enumerate((me, af, vi, vi + .22, vi + .36, vi + .5)): grain(c + .08, .03, (900, 5200), .5, (-.4, .4)[i % 2]); boum(c + .08, .3, 130); put(w, cl(1174 * 2 ** ((0, 4, 7, 9, 12, 16)[i] / 12), .8), c + .1, .1, (-.3, .3)[i % 2])
+    put(w, whoosh(.6, 260, 5200), fi - .25, .36); boum(fi + .05, .55, 72); boum(ec + .04, .7, 68); [put(w, cl(f, 1.7), ec + .06 + .07 * i, .13) for i, f in enumerate((1174, 1480, 1760, 2349))]
 elif ST == 'voeux':   # papeterie en fête : pizzicati, glockenspiel, claps ; chaque pli de papier claque, le timbre tamponne, le cachet scelle
     P = 60 / 124; so = T[2] - .12; bo = h('boutique', T[2] + .5) - .08; eq = h('équipe', T[2] + 1.3) - .08; no_ = h('nom', T[2] + 2) - .08; ga = h('garde', T[3] + .5) - .04; pr = h('quinze', T[4] + 1.4) - .06; ec = h('écrivez', T[5] + 1) - .1
     AC = [('C3', ('E4', 'G4', 'C5')), ('A2', ('E4', 'A4', 'C5')), ('F2', ('F4', 'A4', 'C5')), ('G2', ('D4', 'G4', 'B4'))]; a = so + .28 - 40 * P; k = 0
@@ -481,5 +504,5 @@ else:                 # jardin : guitare pincée, marimba, percussions de bois ;
     for i, k in enumerate(('discute', 'découvre', 'partage')): t = h(k, T[3] + i * .7); put(w, cl((1568, 1760, 2093)[i], .8), t + .1, .15); put(w, cl((1318, 1480, 1760)[i], .8), t + .24, .12); put(w, whoosh(.4, 400, 2200), t - .25, .18)   # les tasses se posent
     put(w, whoosh(.6, 3000, 500), T[4] - .25, .2); pop(T[4] + .2, 420, .22); put(w, cl(1568, 1.4), T[4] + .5, .13); pop(T[5], 520, .2)
     for i, n in enumerate(('G3', 'B3', 'D4', 'G4', 'B4')): put(b, pince(hz(n), 1.6, 2), D - 1.7 + i * .05, .42)
-x = b.x[:, :b.n]; x = x + {'barbier': .16, 'cour': .34, 'jardin': .24, 'dominos': .1, 'corbeille': .1, 'rideau': .26, 'paysage': .14, 'rendezvous': .2, 'chocolats': .24, 'signal': .26, 'demitour': .16, 'noel25': .3, 'noeltable': .34, 'sitepay': .2, 'eclats': .3, 'eclats3d': .3, 'coiffeur': .16, 'voeux': .16, 'erreur': .12, 'taille': .1, 'garcin': .12}[ST] * reverb(x, wet=1.)[:, :b.n]; t = np.arange(b.n) / SR; x *= np.clip((D - t) / .45, 0, 1); s = w.x[:, :b.n]; s = s + .2 * reverb(s, wet=1.)[:, :b.n]; s *= np.clip((D - t) / .3, 0, 1)
+x = b.x[:, :b.n]; x = x + {'barbier': .16, 'cour': .34, 'jardin': .24, 'dominos': .1, 'corbeille': .1, 'rideau': .26, 'paysage': .14, 'rendezvous': .2, 'chocolats': .24, 'signal': .26, 'demitour': .16, 'noel25': .3, 'noeltable': .34, 'sitepay': .2, 'eclats': .3, 'eclats3d': .3, 'coiffeur': .16, 'voeux': .16, 'monsite': .14, 'erreur': .12, 'taille': .1, 'garcin': .12}[ST] * reverb(x, wet=1.)[:, :b.n]; t = np.arange(b.n) / SR; x *= np.clip((D - t) / .45, 0, 1); s = w.x[:, :b.n]; s = s + .2 * reverb(s, wet=1.)[:, :b.n]; s *= np.clip((D - t) / .3, 0, 1)
 sf.write(R + '/audio/music.wav', (x / abs(x).max() * .8).T, SR); sf.write(R + '/audio/sfx.wav', (s / abs(s).max() * .7).T, SR)
