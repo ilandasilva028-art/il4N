@@ -19,3 +19,5 @@ Photos (libres, usage commercial) : pizza Joanie Simon, chien Tony Heally, pisci
 ## v2 (niveau à atteindre) · `v2/`
 Les 8 métiers refaits avec de vraies photos montées : `python3 <metier>.py` crée le fond, `bash v2/faire.sh [NN]` rend et contrôle. Promo tirée de la série : `studio/CLIENTS/IL4N-STUDIO/PROMO/SERIE-8-METIERS/`.
 Photos ajoutées : boule Clara Devred, chien Linoleum Creative Collective, mains photo koala, eau Ryunosuke Kikuno, fumée Kristin O Karlsen (Unsplash), rabot Ralphs_Fotos (Pixabay), bois ambientCG.
+
+**09 Snack « La Dalle », menu A4** (26/12/2026) : le burger casse la dalle de béton, chaque morceau porte une catégorie, le cheddar coule dans les fissures. `python3 snack.py` (fond, 25 s) puis `bash faire.sh 09`. Contrôle 100/100, PDF conforme. Photo : Eiliv Aceron (Unsplash).
