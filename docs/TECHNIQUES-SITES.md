@@ -42,11 +42,14 @@ Un seul grand geste par site. Les autres parties ont chacune **leur petit dessin
 ## 5. Contrôler (dans cet ordre)
 1. `node outils/controle-site/controle.js <dossier>` : 4 largeurs, débordement, saut au chargement, liens, poids, contraste, clavier, calme, sans JavaScript. **0 RATÉ** avant de montrer.
 2. **Ouvrir `planche.png`** et la regarder : haut, milieu, bas. Le bas est-il aussi riche que le haut ?
-3. Écrire un petit test du geste : souris, clavier, bouton, et le bon prix à la fin. Tester aussi un nom très long, un dimanche, un jour férié.
+3. Écrire un petit test du geste : souris, clavier, bouton, **cinq touches très rapides**, et le bon résultat à la fin : le dessin doit dire la même chose que le texte. Tester aussi un nom très long, un dimanche, un jour férié.
 4. Changer la partie la plus faible, refaire 1 et 2.
 5. Après mise en ligne (accord d'Ilan) : comparer les fichiers en ligne au dossier, puis une vraie demande envoyée ET reçue. Regarder aussi le dossier Spam de Netlify Forms.
 
 ## 6. Pièges déjà payés
+- Geste + `setTimeout` : si on touche vite, le dessin et le texte se séparent (boules empilées au même endroit, glacier du 26/12). Changer la liste d'abord, puis **redessiner tout depuis la liste** ; l'animation n'est qu'un habillage.
+- « 0 RATÉ » ne juge pas le dessin. Regarder les bords de chaque dessin : rien de coupé, enseigne plus large que ses lettres, titre qui ne mord pas sur le décor.
+- Un bouton doit mener à une action, même en maquette. Sans numéro : une petite fiche « à compléter », pas un lien vers la partie où l'on est déjà.
 - Sur un faux téléphone, un bloc trop large fait « dézoomer » la page et `innerWidth` ment. Comparer à la vraie largeur (l'outil le fait).
 - La page saute quand la police arrive : `preload` de la police du titre + police de secours réglée avec `size-adjust` (exemple : `site/pages.css`, lignes 5 et 6).
 - Mesurer après `document.fonts.ready`, sinon le nom est calé sur la mauvaise police.
