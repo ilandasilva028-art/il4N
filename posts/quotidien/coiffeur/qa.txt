@@ -4,12 +4,12 @@
 ✅ Durée 10-18 s — 14.80 s
 ✅ Son présent — 
 ✅ Loudness -14 LUFS (±1) — -14.0 LUFS
-✅ Crête ≤ -1 dBTP — -1.1 dBTP
+✅ Crête ≤ -1 dBTP — -1.8 dBTP
 ✅ Aucune image noire > 0,15 s — aucune
 ✅ Pas d'image figée > 2,5 s (hors fin) — aucune
 ✅ Rythme : rien de quasi immobile > 1,5 s (hors fin) — aucun
-✅ Voix = texte (erreur ≤ 5 %) — 2 % · entendu : Vous êtes coiffeur, trois choses à vérifier ce soir.  Un au moins dix prix en vitrine, c'est obligatoire.  Deux, un lien rendez-vous sur votre fiche Google.  Tr
+✅ Voix = texte (erreur ≤ 5 %) — 2 % · entendu : Vous êtes coiffeur, trois choses à vérifier ce soir.  Un, au moins 10 prix en vitrine.  C'est obligatoire.  Deux, un lien rendez-vous sur votre fiche Google.  T
 ✅ Accroche : voix avant 0,6 s — 0.00 s
-✅ Aucun blanc > 0,9 s dans la voix — plus long 0.44 s à 9.1 s
-✅ Débit ≥ 2,5 mots/s — 3.89 mots/s
+✅ Aucun blanc > 0,9 s dans la voix — plus long 0.64 s à 4.9 s
+✅ Débit ≥ 2,5 mots/s — 3.93 mots/s
 SCORE 14/14
