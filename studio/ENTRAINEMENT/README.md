@@ -21,3 +21,4 @@ Les 8 métiers refaits avec de vraies photos montées : `python3 <metier>.py` cr
 Photos ajoutées : boule Clara Devred, chien Linoleum Creative Collective, mains photo koala, eau Ryunosuke Kikuno, fumée Kristin O Karlsen (Unsplash), rabot Ralphs_Fotos (Pixabay), bois ambientCG.
 
 **09 Snack « La Dalle », menu A4** (26/12/2026) : le burger casse la dalle de béton, chaque morceau porte une catégorie, le cheddar coule dans les fissures. `python3 snack.py` (fond, 25 s) puis `bash faire.sh 09`. Contrôle 100/100, PDF conforme. Photo : Eiliv Aceron (Unsplash).
+**09 v3** : Ilan n'aimait pas le fond béton gris de la v2 → mur de carrelage rouge brillant + 4 dalles crème (`python3 snack-carrelage.py`, `bash faire.sh 09-snack-v3`).
