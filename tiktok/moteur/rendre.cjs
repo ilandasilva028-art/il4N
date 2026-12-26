@@ -3,7 +3,7 @@ const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),htt
 const dir=path.resolve(process.argv[2]),pl=process.argv.includes('--planche'),racine=path.resolve(__dirname,'..'),N=4;let FPS=60;
 const tmp=path.join(dir,'.tmp');fs.rmSync(tmp,{recursive:true,force:true});fs.mkdirSync(tmp,{recursive:true});
 const srv=http.createServer((q,r)=>{const u=decodeURIComponent(q.url.split('?')[0]);
- if(u==='/page'){r.setHeader('content-type','text/html');const t3=fs.readFileSync(path.join(dir,'scene.js'),'utf8').includes('E3')?'<script src=/moteur/3d/three.js></script><script src=/moteur/3d/engine3d.js></script>':'';return r.end('<meta charset=utf8><canvas id=c width=1080 height=1920></canvas><script src=/moteur/engine.js></script><script src=/moteur/immeuble.js></script>'+t3+'<script src=/scene.js></script>')}
+ if(u==='/page'){r.setHeader('content-type','text/html');const t3=fs.readFileSync(path.join(dir,'scene.js'),'utf8').includes('E3')?'<script src=/moteur/3d/three.js></script><script src=/moteur/3d/engine3d.js></script><script src=/moteur/3d/espace.js></script>':'';return r.end('<meta charset=utf8><canvas id=c width=1080 height=1920></canvas><script src=/moteur/engine.js></script><script src=/moteur/immeuble.js></script>'+t3+'<script src=/scene.js></script>')}
  const f=u==='/scene.js'?path.join(dir,'scene.js'):path.join(racine,u);if(!f.startsWith(racine)||!fs.existsSync(f)){r.statusCode=404;return r.end()}
  if(f.endsWith('.js'))r.setHeader('content-type','text/javascript; charset=utf-8');fs.createReadStream(f).pipe(r)});
 const ff=a=>execFileSync('ffmpeg',['-y','-v','error',...a],{stdio:'inherit'});
