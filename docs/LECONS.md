@@ -57,3 +57,4 @@ Format : date · contexte · leçon. Ajouter une ligne après chaque retour clie
 - 26/12 · Relief calculé (`PELLEGRINO/CARTE-FIDELITE/ENTRAINEMENT-V3/matiere.py`) : crème, chocolat, papier cuivre sans photo. Teinter les ombres en chaud, sinon la crème devient du métal gris. Numéros de cases dans un coin : le tampon reste net.
 - **26/12 · Ilan sur Pellegrino v3 (crème pochée + tablette en relief) : « C'est très beau et original ».** Niveau à garder : une idée propre au métier + matière en relief + la case à tamponner qui raconte le geste.
 - 26/12 · Menu snack : Ilan n'aime pas le fond béton gris foncé (« j'aime pas le fond »). Pour la nourriture : fond chaud et brillant, menu sur zones claires, texte foncé.
+- 26/12 · Menu snack : le carrelage rouge en relief est refusé aussi. Après un premier « j'aime pas », montrer 3 pistes très différentes côte à côte au lieu d'en deviner une seule.
