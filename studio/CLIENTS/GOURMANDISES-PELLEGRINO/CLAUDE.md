@@ -17,6 +17,7 @@
 | 2026-11 | Carte de visite v1 (85×55 + 3 mm) | `CARTE-VISITE/LIVRAISON/` | maquette / BAT à valider |
 | 2026-12 | Carte de fidélité v1 (recto 9 cases + ★, verso planning + QR) | `CARTE-FIDELITE/LIVRAISON/` | maquette / BAT à valider |
 | 2026-12-25 | Carte de fidélité v2 « l'étal » (store rayé, cases cupcake) | `CARTE-FIDELITE/LIVRAISON/FINAL-CARTE-FIDELITE-v2/` | maquette / BAT à valider |
+| 2026-12-26 | Carte de fidélité v3, 2 pistes : A « Écrit à la poche », B « La tablette » | `CARTE-FIDELITE/ENTRAINEMENT-V3/` | entraînement, à choisir par Ilan |
 
 ## À faire valider par le client
 - Orthographe des villes, téléphone, e-mail, planning.

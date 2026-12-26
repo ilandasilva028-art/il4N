@@ -54,3 +54,4 @@ Format : date · contexte · leçon. Ajouter une ligne après chaque retour clie
 - Une promo IL4N avec des commerces imaginaires : mention visible sur chaque image, jamais présentée comme des clients.
 - Deux objets ronds côte à côte au-dessus d'une pointe = un visage (hibou, Maison Prana) : regarder l'image de loin avant d'envoyer.
 - Pseudo Instagram d'Ilan : il4n.studio (point), pas de tiret bas. Vérifier un pseudo sur le compte relié avant de l'écrire.
+- 26/12 · Relief calculé (`PELLEGRINO/CARTE-FIDELITE/ENTRAINEMENT-V3/matiere.py`) : crème, chocolat, papier cuivre sans photo. Teinter les ombres en chaud, sinon la crème devient du métal gris. Numéros de cases dans un coin : le tampon reste net.
