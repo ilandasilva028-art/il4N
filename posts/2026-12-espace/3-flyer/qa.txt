@@ -1,15 +1,15 @@
 ✅ Format 1080×1920 — 1080×1920
 ✅ 60 images/s — 60/1
 ✅ yuv420p — yuv420p
-✅ Durée 10-18 s — 10.86 s
+✅ Durée 10-18 s — 11.31 s
 ✅ Son présent — 
 ✅ Loudness -14 LUFS (±1) — -14.3 LUFS
 ✅ Crête ≤ -1 dBTP — -2.0 dBTP
 ✅ Aucune image noire > 0,15 s — aucune
 ✅ Pas d'image figée > 2,5 s (hors fin) — aucune
 ✅ Rythme : rien de quasi immobile > 1,5 s (hors fin) — aucun
-❌ Voix = texte (erreur ≤ 5 %) — 6 % · entendu : Votre flyer finit à la poubelle, il en dit trop, gardez un message, un prix, un compte.  Et là, on le lit. Votre flyer, des vingt et un euro.  Écrivez-moi en pr
+✅ Voix = texte (erreur ≤ 5 %) — 3 % · entendu : Votre flyer finit à la poubelle, il en vit trop.  Gardez un message, un prix, un contact.  Et là, on le lit. Votre flyer dès 21€.  Écrivez-moi en privé.
 ✅ Accroche : voix avant 0,6 s — 0.00 s
-✅ Aucun blanc > 0,9 s dans la voix — plus long 0.64 s à 7.4 s
-✅ Débit ≥ 2,5 mots/s — 3.88 mots/s
-SCORE 13/14
+✅ Aucun blanc > 0,9 s dans la voix — plus long 0.40 s à 4.9 s
+✅ Débit ≥ 2,5 mots/s — 3.59 mots/s
+SCORE 14/14
