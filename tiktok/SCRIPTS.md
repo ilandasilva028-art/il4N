@@ -1,4 +1,65 @@
-# Scripts : « Les petites phrases qui cachent tout »
+# Scripts « Le premier » (niche du 26/12/2026)
+
+**À qui on parle** : 16-25 ans, une idée, zéro soutien, envie d'être le premier à réussir dans sa famille.
+**Trois familles** : LANCE-TOI (arrêter de préparer) · LÂCHE PAS (tenir quand rien ne marche) · LE PREMIER (la famille, d'où on vient).
+**BLEU** = celui qui attend, doute ou lâche. **ORANGE** = celui qui commence moche et qui tient.
+**Interdit** : promettre de l'argent, inventer un chiffre ou un témoignage, dire de quitter l'école ou son travail, se moquer des parents, vendre une formation.
+
+**Règles pour que ça frappe**
+1. Une phrase = 8 mots maximum. Un point, pas une virgule.
+2. Du concret, jamais une idée générale : « une table et un carton », pas « la persévérance ».
+3. La voix n'explique pas ce qu'on voit : elle dit ce que l'image ne montre pas.
+4. Un compteur de jours qui avance : 1, 100, 1000.
+5. Un vrai silence de 1 à 3 s avant le retournement.
+6. La dernière phrase change le sens du début, puis un ordre de 2 à 4 mots.
+7. Test : si on enlève une phrase et que ça marche encore, on l'enlève.
+
+Format : **Choc** (image 0) · **Voix** ( / = nouvelle phrase, [silence] = moment fort) · **Fin écran** · **Question**
+
+**20 « J'ouvre bientôt. »** (faite) LANCE-TOI · Choc : le rideau de fer claque, néon « BIENTÔT ».
+Voix : Il a l'enseigne. Il a les néons. Zéro client. / Jour un. Il dit : j'ouvre bientôt. / L'autre a une table. Et un carton. / Trois personnes lui disent non. La quatrième achète. / Jour trente. Il change encore la couleur. / [silence : « Vous vendez quoi ? » « … »] / Personne n'achète un « bientôt ». / Ouvre moche. Mais ouvre.
+Fin : « Ouvre moche. Mais ouvre. » · Toi, tu attends quoi ?
+
+**21 La porte** (faite) LE PREMIER · Choc : il s'écrase contre une porte blindée « 1er millionnaire de la famille ».
+Voix : Personne de sa famille n'a ouvert cette porte. / On lui a dit : c'est pas pour nous. / Jour un. Elle ne bouge pas. / Jour cent. Tout le monde rigole. / Jour mille. Il allait lâcher. / [silence, la poussière tombe] / Et là, il a vu les traces de son père. / [ils poussent à deux, la porte s'ouvre] / Dans chaque famille, il faut un premier. / Lâche pas.
+Fin : « Lâche pas. » · Le premier, c'est toi ?
+
+**22 À un mètre** LÂCHE PAS · Choc : une pioche casse la roche, la lampe tremble. Deux tunnels vus en coupe.
+Voix : Ils creusent depuis cent jours. Rien. / Bleu dit : y'a rien ici. / Il pose sa pioche. Il s'en va. / Orange est fatigué aussi. / Il donne un coup de plus. [silence, un caillou brille] / Bleu s'est arrêté à un mètre. / Il ne le saura jamais.
+Fin : « Encore un coup. » · T'as lâché quoi trop tôt ?
+
+**23 « Tu te prends pour qui ? »** LANCE-TOI · Choc : une main gribouille en rouge sur son affiche de projet.
+Voix : Il a montré son projet. Ils ont ri. / Tu te prends pour qui ? / Il a gardé la feuille. / Un an après, même table. Mêmes gens. / Ils demandent : tu recrutes ? [silence] / Il ressort la feuille. / Pour lui. Il s'est pris pour lui.
+Fin : « Garde la feuille. » · Qui a rigolé de ton idée ?
+
+**24 Zéro vue** LÂCHE PAS · Choc : le compteur tombe à 0 et rebondit par terre.
+Voix : Première vidéo. Zéro vue. / Dixième. Quatre vues. Dont sa mère. / Bleu supprime tout. / Orange publie la onzième. / Un message arrive. Un seul. [silence] / « Grâce à toi, j'ai commencé. » / Il ne parlait pas à zéro personne.
+Fin : « Une personne, ça suffit. » · Qui t'a donné envie ?
+
+**25 Le frigo** LE PREMIER · Choc : une facture claque sur le frigo, l'aimant saute.
+Voix : Sa mère cache les factures. / Il les a toutes vues. / Il n'a rien dit. Il a bossé. / Le soir. Le week-end. En silence. / Un matin, le frigo est vide de papiers. [silence] / Sa mère cherche. / Il dit : t'inquiète. C'est fait.
+Fin : « C'est fait, maman. » · Tu le fais pour qui ?
+
+**26 Le plan B** LÂCHE PAS · Choc : une corde craque au-dessus du vide.
+Voix : Bleu regarde en bas. / Orange regarde la prochaine prise. / Même mur. Même peur. / Bleu tombe. Il rentre chez lui. / Orange tombe aussi. Neuf fois. [silence] / En haut, on lui demande son secret. / Il montre ses mains.
+Fin : « Dix fois debout. » · T'en es à combien de chutes ?
+
+**27 Lundi** LANCE-TOI · Choc : une page de calendrier arrachée. Encore. Encore.
+Voix : Je commence lundi. / Lundi, il pleut. Lundi, il est fatigué. / Cinquante-deux lundis. / En face, Orange a commencé un mardi. / À vingt-trois heures. Dans sa cuisine. [silence] / Bleu lui demande : c'était quand, le bon moment ? / Un mardi moche.
+Fin : « C'est quel jour, aujourd'hui ? » · Écris-le. Et commence.
+
+**28 La chaise du chef** LE PREMIER · Choc : une chaise pliante s'ouvre d'un coup sec dans un garage vide.
+Voix : Son bureau, c'est un garage. / Son équipe, c'est lui. / Son père passe. Il regarde. Il repart. / Le froid. Les nuits. Toujours une chaise. / Un soir, il y en a deux. [silence] / Son père est assis. Il dit : on fait quoi ?
+Fin : « Une chaise suffit. » · Qui s'assiérait à côté de toi ?
+
+**29 Les spectateurs** LÂCHE PAS · Choc : une tomate s'écrase sur lui. Le public hue.
+Voix : Ils sont cent à regarder. / Cent à donner leur avis. / Bleu descend de la scène. / Il s'assoit avec eux. Il se tait. / Orange tombe. On rit. Il se relève. [silence] / Un seul se lève. Puis un autre. / Ils n'ont jamais su faire. Ils savaient juste regarder.
+Fin : « Reste sur scène. » · Scène ou gradins ?
+
+---
+# Anciens scripts « Les petites phrases » (niche précédente, gardés en réserve)
+
+## Scripts : « Les petites phrases qui cachent tout »
 Une phrase qu'on dit tous les jours = une vidéo qui montre ce qu'elle cache (niche validée par Ilan le 24/12). Version percutante demandée le 24/12.
 Base « La batterie » : 2 grands bonshommes, un seul lieu, une idée. BLEU remet à plus tard, ORANGE donne trop. Voix : narratrice « Femme intime ».
 

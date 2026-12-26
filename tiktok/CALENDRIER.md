@@ -1,16 +1,16 @@
 # Calendrier (2 par jour : 12 h 30 et 18 h 30, demandé par Ilan le 24/12)
-Scripts complets : `SCRIPTS.md`. A = Les silencieux · B = Toi contre toi.
+Scripts complets : `SCRIPTS.md`. Depuis le 27/12, niche « Le premier » : LANCE-TOI · LÂCHE PAS · LE PREMIER. Avant : A = Les silencieux · B = Toi contre toi.
 | Date | 12 h 30 | État | 18 h 30 | État |
 |---|---|---|---|---|
 | 24/12 | 04 La batterie V2 (A) | envoyée | 15 Je te rappelle (A) | envoyée le 24/12 |
 | 25/12 | 16 0 sur 3 (B) | envoyée le 25/12 | 17 « Il arrive. » (A) | envoyée le 25/12 |
 | 26/12 | 18 « Demain. » (B) | version 3D, envoyée le 26/12 | 19 « Ça va. » (A) | 3D puis version espace, envoyées le 26/12 |
-| 27/12 | 20 « T'y arriveras pas. » (B) | à faire | 21 « Il n'a qu'à m'écrire. » (A) | à faire |
-| 28/12 | 22 « Ça sert à rien. » (B) | à faire | 23 « Me lâche pas ! » (A) | à faire |
-| 29/12 | 24 « Qu'est-ce qu'on va dire ? » (B) | à faire | 25 « C'est rien. » (A) | à faire |
-| 30/12 | 27 « À ton âge, moi… » (B) | à faire | 28 « Reste encore un peu. » (A) | à faire |
-| 31/12 | 01 J'attends janvier (B) | prête | 26 « J'aurais dû. » (B) | à faire |
-| 03/01 | **bilan A contre B** avec les captures d'Ilan | | | |
+| 27/12 | 20 « J'ouvre bientôt. » (LANCE-TOI) | nouvelle niche, en rendu le 26/12 | 21 La porte (LE PREMIER) | nouvelle niche, en rendu le 26/12 |
+| 28/12 | 22 À un mètre (LÂCHE PAS) | à faire | 23 « Tu te prends pour qui ? » (LANCE-TOI) | à faire |
+| 29/12 | 24 Zéro vue (LÂCHE PAS) | à faire | 25 Le frigo (LE PREMIER) | à faire |
+| 30/12 | 26 Le plan B (LÂCHE PAS) | à faire | 27 Lundi (LANCE-TOI) | à faire |
+| 31/12 | 28 La chaise du chef (LE PREMIER) | à faire | 29 Les spectateurs (LÂCHE PAS) | à faire |
+| 03/01 | **bilan des 3 familles (LANCE-TOI, LÂCHE PAS, LE PREMIER)** avec les captures d'Ilan | | | |
 
 Secours si une vidéo du jour n'est pas au niveau (déjà faites) : 02 Le feu · 03 Le sac · 05 Le parapluie · 08 L'ascenseur.
 Abandonné (24/12, « nul ») : 14 L'immeuble. À retravailler : 06, 07, 09, 10, 11, 12, 13.

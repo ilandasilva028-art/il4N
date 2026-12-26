@@ -76,7 +76,9 @@ env=np.convolve(np.abs(fx).max(0),np.ones(2400)/2400,'same');mus*=1/(1+1.6*np.mi
 # voix off : au centre, la musique et les bruitages passent dessous
 v=np.zeros(L.shape[0])
 if F.get('voix'):
-    w=wave.open(F['voix']);assert w.getframerate()==SR and w.getnchannels()==1;x=np.frombuffer(w.readframes(w.getnframes()),'<i2')/32768;v[:len(x)]=x[:len(v)]
+    # traitement « studio » de la voix : graves nettoyés, présence, sifflantes adoucies, niveau régulier
+    import subprocess;vf=sys.argv[2]+'.voix.wav';subprocess.run(['ffmpeg','-y','-v','error','-i',F['voix'],'-af','highpass=f=75,equalizer=f=260:t=q:w=1:g=-2,equalizer=f=4300:t=q:w=1.1:g=2.5,deesser=i=0.25,acompressor=threshold=-21dB:ratio=2.6:attack=8:release=140:makeup=1.6,alimiter=limit=0.95:level=false','-ar','48000','-ac','1','-c:a','pcm_s16le',vf],check=True)
+    w=wave.open(vf);assert w.getframerate()==SR and w.getnchannels()==1;x=np.frombuffer(w.readframes(w.getnframes()),'<i2')/32768;v[:len(x)]=x[:len(v)]
     e=np.convolve(np.abs(v),np.ones(9600)/9600,'same');d=1/(1+2.2*np.minimum(e/.05,1));mus*=d;fx*=.45+.55*d
 y=(mus+fx+v*1.25)[:,:n];f=int(.05*SR);y[:,-f:]*=np.linspace(1,0,f);y=np.tanh(y*.9)
 w=wave.open(sys.argv[2],'wb');w.setnchannels(2);w.setsampwidth(2);w.setframerate(SR);w.writeframes((y.T*32000).astype('<i2').tobytes());w.close()

@@ -93,6 +93,41 @@ Toute la journée, on lui demande « Ça va ? » sans attendre la réponse. Un s
 À qui tu vas demander deux fois ?
 #Shorts #amitié #émotion
 
+## 20 · J'ouvre bientôt
+**TikTok** : Il a tout préparé. Sauf l'essentiel. Toi, tu attends quoi pour ouvrir ? 👇 #entrepreneur #motivation #business #pourtoi
+**Instagram** :
+Personne n'achète un « bientôt ».
+
+L'un a l'enseigne, les néons, les plantes. L'autre a une table et un carton.
+Devine qui a des clients. 🧡
+
+Ouvre moche. Mais ouvre. Envoie-le à celui qui « se lance bientôt ».
+
+#entrepreneur #motivation #selancer #animation
+**YouTube, titre** : Il a tout… sauf un client 🚪
+**YouTube, description** :
+Deux débutants, la même rue. L'un prépare, l'autre vend. À la fin, une seule question suffit.
+Et toi, tu attends quoi ?
+#Shorts #entrepreneur #motivation
+
+## 21 · La porte
+**TikTok** : Personne de sa famille n'a ouvert cette porte. Regarde ce qu'il trouve au jour 1000. Le premier, c'est toi ? 👇 #motivation #famille #entrepreneur #pourtoi
+**Instagram** :
+Dans chaque famille, il faut un premier.
+
+Jour 1, elle ne bouge pas.
+Jour 100, tout le monde rigole.
+Jour 1000, il allait lâcher. Et il a vu les traces de son père. 🧡
+
+Identifie celui qui ne lâchera pas.
+
+#motivation #famille #nelacherien #animation
+**YouTube, titre** : Le premier de sa famille à ouvrir cette porte 🚪✨
+**YouTube, description** :
+On lui a dit « c'est pas pour nous ». Il a poussé mille jours. Et il a compris qu'il n'était pas le premier à essayer.
+Le premier à l'ouvrir, ce sera toi ?
+#Shorts #motivation #famille
+
 ## 19 bis · Ça va (version espace, script amélioré)
 **TikTok** : Son sourire est faux. Compte les bouts de scotch. À qui tu demandes deux fois ce soir ? 👇 #amitié #émotion #mentalité #pourtoi
 **Instagram** :

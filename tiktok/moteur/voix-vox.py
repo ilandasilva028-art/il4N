@@ -12,5 +12,5 @@ for s in [int(a) for a in sys.argv[3:] if a.isdigit()] or [1,2]:
     for d in ds.split(','):
         N=json.load(open(f'{d}/narration.json'));N=N[int(ph[0][0])-1:int(ph[0][-1])] if ph else N;T=' '.join(p['texte'] for p in N);os.makedirs(f'{d}/.prises',exist_ok=True)
         t=time.time();torch.manual_seed(s);k=dict(prompt_wav_path=R,prompt_text=RT) if st=='fidele' else {}
-        w=m.generate(text=('' if k else st)+T,reference_wav_path=R,cfg_value=2.0,inference_timesteps=10,**k)
+        w=m.generate(text=('' if k else st)+T,reference_wav_path=R,cfg_value=2.0,inference_timesteps=int(os.environ.get("PAS","10")),**k)
         f=f"{d}/.prises/vox-{'fid' if k else 'ton'}{'-p'+'-'.join(ph[0]) if ph else ''}-{s}.wav";sf.write(f,w,sr);print(f,round(len(w)/sr,1),'s en',round(time.time()-t),flush=True)
