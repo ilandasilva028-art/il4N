@@ -1,12 +1,22 @@
-"""09 · snack « La Dalle », trois fonds au choix. python3 snack-fonds.py feu|cheddar|vichy [px/mm]"""
+"""09 · snack « La Dalle », trois fonds au choix. python3 snack-fonds.py feu|envol|cheddar|vichy [px/mm]   (envol = feu + ingrédients qui volent ; lancer snack-morceaux.py avant)"""
 import sys
 from commun import *
-V=sys.argv[1];S=float(sys.argv[2]) if len(sys.argv)>2 else 300/25.4
+V=sys.argv[1];ENV=V=='envol';S=float(sys.argv[2]) if len(sys.argv)>2 else 300/25.4
 W,H=round(216*S),round(303*S);Y,X=np.mgrid[0:H,0:W].astype(np.float32)/S
 b=lambda g,s:bruit(W,H,g*S,s)
 g=lambda a,mm:G(a,max(mm*S,.3))
 dist=lambda m:cv2.distanceTransform((m>.5).astype(np.uint8),cv2.DIST_L2,5)/S
-CX,CY=101,106;UN=np.ones(3,np.float32)
+CX,CY=101,106
+# morceau, x, y, taille (mm), rotation, réglages. DOS = derrière le burger, DEVANT = par-dessus
+D=lambda **k:k
+F=lambda s=100,**k:dict(ep=1.5,sens=s,**k)
+ENVOL_DOS=[('frite1',38,86,34,-28,F()),('frite7',23,101,22,-72,F(80)),('frite6',36,113,33,-50,F()),('frite2',27,133,25,-112,F()),('frite4',40,141,27,18,F(70)),
+ ('frite1',163,76,36,84,F(80)),('frite4',170,90,30,32,F()),('frite2',156,62,28,100,F(60)),
+ ('oignon2r',188,88,22,10,D(ec=.55,inc=-25,ep=2)),('jala1',16,82,14,20,D(ec=.8,inc=40,ep=1.6))]
+ENVOL_DEVANT=[('jala5',45,69,17,30,D(ec=.8,inc=25,ep=1.8)),('corni',17,119,19,-24,D()),('oignon1r',42,152,24,0,D(ec=.5,inc=-14,ep=2.2)),('frite7',72,157,20,-32,F()),
+ ('jala3',147,150,16,0,D(ec=.75,inc=-25,ep=1.8)),('frite5',122,158,12,50,F()),('jala4',202,76,13,0,D(ec=.8,inc=-50,ep=1.4)),
+ ('oignon3r',0,142,38,0,D(ec=.65,inc=50,ep=3,flou=1.1,lum=.9))]
+UN=np.ones(3,np.float32)
 def ombrage(h,nx=0,ny=0,k=1.0):
     gx=cv2.Sobel(h,cv2.CV_32F,1,0,ksize=3)/8*S*k+nx;gy=cv2.Sobel(h,cv2.CV_32F,0,1,ksize=3)/8*S*k+ny
     n=1/np.sqrt(gx*gx+gy*gy+1);return -gx*n,-gy*n,n
@@ -23,10 +33,13 @@ def fromage(im,m,ep,ombre=.6,liss=.20):
     return mix(im*(1-ombre*sh)[...,None],col,al)
 
 lettres=texte(W,H,[('LA DALLE',(18.5 if V=='vichy' else 12.5)*S,71*S,(179 if V=='vichy' else 191)*S)],'fonts/anton-400.ttf')
-if V=='feu':
+if V in('feu','envol'):
     fe=lire('feu.jpg');k=236*S/fe.shape[1];M=np.float32([[k,0,-10*S],[0,k,(172-fe.shape[0]*k/S)*S]])
     fe=cv2.warpAffine(G(fe,.5/k*.5) if k<1 else fe,M,(W,H),flags=cv2.INTER_CUBIC)
-    fe=np.clip((fe-.06)*1.45,0,1)*(rampe(Y,20,120)*(1-rampe(Y,140,171)))[...,None]
+    fe=np.clip((fe-.06)*(1.75 if ENV else 1.45),0,1)*(rampe(Y,20,120)*(1-(rampe(Y,136,170) if ENV else rampe(Y,140,171))))[...,None]
+    if ENV:
+        t_=np.clip(fe.max(2)*.55+fe[...,2]*.25+fe[...,1]*.30,0,1);t_=t_*(1-.25*np.exp(-((Y-150)/14)**2))
+        fe=np.stack([np.interp(t_,[0,.25,.5,.75,.92,1],v) for v in ([0,.01,.02,.04,.22,.55],[0,.03,.17,.50,.80,.93],[0,.32,.80,.98,1,1])],-1).astype(np.float32)*((1-rampe(Y+3.5*np.sin(X/13)+5*np.sin(X/29+1),124,170))**1.3)[...,None]
     im=c('#0e0b0a')*np.ones((H,W,3),np.float32)
     im=ecran(im,(.42*np.exp(-((X-CX)/95)**2-((Y-120)/62)**2))[...,None]*c('#ff5a12'));im=ecran(im,fe)
     et=lire('braises.jpg');et[:, :int(et.shape[1]*.17)]=0;et=np.clip((et-.06)*1.5,0,1);eh,ew=et.shape[:2];ex,ey=np.meshgrid(np.arange(ew)/ew,np.arange(eh)/eh);et=et*(rampe(ex,.17,.30)*(1-rampe(ey,.72,.97)))[...,None].astype(np.float32)
@@ -72,10 +85,42 @@ al=np.isin(ms,(1,3)).astype(np.float32);al=cv2.resize(G(al,1.6),(ph.shape[1],ph.
 LARG=118;ech=LARG*S/(700*k);M=np.float32([[ech,0,(CX-405*k*ech/S)*S],[0,ech,(CY+3-295*k*ech/S)*S]])
 if ech<1: ph=G(ph,.4/ech*.6)
 bu=cv2.warpAffine(ph,M,(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE);ab=np.clip(cv2.warpAffine(al,M,(W,H)),0,1)
+# ---------- ingrédients qui volent (envol) ----------
+def pose(im,n,x,y,t,a=0,ec=1.0,flou=0,lum=1.0,ombre=2,inc=0,ep=0,sens=100):
+    """n morceau, centre x,y mm, t = grand côté mm, a = rotation, ec = écrasement (perspective) selon l'angle inc,
+    ep = épaisseur mm (tranche visible vers l'angle sens), flou mm, ombre = décalage mm (portée seulement sur les lettres et le burger)"""
+    ra=t*.75+ep+8;x0,y0=max(int((x-ra)*S),0),max(int((y-ra)*S),0);x1,y1=min(int((x+ra)*S),globals()['W']),min(int((y+ra)*S),globals()['H']);W,H=x1-x0,y1-y0
+    tout=im;im=tout[y0:y1,x0:x1];SU=SUP[y0:y1,x0:x1];x-=x0/S;y-=y0/S
+    q=cv2.imread(f'img/m/{n}.png',-1).astype(np.float32)/255;h_,w_=q.shape[:2];q=np.dstack([q[...,:3]*q[...,3:],q[...,3]]);k=t*S/max(h_,w_)
+    R=lambda d:np.array([[np.cos(np.deg2rad(d)),-np.sin(np.deg2rad(d))],[np.sin(np.deg2rad(d)),np.cos(np.deg2rad(d))]])
+    A2=R(inc)@np.diag([1,ec])@R(a)*k;M=np.hstack([A2,(np.array([x*S,y*S])-A2@np.array([w_/2,h_/2]))[:,None]]).astype(np.float32)
+    if k<.8: q=G(q,.45/k)
+    dep=lambda z,d:cv2.warpAffine(z,np.float32([[1,0,d*np.cos(np.deg2rad(sens))*S],[0,1,d*np.sin(np.deg2rad(sens))*S]]),(W,H))
+    q=np.clip(cv2.warpAffine(q,M,(W,H),flags=cv2.INTER_LINEAR),0,1);N=int(ep*S);o=q.copy()
+    if N:   # tranche : le morceau est extrudé, plus sombre et plus chaud
+        tr=np.zeros_like(q)
+        for i in range(N,0,-1):
+            z=dep(q,i/S);f_=.70-.32*i/N;z[...,:3]=z[...,:3]*np.array([.62,.82,1.0],np.float32)*f_;tr=z+tr*(1-z[...,3:])
+        bd=np.clip(q[...,3]-dep(q[...,3],-.35),0,1);q[...,:3]=np.minimum(q[...,:3]+.30*bd[...,None]*q[...,:3],q[...,3:]);o=q+tr*(1-q[...,3:])
+    if flou: o=g(o,flou)
+    al=np.clip(o[...,3],0,1);co=o[...,:3]
+    if ombre: im=im*(1-.62*g(cv2.warpAffine(al,np.float32([[1,0,ombre*.5*S],[0,1,ombre*S]]),(W,H)),ombre*.45)*np.maximum(SU,.18))[...,None]
+    bord=np.clip(al-cv2.warpAffine(al,np.float32([[1,0,0],[0,1,-.8*S]]),(W,H)),0,1);co=np.clip(co*lum,0,1)+g(bord,.25)[...,None]*c('#ff7a1a')*.6*al[...,None]
+    tout[y0:y1,x0:x1]=im*(1-al)[...,None]+np.minimum(co,al[...,None]);return tout
+if ENV:   # vapeur qui monte du pain, derrière lui
+    v=lire('fumee.jpg').mean(2);v=np.clip((v-np.percentile(v,45))/(np.percentile(v,99.5)-np.percentile(v,45)),0,1);v=cv2.resize(v,(int(110*S),int(110*S*v.shape[0]/v.shape[1])))
+    z=np.zeros((H,W),np.float32);h_=min(v.shape[0],int(80*S));z[int(8*S):int(8*S)+h_,int(46*S):int(46*S)+v.shape[1]]=v[-h_:]
+    z*=rampe(Y,17,45)*(1-rampe(Y,70,90))*np.exp(-((X-CX)/36)**4);im=ecran(im,(.80*z)[...,None]*c('#ffe9d2'))
+SUP=lettres
+if ENV:
+    for a_ in ENVOL_DOS: im=pose(im,*a_[:5],**a_[5])
 om=np.maximum(g(cv2.warpAffine(ab,np.float32([[1,0,3*S],[0,1,5*S]]),(W,H)),4)*.85,g(cv2.warpAffine(ab,np.float32([[1,0,1*S],[0,1,1.6*S]]),(W,H)),1.1)*.8)
 im*=(1-om)[...,None]
 bu=np.clip(bu*1.12,0,1)**.94
 im=mix(im,bu,ab)
+SUP=np.maximum(lettres,ab)
+if ENV:
+    for a_ in ENVOL_DEVANT: im=pose(im,*a_[:5],**a_[5])
 # ---------- ticket de caisse ----------
 tw,th=41,50;A=np.deg2rad(5);tx,ty=(181.5 if V=='vichy' else 183.5),127
 u=(X-tx)*np.cos(A)+(Y-ty)*np.sin(A);v=-(X-tx)*np.sin(A)+(Y-ty)*np.cos(A)

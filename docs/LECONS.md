@@ -58,3 +58,4 @@ Format : date · contexte · leçon. Ajouter une ligne après chaque retour clie
 - **26/12 · Ilan sur Pellegrino v3 (crème pochée + tablette en relief) : « C'est très beau et original ».** Niveau à garder : une idée propre au métier + matière en relief + la case à tamponner qui raconte le geste.
 - 26/12 · Menu snack : Ilan n'aime pas le fond béton gris foncé (« j'aime pas le fond »). Pour la nourriture : fond chaud et brillant, menu sur zones claires, texte foncé.
 - 26/12 · Menu snack : le carrelage rouge en relief est refusé aussi. Après un premier « j'aime pas », montrer 3 pistes très différentes côte à côte au lieu d'en deviner une seule.
+- 26/12 · Menu snack : Ilan choisit le fond feu + plus d'effet. Ingrédients qui volent : seulement ceux de la carte, avec une tranche (épaisseur), ombre portée uniquement sur le titre et le produit (pas sur les flammes : effet autocollant), angles irréguliers, flammes recoloriées (sinon verdâtres).
