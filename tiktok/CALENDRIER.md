@@ -4,7 +4,7 @@ Scripts complets : `SCRIPTS.md`. A = Les silencieux · B = Toi contre toi.
 |---|---|---|---|---|
 | 24/12 | 04 La batterie V2 (A) | envoyée | 15 Je te rappelle (A) | envoyée le 24/12 |
 | 25/12 | 16 0 sur 3 (B) | envoyée le 25/12 | 17 « Il arrive. » (A) | envoyée le 25/12 |
-| 26/12 | 18 « Demain. » (B) | à faire | 19 « Ça va. » (A) | à faire |
+| 26/12 | 18 « Demain. » (B) | envoyée le 26/12 | 19 « Ça va. » (A) | à faire |
 | 27/12 | 20 « T'y arriveras pas. » (B) | à faire | 21 « Il n'a qu'à m'écrire. » (A) | à faire |
 | 28/12 | 22 « Ça sert à rien. » (B) | à faire | 23 « Me lâche pas ! » (A) | à faire |
 | 29/12 | 24 « Qu'est-ce qu'on va dire ? » (B) | à faire | 25 « C'est rien. » (A) | à faire |
@@ -26,6 +26,7 @@ Abandonné (24/12, « nul ») : 14 L'immeuble. À retravailler : 06, 07, 09, 10,
 **15** · « Je te rappelle. » Elle attend toujours l'appel. Qui tu rappelles ce soir ? 👇 #maman #famille #émotion #pourtoi
 **16** · Tu n'as pas tout réussi cette année. Mais tu as tenu. Face à quoi ? 👇 #nouvelleannée #mentalité #motivation #pourtoi
 **17** · « Il arrive. » Il l'a répété toute la soirée. Qui garderait ta chaise ? Écris son prénom 👇 #amitié #émotion #loyauté #pourtoi
+**18** · « Demain. » Regarde bien l'étiquette, elle ne change jamais. Tu repousses quoi, toi ? 👇 #procrastination #motivation #mentalité #pourtoi
 
 # Résultats (à remplir à J+2)
 | Vidéo | Série | Vues | % vue en entier | Durée moyenne | Partages | Commentaires | Leçon |

@@ -25,8 +25,8 @@ Fin : « Tu as tenu. » · Tu as tenu face à quoi ?
 Voix : Touche pas à cette chaise. / Vingt heures. Il arrive. / Vingt-deux heures. Il arrive. / Minuit. Il ne dit plus rien. [silence, il se lève] / La porte s'ouvre. / Tout le monde était parti. Sauf lui.
 Fin : « Qui serait encore là ? » · Écris son prénom.
 
-**18 « Demain. »** · Choc : le rocher tombe, l'image tremble.
-Voix : Ce matin, c'était un caillou. / Il a dit : demain. / Il a dit : demain. / Demain est arrivé. Il était énorme. [silence] / Le caillou n'a jamais été lourd. / C'est l'attente qui pèse.
+**18 « Demain. »** (faite, l'étiquette « 5 min » ne change jamais) · Choc : le rocher tombe, l'image tremble.
+Voix : Lundi, c'était un caillou. / Il a dit : demain. / Il a dit : demain. / Demain est arrivé. Il était énorme. [silence] / Le caillou n'a jamais été lourd. / C'est l'attente qui pèse.
 Fin : « C'est l'attente qui pèse. » · Tu repousses quoi ?
 
 **19 « Ça va. »** · Choc : le masque se fend.
