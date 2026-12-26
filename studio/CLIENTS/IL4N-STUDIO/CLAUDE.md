@@ -9,4 +9,4 @@
 
 
 ## Contacts d'IL4N STUDIO affichés sur ses propres sites
-- Tél. : 06 10 55 71 25 (carte de visite d'Ilan) · e-mail : ilandasilva028@gmail.com · Instagram : il4n_studio · exemple de champ : vous@exemple.fr (texte d'aide du formulaire)
+- Tél. : 06 10 55 71 25 (carte de visite d'Ilan) · e-mail : ilandasilva028@gmail.com · Instagram : **il4n.studio** (avec un point, confirmé par Ilan le 26/12/2026 ; l’ancienne écriture avec tiret bas reste à corriger sur le site en ligne et les cartes de visite) · exemple de champ : vous@exemple.fr (texte d'aide du formulaire)

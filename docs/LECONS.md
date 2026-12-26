@@ -53,3 +53,4 @@ Format : date · contexte · leçon. Ajouter une ligne après chaque retour clie
 - Vernis rouge qui coule = on dirait du sang : lettres laquées oui, coulures non.
 - Une promo IL4N avec des commerces imaginaires : mention visible sur chaque image, jamais présentée comme des clients.
 - Deux objets ronds côte à côte au-dessus d'une pointe = un visage (hibou, Maison Prana) : regarder l'image de loin avant d'envoyer.
+- Pseudo Instagram d'Ilan : il4n.studio (point), pas de tiret bas. Vérifier un pseudo sur le compte relié avant de l'écrire.
