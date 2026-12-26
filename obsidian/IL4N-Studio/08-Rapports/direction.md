@@ -40,6 +40,7 @@ Vidéo du jour publiée seule sur Facebook (**réglage pas encore fait** : la t�
 - Buffer : Facebook et LinkedIn connectés, **Instagram déconnecté**. Sur les 25 derniers posts, les vidéos Facebook touchent souvent 80 à 250 personnes, les images et textes 2 à 23. 0 commentaire.
 
 ## Journal
+- **26/12** : glacier jugé « mouais bof » par Ilan ; essai head spa (haut de page, imaginaire, pas en ligne) dans `agents/tests/2026-12-26/head-spa/`, avis attendu.
 - **26/12** : entraînement 2 de l'agent sites (glacier, pas en ligne) : 5 défauts corrigés, scène du mistral au défilement, fiche « Mon cornet » ; vérifié 0 raté, 186 Ko.
 - **26/12** : les 4 agents mis à jour après recherche ; script d'appel passé à 3 phrases ; les appels aux commerces ne demandent pas de consentement préalable (L223-1 vise le consommateur).
 - **26/12** : 1er exercice de l'agent sites rendu et relu (glacier imaginaire, pas en ligne) : bon dessin, 5 défauts à corriger notés dans `agents/memoire/sites.md`.
