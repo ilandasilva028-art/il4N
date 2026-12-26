@@ -4,12 +4,12 @@
 ✅ Durée 10-18 s — 13.40 s
 ✅ Son présent — 
 ✅ Loudness -14 LUFS (±1) — -14.0 LUFS
-✅ Crête ≤ -1 dBTP — -3.6 dBTP
+✅ Crête ≤ -1 dBTP — -2.1 dBTP
 ✅ Aucune image noire > 0,15 s — aucune
 ✅ Pas d'image figée > 2,5 s (hors fin) — aucune
 ✅ Rythme : rien de quasi immobile > 1,5 s (hors fin) — aucun
-✅ Voix = texte (erreur ≤ 5 %) — 0 % · entendu : Vos horaires de fête sont en ligne.  Un client regarde avant de venir.  Avec un site géré, c'est simple.  Vous m'envoyez un message  et je mets vos horaires à j
+✅ Voix = texte (erreur ≤ 5 %) — 0 % · entendu : Vos horaires de fête sont en ligne.  Un client regarde avant de venir.  Avec un site géré, c'est simple.  Vous m'envoyez un message.  Et je mets vos horaires à 
 ✅ Accroche : voix avant 0,6 s — 0.00 s
-✅ Aucun blanc > 0,9 s dans la voix — plus long 0.61 s à 7.4 s
-✅ Débit ≥ 2,5 mots/s — 3.92 mots/s
+✅ Aucun blanc > 0,9 s dans la voix — plus long 0.76 s à 7.5 s
+✅ Débit ≥ 2,5 mots/s — 4.02 mots/s
 SCORE 14/14

@@ -3,6 +3,7 @@
 # Vérifie : format, durée, son, loudness, images noires/figées, voix = texte (Whisper), et affiche un score.
 # Rythme (ajouté le 12/12, demande « plus dynamique ») : pas de passage quasi immobile > 1,5 s (hors fin),
 # voix qui démarre avant 0,6 s, aucun blanc > 0,9 s entre deux mots, débit ≥ 2,5 mots/s.
+import os
 import sys, json, re, subprocess, unicodedata
 
 def run(cmd):
@@ -71,9 +72,9 @@ slow = [x for x in re.findall(r"freeze_start: ([\d.]+)", sl) if float(x) < dur -
 checks.append(("Rythme : rien de quasi immobile > 1,5 s (hors fin)", not slow, ", ".join(slow[:5]) or "aucun"))
 if not novoice and script:
     from faster_whisper import WhisperModel
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f, "-vn", "-ac", "1", "-ar", "16000", "/tmp/qa_audio.wav"])
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f, "-vn", "-ac", "1", "-ar", "16000", f"/tmp/qa_audio_{os.getpid()}.wav"])
     m = WhisperModel("small", device="cpu", compute_type="int8")
-    segs, _ = m.transcribe("/tmp/qa_audio.wav", language="fr", beam_size=5, word_timestamps=True)
+    segs, _ = m.transcribe(f"/tmp/qa_audio_{os.getpid()}.wav", language="fr", beam_size=5, word_timestamps=True)
     segs = list(segs); hyp = " ".join(s.text for s in segs)
     W = [w for s in segs for w in s.words]
     e = wer(spell(script), spell(hyp))

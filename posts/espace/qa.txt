@@ -4,12 +4,12 @@
 ✅ Durée 10-18 s — 12.60 s
 ✅ Son présent — 
 ✅ Loudness -14 LUFS (±1) — -14.0 LUFS
-✅ Crête ≤ -1 dBTP — -3.0 dBTP
+✅ Crête ≤ -1 dBTP — -2.0 dBTP
 ✅ Aucune image noire > 0,15 s — aucune
 ✅ Pas d'image figée > 2,5 s (hors fin) — aucune
 ✅ Rythme : rien de quasi immobile > 1,5 s (hors fin) — aucun
-✅ Voix = texte (erreur ≤ 5 %) — 3 % · entendu : Votre commerce flotte dans le vide, une carte ici, un flyer là, pas de site, rien ne tourne ensemble, moi je remets tout en orbite, même couleur, même style, pa
+✅ Voix = texte (erreur ≤ 5 %) — 3 % · entendu : Votre commerce flotte dans le vide, une carte ici, un flyer là, pas de site.  Rien ne tourne ensemble.  Moi, je remets tout en orbite, même couleur, même style,
 ✅ Accroche : voix avant 0,6 s — 0.00 s
-✅ Aucun blanc > 0,9 s dans la voix — plus long 0.68 s à 9.0 s
-✅ Débit ≥ 2,5 mots/s — 3.59 mots/s
+✅ Aucun blanc > 0,9 s dans la voix — plus long 0.68 s à 8.9 s
+✅ Débit ≥ 2,5 mots/s — 3.90 mots/s
 SCORE 14/14

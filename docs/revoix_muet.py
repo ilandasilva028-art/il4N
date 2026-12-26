@@ -52,9 +52,10 @@ for f in PR:
 if not best: sys.exit(CLE + ' ÉCHEC')
 _, P, s, f, r = best; R = f'{os.environ["TMPV"]}/{CLE}'; shutil.rmtree(R, ignore_errors=True); A = f'{R}/{F}/audio'; os.makedirs(A); y = np.zeros(int(48000 * (D + 1))); pire = 0; t0 = 0
 for i, (p, (a, b)) in enumerate(zip(P, V)):
-    t = max(a, t0); du = len(p) / s; vise = max(.6, b - a); k = max(1.0, min(1.12, du / vise)); k = max(k, min(1.3, du / max(.3, fin[i] - t))); sf.write(R + '/p.wav', p, s)
+    t = max(a, t0); t -= min(.38, max(0, t - t0 - .62)) if i else 0; du = len(p) / s; vise = max(.6, b - t); k = max(.87, min(1.12, du / vise)); t += min(.22, max(0, V[i + 1][0] - t - du / k - .9)) if i + 1 < len(V) else 0;   # phrase trop courte : un peu ralentie, et la suivante avancée, pour ne pas laisser de trou
+    k = max(k, min(1.3, du / max(.3, fin[i] - t))); sf.write(R + '/p.wav', p, s)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', R + '/p.wav', '-af', f'atempo={k:.4f},aresample=48000,highpass=f=70,equalizer=f=230:t=q:w=1:g=-1.5,equalizer=f=3200:t=q:w=1:g=2.5,acompressor=threshold=0.09:ratio=2.6:attack=6:release=90:makeup=1.6', '-ac', '1', R + '/q.wav'], check=True)
-    q, _ = sf.read(R + '/q.wav'); q = q / max(.05, np.abs(q).max()) * .8; j = int(t * 48000); q = q[:len(y) - j]; y[j:j + len(q)] += q; t0 = t + len(q) / 48000 + .04; pire = max(pire, t - a, k - 1.2)
+    q, _ = sf.read(R + '/q.wav'); q = q / max(.05, np.abs(q).max()) * .8; j = int(t * 48000); q = q[:len(y) - j]; y[j:j + len(q)] += q; t0 = t + len(q) / 48000 + .04; pire = max(pire, abs(t - a), k - 1.2)
 sf.write(A + '/vo.wav', y[:int(D * 48000)], 48000)
 for n in ('music', 'sfx'):
     if os.path.exists(f'{F}/audio/{n}.wav'): shutil.copy(f'{F}/audio/{n}.wav', A)

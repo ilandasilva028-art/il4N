@@ -3,13 +3,13 @@
 ✅ yuv420p — yuv420p
 ✅ Durée 10-18 s — 14.00 s
 ✅ Son présent — 
-✅ Loudness -14 LUFS (±1) — -14.0 LUFS
-✅ Crête ≤ -1 dBTP — -3.7 dBTP
+✅ Loudness -14 LUFS (±1) — -14.3 LUFS
+✅ Crête ≤ -1 dBTP — -1.6 dBTP
 ✅ Aucune image noire > 0,15 s — aucune
 ✅ Pas d'image figée > 2,5 s (hors fin) — aucune
 ✅ Rythme : rien de quasi immobile > 1,5 s (hors fin) — aucun
-✅ Voix = texte (erreur ≤ 5 %) — 0 % · entendu : Ce que je ferai pour un restaurant  Un seul style d'écriture  Des prix alignés sans le signe euro  La formule du midi bien en vue  Votre menu 39€  Écrivez carte
+✅ Voix = texte (erreur ≤ 5 %) — 0 % · entendu : Ce que je ferai pour un restaurant.  Un seul style d'écriture.  Des prix alignés sans le signe euro.  La formule du midi, bien en vue.  Votre menu, 39 euros.  É
 ✅ Accroche : voix avant 0,6 s — 0.00 s
-✅ Aucun blanc > 0,9 s dans la voix — plus long 0.80 s à 10.1 s
-✅ Débit ≥ 2,5 mots/s — 2.99 mots/s
+✅ Aucun blanc > 0,9 s dans la voix — plus long 0.74 s à 9.9 s
+✅ Débit ≥ 2,5 mots/s — 3.13 mots/s
 SCORE 14/14

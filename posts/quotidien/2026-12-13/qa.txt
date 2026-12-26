@@ -3,13 +3,13 @@
 ✅ yuv420p — yuv420p
 ✅ Durée 10-18 s — 13.13 s
 ✅ Son présent — 
-✅ Loudness -14 LUFS (±1) — -14.1 LUFS
-✅ Crête ≤ -1 dBTP — -1.7 dBTP
+✅ Loudness -14 LUFS (±1) — -14.3 LUFS
+✅ Crête ≤ -1 dBTP — -1.9 dBTP
 ✅ Aucune image noire > 0,15 s — aucune
 ✅ Pas d'image figée > 2,5 s (hors fin) — aucune
 ✅ Rythme : rien de quasi immobile > 1,5 s (hors fin) — aucun
-✅ Voix = texte (erreur ≤ 5 %) — 0 % · entendu : Votre logo est flou.  Sur vos cartes, ça fait pas pro.  Le même logo, enfin net.  Parfait, même en très grand.  Logo, carte et plaquette, 129 euros.  Écrivez-mo
+✅ Voix = texte (erreur ≤ 5 %) — 3 % · entendu : Votre logo est flou, sur vos cartes ça ne fait pas pro, le même logo enfin net, parfait, même en très grand.  Logo, carte et plaquette 129€.  Écrivez-moi en pri
 ✅ Accroche : voix avant 0,6 s — 0.00 s
-✅ Aucun blanc > 0,9 s dans la voix — plus long 0.62 s à 1.1 s
-✅ Débit ≥ 2,5 mots/s — 3.16 mots/s
+✅ Aucun blanc > 0,9 s dans la voix — plus long 0.66 s à 3.3 s
+✅ Débit ≥ 2,5 mots/s — 3.17 mots/s
 SCORE 14/14
