@@ -93,6 +93,24 @@ Toute la journée, on lui demande « Ça va ? » sans attendre la réponse. Un s
 À qui tu vas demander deux fois ?
 #Shorts #amitié #émotion
 
+## 19 bis · Ça va (version espace, script amélioré)
+**TikTok** : Son sourire est faux. Compte les bouts de scotch. À qui tu demandes deux fois ce soir ? 👇 #amitié #émotion #mentalité #pourtoi
+**Instagram** :
+La première fois, on ment.
+La deuxième, on répond.
+
+Même sur la Lune, tout le monde demande « Ça va ? ».
+Un seul a fait demi-tour. 🧡
+
+Tu penses à qui, là ? Envoie-lui.
+
+#amitié #émotion #bienveillance #animation
+**YouTube, titre** : Ce sourire est faux… regarde le scotch 🎭🌙
+**YouTube, description** :
+Toute la journée, on lui demande « Ça va ? » sans attendre la réponse. Un seul fait demi-tour.
+À qui tu vas demander deux fois ?
+#Shorts #amitié #émotion
+
 ## 04 · La batterie
 **TikTok** : « Et toi, ça va ? » La question qu'on oublie de poser à celui qui dit toujours oui. Écris son prénom 👇 #amitié #émotion #mentalité #pourtoi
 **Instagram** :

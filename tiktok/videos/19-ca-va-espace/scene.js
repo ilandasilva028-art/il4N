@@ -1,6 +1,6 @@
 /* 19 · Ça va, version ESPACE : arrêt de navette sur la Lune, le masque est scotché sur la visière. un masque souriant tenu par du scotch. Tout le monde demande « Ça va ? » sans attendre. Un seul revient. */
 (()=>{const {BLEU,ORANGE,BLANC,seg,S,out,inn,outBack,lerp,rnd,P,mel,ap,mix,clamp}=E,{V,T,mat,maille,semis,scene}=E3,PI=Math.PI,ROUGE='#ff5f57';
-const A8=2.2,A12=4.85,A20=7.35,PASSE=10.55,TOMBE=13.45,SOLT=14.0,FIN=16.45,RM=.118*2*1.15;
+const A8=2.2,A12=4.85,A20=7.35,PASSE=10.55,TOMBE=13.45,SOLT=14.0,FIN=16.8,RM=.118*2*1.15;
 const MATIN={haut:'#0b1d44',bas:'#5a78ae',soleil:'#ffe9cf',int:3.0,dir:[-7,7,8],ciel:'#a9c4ff',sol:'#6a5f86',hemi:.62,contre:'#7fd0ff',ci:1.3,pres:20,loin:95,env:.30,expo:.92,forceN:0},
 MIDI={haut:'#13246a',bas:'#8d92d6',soleil:'#fff3dc',int:3.5,dir:[4,12,8],ciel:'#c3cfff',sol:'#7d7296',hemi:.68,contre:'#bfe0ff',ci:1.0,pres:24,loin:110,env:.32,expo:.90,forceN:0},
 NUIT={haut:'#090620',bas:'#4a2c74',soleil:'#b0a8ff',int:1.5,dir:[-5,10,8],ciel:'#8f86e0',sol:'#3a2850',hemi:.80,contre:'#ff6fb0',ci:2.4,pres:15,loin:70,env:.26,expo:1.05,forceN:0},
@@ -38,8 +38,8 @@ const monde=()=>{const D=ville(),b=ESPACE.perso('#4390f8',{bord:'#2461dc',tissu:
  return{D,b,o,gr,m,pa,obj,pl,ec,fl,d:new T.Object3D()}};
 /* passants : [début, durée, sens, z, objet, question] */
 const PAS=[[2.55,2.1,1,1.15,0,1],[5.1,2.0,-1,1.2,1,1],[7.6,1.7,1,1.3,2,1],[8.35,1.7,-1,-.35,3,1],[9.1,1.6,-1,1.35,0,1]];
-window.FILM={duree:19,fps:30,bpm:78,couverture:.35,ambiance:{racine:52,style:'piano',creux:[PASSE,SOLT-.05]},
-sons:[{t:0,type:'choc',g:.7},{t:.02,type:'tic',g:.9},{t:.08,type:'souffle',g:.4},{t:.75,type:'tic',g:.6},{t:1.15,type:'pose',g:.5},{t:A8,type:'souffle',g:.5},...PAS.flatMap(p=>[0,.3,.6,.9,1.2].map(k=>({t:p[0]+k+.1,type:'pas',g:.4}))),...PAS.map(p=>({t:p[0]+.45,type:'pop',g:.45})),{t:3.65,type:'pop',g:.5},{t:4.15,type:'tic',g:.7},{t:A12,type:'souffle',g:.5},{t:6.15,type:'pop',g:.5},{t:6.55,type:'tic',g:.7},{t:A20,type:'eteint',g:.5},{t:A20+.05,type:'souffle',g:.5},{t:9.75,type:'tic',g:.8},...[10.7,11,11.3,11.6,11.9].map(t=>({t,type:'pas',g:.6})),{t:10.95,type:'pop',g:.5},{t:11.45,type:'pop',g:.4},...[12.5,12.75,13].map(t=>({t,type:'pas',g:.6})),{t:12.95,type:'pop',g:.6},{t:TOMBE-.05,type:'tic',g:.9},{t:SOLT,type:'choc',g:.7},{t:SOLT+.02,type:'tic',g:.9},{t:SOLT+.25,type:'cloche',g:.55},{t:15.05,type:'pop',g:.5},{t:FIN,type:'choc',g:.35},{t:17.5,type:'pop',g:.4}],
+window.FILM={duree:19.8,fps:30,bpm:78,couverture:.35,ambiance:{racine:52,style:'piano',creux:[PASSE,SOLT-.05]},
+sons:[{t:0,type:'choc',g:.7},{t:.02,type:'tic',g:.9},{t:.08,type:'souffle',g:.4},{t:.75,type:'tic',g:.6},{t:1.15,type:'pose',g:.5},{t:A8,type:'souffle',g:.5},...PAS.flatMap(p=>[0,.3,.6,.9,1.2].map(k=>({t:p[0]+k+.1,type:'pas',g:.4}))),...PAS.map(p=>({t:p[0]+.45,type:'pop',g:.45})),{t:3.65,type:'pop',g:.5},{t:4.15,type:'tic',g:.7},{t:A12,type:'souffle',g:.5},{t:6.15,type:'pop',g:.5},{t:6.55,type:'tic',g:.7},{t:A20,type:'eteint',g:.5},{t:A20+.05,type:'souffle',g:.5},{t:9.75,type:'tic',g:.8},...[10.7,11,11.3,11.6,11.9].map(t=>({t,type:'pas',g:.6})),{t:10.95,type:'pop',g:.5},{t:11.45,type:'pop',g:.4},...[12.5,12.75,13].map(t=>({t,type:'pas',g:.6})),{t:12.95,type:'pop',g:.6},{t:TOMBE-.05,type:'tic',g:.9},{t:SOLT,type:'choc',g:.7},{t:SOLT+.02,type:'tic',g:.9},{t:SOLT+.25,type:'cloche',g:.55},{t:15.05,type:'pop',g:.5},{t:FIN,type:'choc',g:.35},{t:17.3,type:'pop',g:.5},{t:18.1,type:'pop',g:.4}],
 dessine(t){if(!O)O=monde();E3.temps(t*2);const{D,b,o,gr,m,pa,obj,pl,ec,fl,d}=O,X=E.X,cam=E3.cam,hook=t<A8;
  const nuit=hook?1:S(seg(t,A20-.2,A20+.25)),doux=S(seg(t,SOLT,SOLT+1.2)),pluie=hook?1:S(seg(t,A20,A20+.4));
  let A=hook?NUIT:t<A12-.2?MATIN:t<A12+.15?E3.AMB(MATIN,MIDI,S(seg(t,A12-.2,A12+.15))):t<A20-.2?MIDI:t<A20+.25?E3.AMB(MIDI,NUIT,nuit):E3.AMB(NUIT,DOUX,doux);
@@ -49,9 +49,9 @@ dessine(t){if(!O)O=monde();E3.temps(t*2);const{D,b,o,gr,m,pa,obj,pl,ec,fl,d}=O,X
  const salut={...P.debout,lean:-.02,head:-.08,m1:[.27,.90+.03*Math.sin(t*16)]};
  if(hook){const pr=S(seg(t,.55,.95));pb={...P.debout,lean:.02+.03*Math.sin(t*2),head:.02};pb=mel(pb,{...pb,m1:[.262,.85],m2:[.0,.42]},pr);yb=-PI/2+.38-.12*seg(t,0,2)}
  else{pb=mel(pb,salut,v(3.55,4.5));pb=mel(pb,{...pb,m1:[.258,.80]},v(6.05,7.0));if(t>7.8&&t<10.3){rg=.55*Math.sin((t-7.6)*2.6);pb=mel(pb,{...pb,m1:[.22,.66]},v(7.9,8.6)+v(9.35,10.0))}
-  if(t>PASSE)pb=mel(pb,{...P.abattu,lean:.10,head:.38},S(seg(t,11.9,12.4)));rg+=lerp(0,-.45,S(seg(t,12.7,13.1)));if(t>TOMBE)pb=mel(pb,{...P.debout,lean:.08,head:.42},S(seg(t,TOMBE,TOMBE+.3)));if(t>14.6)pb=mel(pb,{...P.debout,lean:.02,head:.02},S(seg(t,14.6,15.1)));yb=lerp(yb,-PI/2+.62,S(seg(t,14.5,15.1)));}
+  if(t>PASSE)pb=mel(pb,{...P.abattu,lean:.10,head:.38},S(seg(t,11.9,12.4)));rg+=lerp(0,-.45,S(seg(t,12.7,13.1)));if(t>TOMBE)pb=mel(pb,{...P.debout,lean:.08,head:.42},S(seg(t,TOMBE,TOMBE+.3)));if(t>14.6)pb=mel(pb,{...P.debout,lean:.02,head:.02-.10*S(seg(t,17.6,18.2))},S(seg(t,14.6,15.1)));yb=lerp(yb,-PI/2+.62,S(seg(t,14.5,15.1)));}
  const xb=-.0-.55*S(seg(t,PASSE+1.7,13.2)),cl=(f,g)=>Math.sin(t*f+g)>.985?1:0;
- b.pose(pb,xb,0,.3,yb,{humeur:t>15.4?lerp(-1,-.45,S(seg(t,15.4,16))):-1,regard:rg,clin:t>TOMBE?Math.max(cl(2,1),v(TOMBE,14.45)*.9):0});
+ b.pose(pb,xb,0,.3,yb,{humeur:t>15.4?lerp(lerp(-1,-.45,S(seg(t,15.4,16))),0,S(seg(t,17.6,18.2))):-1,...(t>17.6?{sourire:lerp(-.36,.95,S(seg(t,17.6,18.3)))}:{}),regard:rg,clin:t>TOMBE?Math.max(cl(2,1),v(TOMBE,14.45)*.9):0});
  // ---- masque
  const ev=[0,4.15,6.55,9.75,TOMBE-.05],per=ev.map(e=>t>=e||(hook&&e<.1)?outBack(seg(t,e,e+.22)):0);if(hook){per[1]=per[2]=per[3]=per[4]=0;per[0]=t<.95?1-.0*t:1-S(seg(t,.95,1.15))}else per[0]=1;
  const ordre=[3,0,1,2,4];ordre.forEach((s,i)=>m.sc[s].pele(clamp(per[i],0,1.1),t));
@@ -91,11 +91,11 @@ dessine(t){if(!O)O=monde();E3.temps(t*2);const{D,b,o,gr,m,pa,obj,pl,ec,fl,d}=O,X
  const f0=hook?S(seg(t,A8-.14,A8)):1-S(seg(t,A8,A8+.22));if(f0>0){X.fillStyle=`rgba(255,248,235,${f0*.92})`;X.fillRect(0,0,1080,1920)}
  const g=X.createLinearGradient(0,0,0,580);g.addColorStop(0,'rgba(8,10,24,.62)');g.addColorStop(.65,'rgba(8,10,24,.30)');g.addColorStop(1,'rgba(8,10,24,0)');X.fillStyle=g;X.fillRect(0,0,1080,580);const g2=X.createLinearGradient(0,1430,0,1920);g2.addColorStop(0,'rgba(6,7,14,0)');g2.addColorStop(1,'rgba(6,7,14,.72)');X.fillStyle=g2;X.fillRect(0,1430,1080,490);
  // ---- bulles
- const qb=E3.ecran(b.tete()),B={col:'#cfe3ff'};bul.forEach(([gg,a,z,i])=>{const q=E3.ecran(gg.tete());if(q[0]>-60&&q[0]<1140)E.bulle('Ça va ?',clamp(q[0],130,900),q[1]-12-118*S(clamp((390-Math.abs(q[0]-qb[0]))/150,0,1)),ap(t,a,z),{sz:46})});
+ const qb=E3.ecran(b.tete()),B={col:'#cfe3ff'};bul.forEach(([gg,a,z,i])=>{const q=E3.ecran(gg.tete());if(q[0]>-60&&q[0]<1140)E.bulle(['Ça va ?','Ça va ?','Ça va ? Super !','La forme ?','Bien ou quoi ?'][i],clamp(q[0],[130,130,230,170,200][i],[900,900,820,880,850][i]),q[1]-12-118*S(clamp((390-Math.abs(q[0]-qb[0]))/150,0,1)),ap(t,a,z),{sz:46})});
  if(!hook){E.bulle('Ça va.',qb[0],qb[1]-14,ap(t,3.65,A12-.12),{...B,sz:56});E.bulle('Ça va.',qb[0],qb[1]-14,ap(t,6.15,A20-.12),{...B,sz:56});E.bulle('Ça v…',qb[0],qb[1]-14,ap(t,8.25,9.0),{...B,sz:52});E.bulle('…',qb[0],qb[1]-14,ap(t,9.95,10.6),{...B,sz:56});E.bulle('Ça va.',qb[0],qb[1]-14,ap(t,11.4,12.6),{...B,sz:52});
-  if(ov){const q=E3.ecran(o.tete().add(V(0,t>PASSE?.0:0,0))),hq=E3.ecran(pa.position.clone().add(V(0,1.5,0)));E.bulle('Ça va ?',clamp(q[0],150,900),hq[1]-10,ap(t,10.95,12.0),{sz:50});E.bulle('Non. Vraiment ?',clamp(q[0],300,760),hq[1]-10,ap(t,12.95,13.72),{sz:58});if(t>15)E.bulle('Non… ça va pas.',clamp(qb[0]-60,260,600),E3.ecran(pa.position.clone().add(V(-.5,1.45,0)))[1]-6,ap(t,15.05),{...B,sz:52})}}
+  if(ov){const q=E3.ecran(o.tete().add(V(0,t>PASSE?.0:0,0))),hq=E3.ecran(pa.position.clone().add(V(0,1.5,0)));E.bulle('Ça va ?',clamp(q[0],150,900),hq[1]-10,ap(t,10.95,12.0),{sz:50});E.bulle('Non. Vraiment ?',clamp(q[0],300,760),hq[1]-10,ap(t,12.95,13.72),{sz:58});if(t>15)E.bulle('Non… ça va pas.',clamp(qb[0]-60,260,600),E3.ecran(pa.position.clone().add(V(-.5,1.45,0)))[1]-6,ap(t,15.05,17.15),{...B,sz:52});if(t>17.2)E.bulle('Je reste.',clamp(q[0],300,800),E3.ecran(pa.position.clone().add(V(-.1,1.45,0)))[1]-6,ap(t,17.3),{sz:60,col:'#ffe3c4'})}}
  const Q=(a,c,f)=>E.bloc(t,a,c,f);
- Q(0,A8-.12,k=>{E.texte('Son sourire tient',540,205,108,BLANC,{k});E.texte('avec du scotch.',540,330,124,'#ffd45e',{k})});
+ Q(0,A8-.12,k=>{E.texte('Ce sourire est faux.',540,205,99,BLANC,{k});const j=outBack(seg(t,.95,1.2));if(j>0)E.texte('Regarde le scotch.',540,328,104,'#ffd45e',{k:k*j})});
  [[A8,A12-.2,'8 H','4 BOUTS DE SCOTCH','3 BOUTS DE SCOTCH',4.15],[A12,A20-.2,'MIDI','3 BOUTS DE SCOTCH','2 BOUTS DE SCOTCH',6.55],[A20,PASSE,'20 H','2 BOUTS DE SCOTCH','1 BOUT DE SCOTCH',9.75]].forEach(([a,c,hh,s1,s2,e])=>Q(a+.05,c,k=>{E.texte(hh,540,225,140,'#ffd27d',{k});E.texte(t<e?s1:s2,540,342,54*(1+.18*Math.max(0,Math.sin(PI*seg(t,e,e+.3)))),t<e?BLANC:'#ff8078',{k,poids:700})}));
- Q(FIN,99,k=>E.ligne([['Demande ',BLANC],['deux fois.','#ffc067']],540,225,104,{k}));Q(17.5,99,k=>E.texte('Tu penses à qui, là ?',540,350,66,BLANC,{poids:700,k}));
+ Q(FIN,99,k=>E.ligne([['Demande ',BLANC],['deux fois.','#ffc067']],540,225,104,{k}));Q(18.1,99,k=>E.texte('Tu penses à qui, là ?',540,350,66,BLANC,{poids:700,k}));
  E.signature();E.grain(t)}}})();

@@ -33,6 +33,11 @@ Fin : « C'est l'attente qui pèse. » · Tu repousses quoi ?
 Voix : Son sourire tient avec du scotch. / Huit heures. Il dit : ça va. / Midi. Il dit : ça va. / Vingt heures. Personne n'attend la réponse. [silence, Orange passe, s'arrête, revient : « Non. Vraiment ? », le masque tombe] / Un seul est revenu sur ses pas. / Demande toujours deux fois.
 Fin : « Demande deux fois. » · Tu penses à qui, là ?
 
+**19 bis « Ça va. » version espace** (26/12, « améliore le script ») · Choc : gros plan, masque souriant scotché sur la visière.
+Voix : Ce sourire est faux. Regarde le scotch. / À chaque « ça va », il en perd un bout. / Midi. Encore un mensonge. / Même sur la Lune, personne n'attend la réponse. / Lui aussi, il s'en va. [demi-tour, silence, le masque tombe] / La première fois, on ment. / La deuxième, on répond.
+Bulles : « Ça va ? Super ! », « La forme ? », « Bien ou quoi ? », « Non. Vraiment ? », « Non… ça va pas. », « Je reste. » (Bleu sourit pour de vrai) · Fin : « Demande deux fois. » · Tu penses à qui, là ?
+Ce qui l'améliore : accroche qui donne un ordre (« regarde »), règle du jeu dite à 3 s, faux départ d'Orange, dernière phrase qui explique tout le reste.
+
 **20 « T'y arriveras pas. »** · Choc : une brique le touche.
 Voix : Garde bien cette brique. / T'y arriveras pas. Une brique. / Laisse tomber. Une brique. / Pour qui tu te prends ? Une brique. [silence, il empile] / Ils voulaient l'enterrer. / Ils ont fait l'escalier.
 Fin : « Ils ont fait l'escalier. » · La pire phrase qu'on t'a dite ?
