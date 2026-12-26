@@ -25,3 +25,6 @@ Machine : 4 cœurs, pas de carte graphique. « Essayé » = lancé ici, sur le t
 ## Lancer
 - Voix : `PYTHONPATH=/home/user/vox-libs /home/user/kyutai-env/bin/python docs/voix_voxcpm.py LISTE sortie graine`. Calcul en float32 obligatoire ici.
 - Image : `/home/user/blender-env/bin/python docs/blender_prix.py SORTIE.png 1080 1920 40` (police : Archivo figée en .ttf, voir le début du fichier). Séquence : ajouter le nombre d'images.
+
+## Séquence
+72 images en 720×1280 (14 échantillons) : 29 min pour 3 s de vidéo, agrandies ensuite en 1080×1920. À réserver aux plans forts.
