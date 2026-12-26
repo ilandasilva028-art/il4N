@@ -22,3 +22,6 @@ Corrections issues du test du 18/12 :
 - La production quotidienne vient de la tâche « Vidéo du jour » (branche marketing, `docs/PLAN-VIDEO-QUOTIDIEN.md`) : ne pas créer de post en parallèle. Vidéo d'abord, un post par jour et par réseau.
 - Avant d'écrire un post, lis `reports/marketing-semaine.md` et `obsidian/IL4N-Studio/16-Machine/APPRENTISSAGE.md` pour changer d'angle.
 - Promesse « maquette avant décision » : à faire valider par Ilan avant publication. Visuel du post = capture de maquette marquée « exemple · commerce imaginaire ».
+## Recherche du 26/12 (à appliquer)
+- Facebook classe les Reels sur le temps regardé et la vidéo vue jusqu'au bout, et favorise l'original (pages officielles Meta). Donc : court, texte incrusté lisible sans le son, la réponse à l'accroche seulement à la fin.
+- Mesurer d'abord « regardé jusqu'au bout », pas le nombre de vues.

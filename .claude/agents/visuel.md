@@ -32,3 +32,6 @@ Corrections issues du test du 12/12 :
 Corrections issues du test du 18/12 :
 - Carte de visite : `preferCSSPageSize` + `@page 91mm 61mm`, 2 pages recto/verso, texte dans 8 mm de sécurité ; pdfinfo doit donner 258×173.04 pt. Polices locales dans `modeles/assets/fonts` (Google Fonts bloqué).
 - Regarder le rendu à 200 dpi avant de conclure (un logo ressemblait à un papillon). Coordonnées inconnues = « à compléter ».
+## Recherche du 26/12 (à appliquer)
+- 3 niveaux de lecture, à tester : à 1 m on comprend l'offre, en main on a le détail, au dos ou au QR tout le reste.
+- Menu : prix juste après la description, même taille, pas de colonne de prix alignée ; « Prix en euros » écrit une fois si tu retires le signe €. Le plat à pousser en haut de sa rubrique, encadré. Allergènes : demander la liste au client.

@@ -3,11 +3,10 @@ Mise à jour : 25/12/2026. Remplace les 6 anciens fichiers d'appels (archivés d
 Source : `documents/liste-100-commerces.xlsx` (relevé du 08/12), score de `documents/leads-classes-2026-12-10.xlsx`. **Avant chaque appel, 1 min sur Google Maps : numéro, horaires, toujours pas de site.**
 Pas d'appels les 24, 25, 31/12 et 1er/01. Reprise : **mardi 29/12**.
 
-## Script (4 phrases)
+## Script (3 phrases)
 1. « Bonjour, c'est bien [nom] ? Je m'appelle Ilan, je suis graphiste à Sarrians. »
-2. « Je crée des sites web pour les commerces. »
-3. « J'ai vu que [vous n'avez pas de site listé / votre fiche renvoie vers Facebook]. »
-4. « Je peux vous envoyer un exemple par e-mail, ou passer vous voir 2 minutes ? »
+2. « Je vous appelle parce que j'ai vu que [vous n'avez pas de site listé / votre fiche renvoie vers Facebook]. »
+3. « Je peux vous envoyer un exemple à votre nom par e-mail, ou passer vous voir 2 minutes ? »
 
 - « C'est combien ? » → « Je fais un devis gratuit, sans engagement. Les tarifs sont sur mon site. »
 - « Envoyez un mail » → « Avec plaisir, à quelle adresse ? » (envoyer le jour même)

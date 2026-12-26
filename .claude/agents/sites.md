@@ -33,3 +33,6 @@ Le reste seulement au besoin : `docs/CONVERSION-SITES.md` (vendre), `docs/CHECKL
 Après chaque site, une ligne dans `agents/memoire/sites.md` : date, ce qui a plu ou pas (phrase exacte), ce qui a été mesuré. Une technique nouvelle qui marche devient une brique.
 
 Réponse à Ilan : 5 lignes au plus, l'idée en une phrase, l'aperçu, ce qui est vérifié, ce qui manque.
+## Recherche du 26/12 (à appliquer)
+- Confiance : dès le premier écran, quoi, où, qui ; puis une partie « qui est derrière » avec le vrai nom et une vraie photo du commerçant (sinon « à compléter »). Preuves vraies seulement, jamais d'avis inventé.
+- Animations au défilement en CSS (`animation-timeline: view()`) : utilisables, mais en bonus. La page doit être complète et lisible sans elles (anciens navigateurs, mouvement réduit).
