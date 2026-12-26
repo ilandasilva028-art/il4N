@@ -257,3 +257,9 @@ Relevé Buffer sur les 40 derniers posts (petit échantillon : pistes, pas preuv
 - **B, la contradiction** : « Vous êtes ouvert. Google dit : fermé ! » Le problème est dit en deux secondes.
 
 **Méthode** : `variante.js` choisit le début ; le corps est calé à l'image près, donc seules les 3,6 premières secondes de B sont recalculées. Publier A et B à au moins une semaine d'écart, même jour et même heure, puis comparer la rétention à 3 s et la portée.
+
+### Film du 26/12 : « Vos vœux, déjà oubliés ? » (geste : déplier)
+- `video-quotidien/2026-12-26/film.js` : avalanche de 120 cartes identiques, un souffle, puis une seule carte s'ouvre en livre pop-up. Chaque mot (« boutique », « équipe », « nom ») dresse un étage de papier.
+- Réutilisable : `papier(l, h, dessin)` découpe n'importe quel dessin en feuille épaisse avec ombre ; les titres se déplient lettre par lettre depuis leur pied.
+- Le visuel du téléphone est une vraie photo de la carte 3D, prise au chargement : une seule source, toujours cohérente.
+- Fonds de couleur dessinés en 2D derrière un sol transparent (`ShadowMaterial`) : on change toute la couleur du film sans toucher au décor.

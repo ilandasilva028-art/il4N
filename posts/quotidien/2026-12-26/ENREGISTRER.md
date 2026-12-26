@@ -1,15 +1,16 @@
-# Enregistrer ta voix pour la vidéo du 26/12 (2 minutes)
-Avec ta vraie voix, la vidéo sera plus humaine. En attendant, le clone (version dynamique) fait la voix provisoire.
+# Enregistrer votre voix pour la vidéo du 26/12 (2 minutes)
+Téléphone à 20 cm, pièce calme, debout, énergique. Lisez le texte **2 fois en entier**, 1 seconde entre les phrases.
 
-1. Téléphone, Dictaphone / Mémos vocaux. Pièce calme, téléphone à 20 cm.
-2. **Debout, avec le sourire, énergique**, un peu plus vite que d'habitude.
-3. Lis le texte **2 fois en entier**, 1 seconde entre chaque phrase.
-4. Renvoie-le dans la conversation (ou dépose `voix_ilan.m4a` dans ce dossier).
-
-Texte :
-> Vos vœux ressemblent à tous les autres ?
+> Vos vœux, déjà oubliés ?
 > En janvier, vos clients en reçoivent plein.
-> Une photo, un mot sincère, votre nom.
-> C'est ce qui reste.
+> Montrez votre boutique, votre équipe, votre nom.
+> Ça, on le garde.
 > Je dessine votre visuel pour quinze euros.
 > Vos vœux sont prêts ? Écrivez-moi en privé !
+
+- Première phrase : une vraie question, un peu moqueuse.
+- « votre boutique, votre équipe, votre nom » : la voix monte à chaque mot, chaque mot fait surgir une image.
+- « Ça, on le garde. » : posé, souriant. C'est le moment fort.
+- Dernière phrase : tout droit à la personne.
+
+Envoyez l'enregistrement ici (ou `voix_ilan.m4a` dans ce dossier) : je refais la vidéo avec votre voix.
