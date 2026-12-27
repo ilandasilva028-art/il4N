@@ -1,0 +1,12 @@
+# « La ville » : essai 3D cubique (27/12/2026), EN ATTENTE DU CHOIX D'ILAN
+Source : document collé par Ilan (mécanique « In this town » : règle de ville étrange, héros faible, niveaux, suite). On garde la mécanique, jamais leurs textes, personnages ni miniatures. Pas d'assets ni de nom Roblox.
+- Outil : Blender 5.3.1 en module Python (`/home/user/blender-env`, `pip install bpy==5.3.1`, python 3.13), Cycles sur processeur, 0 €. Rien acheté, aucun code tiers exécuté.
+- `kit.py` : héros cubiques (humeurs, bras, jambes), maisons, monstre en cartons et papiers, ciel, lampes, caméra. `test_image.py sortie.png largeur échantillons`.
+- Temps mesurés pour une image (4 cœurs) : 720 px = 17 s, 1080 px = 88 s. Vidéo de 60 s en 720 px à 12 images/s = 720 images, soit environ 3 h 25 (calcul, pas encore essayé).
+## 5 règles de ville proposées
+1. Ici, un projet abandonné devient un monstre. (recommandée)
+2. Ici, chaque « non » rapporte une pièce.
+3. Ici, ton nom de famille choisit ton métier.
+4. Ici, chaque porte a un niveau.
+5. Ici, on n'a droit qu'à un seul essai.
+Ensuite, dans l'ordre : choix d'Ilan, script, voix, plan des images, aperçu basse qualité, son accord, rendu final.
