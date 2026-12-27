@@ -100,13 +100,13 @@ def image(t):
         k=S(seg(t,T8,13.1));m.racine.location=(.1,6.4,0);m.racine.scale=(1.5*(1+.10*math.sin(min(1,k*1.3)*math.pi))*(1-.93*S(seg(t,12.75,13.1))),)*3;m.racine.rotation_euler=(0,0,math.radians(-3+260*S(seg(t,12.7,13.1))));m.pose((10,10),2,lerp(10,0,k),lerp(16,-10,k),0,lerp(8,50,k))
         B.racine.scale=(1.15*rebond(seg(t,13.05,13.45)),)*3;b=seg(t,13.05,13.2);yeuxL.location=(0,2.6,4);yeuxL.data.energy=lerp(420,2600,S(seg(t,12.5,13.05)))*(1-S(seg(t,13.1,13.6)))+60;yeuxL.data.color=(1,.8,.4);chaud.data.energy=520*b
         for i,(o,p0,ph) in enumerate(m.papiers):e=S(seg(t,T8+.02*i%.4,13.0));o.location=(p0[0]*(1+1.2*e),p0[1]-2.0*e-.5*math.sin(ph)*e,p0[2]+2.6*e*(.5+.5*math.sin(ph*3)));o.rotation_euler=(ph+e*5,ph*2+e*4,0) if e>.02 else o.rotation_euler
-        u=S(seg(t,13.15,13.5));h.racine.location=(-1.25,-.9,0);h.racine.rotation_euler=(0,0,math.radians(196));h.pose((lerp(70,155,u),lerp(-4,155,u)),(5,-5),0,-14,lerp(0,4,u),.25*math.sin(math.pi*seg(t,13.25,13.6)),lerp(5,18,u))
-        cam(L3((1.5,-6.4,1.2),(.9,-7.4,1.5),S(seg(t,T8,T9))),(.1,2.6,3.15),25,(0,3,2.5),7,.03*(1-seg(t,13.1,13.5)),t)
+        u=S(seg(t,13.15,13.5));h.racine.location=(-.95,-.9,0);h.racine.rotation_euler=(0,0,math.radians(196));h.pose((lerp(70,155,u),lerp(-4,155,u)),(5,-5),0,-14,lerp(0,4,u),.25*math.sin(math.pi*seg(t,13.25,13.6)),lerp(5,18,u))
+        cam(L3((1.0,-7.0,1.2),(.8,-7.6,1.5),S(seg(t,T8,T9))),(.1,2.6,3.15),25,(0,3,2.5),7,.03*(1-seg(t,13.1,13.5)),t)
     elif t<T10: # c'était le sien
         k=S(seg(t,T9,T10));chaud.data.energy=520;B.racine.scale=(1.15,)*3;B.racine.location=(2.5,7,0);yeuxL.data.energy=0;h.racine.location=(-.45,-.9,0);h.racine.rotation_euler=(0,0,math.radians(8));h.pose((62,62),(3,-3),0,lerp(16,-2,S(seg(t,15.3,15.7))),0,0,-9);h.visage('emu' if t<15.5 else 'rire',clin,pz=-.03 if t<15.3 else 0)
         main.rotation_euler=(math.radians(-6),0,0);cam(L3((.5,-5.9,1.5),(.3,-4.9,1.6),k),(.1,0,2.25),27,(-.4,-1.7,1.5),7)
     else:      # et il en reste plein
-        k=S(seg(t,T10,20.0));chaud.data.energy=520;B.racine.scale=(1.15,)*3;yeuxL.data.energy=0;face.data.energy=lerp(520,170,S(seg(t,17,18.5)));soleil.data.energy=lerp(2.6,.7,S(seg(t,17,18.5)))
+        k=S(seg(t,T10,21.2));Y[4][0].scale=tuple(x*(1+.45*S(seg(t,18.9,20.7))) for x in Y[4][0].scale);chaud.data.energy=520;B.racine.scale=(1.15,)*3;yeuxL.data.energy=0;face.data.energy=lerp(520,170,S(seg(t,17,18.5)));soleil.data.energy=lerp(2.6,.7,S(seg(t,17,18.5)))
         u=S(seg(t,18.0,18.4));h.racine.rotation_euler=(0,0,math.radians(lerp(14,150,u)));h.pose((-5,6),(5,-5),lerp(0,18,S(seg(t,17.4,17.7)))*(1-u)+lerp(0,-22,S(seg(t,19,19.4))),lerp(0,-16,u));h.visage('rire' if t<17.3 else 'peur' if t<18.2 else 'decide',clin)
         cam(L3((.35,-5.6,1.7),(.2,-10.4,2.3),k),L3((0,1,2.6),(0,5,5.4),k),25,(0,0,2),8)
     if t<T10:soleil.data.energy=2.6
