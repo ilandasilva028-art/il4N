@@ -14,3 +14,6 @@
 
 ## Chaîne de qualité (26/12)
 Créateur → `juge` (contexte neuf) → 2 reprises au plus → Ilan. La direction enchaîne ; les agents ne se jugent pas seuls. Noter les mots d'Ilan dans `agents/EPREUVES.md`.
+
+## Coachs (installés le 28/12, tiers)
+Agents `perso-hormozi`, `perso-clouet`, `perso-mickawu`, `perso-ralston`, `perso-kallaway` (lecture seule) ; textes dans `coachs/` (MIT, github.com/hippovlt/bibliotheque-de-personnalite, commit b2df86c). Avis d'inspiration, chiffres non vérifiés, aucun lien avec ces personnes.
