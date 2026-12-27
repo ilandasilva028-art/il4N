@@ -6,3 +6,5 @@ voix/full/
 voix/fix/
 node_modules
 __pycache__/
+
+tiktok/videos/*/3d/

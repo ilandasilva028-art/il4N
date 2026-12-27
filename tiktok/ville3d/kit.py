@@ -32,25 +32,42 @@ def prisme(p,l,prof,h,c,parent=None,rot=(0,0,0)):
     o=bpy.data.objects.new('t',me);bpy.context.collection.objects.link(o);o.location=p;o.rotation_euler=rot;me.materials.append(mat(c))
     if parent:o.parent=parent
     return o
+class Rig:pass
 def heros(p,cap=0,ech=1,peau='#c98a5e',haut='#e8762c',bas='#2c3350',chev='#2a1a14',humeur='decide',bras=(0,0),jambes=(0,0),echarpe='#ffd23f',regard=0,baisse=0):
-    """Regarde vers -Y. bras/jambes = angles en degrés (avant positif)."""
-    r=vide(p,(0,0,math.radians(cap)),ech=ech);g=math.radians
-    for s,a in((-1,jambes[0]),(1,jambes[1])):
-        h=vide((s*.21,0,.78),(-g(a),0,0),r);boite((0,0,-.33),(.37,.4,.68),bas,h);boite((0,-.07,-.69),(.4,.56,.2),'#f4f0e8',h);boite((0,-.07,-.77),(.42,.58,.06),'#17131d',h)
-    boite((0,0,1.18),(.88,.5,.86),haut,r,bis=.08);boite((0,-.262,1.02),(.5,.04,.24),haut,r,bis=.02);boite((0,0,.8),(.9,.52,.1),bas,r)
-    for s,a in((-1,bras[0]),(1,bras[1])):
-        h=vide((s*.58,0,1.5),(-g(a),g(-s*5),0),r);boite((0,0,-.28),(.3,.36,.62),haut,h,bis=.07);boite((0,0,-.66),(.27,.32,.2),peau,h,bis=.06)
-    if echarpe:boite((0,0,1.64),(.74,.62,.17),echarpe,r,bis=.06);boite((.22,-.32,1.4),(.2,.07,.44),echarpe,r,(g(-6),0,g(4)),.03)
-    t=vide((0,0,1.68),(g(baisse),0,g(regard)),r);boite((0,0,.5),(1.02,.96,.94),peau,t,bis=.1)
+    """Regarde vers -Y. Rend un Rig : r.pose(bras,jambes,regard,baisse,lean,saut) et r.visage(humeur,clin) à chaque image."""
+    R=Rig();r=R.racine=vide(p,(0,0,math.radians(cap)),ech=ech);g=math.radians;R.ech=ech
+    c=R.corps=vide((0,0,.78),parent=r);R.j=[];R.b=[]
+    for s in(-1,1):
+        h=vide((s*.21,0,.78),parent=r);R.j.append(h);boite((0,0,-.33),(.37,.4,.68),bas,h);boite((0,-.07,-.69),(.4,.56,.2),'#f4f0e8',h);boite((0,-.07,-.77),(.42,.58,.06),'#17131d',h)
+    boite((0,0,.40),(.88,.5,.86),haut,c,bis=.08);boite((0,-.262,.24),(.5,.04,.24),haut,c,bis=.02);boite((0,0,.02),(.9,.52,.1),bas,c)
+    for s in(-1,1):
+        h=vide((s*.58,0,.72),(0,g(-s*5),0),c);R.b.append(h);boite((0,0,-.28),(.3,.36,.62),haut,h,bis=.07);boite((0,0,-.66),(.27,.32,.2),peau,h,bis=.06)
+    if echarpe:boite((0,0,.86),(.74,.62,.17),echarpe,c,bis=.06);boite((.22,-.32,.62),(.2,.07,.44),echarpe,c,(g(-6),0,g(4)),.03)
+    t=R.tete=vide((0,0,.90),parent=c);boite((0,0,.5),(1.02,.96,.94),peau,t,bis=.1)
     boite((0,.05,1.0),(1.1,1.02,.24),chev,t,bis=.08);boite((0,.44,.66),(1.1,.24,.7),chev,t,bis=.08)
     for x,z,w,a in((-.36,.86,.3,8),(-.06,.84,.34,-5),(.3,.87,.36,10)):boite((x,-.49,z),(w,.14,.2),chev,t,(0,g(a),0),.05)
+    R.yeux=[];R.pup=[];R.sour=[]
     for s in(-1,1):
-        boite((s*.23,-.485,.45),(.2,.03,.27),'#fffdf8',t,bis=.02,rug=.3);boite((s*.21,-.503,.43),(.12,.03,.19),'#17131d',t,bis=.02,rug=.2);boite((s*.21+.03,-.522,.49),(.045,.01,.055),'#ffffff',t,bis=0,emi=1)
-        a={'decide':-16,'peur':18,'neutre':0,'rire':8}[humeur];boite((s*.23,-.5,.66),(.26,.05,.065),chev,t,(0,g(s*a),0),.015)
-    if humeur=='rire':boite((0,-.485,.19),(.34,.03,.15),'#4a1a1e',t,bis=.02);boite((0,-.5,.24),(.3,.02,.045),'#ffffff',t,bis=.005)
-    elif humeur=='peur':boite((0,-.485,.18),(.15,.03,.15),'#4a1a1e',t,bis=.02)
-    else:boite((.03,-.487,.2),(.26,.03,.05),'#5b2a22',t,(0,g(-6),0),.01)
-    return r
+        e=vide((s*.23,-.485,.45),parent=t);R.yeux.append(e);boite((0,0,0),(.2,.03,.27),'#fffdf8',e,bis=.02,rug=.3)
+        q=vide((-s*.02,-.018,-.02),parent=e);R.pup.append((q,-s*.02));boite((0,0,0),(.12,.03,.19),'#17131d',q,bis=.02,rug=.2);boite((.03,-.019,.06),(.045,.01,.055),'#ffffff',q,bis=0,emi=1)
+        R.sour.append((boite((s*.23,-.5,.66),(.26,.05,.065),chev,t,bis=.015),s))
+    R.bouche={'rire':[boite((0,-.485,.19),(.34,.03,.15),'#4a1a1e',t,bis=.02),boite((0,-.5,.24),(.3,.02,.045),'#ffffff',t,bis=.005)],
+      'peur':[boite((0,-.485,.18),(.17,.03,.17),'#4a1a1e',t,bis=.02)],'decide':[boite((.03,-.487,.2),(.26,.03,.05),'#5b2a22',t,(0,g(-6),0),.01)]}
+    def pose(bras=(0,0),jambes=(0,0),regard=0,baisse=0,lean=0,saut=0,ecart=5):
+        c.rotation_euler=(g(lean),0,0);r.location.z=saut
+        for h,a,s in zip(R.b,bras,(-1,1)):h.rotation_euler=(-g(a),g(-s*ecart),0)
+        for h,a in zip(R.j,jambes):h.rotation_euler=(-g(a),0,0)
+        t.rotation_euler=(g(baisse),0,g(regard))
+    def visage(h='decide',clin=0,px=0,pz=0):
+        for k,v in R.bouche.items():
+            for o in v:o.hide_render=k!={'neutre':'decide','emu':'decide'}.get(h,h)
+        a={'decide':-16,'peur':18,'neutre':0,'rire':8,'emu':14}[h]
+        for o,s in R.sour:o.rotation_euler=(0,g(s*a),0);o.location.z=.66+(.05 if h in('peur','emu','rire') else 0)
+        for e in R.yeux:e.scale=(1,1,.12 if clin else 1)
+        for q,x in R.pup:q.location.x=x+px;q.location.z=-.02+pz
+    R.pose=pose;R.visage=visage;pose(bras,jambes,regard,baisse);visage(humeur);return R
+def court(R,t,v=2.6,ph=0):  # course paniquée
+    a=math.sin(2*math.pi*(v*t+ph));R.pose((150+12*a,150-12*a),(52*a,-52*a),8*a,-4,-10,abs(math.cos(2*math.pi*(v*t+ph)))*.16*R.ech,12);R.visage('peur')
 def maison(p,l,prof,h,mur,toit,cap=0,lum='#ffb84d',graine=0):
     R=random.Random(graine);r=vide(p,(0,0,math.radians(cap)));boite((0,0,h/2),(l,prof,h),mur,r,bis=.05);boite((0,0,.2),(l+.16,prof+.16,.4),'#5a5566',r)
     b='#4a3022';y=-prof/2
@@ -73,18 +90,33 @@ def maison(p,l,prof,h,mur,toit,cap=0,lum='#ffb84d',graine=0):
     boite((l*.25,prof*.1,h+H*.75),(.55,.55,1.3),'#6a5a62',r);boite((l*.25,prof*.1,h+H*.75+.7),(.7,.7,.14),'#4a4050',r)
     return r
 def monstre(p,cap=0,ech=1,c='#3a2f5c',c2='#57468a',oeil='#ffcf3a'):
-    """Le « Projet abandonné » : fait de cartons, planches et papiers, ouvrage jamais fini."""
-    R=random.Random(4);r=vide(p,(0,0,math.radians(cap)),ech=ech);g=math.radians
-    boite((0,0,2.2),(3,2,2.6),c,r,(g(-6),0,0),.2);boite((0,-.2,3.5),(3.7,2.2,1.3),c,r,(g(-6),0,0),.25)
+    """Le « Projet abandonné » : cartons, plans et papiers, jamais fini. Rig : m.pose(bras,gueule,penche,tete)"""
+    M=Rig();A=random.Random(4);g=math.radians;r=M.racine=vide(p,(0,0,g(cap)),ech=ech);co=M.corps=vide((0,0,.9),parent=r);M.papiers=[];M.b=[]
+    boite((0,0,1.3),(3,2,2.6),c,co,(g(-6),0,0),.2);boite((0,-.2,2.6),(3.7,2.2,1.3),c,co,(g(-6),0,0),.25)
     for s in(-1,1):
-        boite((s*.85,0,.55),(1,1.3,1.1),c,r,bis=.15);boite((s*2.1,-.3,2.9),(1,1.1,1.9),c2,r,(g(-12),g(-s*14),0),.18);boite((s*2.35,-.8,1.3),(1.2,1.3,1.7),c,r,(g(-20),0,0),.2)
-        for k in(-1,0,1):boite((s*2.35+k*.38,-1.4,.5),(.28,.55,.34),'#efe6d2',r,(g(20),0,0),.05)
-        boite((s*.85,-1.62,4.75),(.62,.1,.42),oeil,r,(0,g(s*16),0),.04,emi=9);boite((s*1.1,.0,5.9),(.32,.32,1.1),'#efe6d2',r,(0,g(s*24),0),.08)
-    boite((0,-.55,4.6),(2.7,2,1.7),c2,r,bis=.2);boite((0,-1.55,4.02),(1.9,.16,.46),'#150c22',r,bis=.03)
-    for k in range(6):boite((-.75+k*.3,-1.64,4.16-(k%2)*.2),(.19,.12,.24),'#efe6d2',r,bis=.03)
-    for k in range(26):  # plans, papiers et planches collés : ce projet n'a jamais été fini
-        x,z=R.uniform(-1.7,1.7),R.uniform(1.4,3.9);boite((x,-1.12-(.25 if z>2.9 else 0),z),(R.uniform(.35,.7),.05,R.uniform(.3,.6)),R.choice(['#f4f0e8','#e9dcc0','#b98a58','#8fb7d9']),r,(g(R.uniform(-8,8)),g(R.uniform(-35,35)),0),.01)
-    return r
+        boite((s*.85,0,.55),(1,1.3,1.1),c,r,bis=.15)
+        h=vide((s*2.0,-.3,2.9),parent=co);M.b.append(h);boite((s*.15,0,-.8),(1,1.1,1.9),c2,h,(0,g(-s*8),0),.18);boite((s*.35,-.25,-2.3),(1.2,1.3,1.7),c,h,(g(-14),0,0),.2)
+        for k in(-1,0,1):boite((s*.35+k*.38,-.75,-3.15),(.28,.55,.34),'#efe6d2',h,(g(20),0,0),.05)
+    t=M.tete=vide((0,-.95,3.55),parent=co);boite((0,-.1,.72),(2.7,2,1.2),c2,t,bis=.2)
+    for s in(-1,1):boite((s*.85,-1.12,.85),(.62,.1,.42),oeil,t,(0,g(s*16),0),.04,emi=9);boite((s*1.1,.45,1.75),(.32,.32,.9),'#efe6d2',t,(0,g(s*24),0),.08)
+    m=M.gueule=vide((0,.6,.2),parent=t);boite((0,-.75,-.22),(2.5,1.8,.34),c2,m,bis=.1);boite((0,-.7,-.02),(2.1,1.5,.08),'#5b1f3a',m,bis=.02);fond=boite((0,.05,-.5),(2.2,.9,1.1),'#150c22',t,bis=0)
+    for k in range(6):boite((-.9+k*.36,-1.06,.08),(.2,.14,.3),'#efe6d2',t,bis=.03)
+    for k in range(5):boite((-.72+k*.36,-1.58,.08),(.18,.14,.26),'#efe6d2',m,bis=.03)
+    for k in range(30):
+        x,z=A.uniform(-1.6,1.6),A.uniform(.3,3.0);o=boite((x,-1.1-(.24 if z>2 else 0)-k*.004,z),(A.uniform(.35,.75),.04,A.uniform(.3,.6)),A.choice(['#f4f0e8','#e9dcc0','#b98a58','#8fb7d9']),co,(g(A.uniform(-8,8)),g(A.uniform(-35,35)),0),.01);M.papiers.append((o,o.location.copy(),A.uniform(0,6)))
+    def pose(bras=(0,0),gueule=0,penche=0,tete=0,cote=0,ecart=0):
+        co.rotation_euler=(g(penche),0,0);t.rotation_euler=(g(tete),0,g(cote));m.rotation_euler=(g(gueule),0,0);k=max(.05,min(1,gueule/34));fond.scale=(1,1,k);fond.location.z=.08-.55*k
+        for h,a,s in zip(M.b,bras,(-1,1)):h.rotation_euler=(-g(a),g(-s*ecart),0)
+    M.pose=pose;pose();return M
+def boutique(p,cap=0,ech=1,police=None):
+    B=Rig();r=B.racine=vide(p,(0,0,math.radians(cap)),ech=ech);g=math.radians
+    boite((0,.9,1.7),(4,1.8,3.4),'#f0e2c4',r,bis=.06);boite((0,0,.5),(3.6,.6,1),'#b8743c',r);boite((0,-.05,1.04),(3.8,.8,.1),'#6b3f26',r)
+    boite((0,-.02,1.85),(3.3,.1,1.5),'#ffc978',r,bis=0,emi=2.6)
+    for k in range(9):boite((-1.45+k*.36,-.2,1.24),(.2,.2,.3+.12*(k%3)),['#e8762c','#ffd23f','#5a6fb0','#3f7d58'][k%4],r,bis=.03)
+    for k in range(8):boite((-1.75+k*.5,-.55,2.78),(.5,1.2,.1),['#e8762c','#fffdf8'][k%2],r,(g(24),0,0),.03);boite((-1.75+k*.5,-1.1,2.42),(.5,.06,.26),['#e8762c','#fffdf8'][k%2],r,bis=.02)
+    boite((0,-.1,3.75),(3.2,.2,.95),'#17131d',r,bis=.05);texte3d('OUVERT',(0,-.23,3.74),'#ffd23f',.72,r,emi=5,police=police)
+    for s in(-1,1):boite((s*1.95,-.1,1.7),(.16,.3,3.4),'#6b3f26',r)
+    return B
 def texte3d(t,p,c,taille,parent=None,rot=(90,0,0),emi=2,police=None,gras=.012):
     cu=bpy.data.curves.new('t','FONT');cu.body=t;cu.size=taille;cu.align_x='CENTER';cu.align_y='CENTER';cu.extrude=.03;cu.offset=gras
     if police:cu.font=bpy.data.fonts.load(police)
@@ -107,8 +139,8 @@ def camera(p,vers,foc=35,flou=None,f=2.8):
     c=bpy.data.cameras.new('c');c.lens=foc;o=bpy.data.objects.new('c',c);bpy.context.collection.objects.link(o);o.location=p;o.rotation_euler=(Vector(vers)-Vector(p)).to_track_quat('-Z','Y').to_euler();bpy.context.scene.camera=o
     if flou:c.dof.use_dof=True;c.dof.focus_distance=(Vector(flou)-Vector(p)).length;c.dof.aperture_fstop=f
     return o
-def rendu(sortie,larg=540,ech=48):
-    s=bpy.context.scene;s.render.engine='CYCLES';s.cycles.samples=ech;s.cycles.use_denoising=True;s.cycles.max_bounces=5;s.cycles.use_adaptive_sampling=True;s.cycles.adaptive_threshold=.04
+def rendu(sortie,larg=540,ech=48,seuil=.04):
+    s=bpy.context.scene;s.render.engine='CYCLES';s.cycles.samples=ech;s.cycles.use_denoising=True;s.cycles.max_bounces=5;s.cycles.use_adaptive_sampling=True;s.cycles.adaptive_threshold=seuil
     s.render.use_persistent_data=True;s.render.resolution_x=larg;s.render.resolution_y=larg*16//9;s.view_settings.view_transform='AgX'
     try:s.view_settings.look='AgX - Medium High Contrast'
     except Exception as e:print(e)

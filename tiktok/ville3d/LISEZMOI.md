@@ -1,4 +1,4 @@
-# « La ville » : essai 3D cubique (27/12/2026), EN ATTENTE DU CHOIX D'ILAN
+# « La ville » : essai 3D cubique (27/12/2026), règle 1 choisie par Ilan
 Source : document collé par Ilan (mécanique « In this town » : règle de ville étrange, héros faible, niveaux, suite). On garde la mécanique, jamais leurs textes, personnages ni miniatures. Pas d'assets ni de nom Roblox.
 - Outil : Blender 5.3.1 en module Python (`/home/user/blender-env`, `pip install bpy==5.3.1`, python 3.13), Cycles sur processeur, 0 €. Rien acheté, aucun code tiers exécuté.
 - `kit.py` : héros cubiques (humeurs, bras, jambes), maisons, monstre en cartons et papiers, ciel, lampes, caméra. `test_image.py sortie.png largeur échantillons`.
@@ -10,3 +10,6 @@ Source : document collé par Ilan (mécanique « In this town » : règle de vil
 4. Ici, chaque porte a un niveau.
 5. Ici, on n'a droit qu'à un seul essai.
 Ensuite, dans l'ordre : choix d'Ilan, script, voix, plan des images, aperçu basse qualité, son accord, rendu final.
+
+**Décision d'Ilan (27/12) : vidéos de 20 secondes jusqu'aux 10 000 abonnés, et la règle 1 d'abord.** Épisode 1 = `videos/30-le-monstre/` : `film3d.py` (scènes Blender) puis `scene.js` (textes, niveau, sons) et `rendre.cjs`.
+Ne jamais lancer la voix et le rendu Blender en même temps : chacun devient 10 fois plus lent.

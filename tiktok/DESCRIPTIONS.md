@@ -93,6 +93,24 @@ Toute la journée, on lui demande « Ça va ? » sans attendre la réponse. Un s
 À qui tu vas demander deux fois ?
 #Shorts #amitié #émotion
 
+## 30 · Le monstre (série 3D « La ville »)
+**TikTok** : Dans cette ville, un projet abandonné devient un monstre. Le tien, il s'appelle comment ? 👇 #motivation #entrepreneur #histoire #pourtoi
+**Instagram** :
+Ici, un projet abandonné devient un monstre.
+
+Tout le monde court.
+Lui s'approche. Il manque une seule page. 📄
+
+Regarde bien la photo sur la feuille. 🧡
+Et ton monstre à toi, il s'appelle comment ?
+
+#motivation #entrepreneur #animation3d #nelacherien
+**YouTube, titre** : Ici, un projet abandonné devient un monstre 👾
+**YouTube, description** :
+Il est niveau 1. Tout le monde fuit, lui reste. Il manquait une page pour finir.
+Dis en commentaire le projet que tu as laissé tomber.
+#Shorts #motivation #animation
+
 ## 20 · J'ouvre bientôt
 **TikTok** : Il a tout préparé. Sauf l'essentiel. Toi, tu attends quoi pour ouvrir ? 👇 #entrepreneur #motivation #business #pourtoi
 **Instagram** :
