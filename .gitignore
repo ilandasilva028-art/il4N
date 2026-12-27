@@ -19,3 +19,6 @@ video-quotidien/*/seq/
 video-quotidien/cosmos-*/audio/music.wav
 video-quotidien/cosmos-*/audio/sfx.wav
 video-quotidien/cosmos-*/audio/mix.wav
+
+# images Blender du 27/12 : se refont avec docs/blender_reveillon.py
+video-quotidien/2026-12-27/img/
