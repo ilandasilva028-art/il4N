@@ -14,7 +14,7 @@
  window.image=async(t,ty)=>{await charge(t);X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;X.imageSmoothingQuality='high';X.drawImage(im,0,0,1080,1920);
   const g=X.createLinearGradient(0,0,0,640);g.addColorStop(0,'rgba(10,10,28,.5)');g.addColorStop(.65,'rgba(10,10,28,.24)');g.addColorStop(1,'rgba(10,10,28,0)');X.fillStyle=g;X.fillRect(0,0,1080,640);
   if(t<3){if(t<1.5){gros('Ici, un projet',540,235,104,B);gros('abandonné',540,360,116,OR2)}else{gros('devient un',540,1190,88,B);gros('MONSTRE',540,1325,186,OR2,t<MONSTRE?0.001:1+.35*(1-S(seg(t,MONSTRE,MONSTRE+.16))))}}
-  else sous(t,t>6.6&&t<8?1400:300,98);
+  else sous(t,t>6.6&&t<8?1400:300,t>16.8?80:98);
   if(t>=5.3&&t<6.65)niv(1,540,735,pop(t,5.35));
   if(t>=12.2&&t<14.55)niv(1+Math.floor(9*seg(t,13.3,14.02)),window.NX||210,window.NY||840,1+.12*Math.sin(Math.PI*seg(t,13.95,14.2)));
   const f=Math.max(0,1-Math.abs(t-13.07)*5);if(f>0){X.fillStyle=`rgba(255,238,200,${.9*f})`;X.fillRect(0,0,1080,1920)}
