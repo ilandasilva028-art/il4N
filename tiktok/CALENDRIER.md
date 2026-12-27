@@ -6,6 +6,7 @@ Scripts complets : `SCRIPTS.md`. Depuis le 27/12, niche « Le premier » : LANCE
 | 25/12 | 16 0 sur 3 (B) | envoyée le 25/12 | 17 « Il arrive. » (A) | envoyée le 25/12 |
 | 26/12 | 18 « Demain. » (B) | version 3D, envoyée le 26/12 | 19 « Ça va. » (A) | 3D puis version espace, envoyées le 26/12 |
 | 27/12 | 20 « J'ouvre bientôt. » (LANCE-TOI) | **envoyée le 26/12** | 21 La porte (LE PREMIER) | **envoyée le 26/12** |
+| 27/12 (bonus) | 30 Le monstre (série 3D « La ville ») | envoyée à Ilan, à publier quand il veut | | |
 | 28/12 | 22 À un mètre (LÂCHE PAS) | à faire | 23 « Tu te prends pour qui ? » (LANCE-TOI) | à faire |
 | 29/12 | 24 Zéro vue (LÂCHE PAS) | à faire | 25 Le frigo (LE PREMIER) | à faire |
 | 30/12 | 26 Le plan B (LÂCHE PAS) | à faire | 27 Lundi (LANCE-TOI) | à faire |

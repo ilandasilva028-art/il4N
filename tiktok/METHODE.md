@@ -24,7 +24,7 @@ Tout est calculé par le code : 0 €, aucune image, musique originale.
 Ce sont des corrélations, pas des preuves : on teste, on mesure.
 
 ## Règles d'une vidéo
-1. **13 à 25 s** (viser 20), avec voix off, compréhensible sans le son. Action dès l'image 0, titre lisible tout de suite.
+1. **20 s environ jusqu'aux 10 000 abonnés** (décision d'Ilan, 27/12), avec voix off, compréhensible sans le son. Action dès l'image 0, titre lisible tout de suite.
 2. **Une seule métaphore physique** (feu, sac, batterie, escalier), sur un sujet qui touche tout le monde : effort, amitié, famille, amour, regard des autres, temps.
 3. Un compteur qui avance (date, heure, %, distance) : il donne envie d'attendre la fin.
 4. Retournement ou réconfort vers 70 %, puis phrase de fin ≤ 8 mots et **une** question facile (« Bleu ou orange ? », « Écris son prénom »).

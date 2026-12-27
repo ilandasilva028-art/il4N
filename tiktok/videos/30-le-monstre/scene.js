@@ -8,13 +8,13 @@
  const niv=(n,x,y,k)=>{if(k<=0)return;X.save();X.translate(x,y);X.scale(k,k);X.font='900 50px Inter';X.letterSpacing='0px';X.textAlign='center';X.textBaseline='middle';const w=X.measureText('NIV. '+n).width+56;X.beginPath();X.roundRect(-w/2,-42,w,84,20);X.fillStyle='#111018';X.fill();X.lineWidth=6;X.strokeStyle=OR2;X.stroke();X.fillStyle=OR2;X.fillText('NIV. '+n,0,3);X.restore()};
  const pop=(t,a)=>t<a?0:outBack(seg(t,a,a+.25)),MONSTRE=(window.MOTS?.[0]?.mots.at(-1).a)??2.1;
  const pas=[];for(let i=0;i<9;i++)pas.push({t:.1+i*.17,type:'pas',g:.9});for(let i=0;i<14;i++)pas.push({t:3.02+i*.13,type:'pas',g:.9});
- window.FILM={duree:20.8,fps:30,bpm:112,couverture:2.55,ambiance:{racine:49,drop:3.0,calme:[[6.65,13.05]]},sons:[...pas,{t:0,type:'choc',g:.9},{t:.05,type:'souffle',g:.7},{t:.75,type:'choc',g:.5},{t:MONSTRE,type:'choc',g:.95},{t:3,type:'choc',g:.45},{t:3.9,type:'choc',g:.45},{t:4.85,type:'souffle',g:.6},{t:5.35,type:'pop',g:.7},{t:6.65,type:'choc',g:.6},{t:8.4,type:'souffle',g:.4},{t:9.42,type:'tic',g:.9},
+ window.FILM={duree:20.8,fps:30,bpm:112,couverture:2.55,ambiance:{racine:49,drop:3.0,calme:[[6.65,13.05]]},sons:[...pas,{t:0,type:'choc',g:.35},{t:.05,type:'souffle',g:.25},{t:.75,type:'choc',g:.5},{t:MONSTRE,type:'choc',g:.95},{t:3,type:'choc',g:.45},{t:3.9,type:'choc',g:.45},{t:4.85,type:'souffle',g:.6},{t:5.35,type:'pop',g:.7},{t:6.65,type:'choc',g:.6},{t:8.4,type:'souffle',g:.4},{t:9.42,type:'tic',g:.9},
   {t:11,type:'pose',g:.9},...[0,1,2,3].map(i=>({t:11.12+i*.21,type:'tic',g:.8})),{t:11.92,type:'cloche',g:.7},{t:12.2,type:'souffle',g:.8},{t:12.6,type:'souffle',g:.8},{t:13.05,type:'choc',g:.9},{t:13.1,type:'cloche',g:.8},...[...Array(9)].map((_,i)=>({t:13.3+i*.08,type:'pop',g:.4})),{t:14.55,type:'souffle',g:.4},...[...Array(11)].map((_,i)=>({t:17+i*.17,type:'pose',g:.45+i*.04})),{t:18,type:'choc',g:.7}]};
  const pret0=window.pret;window.pret=(async()=>{await pret0;await charge(0)})();
  window.image=async(t,ty)=>{await charge(t);X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;X.imageSmoothingQuality='high';X.drawImage(im,0,0,1080,1920);
   const g=X.createLinearGradient(0,0,0,640);g.addColorStop(0,'rgba(10,10,28,.5)');g.addColorStop(.65,'rgba(10,10,28,.24)');g.addColorStop(1,'rgba(10,10,28,0)');X.fillStyle=g;X.fillRect(0,0,1080,640);
   if(t<3){if(t<1.5){gros('Ici, un projet',540,235,104,B);gros('abandonné',540,360,116,OR2)}else{gros('devient un',540,1190,88,B);gros('MONSTRE',540,1325,186,OR2,t<MONSTRE?0.001:1+.35*(1-S(seg(t,MONSTRE,MONSTRE+.16))))}}
-  else sous(t,t>6.6&&t<8?1400:300,t>16.8?80:98);
+  else sous(t,t>4.9&&t<8?1400:300,t>16.8?80:98);
   if(t>=5.3&&t<6.65)niv(1,540,735,pop(t,5.35));
   if(t>=12.2&&t<14.55)niv(1+Math.floor(9*seg(t,13.3,14.02)),window.NX||210,window.NY||840,1+.12*Math.sin(Math.PI*seg(t,13.95,14.2)));
   const f=Math.max(0,1-Math.abs(t-13.07)*5);if(f>0){X.fillStyle=`rgba(255,238,200,${.9*f})`;X.fillRect(0,0,1080,1920)}
