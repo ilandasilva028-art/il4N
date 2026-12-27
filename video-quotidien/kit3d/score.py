@@ -486,7 +486,7 @@ elif ST == 'garcin':   # acoustique tranquille : guitare pincée, piano, cordes 
     for t in (T[3] + .22, T[3] + .54, po, T[5] + .25, T[5] + .41, T[6] + .25): pose(t, .6)
     [grain(T[6] + .3 + .035 * i, .035, (1500, 6500), .2, -.5 + .1 * i) for i in range(10)]; put(w, cl(1319, 1.8), T[7] + .3, .14); boum(T[8] - .05, .5); put(w, cl(1568, 1.6), T[8] + .1, .16); pop(T[9], 520, .25)
 elif ST == 'cosmos':   # série « espace » : nappe profonde, pulsation grave, arpège de verre, cuivres graves aux grands moments ; les temps forts viennent de temps.json {but, frappes, balais, fin, touches}
-    C = json.load(open(R + '/temps.json')); I = C['but']; P = 60 / C.get('bpm', 108); FI = C['fin']; CH = [('D2', ('A3', 'D4', 'F4', 'E5')), ('A#1', ('A#3', 'D4', 'F4', 'C5')), ('F2', ('A3', 'C4', 'F4', 'G4')), ('C2', ('G3', 'C4', 'E4', 'D5'))]; AR = [0, 2, 3, 1, 2, 0, 3, 2]
+    C = json.load(open(R + '/temps.json')); I = C['but']; P = 60 / C.get('bpm', 108); FI = C['fin']; CH = [('D2', ('A3', 'D4', 'F4', 'E5')), ('A#1', ('A#3', 'D4', 'F4', 'C5')), ('F2', ('A3', 'C4', 'F4', 'G4')), ('C2', ('G3', 'C4', 'E4', 'D5'))]; CH = [(q_[0], tuple(q_[1])) for q_ in C['accords']] if 'accords' in C else CH; AR = C.get('arpege', [0, 2, 3, 1, 2, 0, 3, 2])
     def cuivre(f, s): q = tt(s); y = sum(np.sin(TAU * f * k * d * q + k) / k ** .8 for k in range(1, 11) for d in (.996, 1, 1.005)); return np.tanh(filt(y, 'lp', 620) * .8) * np.clip(q / .03, 0, 1) * np.exp(-q * 1.5) * np.clip((s - q) / .2, 0, 1)
     def verre(f, s): q = tt(s); return (np.sin(TAU * f * q) + .35 * np.sin(TAU * f * 2.01 * q) * np.exp(-q * 9) + .14 * np.sin(TAU * f * 3.98 * q) * np.exp(-q * 16)) * np.exp(-q * 5.5) * np.clip(q / .003, 0, 1)
     q = tt(I + .4); put(b, (np.sin(TAU * 36.7 * q) + .7 * np.sin(TAU * 73.4 * q) + .25 * np.sin(TAU * 110.2 * q)) * np.clip(q / .1, 0, 1) * np.clip((I + .4 - q) / .4, 0, 1), 0, .2)
@@ -520,6 +520,15 @@ elif ST == 'cosmos':   # série « espace » : nappe profonde, pulsation grave, 
         put(w, whoosh(t1 - t0 + .1, 1800, 5200), t0, .12)
     for t, f in C.get('poubelle', []):   # la boule cogne le métal : partiels désaccordés, papier, choc grave
         q = tt(1.1); put(w, sum(a_ * np.sin(TAU * fr * q + fr) * np.exp(-q * de) for fr, a_, de in ((183, .9, 6), (311, .7, 7), (487, .6, 9), (742, .45, 11), (1129, .35, 14), (1713, .22, 19), (2590, .15, 26))) * np.clip(q / .002, 0, 1), t, .3 * f, .1); boum(t, .8 * f, 88); [grain(t + .012 * i, .02, (1400, 7000), .35 * f, .2) for i in range(5)]
+    for i, (t, d, sg) in enumerate(C.get('passages', [])):   # un vaisseau file : le moteur descend en passant (doppler), d'une oreille à l'autre
+        q = tt(d); k = q / d; fr = 210 - 95 / (1 + np.exp(-(k - .5) * 16)); e = np.exp(-((k - .5) / .19) ** 2); y = (np.sign(np.sin(TAU * np.cumsum(fr) / SR)) * .3 + np.sin(TAU * np.cumsum(fr * 2.01) / SR)) * e; n = len(q) // 8
+        for j in range(8): z = y.copy(); z[:j * n] = 0; z[(j + 1) * n:] = 0; put(w, z, t, .09, sg * (j - 3.5) / 4)
+        put(w, whoosh(d, 5200, 500), t, .2, sg * .3)
+    for i, t in enumerate(C.get('freins', [])): q = tt(.8); put(w, np.sin(TAU * (330 * q - 150 * q * q)) * np.exp(-q * 3) * np.clip(q / .05, 0, 1), t, .09, (-.6, .6, .3)[i % 3]); put(w, whoosh(.6, 3800, 300), t, .14, (-.6, .6, .3)[i % 3])
+    if 'neon' in C:   # le néon hésite puis s'allume
+        for dt, d in ((0, .05), (.1, .1), (.28, .06), (.42, .9)): q = tt(d); put(w, np.tanh(3 * np.sin(TAU * 100 * q)) * (.5 + .5 * np.sin(TAU * 200 * q)) * np.exp(-q * 2.2) * np.clip((d - q) / .01, 0, 1), C['neon'] + dt, .1); grain(C['neon'] + dt, .012, (2500, 9000), .4, .2)
+        [put(w, cl(f, 1.8), C['neon'] + .42 + .03 * i, .1, (-.4, .4, 0)[i]) for i, f in enumerate((1046, 1568, 2093))]
+    for i, t in enumerate(C.get('ampoules', [])): put(w, cl(1396 * 2 ** ((0, 2, 4, 7, 9)[i % 5] / 12) * (2 if i > 8 else 1), .6), t, .045, .7 * math.sin(i * 1.7))
     if 'choc' in C:   # « 21 € » s'écrase sur la Lune : sous-grave, poussière, or qui résonne
         t = C['choc']; boum(t, 1.15, 44); grain(t + .01, .4, (200, 1500), .34, 0); [put(w, cl(f, 2.2), t + .02, .1, (-.4, .4, 0)[i]) for i, f in enumerate((587, 1174, 1760))]; put(w, whoosh(.45, 5200, 260), t - .42, .3)
     if 'appel' in C: boum(C['appel'], .55, 66); [put(w, cl(f, 1.9), C['appel'] + .05 + .06 * i, .1) for i, f in enumerate((1174, 1480, 1760, 2349))]
