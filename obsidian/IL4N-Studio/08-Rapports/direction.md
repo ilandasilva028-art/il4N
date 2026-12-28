@@ -40,6 +40,7 @@ Vidéo du jour publiée seule sur Facebook (**réglage pas encore fait** : la t�
 - Buffer : Facebook et LinkedIn connectés, **Instagram déconnecté**. Sur les 25 derniers posts, les vidéos Facebook touchent souvent 80 à 250 personnes, les images et textes 2 à 23. 0 commentaire.
 
 ## Journal
+- **28/12** : routine du matin : 6 appels sur la page, 4 mails prêts pour le 29, rien envoyé. L'autre outil de mails tourne encore. Prix du Kit à corriger : posts 17 €, site 24 €.
 - **28/12** : 5 coachs installés (`perso-…`, textes dans `coachs/`), lecture seule ; pas encore essayés.
 - **27/12** : fiche Google prête à copier dans `documents/fiche-google/` (texte + 8 images) ; à créer par Ilan.
 - **26/12** : ajout d'un agent `juge` et de `agents/EPREUVES.md` (méthodes Anthropic) ; pas encore essayé.

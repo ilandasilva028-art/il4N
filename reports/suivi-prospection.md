@@ -23,6 +23,8 @@ Relire le fil et « Envoyés » avant chaque envoi ; 5 par jour max. Liste tiré
 - À partir du 28/12 : Colori di Lucca (Cavaillon, pack Canva).
 - À partir du 29/12 : Gauthier Paysagiste (Orange) · Mariesthetique (Morières-lès-Avignon) · MS Plomberie (Le Pontet) · Service Auto (L'Isle-sur-la-Sorgue) · L'art de Val (L'Isle-sur-la-Sorgue) · Garage Auto Moto Saint Ruf (Avignon).
 
+**Fait par l'autre outil (vu dans « Envoyés » le 28/12) : ne plus relancer** : Gauthier Paysagiste, Mariesthetique, MS Plomberie (en congés jusqu'au 3/01), Service Auto, L'art de Val, Garage Saint Ruf (26/12) · Colori di Lucca (27/12).
+
 ## Règles des mails
 1. Vaucluse et communes voisines seulement. 2. Un mail, **une seule** relance à J+7, puis stop (accord d'Ilan du 23/12 : envoyée par la direction). 3. Jamais deux messages le même jour ni deux jours de suite. 4. Mettre l'adresse en texte simple, sans lien copié depuis Gmail (il devient « google.com/url »). 5. Vérifier la liste ci-dessus avant chaque envoi.
 
@@ -37,6 +39,7 @@ Relire le fil et « Envoyés » avant chaque envoi ; 5 par jour max. Liste tiré
 | 23/12 | aucune vue à 16h | — | 4 relances J+7 (Candidog, Casa Venaissia, Chez Nine, Petit Japon) | reprise des appels le 29/12 |
 | 24/12 | aucune | — | 2 mails demandés par Ilan : La Fabrique et Bil's Hair (maquettes refaites) | appel La Fabrique 28–29/12, passage Bil's Hair ; Facebook : 2 posts le 23/12 et 2 programmés le 26/12 (règle : 1 par jour) |
 | 25/12 | aucune | — | aucun envoi (jour férié) | l'outil automatique a envoyé 30 mails le 24/12 : 19 premiers mails, tous hors Vaucluse, et 11 relances dont 9 troisièmes messages |
+| 28/12 | aucune réponse de fond (accusés d'absence) | — | 6 appels préparés, 4 mails prêts pour le 29, 0 envoyé | l'autre outil a encore envoyé les 26 et 27/12 (dont hors Vaucluse, adresses mortes) : à arrêter |
 
 ## Bilan de la semaine du 21 au 25/12
 - **Mails** : 3 réponses vues : La Fabrique (OK pour l'aperçu), Mo's Carrosserie (non), Les Carreaux du Ventoux (a déjà un site). 2 adresses mortes. 0 vente notée dans les fichiers.
