@@ -152,6 +152,13 @@ Demande d'Ilan : « améliorer ces vidéos encore plus et m'en faire une par jou
 
 **Contrôle avant envoi** : comparer la planche contact à celle des deux jours précédents. Si on dirait la même vidéo, changer la mise en scène.
 
+### Bilan Buffer du 21 au 27/12 (petit échantillon : pistes, pas preuves)
+Personnes touchées, page Facebook :
+- « Votre flyer finit à la poubelle ? » **277, 11 partages** ; « Au début, ce sont juste des morceaux » **263, 10 partages** (parti le 27/12 au matin après l'échec du 26) ; « Votre nom, dessiné en 2 secondes ? » **219, 10 partages**.
+- « Google dit Fermé » 248 et 214 ; avis Google 212 et 191 ; « Et si vous posiez le téléphone ? » 200 ; « Vos clients savent que vous fermez ? » 192.
+- En bas : restaurant épisode 1 : 77 ; carte faite sur Word : 40 ; images fixes : 3 à 26. LinkedIn : 1 à 23.
+Leçon : ce qui se partage, c'est **un objet que l'on voit se transformer** (flyer, morceaux, nom dessiné). Accroches de la semaine : problème du commerçant, dit cash, montré par une scène (`posts/2027-01-accroches-cash/`).
+
 ## 11. Veille du 23/12/2026 et format « croquis → réel »
 Source : vidIQ, deux recherches (France, 3 derniers mois ; monde, 2 derniers mois). « × » = vues comparées à la médiane du compte. Un seul relevé : ce sont des pistes, pas des preuves.
 

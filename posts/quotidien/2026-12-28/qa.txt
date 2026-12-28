@@ -1,0 +1,15 @@
+✅ Format 1080×1920 — 1080×1920
+✅ 60 images/s — 60/1
+✅ yuv420p — yuv420p
+✅ Durée 10-18 s — 17.25 s
+✅ Son présent — 
+✅ Loudness -14 LUFS (±1) — -13.6 LUFS
+✅ Crête ≤ -1 dBTP — -1.2 dBTP
+✅ Aucune image noire > 0,15 s — aucune
+✅ Pas d'image figée > 2,5 s (hors fin) — aucune
+✅ Rythme : rien de quasi immobile > 1,5 s (hors fin) — aucun
+✅ Voix = texte (erreur ≤ 5 %) — 0 % · entendu : 2026, c'était ma première année, mon premier vrai client.  Mes premiers avis, cinq étoiles.  Mon propre site.  Et en 2027, votre projet.  Écrivez-moi en privé.
+✅ Accroche : voix avant 0,6 s — 0.00 s
+❌ Aucun blanc > 0,9 s dans la voix — plus long 1.68 s à 7.5 s
+✅ Débit ≥ 2,5 mots/s — 3.22 mots/s
+SCORE 13/14
