@@ -270,3 +270,19 @@ Relevé Buffer sur les 40 derniers posts (petit échantillon : pistes, pas preuv
 - Réutilisable : `papier(l, h, dessin)` découpe n'importe quel dessin en feuille épaisse avec ombre ; les titres se déplient lettre par lettre depuis leur pied.
 - Le visuel du téléphone est une vraie photo de la carte 3D, prise au chargement : une seule source, toujours cohérente.
 - Fonds de couleur dessinés en 2D derrière un sol transparent (`ShadowMaterial`) : on change toute la couleur du film sans toucher au décor.
+
+## 18. Accroche en trois temps (28/12/2026), d'après un TikTok de @kallaway.marketing envoyé par Ilan
+Analyse faite avec vidIQ. À appliquer à chaque script :
+1. **Le sujet** : dès la première phrase, on sait de quoi on parle (dit, écrit et montré en même temps).
+2. **L'envie** : une preuve vraie, un problème vécu ou une surprise, pour que la personne se penche vers l'écran.
+3. **Le retournement** : on casse ce qu'elle attendait.
+Sa vidéo : 3 changements d'image dans les 5 premières secondes, puis un toutes les 1,5 à 2,5 s ; trois étapes floutées qu'on dévoile une à une ; fin par « commente un mot ». Il affirme que retarder le sujet fait fuir, sans montrer ses données.
+Nos accroches trop mystérieuses (« Votre concurrent vous dit merci ») ratent l'étape 1 : poser le sujet avant.
+
+| Sujet | L'envie | Le retournement |
+|---|---|---|
+| Un client vous cherche sur Google. | Il tape votre nom, prêt à acheter. | Et c'est votre concurrent qu'il appelle. |
+| Vous distribuez des flyers. | Tout le monde en prend un. | La poubelle aussi. |
+| Votre affiche est belle. | Les gens la regardent. | Personne ne sait ce que vous vendez. |
+| Votre menu est très complet. | Le client lit tout. | Et il prend un café. |
+| Vous publiez sur Facebook. | Tous les jours, sans faute. | Vos horaires, eux, sont introuvables. |
