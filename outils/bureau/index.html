@@ -111,9 +111,17 @@ function ranger(w,h){const cx=w/2,cy=h/2,place=(l,k,dec)=>l.forEach((n,i)=>{cons
  return reste}
 let cle="";
 function placer(net){const P=W>900&&!$("panneau").hidden?430:0,h=W<=900,d=$("direct"),x0=h?8:d.hidden?20:310,y0=h?(d.hidden?document.querySelector("header").offsetHeight+6:d.offsetTop+d.offsetHeight+6):74,w=W-P-x0-(h?8:20),ht=document.querySelector("footer").offsetTop-y0-4,k=[x0,y0,w,ht].map(Math.round).join();
- if(k===cle&&!net)return;cle=k;tous.forEach(n=>n.r=n.id==="direction"?(h?19:24):FIG[n.id]?(h?12:16):n.type==="skill"?(h?7:8):(h?5:6));
- let mieux=1e9;for(let s=1.12;s>.6;s-=.03){if(h&&s>1)continue;const r=ranger(w/s,ht/s);if(r<mieux){mieux=r;z0=s;tous.forEach(n=>{n.bx=x0/s+n.px;n.by=y0/s+n.py})}if(!r)break}
- if(!libre)z=z0;tous.forEach(n=>{n.tx=n.bx;n.ty=n.by;if(net||calme){n.x=n.tx;n.y=n.ty}})}
+ if(k===cle&&!net)return;cle=k;const large=h?w:Math.min(w,ht*1.75),X0=x0+(w-large)/2;tous.forEach(n=>n.r=n.id==="direction"?(h?19:24):FIG[n.id]?(h?12:16):n.type==="skill"?(h?7:8):(h?5:6));
+ let mieux=1e9;for(let s=1.12;s>.6;s-=.03){if(h&&s>1)continue;const r=ranger(large/s,ht/s);if(r<mieux){mieux=r;z0=s;tous.forEach(n=>{n.bx=X0/s+n.px;n.by=y0/s+n.py})}if(!r)break}
+ if(!libre)z=z0;const p=N.direction;tous.forEach(n=>{n.tx=n.bx;n.ty=n.by;n.dx=n.bx-p.bx;n.dy=n.by-p.by;if(calme){n.x=n.tx;n.y=n.ty}});
+ L.forEach(l=>{const a=N[l[0]],b=N[l[1]];l.d=Math.hypot(a.bx-b.bx,a.by-b.by)});
+ if(!pose){pose=true;if(!calme)tous.forEach((n,i)=>{n.x=p.bx+Math.cos(i*2.4)*3;n.y=p.by+Math.sin(i*2.4)*3})}}
+/* comme dans Obsidian : le PDG attire tout, les liens sont des ressorts, les bulles se repoussent */
+let pose=false,tire=null;
+function physique(){const p=N.direction;tous.forEach(n=>{if(n===tire)return;const ax=n===p?n.tx:p.x+n.dx,ay=n===p?n.ty:p.y+n.dy,k=n===p?.03:.009;n.vx+=(ax-n.x)*k;n.vy+=(ay-n.y)*k});
+ L.forEach(l=>{const a=N[l[0]],b=N[l[1]],dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,k=(d-l.d)/d*.022,u=a===p?0:1;a.vx+=dx*k*u;a.vy+=dy*k*u;b.vx-=dx*k;b.vy-=dy*k});
+ for(let i=0;i<tous.length;i++)for(let j=i+1;j<tous.length;j++){const a=tous[i],b=tous[j],dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,m=a.r+b.r+16;if(d>=m)continue;const k=(m-d)/d*.05;a.vx-=dx*k;a.vy-=dy*k;b.vx+=dx*k;b.vy+=dy*k}
+ tous.forEach(n=>{if(n===tire){n.vx=n.vy=0;return}n.x+=n.vx*=.87;n.y+=n.vy*=.87})}
 function taille(){D=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;const r=alea(84260);champ=Array.from({length:Math.round(W*H/7000)},()=>[r()*W,Math.pow(r(),1.25)*H*.62,.3+Math.pow(r(),4)*.9,r()*6.28,.2+r()*.45]);placer(true);reveiller()}
 const rond=(x,y,r)=>{g.beginPath();g.arc(x,y,r,0,7)};
 let alt=0,debout=false,dernier=0;const reveiller=()=>{if(!debout){debout=true;requestAnimationFrame(dessiner)}};
@@ -122,8 +130,8 @@ const relies=(a,b)=>L.some(l=>l.includes(a)&&l.includes(b));
 function trajet(s){const l=(s.n||[]).filter(x=>N[x]);if(!l.length)return[];const r=l[0]==="direction"?[]:[["direction",l[0]]];l.slice(1).forEach((x,i)=>r.push([l.slice(1,i+1).reverse().find(v=>N[v].type==="skill"&&N[x].type==="outil"&&relies(v,x))||l[0],x]));return r}
 const actifs=()=>auTravail()?(reel.etapes||[]).filter(s=>!s.ok).flatMap(trajet):[];
 function trait(a,b){const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1;if(d<a.r+b.r)return;g.beginPath();g.moveTo(a.x+dx/d*(a.r+2),a.y+dy/d*(a.r+2));g.lineTo(b.x-dx/d*(b.r+2),b.y-dy/d*(b.r+2));g.stroke()}
-function dessiner(t){debout=false;if(document.hidden)return;const vif=impulsions.length||tous.some(n=>n.feu||Math.abs(n.tx-n.x)>.4||Math.abs(n.ty-n.y)>.4);
- if(!calme&&!vif&&(alt=(alt+1)%3))return reveiller();const dt=Math.min(60,t-dernier);dernier=t;const k=1-Math.exp(-dt/170);tous.forEach(n=>{n.x+=(n.tx-n.x)*k;n.y+=(n.ty-n.y)*k});
+function dessiner(t){debout=false;if(document.hidden)return;const vif=impulsions.length||tous.some(n=>n.feu||n===tire||Math.abs(n.vx)+Math.abs(n.vy)>.03);
+ if(!calme&&!vif&&(alt=(alt+1)%3))return reveiller();const dt=Math.min(60,t-dernier);dernier=t;if(!calme)for(let i=Math.max(1,Math.min(4,Math.round(dt/16)));i--;)physique();
  g.setTransform(D,0,0,D,0,0);g.clearRect(0,0,W,H);g.fillStyle="#e9e2e0";champ.forEach(([x,y,r,p,a])=>{g.globalAlpha=a*(calme?1:.72+.28*Math.sin(t/900+p));rond(x,y,r);g.fill()});
  const clair=survol?new Set([survol,...voisins(survol)]):null,marche=actifs(),enMarche=new Set(marche.flat());g.setTransform(D*z,0,0,D*z,D*ox,D*oy);g.lineCap="round";
  L.forEach(([x,y])=>{const a=N[x],b=N[y],on=survol&&(x===survol||y===survol);g.strokeStyle=on?"#f0c78c":"#d8cdc6";g.globalAlpha=on?.8:clair?.05:x==="direction"&&FIG[y]?.3:.13;g.lineWidth=on?1.6:1;trait(a,b)});
@@ -158,8 +166,8 @@ c.onpointermove=e=>{const av=doigts.get(e.pointerId);if(!av){if(e.pointerType===
  const autre=[...doigts.values()].find(d=>d.pointerId!==e.pointerId);doigts.set(e.pointerId,e);
  if(autre){const d0=Math.hypot(av.clientX-autre.clientX,av.clientY-autre.clientY),d1=Math.hypot(e.clientX-autre.clientX,e.clientY-autre.clientY);if(d0)zoomer(d1/d0,(e.clientX+autre.clientX)/2,(e.clientY+autre.clientY)/2);if(depart)depart.bouge=true;return}
  if(depart&&Math.hypot(e.clientX-depart.x,e.clientY-depart.y)>5)depart.bouge=true;
- if(depart?.bouge&&depart.n){const m=monde(e),n=depart.n;n.x=n.tx=m.x;n.y=n.ty=m.y;$("centrer").hidden=false;reveiller()}else if(depart?.bouge){libre=true;$("centrer").hidden=false;ox+=e.clientX-av.clientX;oy+=e.clientY-av.clientY;reveiller()}};
-c.onpointerup=c.onpointercancel=e=>{doigts.delete(e.pointerId);if(depart&&!depart.bouge&&depart.n)fiche(depart.n);if(!doigts.size)depart=null};
+ if(depart?.bouge&&depart.n){const m=monde(e);tire=depart.n;tire.x=m.x;tire.y=m.y;reveiller()}else if(depart?.bouge){libre=true;$("centrer").hidden=false;ox+=e.clientX-av.clientX;oy+=e.clientY-av.clientY;reveiller()}};
+c.onpointerup=c.onpointercancel=e=>{tire=null;reveiller();doigts.delete(e.pointerId);if(depart&&!depart.bouge&&depart.n)fiche(depart.n);if(!doigts.size)depart=null};
 c.onwheel=e=>{e.preventDefault();zoomer(Math.exp(-e.deltaY*.0015),e.clientX,e.clientY)};
 $("centrer").onclick=()=>{libre=false;survol=ici();cle="";replacer()};
 
