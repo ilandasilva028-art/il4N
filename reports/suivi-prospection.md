@@ -47,3 +47,5 @@ Relire le fil et « Envoyés » avant chaque envoi ; 5 par jour max. Liste tiré
 - **Ce que ça suggère** (petit échantillon) : les posts qui partent d'un problème du commerçant touchent le plus de monde, mais personne n'écrit.
 - **Idée à tester le 29/12** : pendant l'appel, proposer d'envoyer par SMS l'idée de son métier (`modeles/idees/`, 8 métiers), au lieu de parler du prix d'abord. Mesure : combien disent « oui, envoyez » sur les 5 appels.
 - **Pas vérifié** : le dossier Spam (71 mails que l'outil ne montre pas).
+
+- **30/12 (routine du matin)** : 11 appels préparés pour le 30, 6 rappels pour le 4/01 · 0 mail envoyé par moi (l'autre outil en a déjà envoyé 10 ce jour) · 4 premiers mails reportés au 4/01 · 1 refus par mail et 2 au téléphone, 1 « a un site » → liste stop dans la collection `stop` de la page privée (**à lire avant tout contact**) · 2 intéressés, 2 brouillons sans adresse.

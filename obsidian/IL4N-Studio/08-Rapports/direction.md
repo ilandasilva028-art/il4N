@@ -1,5 +1,6 @@
 # Direction — état du studio
 **Mise à jour : 25/12/2026.** Historique : `archives/simplification-2026-12-23/reports/direction-historique.md`.
+**30/12** : routine faite (29 non traité). 0 mail de moi : l'autre outil en a envoyé 10 ce jour, dont des 2es relances. 2 intéressés (brouillons sans adresse). Demande ACRE partie à l'Urssaf le 29.
 
 ## Qui fait quoi (un seul responsable par sujet)
 | Sujet | Où | Fichier |
