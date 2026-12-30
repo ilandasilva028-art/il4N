@@ -1,16 +1,23 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Site prêt à valider",
-   "etat": "repos",
-   "maj": 1798652413746,
+   "demande": "Rendre l'aperçu du site facile à ouvrir",
+   "etat": "au travail",
+   "maj": 1798652604296,
    "etapes": [
+    {
+     "n": [
+      "direction"
+     ],
+     "t": "Demande reçue",
+     "ok": true
+    },
     {
      "n": [
       "sites"
      ],
-     "t": "Dossier allégé d'un tiers",
-     "ok": true
+     "t": "Version très légère",
+     "ok": false
     }
    ]
   }
@@ -79,6 +86,18 @@
   "n-alléger-le-dossier-du-site": {
    "court": "Alléger le dossier du site",
    "texte": "Alléger le dossier du site",
+   "pour": "sites",
+   "agents": [
+    "direction",
+    "sites"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 50
+  },
+  "n-rendre-l-aperçu-du-site-facile-à-ouvrir": {
+   "court": "Rendre l'aperçu du site facile à ouvrir",
+   "texte": "Rendre l'aperçu du site facile à ouvrir",
    "pour": "sites",
    "agents": [
     "direction",
