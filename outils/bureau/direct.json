@@ -1,49 +1,31 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Envois clients de demain",
+   "demande": "Voir les tâches des agents en direct",
    "etat": "au travail",
-   "maj": 1798662875148,
+   "maj": 1798663426622,
    "etapes": [
     {
      "n": [
-      "direction"
+      "marketing",
+      "video",
+      "o-voix"
      ],
-     "t": "Demande reçue",
-     "ok": true
-    },
-    {
-     "n": [
-      "vente",
-      "s-vente"
-     ],
-     "t": "Préparer 2 envois pour demain",
+     "t": "Essai, script et voix",
      "ok": false
     },
     {
      "n": [
-      "sites",
-      "visuel"
+      "direction",
+      "o-code"
      ],
-     "t": "Essais en cours",
+     "t": "Tâches en direct sur le tableau de bord",
      "ok": false
     }
    ]
   }
  },
  "demandes": {
-  "n-tableau-de-bord-sur-cloudflare": {
-   "court": "Tableau de bord sur Cloudflare",
-   "texte": "Tableau de bord sur Cloudflare",
-   "pour": "sites",
-   "agents": [
-    "direction",
-    "sites"
-   ],
-   "etat": "Faite",
-   "date": "2026-12-30",
-   "avance": 100
-  },
   "n-liens-vers-mon-site": {
    "court": "Liens vers mon site",
    "texte": "Liens vers mon site",
@@ -173,6 +155,18 @@
    "etat": "En cours",
    "date": "2026-12-30",
    "avance": 33
+  },
+  "n-voir-les-tâches-des-agents-en-direct": {
+   "court": "Voir les tâches des agents en direct",
+   "texte": "Voir les tâches des agents en direct",
+   "pour": "direction",
+   "agents": [
+    "direction",
+    "marketing"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 0
   }
  },
  "jour": {
