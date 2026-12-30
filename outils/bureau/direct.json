@@ -3,21 +3,34 @@
   "maintenant": {
    "demande": "Test de tous les agents",
    "etat": "au travail",
-   "maj": 1798662503430,
+   "maj": 1798662539959,
    "etapes": [
     {
      "n": [
-      "direction"
+      "direction",
+      "o-buffer",
+      "o-gmail",
+      "o-netlify"
      ],
-     "t": "Demande reçue",
+     "t": "Outils et tâches automatiques",
      "ok": true
     },
     {
      "n": [
-      "direction",
-      "s-direction"
+      "prospection",
+      "s-prospection",
+      "o-registre"
      ],
-     "t": "Consignes, outils et tâches automatiques",
+     "t": "Essai, rien envoyé",
+     "ok": false
+    },
+    {
+     "n": [
+      "veille",
+      "s-veille",
+      "o-web"
+     ],
+     "t": "Essai, une technique à trouver",
      "ok": false
     }
    ]
@@ -155,13 +168,15 @@
   "n-test-de-tous-les-agents": {
    "court": "Test de tous les agents",
    "texte": "Test de tous les agents",
-   "pour": "direction",
+   "pour": "veille",
    "agents": [
-    "direction"
+    "direction",
+    "prospection",
+    "veille"
    ],
    "etat": "En cours",
    "date": "2026-12-30",
-   "avance": 50
+   "avance": 33
   }
  },
  "jour": {
