@@ -128,4 +128,5 @@ f.addEventListener('submit',async e=>{e.preventDefault();if(pas<3){if(pas===1&&!
  const b=bout,d=new FormData(f);d.set('prestation',d.getAll('prestation').join(', '));d.set(v.includes('@')?'email':'telephone',v);b.disabled=true;etat.textContent='Envoi en cours…';
  try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(d).toString()});if(!r.ok)throw 0;f.reset();aller(1,false);etat.textContent='Demande reçue. Je vous réponds personnellement.'}
  catch{etat.textContent='L’envoi n’a pas marché. Appelez-moi au 06 10 55 71 25, ou écrivez à ilandasilva028@gmail.com.'}b.disabled=false});
+const of=document.getElementById('offre');if(of&&Date.now()<Date.parse('2027-01-01T00:00:00+01:00'))of.hidden=false;
 })();
