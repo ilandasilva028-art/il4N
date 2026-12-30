@@ -3,7 +3,7 @@
   "maintenant": {
    "demande": "Tableau de bord à mon image",
    "etat": "repos",
-   "maj": 1798661048154,
+   "maj": 1798661058061,
    "etapes": [
     {
      "n": [
@@ -14,16 +14,17 @@
     },
     {
      "n": [
-      "visuel"
+      "direction",
+      "s-unique"
      ],
      "t": "Nouveau dessin",
      "ok": true
     },
     {
      "n": [
-      "juge"
+      "direction"
      ],
-     "t": "Contrôle",
+     "t": "Contrôle téléphone et ordinateur",
      "ok": true
     }
    ]
@@ -165,11 +166,9 @@
   "n-tableau-de-bord-à-mon-image": {
    "court": "Tableau de bord à mon image",
    "texte": "Tableau de bord à mon image",
-   "pour": "juge",
+   "pour": "direction",
    "agents": [
-    "direction",
-    "juge",
-    "visuel"
+    "direction"
    ],
    "etat": "Faite",
    "date": "2026-12-30",
