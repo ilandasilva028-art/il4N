@@ -1,6 +1,6 @@
 # il4n Studio
 
-> Graphiste indépendant à Sarrians (Vaucluse, 84260). Flyers, menus, cartes de visite, visuels pour les réseaux sociaux, identités graphiques et sites internet clairs pour commerçants, artisans, restaurants et associations. Tarifs affichés publiquement, le client valide avant de payer.
+> Graphiste indépendant à Sarrians (Vaucluse, 84260). Flyers, menus, cartes de visite, visuels pour les réseaux sociaux, identités graphiques et sites internet clairs pour commerçants, artisans, restaurants et associations. Pour les professionnels et les associations. Tarifs affichés publiquement, le client valide avant de payer.
 
 ## Pages
 - [Accueil, offres et tarifs](https://il4nstudio.netlify.app/)
@@ -14,9 +14,9 @@
 - Site internet : 290 € ; option gestion hébergement + domaine .fr + mises à jour : 100 €/an
 - Flyer Start 21 €, Pro 35 €, Prestige 49 €
 - Carte de visite recto-verso 25 € ; menu de restaurant 39 € ; visuel réseaux sociaux 15 €
-
 - Affiche 39 € ; plaquette 45 € ; Pack Lancement 97 € ; Pack Artisan 129 €
 - Vidéo motion design (sans voix ni 3D) 90 € ; vidéo 3D avec voix off 140 €
+- Kits à télécharger sur Payhip : Pack Canva Coiffure 39 €, Kit Visibilité Locale 24 €, guide « Les 5 erreurs Google » gratuit
 
 ## Contact
 - E-mail : ilandasilva028@gmail.com

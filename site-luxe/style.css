@@ -113,3 +113,6 @@ html,body{overflow-x:clip}
 @media(max-width:820px){.kits ul{grid-template-columns:minmax(0,1fr);gap:54px}.objet img,.mince img{height:240px}.eventail img:nth-child(1){height:205px}.eventail img:nth-child(2){height:150px}.kits small{min-height:0}}
 .deux>div{position:relative;z-index:1}.joindre a{padding-block:9px}.contact>footer a,.voir a,.legendes a{display:inline-block;padding-block:10px}.contact>footer a{font-size:1rem}
 @media(max-width:820px){.preuve a{font-size:1rem}.preuve{margin-top:4px!important}}
+
+.fond footer a{display:inline-flex;align-items:center;min-height:44px}
+.fond footer span{width:100%}

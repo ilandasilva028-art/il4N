@@ -2,8 +2,8 @@
  "direct": {
   "maintenant": {
    "demande": "Mon site, prêt à poster",
-   "etat": "au travail",
-   "maj": 1798655519522,
+   "etat": "repos",
+   "maj": 1798655712712,
    "etapes": [
     {
      "n": [
@@ -17,14 +17,14 @@
       "sites"
      ],
      "t": "Relecture complète",
-     "ok": false
+     "ok": true
     },
     {
      "n": [
-      "juge"
+      "direction"
      ],
      "t": "Contrôle",
-     "ok": false
+     "ok": true
     }
    ]
   }
@@ -166,15 +166,14 @@
   "n-mon-site-prêt-à-poster": {
    "court": "Mon site, prêt à poster",
    "texte": "Mon site, prêt à poster",
-   "pour": "juge",
+   "pour": "direction",
    "agents": [
     "direction",
-    "juge",
     "sites"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 33
+   "avance": 100
   }
  },
  "jour": {

@@ -74,8 +74,8 @@ page("flyers-menus","Flyer et menu près de Carpentras, dès 21 € | il4n Studi
 tete("Flyers et menus près de Carpentras","Flyers, menus, affiches et cartes de visite. Vous recevez des fichiers prêts à imprimer.","dès 21 €","flyer")+'''
 <section class="formules"><h2>Trois formules de flyer</h2><ul>
 <li><span>Start</span><b>21 €</b><small>1 proposition, recto. 1 retouche. Livré en 72 h.</small></li>
-<li><span>Pro</span><b>35 €</b><small>3 retouches. Livré en 48 h.</small></li>
-<li><span>Prestige</span><b>49 €</b><small>Retouches jusqu’à validation. Livraison en 24 h possible.</small></li></ul>
+<li><span>Pro</span><b>35 €</b><small>2 propositions, recto-verso, avec la story Instagram. 3 retouches. Livré en 48 h.</small></li>
+<li><span>Prestige</span><b>49 €</b><small>3 propositions, recto-verso, avec la story et l’affiche A3. Retouches jusqu’à validation. Livraison en 24 h possible.</small></li></ul>
 <ul class="petit"><li><span>Menu ou menu du jour</span><b>39 €</b></li><li><span>Affiche A3 ou A2</span><b>39 €</b></li><li><span>Carte de visite, recto-verso</span><b>25 €</b></li><li><span>Visuel réseaux</span><b>15 €</b></li></ul>
 <p class="note">Impression non comprise. TVA non applicable, art. 293 B du CGI.</p></section>
 <section class="livres"><h2>Déjà livrés</h2><div>'''+I("depliant-head-spa-recto.webp","Extérieur du dépliant de LUZO Head Spa : couverture dessinée au trait",1400,998,"Dépliant, LUZO Head Spa")+I("carte-association-recto.webp","Carte d’une association contre le harcèlement scolaire",876,584,"Carte, association contre le harcèlement scolaire")+'''</div></section>''',
@@ -89,5 +89,5 @@ page("404","Page introuvable | il4n Studio","Cette page n’existe pas ou plus."
 P=["","site-internet","video","flyers-menus","mentions-legales","confidentialite","conditions-de-vente"]
 (R/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"  <url><loc>{U}/{p}</loc><lastmod>{JOUR}</lastmod></url>\n" for p in P)+"</urlset>\n")
 (R/"robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {U}/sitemap.xml\n")
-(R/"_headers").write_text("/*\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: SAMEORIGIN\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n/films/*\n  Cache-Control: public, max-age=604800\n/realisations/*\n  Cache-Control: public, max-age=604800\n")
+(R/"_headers").write_text("/*\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: SAMEORIGIN\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n/films/*\n  Cache-Control: public, max-age=604800\n/kits/*\n  Cache-Control: public, max-age=604800\n/realisations/*\n  Cache-Control: public, max-age=604800\n")
 print("pages :",len(P)-1,"+ 404 ;",U)
