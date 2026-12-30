@@ -1,29 +1,22 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Prix en tableau et partie avis",
+   "demande": "Techniques de site : skill, mon site, prochains clients",
    "etat": "au travail",
-   "maj": 1798653651034,
+   "maj": 1798653724855,
    "etapes": [
     {
      "n": [
       "direction"
      ],
-     "t": "Demandes reçues",
+     "t": "Fichier reçu",
      "ok": true
     },
     {
      "n": [
       "sites"
      ],
-     "t": "Tableau des prix",
-     "ok": false
-    },
-    {
-     "n": [
-      "sites"
-     ],
-     "t": "Partie avis",
+     "t": "Lecture puis application",
      "ok": false
     }
    ]
@@ -161,6 +154,18 @@
    "etat": "En cours",
    "date": "2026-12-30",
    "avance": 33
+  },
+  "n-techniques-de-site-skill-mon-site-procha": {
+   "court": "Techniques de site : skill, mon site, prochains clients",
+   "texte": "Techniques de site : skill, mon site, prochains clients",
+   "pour": "sites",
+   "agents": [
+    "direction",
+    "sites"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 50
   }
  },
  "jour": {
