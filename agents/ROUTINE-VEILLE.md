@@ -1,6 +1,7 @@
 # Routine veille (chaque jour, 13h23), demandée par Ilan le 30/12/2026
 Rien d'envoyé, publié, installé, acheté ni supprimé.
 1. Veille : skill `il4n-veille`, un thème, 3 ou 4 recherches, entrée dans `reports/veille.md`.
+   Thème « site » : 3 techniques au plus, avec le gabarit et le verdict garder / tester / écarter de `.claude/skills/il4n-sites/references/veille-et-checklist.md` ; les gardées s'ajoutent à la fin de `techniques-36.md`.
 2. Entraînement d'UN agent (calendrier du skill) : exercice court, comparaison honnête, une ligne dans `agents/memoire/`, au plus UNE règle changée si c'est meilleur. Jamais CLAUDE.md, ni prix, envois ou accords.
 3. Écrire UN message pour les groupes Facebook (skill `il4n-prospection`) et UN post pour la page, différent des 14 derniers.
 3 bis. **LinkedIn** (demande d'Ilan, 30/12/2026) : préparer 5 commentaires, collés à la main par Ilan (5 minutes). Jamais de commentaire automatique, de robot ni de connexion à son compte : LinkedIn l'interdit et peut fermer le compte (https://www.linkedin.com/help/linkedin/answer/a1341387).

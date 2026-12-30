@@ -8,11 +8,22 @@ description: Créer une maquette ou un site client unique, animé et qui fait ap
 1. Fiche client : vrais prix, horaires, couleurs de l'enseigne. Manque = « à compléter ».
 2. Idée « c'est celui où… » : un objet du métier + la question du client + un geste. Cacher le nom : si ça va ailleurs, recommencer.
 3. Haut de page sur téléphone, montré à Ilan avant la suite.
-4. 5 à 7 parties, un dessin propre à chacune, pied de page en scène, un seul bouton partout.
+4. 4 blocs forts (5 écrans de téléphone), un dessin propre à chacun, pied de page en scène, un seul bouton partout.
 5. `node outils/controle-site/controle.js <dossier>` jusqu'à 0 RATÉ, puis regarder `planche.png` ; refaire la partie la plus faible ; 5 touches rapides sur le geste.
 6. Vendre : en 10 s, métier, ville, téléphone, horaires, bouton. Preuves vraies seulement (`docs/CONVERSION-SITES.md`).
 7. Mise en ligne : accord d'Ilan, dossier COMPLET (Netlify remplace tout), `docs/CHECKLIST-MISE-EN-LIGNE.md`, formulaire envoyé ET reçu.
 2 Mo au plus, lisible sans animation ni JavaScript. Photo, logo, avis d'un client : pas dans le dépôt public sans accord.
+
+## Bibliothèque d'Ilan (30/12/2026) : à ouvrir pour CHAQUE site client
+Ordre : 1. `references/metiers-8.md`, le métier du client (fait décisif, 6 techniques, pièges) · 2. `references/techniques-36.md`, seulement les 6 numéros choisis · 3. `references/veille-et-checklist.md`, note sur 10 avant de montrer, **8 au moins** · au besoin `references/seo-performance-accessibilite.md` et `references/methode-complete.md`.
+- **Premier écran** : qui, où, fait décisif, prix, une preuve datée, un seul bouton.
+- **Longueur** : 4 blocs, 5 écrans de téléphone pour une page de commerce. Plus long = accord d'Ilan (son site à lui montre ses créations, il est plus long). Remplace « 5 à 7 parties ».
+- **Demande en 3 questions**, une à la fois : besoin, quand, numéro à la fin. Sans JavaScript, tout reste visible. Exemple qui marche : `site-luxe/` (formulaire). Piège mesuré : un champ `required` caché bloque « Continuer » → `noValidate`, puis `reportValidity()` à la fin.
+- **Prix en tableau** : nom, une ligne de détail, prix aligné à droite ; 3 groupes au plus. **Avis** : un seul en grand, à côté du travail livré, avec la source et le mois.
+- **Lisible** : texte 17 px, touches 44 px, 320 et 390 px sans débordement, 0 erreur axe-core.
+- **Mouvement sans secousse** : changer la taille avec `scale()`, jamais avec largeur et hauteur (mesuré : 0,12 → moins de 0,1).
+- Aucun faux avis, même marqué « exemple ». Aucun gain promis. Preuve = 1 à 2 effets, pas les 13.
+- Techniques différentes d'un client à l'autre : noter les numéros utilisés dans `agents/memoire/sites.md`.
 
 ## Niveau « professionnel » (tous obligatoires)
 - **Caractère** : 2 polices choisies d'après l'enseigne (jamais celles de la liste noire pour un titre), échelle contrastée, 45 à 70 signes par ligne.

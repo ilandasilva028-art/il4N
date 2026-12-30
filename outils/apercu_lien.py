@@ -1,14 +1,14 @@
 """Copie de site-luxe/ pour un lien privé claude.ai (chemins relatifs, formulaire neutralisé). Usage : apercu_lien.py <dossier vide>"""
 import base64,re,sys,shutil,pathlib
 R=pathlib.Path(__file__).parent.parent/"site-luxe";D=pathlib.Path(sys.argv[1]);D.mkdir(parents=True,exist_ok=True)
-for n in("fonts","realisations","films"):shutil.copytree(R/n,D/n,dirs_exist_ok=True)
+for n in("fonts","realisations","films","kits"):shutil.copytree(R/n,D/n,dirs_exist_ok=True)
 for n in("nuit.webp","favicon.svg"):shutil.copy(R/n,D/n)
 rel=lambda t:re.sub(r'((?:src|poster|href)=")/([\w./-]+\.(?:webp|mp4|png|svg|css|js|woff2))"',r'\1\2"',t)
 (D/"style.css").write_text(re.sub(r"url\(/","url(",(R/"style.css").read_text()))
 (D/"pages.js").write_text((R/"pages.js").read_text().replace("`/films/","`films/"))
 a=(R/"app.js").read_text();d="data:image/webp;base64,"+base64.b64encode((R/"relief.webp").read_bytes()).decode()
 assert "'relief.webp'" in a;a=a.replace("'relief.webp'","'"+d+"'")
-a,n=re.subn(r"const r=await fetch\('/'.*?;if\(!r\.ok\)throw 0;f\.reset\(\);etat\.textContent='[^']*'","f.reset();etat.textContent='Aperçu : rien n’est envoyé. Sur le vrai site, la demande arrive chez Ilan.'",a);assert n==1
+a,n=re.subn(r"const r=await fetch\('/'.*?;if\(!r\.ok\)throw 0;f\.reset\(\);aller\(1,false\);etat\.textContent='[^']*'","f.reset();aller(1,false);etat.textContent='Aperçu : rien n’est envoyé. Sur le vrai site, la demande arrive chez Ilan.'",a);assert n==1
 (D/"app.js").write_text(a)
 # l'accueil reste ouvert ; les autres pages s'ouvrent par-dessus
 ACC='''<script>{let f=null;const net=s=>s.normalize('NFD').replace(/[^a-z]/gi,'').toLowerCase();function aller(u){const m=u.match(/^\\/([^?#]*)(?:\\?pour=([^#]*))?(?:#(.*))?$/);if(!m)return;if(f){f.remove();f=null;document.documentElement.style.overflow=''}if(m[1]){f=document.createElement('iframe');f.title='Page du site';f.src=m[1]+'.html';f.style.cssText='position:fixed;inset:0;width:100%;height:100%;border:0;z-index:99;background:#0b0a11';document.documentElement.style.overflow='hidden';document.body.append(f);return}if(m[2])document.querySelectorAll('[name=prestation]').forEach(c=>{if(net(c.value).startsWith(net(m[2])))c.checked=true});const c=m[3]&&document.getElementById(m[3]);c?c.scrollIntoView({behavior:'instant'}):scrollTo({top:0,behavior:'instant'})}

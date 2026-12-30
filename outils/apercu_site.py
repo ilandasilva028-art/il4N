@@ -10,7 +10,7 @@ def uri(p):
 CSS=(R/"style.css").read_text()+(".film .vid{grid-column:1/-1;width:min(100%,460px);margin:auto}" if LEGER else "")
 css=re.sub(r"url\((/?[\w./-]+)\)",lambda m:f"url({uri(m[1])})" if (R/m[1].lstrip('/')).exists() else m[0],CSS)
 app=(R/"app.js").read_text().replace("location.search","(window.__q||'')").replace("'relief.webp'","'"+uri("relief.webp")+"'")
-app=re.sub(r"const r=await fetch\('/'.*?;if\(!r\.ok\)throw 0;f\.reset\(\);etat\.textContent='[^']*'","f.reset();etat.textContent='Aperçu : rien n’est envoyé. Sur le vrai site, la demande arrive chez Ilan.'",app);assert "Aperçu : rien" in app
+app=re.sub(r"const r=await fetch\('/'.*?;if\(!r\.ok\)throw 0;f\.reset\(\);aller\(1,false\);etat\.textContent='[^']*'","f.reset();aller(1,false);etat.textContent='Aperçu : rien n’est envoyé. Sur le vrai site, la demande arrive chez Ilan.'",app);assert "Aperçu : rien" in app
 pj=(R/"pages.js").read_text().replace("`/films/${o.dataset.film}.webp`","window.__b['films/'+o.dataset.film+'.webp']").replace("`/films/${o.dataset.film}.mp4`","window.__b['films/'+o.dataset.film+'.mp4']")
 if LEGER:pj="document.querySelectorAll('[data-film]').forEach(o=>o.addEventListener('click',()=>{document.querySelectorAll('[data-film]').forEach(x=>x.setAttribute('aria-pressed',x===o));document.querySelector('.vid').src=window.__b['films/'+o.dataset.film+'.webp']}))"
 P={}

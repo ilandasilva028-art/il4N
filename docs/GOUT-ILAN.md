@@ -24,3 +24,4 @@ Tiré de ses vrais retours, décembre 2026. En cas de doute, ce fichier passe av
 4. **UNE version propre** montrée, pas dix.
 
 Ce fichier grandit seulement avec de vrais retours d'Ilan ou d'un client (date + phrase exacte).
+- 30/12/2026 (son site) : aime l'animation des étoiles au début, **pas les lettres en or 3D** ; pas de bloc « Pas d'accord, pas de facture » ; prix en tableau ; avis et kits mis en avant.

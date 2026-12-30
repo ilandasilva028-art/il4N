@@ -87,8 +87,8 @@ const scene=$('#feuille'),feuille=$('.feuille'),ombre=$('.ombre'),etats=$$('.eta
 function mesurer(){const p=$('.plateau').getBoundingClientRect(),W=p.width,H=p.height*(innerWidth<821?.8:.74);placeW=W;const f=(r,mw=.82)=>{let w=Math.min(W*mw,H*r);return[w,w/r]};
  formes=[f(1.5,.9),f(.5625),f(.7),innerWidth<821?f(.62,.31):f(.62,.29),f(1.55,.72)];$$('.grav').forEach(c=>{c.dataset.fait=''})}
 function jouer(p){const n=5,q=borne(p)*(n-1),i=Math.min(n-2,Math.floor(q)),z=q-i,t=doux(borne((z-.3)/.5)),a=t<.5?i:i+1;const F=formes[i],G=formes[i+1];if(!F)return;
- const w=mix(F[0],G[0],t),h=mix(F[1],G[1],t);feuille.style.setProperty('--w',w+'px');feuille.style.setProperty('--h',h+'px');
- const ry=t<.5?t*180:t*180-180,dehors=Math.sin(t*Math.PI),pose=[-6,8,5,0,-7],pi=mix(pose[i],pose[i+1],t);const pl=feuille.parentElement;feuille.style.transform=`translate(${(pl.clientWidth-w)/2}px,${(pl.clientHeight-h)/2-dehors*26}px) rotateX(${mix(6,3,Math.abs(z-.5)*2)+dehors*12}deg) rotateY(${ry+pi}deg) rotateZ(${mix([0,-2,2,0,-3][i],[0,-2,2,0,-3][i+1],t)}deg)`;
+ const w=mix(F[0],G[0],t),h=mix(F[1],G[1],t),N=a===i?F:G;feuille.style.setProperty('--w',N[0]+'px');feuille.style.setProperty('--h',N[1]+'px');
+ const ry=t<.5?t*180:t*180-180,dehors=Math.sin(t*Math.PI),pose=[-6,8,5,0,-7],pi=mix(pose[i],pose[i+1],t);const pl=feuille.parentElement;feuille.style.transform=`translate(${(pl.clientWidth-N[0])/2}px,${(pl.clientHeight-N[1])/2-dehors*26}px) rotateX(${mix(6,3,Math.abs(z-.5)*2)+dehors*12}deg) rotateY(${ry+pi}deg) rotateZ(${mix([0,-2,2,0,-3][i],[0,-2,2,0,-3][i+1],t)}deg) scale(${w/N[0]},${h/N[1]})`;
  feuille.style.setProperty('--lx',(100-(q*47)%100)+'%');ombre.style.transform=`translate(-50%,${h/2+10}px) scale(${w/400*(1-dehors*.55)},${1-dehors*.3})`;ombre.style.opacity=1-dehors*.4;
  if(a!==etatVu){etatVu=a;etats.forEach((e,j)=>e.classList.toggle('vu',j===a));$$('.grav',etats[a]).forEach(c=>{if(!c.dataset.fait){graverMont(c,.35,a===3?'#e4ddd0':'#d6a96a',a===3?4:5);c.dataset.fait=1}})}
  leg.forEach((l,j)=>l.classList.toggle('ici',j===a));
@@ -119,8 +119,13 @@ addEventListener('resize',tailler);document.fonts.load('40px Gloock').finally(()
 /* ---------- le devis : trois touches, un numéro ---------- */
 const f=$('form[name=demande-flyer]'),etat=$('.etat',f),jo=$('#joindre');const net=s=>s.normalize('NFD').replace(/[^a-z]/gi,'').toLowerCase(),pour=new URLSearchParams(location.search).get('pour');if(pour)$$('[name=prestation]').forEach(c=>{if(net(c.value).startsWith(net(pour)))c.checked=true});
 const joignable=v=>/^\S+@\S+\.\S{2,}$/.test(v)||/^(\+|00)?\d{10,14}$/.test(v.replace(/[ .()-]/g,''));jo.addEventListener('input',()=>jo.setCustomValidity(''));
-f.addEventListener('submit',async e=>{e.preventDefault();const v=jo.value.trim();if(!joignable(v)){jo.setCustomValidity('Il manque un chiffre au numéro, ou une partie de l’e-mail.');jo.reportValidity();return}
- const b=$('button',f),d=new FormData(f);d.set('prestation',d.getAll('prestation').join(', '));d.set(v.includes('@')?'email':'telephone',v);b.disabled=true;etat.textContent='Envoi en cours…';
- try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(d).toString()});if(!r.ok)throw 0;f.reset();etat.textContent='Demande reçue. Je vous réponds personnellement.'}
+/* une question à la fois ; sans JavaScript, tout reste visible */
+f.noValidate=true;const pasB=$('.pas',f),bout=$('button[type=submit]',f),dire=bout.textContent;let pas=1;
+function aller(n,vise=true){pas=n;$$('[data-pas]',f).forEach(e=>{e.hidden=+e.dataset.pas!==n});pasB.hidden=false;$('span',pasB).textContent=`Question ${n} sur 3`;$('.retour',pasB).hidden=n===1;bout.textContent=n<3?'Continuer':dire;etat.textContent='';if(vise)(n===3?$('#nom'):$(`[data-pas="${n}"] input:checked`,f)||$(`[data-pas="${n}"] input`,f)).focus({preventScroll:true})}
+aller(pour&&$('[name=prestation]:checked',f)?2:1,false);$('.retour',pasB).addEventListener('click',()=>aller(pas-1));
+$$('[name=delai]').forEach(x=>x.addEventListener('click',e=>{if(e.detail)setTimeout(()=>pas===2&&aller(3),260)}));
+f.addEventListener('submit',async e=>{e.preventDefault();if(pas<3){if(pas===1&&!$('[name=prestation]:checked',f)){etat.textContent='Touchez au moins un choix, ou « Autre ».';return}aller(pas+1);return}if(!f.reportValidity())return;const v=jo.value.trim();if(!joignable(v)){jo.setCustomValidity('Il manque un chiffre au numéro, ou une partie de l’e-mail.');jo.reportValidity();return}
+ const b=bout,d=new FormData(f);d.set('prestation',d.getAll('prestation').join(', '));d.set(v.includes('@')?'email':'telephone',v);b.disabled=true;etat.textContent='Envoi en cours…';
+ try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(d).toString()});if(!r.ok)throw 0;f.reset();aller(1,false);etat.textContent='Demande reçue. Je vous réponds personnellement.'}
  catch{etat.textContent='L’envoi n’a pas marché. Appelez-moi au 06 10 55 71 25, ou écrivez à ilandasilva028@gmail.com.'}b.disabled=false});
 })();
