@@ -1,9 +1,9 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Déclarer le site à Google",
+   "demande": "Tableau de bord : une page Internet",
    "etat": "au travail",
-   "maj": 1798659338487,
+   "maj": 1798659517646,
    "etapes": [
     {
      "n": [
@@ -16,25 +16,13 @@
      "n": [
       "sites"
      ],
-     "t": "Code Google chez OVH",
+     "t": "Mise en ligne",
      "ok": false
     }
    ]
   }
  },
  "demandes": {
-  "n-ton-site-est-retouché-à-valider": {
-   "court": "Ton site est retouché, à valider",
-   "texte": "Ton site est retouché, à valider",
-   "pour": "direction",
-   "agents": [
-    "direction",
-    "sites"
-   ],
-   "etat": "Faite",
-   "date": "2026-12-30",
-   "avance": 100
-  },
   "n-kit-au-bon-prix-pros-et-associations": {
    "court": "Kit au bon prix, pros et associations",
    "texte": "Kit au bon prix, pros et associations",
@@ -159,6 +147,18 @@
   "n-déclarer-le-site-à-google": {
    "court": "Déclarer le site à Google",
    "texte": "Déclarer le site à Google",
+   "pour": "sites",
+   "agents": [
+    "direction",
+    "sites"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 50
+  },
+  "n-tableau-de-bord-une-page-internet": {
+   "court": "Tableau de bord : une page Internet",
+   "texte": "Tableau de bord : une page Internet",
    "pour": "sites",
    "agents": [
     "direction",
