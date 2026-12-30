@@ -1,22 +1,29 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Améliorer la partie avis",
+   "demande": "Prix en tableau et partie avis",
    "etat": "au travail",
-   "maj": 1798653640914,
+   "maj": 1798653651034,
    "etapes": [
     {
      "n": [
       "direction"
      ],
-     "t": "Demande reçue",
+     "t": "Demandes reçues",
      "ok": true
     },
     {
      "n": [
       "sites"
      ],
-     "t": "Nouvelle mise en page des avis",
+     "t": "Tableau des prix",
+     "ok": false
+    },
+    {
+     "n": [
+      "sites"
+     ],
+     "t": "Partie avis",
      "ok": false
     }
    ]
@@ -142,6 +149,18 @@
    "etat": "En cours",
    "date": "2026-12-30",
    "avance": 50
+  },
+  "n-prix-en-tableau-et-partie-avis": {
+   "court": "Prix en tableau et partie avis",
+   "texte": "Prix en tableau et partie avis",
+   "pour": "sites",
+   "agents": [
+    "direction",
+    "sites"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 33
   }
  },
  "jour": {
