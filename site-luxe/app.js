@@ -1,7 +1,7 @@
 (()=>{
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],calme=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const borne=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),doux=t=>t*t*(3-2*t),mix=(a,b,t)=>a+(b-a)*t;
-let nom='Votre nom';
+const nom='il4n Studio';
 
 /* ---------- 1. la nuit : le vrai relief du Ventoux vu de Sarrians, et les étoiles qui écrivent le nom ---------- */
 const cv=$('#ciel');let gl=null,U={},UP={},pf,pe,tex,relief,tri,pts,nb=0,lum={x:.7,y:.6},but={x:.7,y:.6},souris=0,visible=true,depart=0,cibles=null,M=[0,0,1,1];
@@ -74,10 +74,9 @@ function tic(t){if(!visible||!gl||document.hidden){tourne=false;return}
 document.addEventListener('visibilitychange',()=>!document.hidden&&boucle());
 
 /* ---------- le nom écrit partout ---------- */
-function nommer(){$$('.nom').forEach(e=>e.textContent=nom);const long=Math.max(...nom.split(/\s+/).map(m=>m.length)),k=borne(Math.min(9/Math.max(nom.length,7),6.2/Math.max(long,4)),.34,1.05);$('.feuille').style.setProperty('--k',k);$('.lettre').textContent=nom[0].toUpperCase();
+function nommer(){$$('.nom').forEach(e=>e.textContent=nom);const long=Math.max(...nom.split(/\s+/).map(m=>m.length)),k=borne(Math.min(9/Math.max(nom.length,7),6.2/Math.max(long,4)),.34,1.05);$('.feuille').style.setProperty('--k',k);
  const z=$('.lettres');z.textContent='';let i=0;const mots=nom.split(/\s+/).slice(0,4);z.style.fontSize=Math.min(34,150/Math.max(...mots.map(m=>m.length),4))+'cqw';mots.forEach(m=>{const s=document.createElement('span');[...m].forEach(c=>{const l=document.createElement('i');l.textContent=c;l.style.setProperty('--i',i++);s.append(l)});z.append(s)})}
-const champ=$('#essai');let att;champ.addEventListener('input',()=>{clearTimeout(att);att=setTimeout(()=>{nom=champ.value.trim().replace(/\s+/g,' ')||'Votre nom';nommer();const n2=$('#nom');if(!n2.dataset.main)n2.value=champ.value.trim();graver();presser();boucle()},260)});
-$('.essai').addEventListener('submit',e=>{e.preventDefault();champ.blur()});$('#nom').addEventListener('input',e=>e.target.dataset.main=1);nommer();
+nommer();
 
 /* ---------- le Ventoux, gravé ligne à ligne comme un billet ---------- */
 /* profil mesuré : la vraie crête, vue de Sarrians */

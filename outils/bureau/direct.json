@@ -1,23 +1,16 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Retirer l'option votre nom",
-   "etat": "au travail",
-   "maj": 1798651957251,
+   "demande": "Site prêt à valider",
+   "etat": "repos",
+   "maj": 1798652060873,
    "etapes": [
-    {
-     "n": [
-      "direction"
-     ],
-     "t": "Demande reçue",
-     "ok": true
-    },
     {
      "n": [
       "sites"
      ],
-     "t": "Accueil sans champ, nouveau texte doré",
-     "ok": false
+     "t": "Option votre nom retirée partout",
+     "ok": true
     }
    ]
   }
@@ -63,10 +56,9 @@
   "n-site-prêt-à-valider": {
    "court": "Site prêt à valider",
    "texte": "Site prêt à valider",
-   "pour": "veille",
+   "pour": "sites",
    "agents": [
-    "sites",
-    "veille"
+    "sites"
    ],
    "etat": "Faite",
    "date": "2026-12-30",

@@ -17,7 +17,6 @@ page("confidentialite","Confidentialité et données | il4n Studio","Ce que devi
 <h2>Qui les reçoit</h2><p>Moi, par le service de formulaires de Netlify et une messagerie Gmail. Netlify et Google sont des sociétés américaines : vos données peuvent donc être traitées aux États-Unis. Netlify déclare adhérer au cadre de protection des données entre l’Union européenne et les États-Unis (Data Privacy Framework).</p>
 <h2>Combien de temps</h2><p>3 ans au maximum après notre dernier échange. Si vous devenez client, les factures sont gardées 10 ans, comme la loi le demande.</p>
 <h2>Vos droits</h2><p>Vous pouvez demander à voir, corriger, effacer ou récupérer vos données, limiter leur usage ou vous y opposer. Écrivez à <a href="mailto:ilandasilva028@gmail.com">ilandasilva028@gmail.com</a>. Vous pouvez aussi adresser une réclamation à la CNIL : <a href="https://www.cnil.fr/fr/plaintes">cnil.fr</a>.</p>
-<h2>Le nom que vous essayez sur l’accueil</h2><p>Il reste dans votre navigateur. Il part avec le formulaire seulement si vous l’envoyez.</p>
 <h2>Cookies</h2><p>Ce site ne dépose aucun cookie et ne mesure pas son audience. Les sites vers lesquels il renvoie (Google, Instagram, Payhip) ont leurs propres règles.</p>'''))
 
 page("conditions-de-vente","Conditions de vente | il4n Studio","Devis, retouches, livraison, paiement, rétractation et droits sur les créations : les conditions de vente d’il4n Studio.",texte("Conditions de vente","Pour les professionnels et les associations. Les règles sont courtes : vous validez, puis vous payez.",f'''
