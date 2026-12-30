@@ -8,6 +8,11 @@ if re.search(r"\d[\d .]{8,}|@|€",titre+" ".join(et)):sys.exit("Donnée privée
 E=[]
 for e in et:
     n,t=e.split(":",1);ok=t.endswith(":ok");E.append({"n":n.split(","),"t":t[:-3] if ok else t,"ok":ok})
+T=int(time.time()*1000);vieux=[x for x in D["direct"]["maintenant"]["etapes"]]
+for x in E: # depuis quand, et fini à quelle heure
+    v=next((o for o in vieux if o["n"][0]==x["n"][0] and (o["t"]==x["t"] or (x["ok"] and not o["ok"]))),{})
+    x["d"]=v.get("d",T)
+    if x["ok"]:x["f"]=v.get("f",T)
 j=time.strftime("%Y-%m-%d");ag=[x["n"][0] for x in E] or ["direction"];pour=ag[-1]
 D["direct"]={"maintenant":{"demande":titre,"etat":"au travail" if mode=="travail" else "repos","maj":int(time.time()*1000),"etapes":E}}
 i="n-"+re.sub(r"\W+","-",titre.lower())[:40]

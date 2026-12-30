@@ -21,7 +21,7 @@ nav{display:flex;gap:4px 24px}nav button{flex:none;white-space:nowrap;background
 #direct em{display:block;font-style:normal;color:#e3bd85}#direct em:empty{display:none}
 .metal{color:var(--encre)!important;font-weight:600;padding:0 20px;background:var(--metal) 18% 0/260% 100%;transition:background-position 1.1s var(--doux)}.metal:hover{background-position:78% 0}
 /* le direct : un fil d'étapes, comme une ficelle avec ses nœuds */
-#direct{position:fixed;left:var(--g);top:74px;padding:0;list-style:none;width:min(270px,calc(100vw - 40px));font-size:14px;line-height:1.35;pointer-events:none}#direct[hidden]{display:none}
+#direct{position:fixed;left:var(--g);top:74px;padding:0;list-style:none;width:min(270px,calc(100vw - 40px));font-size:14px;line-height:1.35;cursor:pointer}#direct[hidden]{display:none}
 #direct .titre{font-size:1.32rem;line-height:1.14;color:var(--craie);margin-bottom:10px;text-wrap:balance}#direct .titre small{display:block;font:400 14px/1.4 'Schibsted Grotesk',system-ui,sans-serif;color:var(--cuivre);margin-bottom:3px}
 #direct li:not(.titre){position:relative;padding:0 0 9px 20px}#direct li:not(.titre):not(:last-child)::before{content:"";position:absolute;left:6px;top:12px;bottom:-5px;width:1px;background:#d6a96a66}
 #direct i{position:absolute;left:2px;top:5px;width:9px;height:9px;transform:rotate(45deg);background:var(--cuivre)}#direct i.vif{background:var(--craie);animation:vif 1.2s infinite alternate}#direct b{font-weight:600;color:var(--craie)}#direct span{display:block;color:#bdb5b3}
@@ -48,15 +48,17 @@ progress{appearance:none;display:block;width:100%;height:3px;margin-top:10px;bor
 a.metal,button.metal{display:inline-flex;align-items:center;min-height:48px;text-decoration:none;margin-top:24px}nav .metal,form .metal{margin:0;min-height:44px}
 @media(min-width:901px){body:has(aside:not([hidden])){--p:430px}}
 @media(min-width:901px) and (max-width:1240px){body:has(aside:not([hidden])) nav button:not(.metal):nth-of-type(n+5){display:none}}
-@media(max-width:900px){header{gap:16px;padding-right:0}h1{margin:0}h1 svg{width:58px;height:25px}nav{flex:1;padding-right:20px;overflow-x:auto;scrollbar-width:none;gap:20px}nav .metal{min-height:40px;padding:0 15px}#direct{top:68px;width:calc(100vw - 40px)}#direct .titre{margin-right:62px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.outils{position:fixed;right:20px;top:calc(62px + env(safe-area-inset-top,0px));gap:16px}#fil{-webkit-line-clamp:1;font-size:13px}#direct .titre{font-size:1.2rem;margin-bottom:6px}#direct li:not(.titre){padding-bottom:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#direct li:not(.titre):not(:last-child){display:none}#direct li:not(.titre)::before{display:none}#direct em{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#direct b::after{content:" : "}#direct span{display:inline}#mont{bottom:-9vh;height:72vh}}
+@media(max-width:900px){header{gap:16px;padding-right:0}h1{margin:0}h1 svg{width:58px;height:25px}nav{flex:1;padding-right:20px;overflow-x:auto;scrollbar-width:none;gap:20px}nav .metal{min-height:40px;padding:0 15px}#direct{top:68px;width:calc(100vw - 40px)}#direct .titre{margin-right:62px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.outils{position:fixed;right:20px;top:calc(62px + env(safe-area-inset-top,0px));gap:16px}#fil{-webkit-line-clamp:1;font-size:13px}#direct .titre{font-size:1.2rem;margin-bottom:6px}#direct li:not(.titre){padding-bottom:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#direct li.fini{display:none}#direct li:not(.titre)::before{display:none}#direct em{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#direct b::after{content:" : "}#direct span{display:inline}#mont{bottom:-9vh;height:72vh}}
 @media(max-width:380px){aside h2{font-size:2.3rem}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* la vue « En direct » : une ligne par agent */
+.poste{display:grid;grid-template-columns:30px 1fr auto;gap:2px 12px;border-top:1px solid var(--trait);padding:14px 0}.poste .mini{grid-row:span 3}.poste b{font-weight:600}.poste time{color:var(--brun);font-weight:600;font-size:.92rem;white-space:nowrap}.poste p{grid-column:2/-1;line-height:1.35}.poste small{grid-column:2/-1;color:var(--gris);font-size:.92rem;line-height:1.42}.poste.vif{border-top:2px solid var(--cuivre)}.poste.vif p{font-size:1.14rem}.poste.vif .mini circle{animation:poste 1.2s infinite alternate}@keyframes poste{to{fill:#c98f45}}
 </style></head><body>
 <div id="mont" aria-hidden="true"></div>
 <canvas id="c" aria-label="Les bulles de l'équipe : agents, skills et outils, reliés entre eux" role="img"></canvas>
 <header><h1><svg viewBox="60 8 1935 834" role="img" aria-label="Le bureau il4n">/*LOGO*/</svg></h1>
-<nav><button data-v="jour" class="metal">Ma journée</button><button data-v="demandes">Demandes</button><button data-v="equipe">L'équipe</button><button data-v="skills">Skills</button><button data-v="posts">Posts</button><button data-v="dms">Messages</button><button data-v="travail">Mon travail</button></nav></header>
-<ul id="direct" hidden aria-live="polite"></ul>
+<nav><button data-v="jour" class="metal">Ma journée</button><button data-v="direct">En direct</button><button data-v="demandes">Demandes</button><button data-v="equipe">L'équipe</button><button data-v="skills">Skills</button><button data-v="posts">Posts</button><button data-v="dms">Messages</button><button data-v="travail">Mon travail</button></nav></header>
+<ul id="direct" hidden aria-live="polite" title="Voir les tâches de chaque agent"></ul>
 <aside id="panneau" hidden aria-label="Détails"><div id="haut"><button id="fermer">Fermer</button><button id="avant" hidden>Retour</button></div><div id="contenu"></div></aside>
 <footer><div id="fil" role="status">Touche une bulle : elle t'explique son rôle.</div><div class="outils"><button id="rejouer">Revoir</button><button id="centrer" hidden>Recentrer</button></div>
 <form id="f"><input id="texte" required maxlength="300" placeholder="Écris au PDG, il répartit" aria-label="Ton message au PDG"><button class="metal">Envoyer</button></form></footer>
@@ -191,7 +193,7 @@ function fiche(n){vue=null;marquer();reveiller();survol=n.id;chemin.push(n);$("a
  const faits=journal.filter(e=>e.agent===n.id).sort((a,b)=>(a.jour+a.heure).localeCompare(b.jour+b.heure)).slice(-5).reverse();if(faits.length){z2.append(el("h3","Dernières actions"));faits.forEach(e=>z2.append(el("p",`${String(e.jour).split("-").reverse().slice(0,2).join("/")} · ${e.texte}`,"doux")))}
  if(n.type==="agent"||n.type==="skill"){const b=el("button","En parler au PDG","metal");b.onclick=()=>{fermer();$("texte").value=`Pour ${n.nom} : `;$("texte").focus()};z2.append(b)}
  const md=TEXTES[n.id];if(md){const d=el("details");d.append(el("summary","Tout le texte que l'agent lit"),lire(md.replace(/^---[^]*?---\n/,"")));z2.append(d);if(n.type==="skill")z2.append(el("p",""),boutonMd(n))}}
-function liste(v){marquer(v);if(v==="jour")return maJournee();if(v==="skills")return mesSkills();if(v==="equipe")return equipe();vue=v;survol=null;chemin=[];$("avant").hidden=true;$("panneau").hidden=false;const z2=$("contenu");z2.textContent="";z2.append(el("h2",{demandes:"Demandes",posts:"Posts prévus",dms:"Messages à envoyer",travail:"Tout ton travail"}[v]));
+function liste(v){marquer(v);if(v==="jour")return maJournee();if(v==="direct")return enDirect();if(v==="skills")return mesSkills();if(v==="equipe")return equipe();vue=v;survol=null;chemin=[];$("avant").hidden=true;$("panneau").hidden=false;const z2=$("contenu");z2.textContent="";z2.append(el("h2",{demandes:"Demandes",posts:"Posts prévus",dms:"Messages à envoyer",travail:"Tout ton travail"}[v]));
  if(v==="posts")z2.append(el("p","TikTok n'est pas relié à Buffer : à poster à la main.","doux"));
  if(v==="dms")z2.append(el("p","Préparés par les agents, envoyés par toi.","doux"));
  let docs=donnees[v];if(v==="dms")docs=docs.filter(d=>d.data().etat!=="Stop");
@@ -202,6 +204,17 @@ function liste(v){marquer(v);if(v==="jour")return maJournee();if(v==="skills")re
   if(v==="posts"){f.append(el("h3",d.titre),el("p",`${d.etat} · ${d.reseau} · ${String(d.jour).split("-").reverse().join("/")} ${d.heure}`,"doux"),el("p",d.accroche||""));if(d.legende){const b=el("button","Copier le texte");b.onclick=()=>navigator.clipboard.writeText(d.legende).then(()=>b.textContent="Copié",()=>f.append(el("p",d.legende)));f.append(b)}}
   if(v==="dms"){f.append(el("h3",`${d.nom} · ${d.ville}`),el("p",`${d.etat} · ${d.compte} · ${d.constat}`,"doux"),el("p",d.message));[["Copier",()=>navigator.clipboard.writeText(d.message).catch(()=>{})],["Envoyé",()=>maj("Envoyé")],["A répondu",()=>maj("Répondu")],["Stop",()=>maj("Stop")]].forEach(([t,fn])=>{const b=el("button",t);b.onclick=fn;f.append(b)});function maj(etat){doc.ref.update({etat}).catch(()=>f.append(el("p","Pas enregistré, réessaie.","doux")))}}
   z2.append(f)})}
+/* en direct : qui travaille, sur quoi, avec quoi, depuis quand. Seulement ce qui est vraiment écrit. */
+const depuis=(a,b)=>{if(!a)return"";const m=Math.max(0,Math.round(((b||Date.now())-a)/6e4));return m<1?"à l'instant":minutes(m)};
+function enDirect(){marquer("direct");const haut=vue==="direct"?$("panneau").scrollTop:0;vue="direct";chemin=[];survol=null;$("avant").hidden=true;$("panneau").hidden=false;const z2=$("contenu");z2.textContent="";z2.append(el("h2","En direct"));
+ const vif=auTravail(),E=reel?.etapes||[],court=vif?E.filter(s=>!s.ok):[],finis=E.filter(s=>s.ok).reverse(),qui=s=>(s.n||[]).filter(x=>FIG[x]),pris=new Set(court.flatMap(qui));
+ z2.append(el("p",vif?reel.demande:"L'équipe attend ta prochaine demande.","priorite"),el("p",reel?`Dernière nouvelle à ${HEURE(reel.maj)}`:"Pas encore de nouvelles.","doux chiffre"));
+ const poste=(s,cl)=>{const f=el("div",null,"poste "+cl),l=qui(s),x=l[0]||"direction",u=avec({n:[x,...(s.n||[]).filter(y=>!FIG[y])]});f.append(figure(x,"mini"),el("b",(l.length?l:[x]).map(y=>N[y].mot).join(" et ")),el("time",cl?depuis(s.d):s.f?HEURE(s.f):""),el("p",s.t));if(u)f.append(el("small",u[0].toUpperCase()+u.slice(1)));z2.append(f)};
+ if(court.length){z2.append(el("h3",`Au travail (${pris.size})`));court.forEach(s=>poste(s,"vif"))}
+ if(finis.length){z2.append(el("h3",vif?"Déjà fini pour cette demande":"Dernier travail fini"));finis.forEach(s=>poste(s,""))}
+ const repos=gens.filter(n=>!pris.has(n.id));z2.append(el("h3",`Au repos (${repos.length})`));repos.forEach(n=>{const f=el("div",null,"ligne"),s=el("span"),d=journal.filter(e=>e.agent===n.id).sort((a,b)=>(a.jour+a.heure).localeCompare(b.jour+b.heure)).pop();s.append(el("b",n.nom));if(d)s.append(el("small",`${d.jour===jourLocal()?"Aujourd'hui":"Le "+d.jour.split("-").reverse().slice(0,2).join("/")}${d.heure?" à "+d.heure:""} : ${d.texte}`));f.append(figure(n.id,"mini"),s);z2.append(f)});
+ $("panneau").scrollTop=haut}
+$("direct").onclick=()=>enDirect();setInterval(()=>{if(vue==="direct"&&!document.hidden)enDirect()},2e4);
 /* toute l'équipe d'un coup d'œil */
 function equipe(){vue="equipe";chemin=[];survol=null;$("avant").hidden=true;$("panneau").hidden=false;$("panneau").scrollTop=0;const z2=$("contenu");z2.textContent="";z2.append(el("h2","L'équipe"),el("p","Tu parles au PDG, il confie le travail.","doux"));
  gens.forEach(n=>{const f=el("div",null,"ligne"),s=el("span"),d=el("div",null,"liens"),b=el("button","Voir sa fiche");b.onclick=()=>fiche(n);d.append(b);s.append(el("b",n.nom),el("small",n.info),d);f.append(figure(n.id,"mini"),s);z2.append(f)})}
@@ -236,13 +249,14 @@ $("f").onsubmit=async e=>{e.preventDefault();reveiller();const t=$("texte").valu
  const d=new Date();try{await db.collection("demandes").doc("d"+d.getTime()).set({texte:t,pour:"direction",date:d.toLocaleDateString("sv"),etat:"Nouvelle"});$("fil").textContent+=" · Notée. Pour que je la prenne tout de suite, écris-moi dans la discussion."}catch{$("fil").textContent="Demande pas enregistrée, réessaie."}};
 (async()=>{window.claude?.use("downloads").then(x=>fichiers=x,()=>{});try{db=await window.claude?.use("db")}catch{}if(!db)return;
  ["journal","demandes","posts","dms","travail","jour","routines"].forEach(n=>db.collection(n).onSnapshot(s=>recevoir(n,s.docs),()=>{$("fil").textContent="Lecture impossible pour le moment."}));
- db.collection("direct").onSnapshot(s=>{const d=s.docs.find(x=>x.id==="maintenant");if(d)recevoirDirect(d.data())},()=>{})})();
+ db.collection("direct").onSnapshot(s=>{const d=s.docs.find(x=>x.id==="maintenant");if(!d)return;const M=d.data(),E=(M.etapes||[]).map(x=>({...x}));let maj=M.maj;
+  s.docs.forEach(x=>{const k=x.data();if(!FIG[x.id]||k.etat!=="au travail"||!(k.maj>Date.now()-45*6e4))return;const e=E.find(y=>!y.ok&&y.n?.[0]===x.id);if(!e)return;Object.assign(e,{t:k.t||e.t,n:[x.id,...(k.n||[]).filter(y=>N[y]&&y!==x.id)]});maj=Math.max(maj,k.maj)});recevoirDirect({...M,etapes:E,maj})},()=>{})})();
 
 /* en direct : chaque changement de la base se voit sur le graphe */
 const file=[];let occupe=false;const connus={journal:null,demandes:null};
 async function defiler(){if(occupe)return;occupe=true;while(file.length){const f=file.shift();const ms=f();await pause((ms||0)+900)}occupe=false}
 function recevoir(n,docs){
- if(n==="journal")journal=docs.map(d=>d.data());else{donnees[n]=docs;if(vue===n)liste(n);else if(vue==="jour"&&["demandes","routines","dms","posts"].includes(n))maJournee();if(n==="jour"&&!ouvert&&innerWidth>900&&docs.length){ouvert=true;maJournee()}}
+ if(n==="journal"){journal=docs.map(d=>d.data());if(vue==="direct")enDirect()}else{donnees[n]=docs;if(vue===n)liste(n);else if(vue==="jour"&&["demandes","routines","dms","posts"].includes(n))maJournee();if(n==="jour"&&!ouvert&&innerWidth>900&&docs.length){ouvert=true;maJournee()}}
  if(!(n in connus))return;
  const avant=connus[n],actuel=new Map(docs.map(d=>[d.id,n==="demandes"?d.data().etat:"x"]));connus[n]=actuel;
  if(n==="demandes"){docs.map(d=>[d.id,d.data()]).filter(([id,d])=>avant?avant.get(id)!==d.etat:d.etat==="En cours").sort((a,b)=>a[0]<b[0]?-1:1).forEach(([id,d])=>file.push(()=>{if(d.etat==="Faite"||d.etat==="À toi")return retour(d.pour,`${d.etat==="Faite"?"Fini":"À toi"} : ${d.reponse||d.texte}`);return Math.max(...(d.agents||[d.pour]).map(a=>envoyer(a,d.texte)))}))}
@@ -255,7 +269,7 @@ let reel=null,vues=0;const HEURE=ts=>new Date(ts).toLocaleTimeString("fr-FR",{ho
 const auTravail=()=>reel&&reel.etat==="au travail"&&Date.now()-reel.maj<45*6e4;
 function direct(){const z2=$("direct");z2.textContent="";z2.hidden=!reel;if(!reel)return;const vif=auTravail(),e=reel.etapes||[];
  const ti=el("li",null,"titre");ti.append(el("small",vif?"En direct":`Au repos depuis ${HEURE(reel.maj)}`),vif?reel.demande:"L'équipe attend ta prochaine demande");z2.append(ti);
- (vif?e.slice(-5):[]).forEach((s,i,l)=>{const li=el("li"),p=el("i"),a=N[s.n?.[0]],der=vif&&!s.ok;p.className=der?"vif":"";li.append(p,el("b",`${a?.nom||"PDG"}${s.sous?" (sous-agent)":""}`),el("span",s.t+(s.ok?", fini":"")),el("em",avec(s)));z2.append(li)})}
+ (vif?[...e.filter(s=>s.ok).slice(-2),...e.filter(s=>!s.ok).slice(-4)]:[]).forEach(s=>{const li=el("li",null,s.ok&&e.some(x=>!x.ok)?"fini":""),p=el("i"),a=N[s.n?.[0]],der=vif&&!s.ok;p.className=der?"vif":"";li.append(p,el("b",`${a?.nom||"PDG"}${s.sous?" (sous-agent)":""}`),el("span",s.t+(s.ok?", fini":"")),el("em",avec(s)));z2.append(li)});if(vue==="direct")enDirect()}
 const avec=s=>{const l=(s.n||[]).slice(1).map(x=>N[x]).filter(Boolean),k=l.filter(n=>n.type==="skill").map(n=>n.mot),o=l.filter(n=>n.type==="outil").map(n=>n.mot),a=l.filter(n=>n.type==="agent").map(n=>n.nom);return[k.length&&"lit "+k.join(", "),o.length&&"utilise "+o.join(", "),a.length&&"avec "+a.join(", ")].filter(Boolean).join(" et ")};
 function etape(s){const l=trajet(s),a=N[s.n?.[0]];if(!a)return 0;const t0=performance.now();N.direction.feu=1;a.feu=1;reveiller();l.forEach(([de,x],i)=>impulsions.push({de,a:x,t0:t0+i*750,duree:750}));$("fil").textContent=`${a.nom} ${avec(s)}`.trim()+` : ${s.t}`;return l.length*750+300}
 function recevoirDirect(d){const neuf=!reel||reel.demande!==d.demande,av=neuf?0:vues;const premier=!reel;reel=d;vues=(d.etapes||[]).length;direct();if(auTravail())(d.etapes||[]).slice(premier?-1:av).forEach(s=>file.push(()=>etape(s)));defiler()}
