@@ -3,16 +3,8 @@ Mise à jour : 25/12/2026. Remplace les 6 anciens fichiers d'appels (archivés d
 Source : `documents/liste-100-commerces.xlsx` (relevé du 08/12), score de `documents/leads-classes-2026-12-10.xlsx`. **Avant chaque appel, 1 min sur Google Maps : numéro, horaires, toujours pas de site.**
 Pas d'appels les 24, 25, 31/12 et 1er/01. Reprise : **mardi 29/12**.
 
-## Script (3 phrases)
-1. « Bonjour, c'est bien [nom] ? Je m'appelle Ilan, je suis graphiste à Sarrians. »
-2. « Je vous appelle parce que j'ai vu que [vous n'avez pas de site listé / votre fiche renvoie vers Facebook]. »
-3. « Je peux vous envoyer un exemple à votre nom par e-mail, ou passer vous voir 2 minutes ? »
-
-- « C'est combien ? » → « Je fais un devis gratuit, sans engagement. Les tarifs sont sur mon site. »
-- « Envoyez un mail » → « Avec plaisir, à quelle adresse ? » (envoyer le jour même)
-- « C'est les fêtes » → « Je vous envoie l'exemple, vous regarderez après. »
-- « Non merci » → « Merci, bonne journée. » → noter **refus**, jamais de rappel.
-- Un mot bloque → « Excusez-moi, je reprends. »
+## Script et réponses aux objections
+Un seul endroit : skill `il4n-vente` (`.claude/skills/il4n-vente/SKILL.md`). L'offre dite au téléphone est celle de la fiche du prospect.
 
 ## Pistes chaudes d'abord
 Elles sont dans `reports/suivi-prospection.md`.

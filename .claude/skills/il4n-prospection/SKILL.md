@@ -3,81 +3,68 @@ name: il4n-prospection
 description: Trouver de nouveaux commerces du Vaucluse, préparer mails et DM Instagram, suivre les relances. Pour prospects, DM, mail, relance, liste du jour.
 ---
 # Prospection il4n
-**Lire `il4n-preuves` : nos vrais chiffres passent avant les conseils du web.**
-Charger aussi `il4n-maison`. Script téléphone : skill `il4n-vente`.
+Lire `il4n-maison` et `il4n-preuves` avant : nos vrais chiffres passent avant les conseils du web. Au téléphone et après un oui : skill `il4n-vente`.
+**La règle d'or : un besoin vu et daté, une seule offre, une phrase que lui seul peut recevoir.** Trois bons valent mieux que dix moyens.
 
-## 0. Le bon client d'abord (avant de chercher un nom)
-Chercher un **besoin visible**, pas un métier. Un signe = une offre :
-| Ce qu'on voit | Ce qu'on propose |
+## 1. Où chercher
+- **Ouvertures** : `python3 -I outils/prospects/nouveaux.py 120 <fichier hors dépôt>` (registre officiel, refus de prospection déjà écartés). Sa colonne `tri` sert seulement à classer : ce n'est pas la note sur 10. `lieu = local` se déduit du métier ; une adresse de lotissement, résidence ou villa = domicile, on n'y passe pas.
+- **Reprises** (lundi) : `python3 -I outils/prospects/reprises.py 60 <fichier hors dépôt>` (journal officiel). Contact dans les 60 jours. Ne jamais parler du prix de vente ni de l'ancien patron.
+- **Vus en ligne** : `métier + ville` sur le web, Facebook, Instagram ; provenceguide.
+- **Zone** : 25 km autour de Sarrians, Vaucluse et communes voisines. Professionnels et associations seulement.
+
+## 2. Prouver le besoin (sinon on n'écrit pas)
+| Ce qu'on a VU | L'offre, une seule |
 |---|---|
-| Vient d'ouvrir, enseigne neuve, rien sur internet | site, ou carte de visite |
-| Beaucoup de publications, mais « prix en message privé » ou « réservez par message » | site avec rendez-vous (montrer la maquette onglerie) |
+| Vient d'ouvrir, aucun site après les 3 vérifications | page d'accueil |
+| Prix ou rendez-vous « en message privé », aucun outil de réservation | site avec rendez-vous |
 | Menu photographié, flou ou écrit à la main | menu |
-| Pizzeria, snack : commande au téléphone seulement | site avec commande (montrer la maquette pizza) |
-| Événement, marché, portes ouvertes annoncé sous 6 semaines | flyer ou affiche |
-| Commerce repris, ou « Récemment ouvert » / ouverture à venir sur Google | ce qui sert le jour de l'ouverture : menu, carte, flyer, puis site |
-| Site cassé : page morte, bouton ou numéro qui ne marche pas | dire le fait, sans dramatiser ; vu sur téléphone, capture datée, revérifié le jour de l'appel |
-| Fiche Google vide ou horaires faux | le constat d'abord, puis le site |
-Le signe est **vu et daté** (lien gardé sur la page privée). Pas de signe = pas de contact.
+| Commande au téléphone seulement (pizzeria, snack) | site avec commande |
+| Événement annoncé dans moins de 6 semaines | flyer ou affiche |
+| Coiffure, beauté, sans carte de fidélité visible et déjà bien équipé en ligne | carte de fidélité + QR |
+| Page morte, numéro ou bouton cassé, horaires qui se contredisent | dire le fait, puis proposer la réparation |
+**Les 3 vérifications « pas de site »** : recherche `nom + ville`, liens de ses pages Facebook et Instagram, fiche Google Maps. Maps non vue : on écrit « je n'ai pas trouvé votre site », jamais « vous n'avez pas de site », et Ilan regarde Maps avant l'appel.
+**Le contre-test** : a-t-il déjà ce qu'on va lui proposer ? (Planity, Fresha, site, carte, menu propre.) Si oui, autre offre ou écarté. « J'ai déjà » est notre première cause de refus.
+Une preuve = lien + date + ce qu'on voit, en une phrase.
 
-## La fiche d'un prospect (5 lignes, page privée)
-Qui · le signe vu (lien, date) · une offre · la première phrase, avec un détail que lui seul reconnaît · le canal. Si la première phrase marche pour un autre commerce, elle est à refaire.
-La maquette d'un vrai commerce se montre à lui seul. À un autre, on montre un commerce imaginaire ou un travail autorisé.
+## 3. Noter sur 10 (à partir de 7 on garde)
+Besoin prouvé et contre-test passé 4 · signe de moins de 90 jours 2 · contact public et décideur joignable 2 · métier qui vit du passage ou de Google 1 · ni chaîne ni agence 1.
+Besoin non prouvé = 6 au plus, même si le reste est parfait. **Chaud** = 8 et plus : on appelle d'abord ceux-là, eux seuls ont droit à une maquette.
 
-## Rendre des comptes
-Un appel = un seul but (rendez-vous, relance ou vente) et une case résultat. Celui qui nous a écrit et attend une réponse passe avant tout le monde. Un prospect encore dans son délai est « en attente », pas « raté ».
-10 prospects vus, 3 gardés, c'est une bonne journée. Écrire pourquoi les autres sont écartés, en un mot chacun.
+## 4. La fiche (6 lignes, page privée)
+1. Qui, ville, distance · 2. Le signe : lien, date · 3. **L'offre** · 4. Le détail que lui seul reconnaît (un plat, une prestation, un mot de sa page, sa rue) · 5. La première phrase · 6. Canal, note, ce qui reste à vérifier.
+Le détail vient de sa page, daté. Jamais une info privée, jamais un compliment vague (« j'adore votre univers »).
 
-## 1. Trouver (10 bons valent mieux que 100)
-- Nouvelles ouvertures : `python3 -I outils/prospects/nouveaux.py 120 <fichier hors dépôt>` (registre officiel, refus de prospection déjà écartés). Garder `lieu = local`, 25 km au plus.
-- Reprises (lundi) : `python3 -I outils/prospects/reprises.py 60 <fichier hors dépôt>` (journal officiel BODACC). Le nouveau patron refait souvent son image : contact dans les 60 jours. Ne jamais parler du prix de vente ni de l'ancien patron.
-- Sans site : recherche web `nom + ville`, page Facebook, Instagram, fiche provenceguide. Absence de site = « à vérifier sur Google Maps » tant qu'elle n'est pas vue.
-- Instagram : chercher `métier + ville` (ex. « coiffeur Monteux »), lieux géolocalisés, comptes qui publient mais n'ont ni site ni lien de réservation.
+## 5. Les textes : même offre partout
+**Ordre des canaux** : passage avec un visuel à son nom, appel, message Instagram, mail. Un seul canal par jour et par commerce.
 
-## 2. Trier (sur 10, garder à partir de 7)
-Numéro seulement caché dans le code d'une page = non public, on ne l'utilise pas.
-Preuve vue (pas de site, enseigne ou menu provisoire) 3 · ouvert depuis moins de 4 mois 2 · métier qui vit du passage ou de Google 2 · local ou numéro public 2 · ni chaîne ni agence 1.
-**Chaud** = signe de moins de 90 jours + problème que notre offre règle + décideur joignable. On appelle les chauds d'abord ; sans les trois, pas de maquette.
+**Mail** : modèle de `agents/ROUTINE-MATIN.md`, le remplir sans en changer le sens. Le détail personnel est obligatoire. Pas de prix. D'où vient l'adresse et comment dire « stop » : toujours. Adresse jamais devinée.
 
-## 3. Une seule offre d'entrée par métier
-Resto, snack, boulangerie : menu ou flyer · coiffure, beauté : carte fidélité + QR · artisan : carte de visite ou site. Le reste après le premier oui.
+**Message Instagram** (envoyé à la main par Ilan, aucun outil ne le fait) : 3 phrases, moins de 300 signes, aucun lien, aucun prix, une question oui/non.
+« Bonjour ! Je suis Ilan, graphiste à Sarrians. {Détail vrai}. Je peux vous montrer une idée de {offre} à votre nom, gratuitement ? »
+Avant : suivre le compte, un commentaire vrai. 10 par jour au plus, jamais deux fois le même texte.
 
-## 4. Canaux, dans cet ordre
-1. **Passage** avec UN visuel à son nom (le plus fort, déjà écrit dans nos consignes).
-2. **Appel** (skill vente).
-3. **DM Instagram** (ci-dessous).
-4. **Mail** (mails en masse depuis fin octobre, surtout hors Vaucluse : presque aucune réponse positive).
+**Appel**, phrase 3 : « Je peux vous montrer un exemple de {offre} à votre nom, ou passer 2 minutes ? » Script entier : `il4n-vente`.
 
-## 5. DM Instagram : préparé par l'agent, envoyé à la main par Ilan
-Aucun outil connecté n'envoie de DM, et les envois automatiques à froid risquent le blocage du compte. Ne jamais prétendre qu'un DM est parti.
-- Avant : suivre le compte et laisser un commentaire vrai et précis sur une publication.
-- Message : 3 phrases, moins de 300 signes, aucun lien, une question oui/non.
-  « Bonjour ! Je suis Ilan, graphiste à Sarrians. J'ai vu {détail vrai de leur page}. Je peux vous montrer une idée de {menu / carte / page} à votre nom, gratuitement ? »
-- S'il répond oui : préparer le visuel à son nom, puis le prix du site.
-- Jamais deux fois le même texte mot pour mot. 10 par jour au plus (repère maison, pas une règle Instagram).
-- Fiche : collection `dms` de la page « Le bureau il4n » {jour, nom, ville, compte, constat, message, etat : « À envoyer » / « Envoyé » / « Répondu » / « Stop »}.
+**Groupe Facebook** (publié à la main) : une chose utile ou un avant/après, 4 lignes, une question facile, ni lien ni prix. Un par jour au plus, règles du groupe lues. On parle de ce qu'on vend une fois sur trois.
 
-### Groupes Facebook : préparé par l'agent, publié à la main par Ilan
-Aucun outil connecté ne publie dans un groupe. Un message par jour au plus, jamais le même texte dans deux groupes, règles du groupe lues d'abord (beaucoup refusent la pub ou la limitent à un jour).
-- Une chose utile ou un avant/après, 4 lignes au plus, signé Ilan de Sarrians, une question facile. Pas de lien, pas de prix.
-- Une fois sur trois au plus on parle de ce qu'on vend. Le reste : conseil, coup de main, question aux commerçants.
-- Fiche : collection `posts` du bureau, reseau « Groupe Facebook », etat « À poster à la main ».
+## 6. Relance
+Une seule par personne, tous canaux confondus : mail à J+7, message à J+5. Elle apporte du neuf : le visuel fait, ou une question plus simple. Jamais « je reviens vers vous ». Avant : liste stop et « Envoyés » (un autre outil d'Ilan écrit aussi). « Non » ou « stop » = plus jamais, sur aucun canal.
 
-## 6. Mail
-Modèle validé : `agents/ROUTINE-MATIN.md` (ne pas changer le sens). Objet `{Nom} : une idée pour vous`. Source de l'adresse + « répondez stop » obligatoires. Adresse jamais devinée.
+## 7. Six questions avant de dire « prêt »
+1. Si je change le nom, le texte marche encore ailleurs ? Alors il est à refaire.
+2. Le constat est-il revérifié aujourd'hui ?
+3. A-t-il déjà ce que je propose ?
+4. La même offre dans le mail, le message et l'appel ?
+5. Tout est vrai ? Jamais « je viens de finir un projet », « j'ai de la place cette semaine », « près de chez vous » si ce n'est pas exact.
+6. Il peut répondre d'un mot ?
+Un « non » = pas prêt. Moins de 10 bons = moins de 10, et on le dit.
 
-## 7. Relances
-Une seule par personne : mail à J+7, DM à J+5 (préparé, Ilan l'envoie). La relance apporte du neuf (le visuel fait), pas « je reviens vers vous ». Avant : liste stop et « Envoyés » (un autre outil d'Ilan écrit aussi). Refus ou « stop » = liste stop, pour toujours, sur tous les canaux.
+**Exemple (commerce imaginaire)**
+Raté : « Bonjour, j'ai vu que vous n'avez pas de site. Je peux vous aider à développer votre visibilité. »
+Bon : « Bonjour ! Je suis Ilan, graphiste à Sarrians. Votre ardoise du midi change tous les jours, mais sur la photo on n'arrive pas à la lire. Je peux vous montrer une idée de menu à votre nom, gratuitement ? »
 
 ## 8. Mesurer (vendredi)
-Contactés · réponses · « oui, montrez-moi » · ventes, par canal. Changer une seule chose à la fois. 10 essais sans oui = changer.
+Par canal : contactés, réponses, « oui, montrez-moi », ventes. Changer une seule chose à la fois. 20 contacts au moins avant de conclure ; 10 essais sans un oui = on teste une autre première phrase.
 
-## Confidentialité
-Noms, téléphones, adresses, comptes : **seulement** sur les pages privées. Jamais dans le dépôt.
-
-## Sources
-Structure DM : https://swello.com/fr/blog/instagram-prospection/ (à tester chez nous) · mails et CNIL : https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique · aucune donnée fiable trouvée sur le taux de réponse des DM aux commerces.
-
-## Appris dans les dossiers d'Ilan (30/12/2026)
-- Jamais « je viens de finir un projet pour une cliente », « j'ai de la place cette semaine » ou « près de chez vous » si ce n'est pas vrai ce jour-là.
-- Une seule offre par mail.
+## La loi, en deux lignes
+Mail à un pro : dire qui écrit, d'où vient l'adresse, comment arrêter (CNIL : https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique). Appel : numéro professionnel publié, jamais un numéro personnel ni un numéro caché dans le code d'une page.
