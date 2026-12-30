@@ -1,18 +1,17 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Voix off de la vidéo de demain",
+   "demande": "Améliorer les agents un par un",
    "etat": "au travail",
-   "maj": 1798664646053,
+   "maj": 1798664863895,
    "etapes": [
     {
      "n": [
-      "juge"
+      "direction"
      ],
-     "t": "Essais des agents notés",
-     "ok": true,
-     "d": 1798664646053,
-     "f": 1798664646053
+     "t": "Plan dans l'ordre",
+     "ok": false,
+     "d": 1798664863895
     },
     {
      "n": [
@@ -28,18 +27,6 @@
   }
  },
  "demandes": {
-  "n-tableau-de-bord-toujours-à-jour": {
-   "court": "Tableau de bord toujours à jour",
-   "texte": "Tableau de bord toujours à jour",
-   "pour": "sites",
-   "agents": [
-    "direction",
-    "sites"
-   ],
-   "etat": "Faite",
-   "date": "2026-12-30",
-   "avance": 100
-  },
   "n-déclarer-le-site-à-google": {
    "court": "Déclarer le site à Google",
    "texte": "Déclarer le site à Google",
@@ -168,6 +155,18 @@
    "etat": "En cours",
    "date": "2026-12-30",
    "avance": 50
+  },
+  "n-améliorer-les-agents-un-par-un": {
+   "court": "Améliorer les agents un par un",
+   "texte": "Améliorer les agents un par un",
+   "pour": "video",
+   "agents": [
+    "direction",
+    "video"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 0
   }
  },
  "jour": {
