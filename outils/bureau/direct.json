@@ -1,52 +1,30 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Remonter 3 projets au-dessus de 8",
+   "demande": "Agents améliorés un par un, vidéo du 31 en rendu",
    "etat": "au travail",
-   "maj": 1798668822641,
+   "maj": 1798669733235,
    "etapes": [
     {
      "n": [
-      "sites",
-      "s-sites"
+      "juge"
      ],
-     "t": "Reprend la note du juge",
+     "t": "Il relit le site et les messages",
      "ok": false,
-     "d": 1798668822641
+     "d": 1798669733235
     },
     {
      "n": [
-      "marketing",
-      "s-reseaux"
+      "video"
      ],
-     "t": "Reprend la note du juge",
+     "t": "Rendu Blender en cours",
      "ok": false,
-     "d": 1798668822641
-    },
-    {
-     "n": [
-      "prospection",
-      "s-prospection"
-     ],
-     "t": "Reprend la note du juge",
-     "ok": false,
-     "d": 1798668822641
+     "d": 1798669733235
     }
    ]
   }
  },
  "demandes": {
-  "n-des-ronds-plus-simples": {
-   "court": "Des ronds plus simples",
-   "texte": "Des ronds plus simples",
-   "pour": "direction",
-   "agents": [
-    "direction"
-   ],
-   "etat": "Faite",
-   "date": "2026-12-30",
-   "avance": 100
-  },
   "n-bulles-attirées-par-le-pdg": {
    "court": "Bulles attirées par le PDG",
    "texte": "Bulles attirées par le PDG",
@@ -174,6 +152,18 @@
     "marketing",
     "prospection",
     "sites"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 0
+  },
+  "n-agents-améliorés-un-par-un-vidéo-du-31-e": {
+   "court": "Agents améliorés un par un, vidéo du 31 en rendu",
+   "texte": "Agents améliorés un par un, vidéo du 31 en rendu",
+   "pour": "video",
+   "agents": [
+    "juge",
+    "video"
    ],
    "etat": "En cours",
    "date": "2026-12-30",
