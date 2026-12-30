@@ -21,3 +21,15 @@ Refaire si : dégradé violet-bleu, emoji à la place d'un dessin, tout centré 
 - Logo : d'abord au noir sur blanc, lisible à 15 mm ; une seule idée ; pas de symbole générique (ampoule, fusée, feuille).
 - Impression : 300 ppp, texte 7 pt au moins, fond perdu mesuré, épreuve regardée à 100 %.
 - Aucune photo ni illustration générée par IA : photo du client, photo libre créditée, ou dessin codé forme par forme.
+
+## Faire vendre (avant le dessin)
+1. **Une personne, un moment** : « elle sort de l'école, 16 h 30, elle a faim ». Le flyer lui parle à elle.
+2. **Une raison de le garder** : horaires au dos, carte de fidélité, menu, règle, recette, plan. Un flyer utile reste sur le frigo.
+3. **Une seule offre, une seule action**, une date vraie. Prix du client écrit en gros s'il est bon ; sinon le produit en gros.
+4. **Test des 3 secondes** : réduire à 200 px de large ; on doit lire quoi, où, quoi faire. Puis test de la pile : posé au milieu de 6 autres flyers, on prend celui-là ?
+5. **Compter** : QR ou mot de passe propre au tirage (« dites VENTOUX »), noté chez le client. Sans compte, on ne dit pas que ça marche.
+6. Boîte aux lettres : La Poste annonce 25 % de gens qui retiennent un imprimé, 65 % s'il porte un nom et une adresse (vendeur du service, à dire si on cite). Donc : peu, bien visé, remis en main propre quand c'est possible. https://www.cbnews.fr/cb/courrier-publicitaire-maintient-sa-capacite-capter-attention-marquer-les-esprits
+
+## Six constructions à tour de rôle (jamais deux fois la même d'affilée)
+L'objet géant qui sort du cadre · le village vu d'en haut plein de scènes · le flyer qui EST l'objet (étiquette, ticket, ardoise, enveloppe) · la coupe (on voit dedans) · la lettre qui devient produit · le recto question, verso réponse.
+Noter la construction utilisée dans `agents/memoire/visuel.md`.

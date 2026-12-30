@@ -22,3 +22,20 @@ Charger aussi `il4n-maison`, `il4n-accroches`, `il4n-video`. Détail : `docs/ROU
 
 ## Trace
 Chaque post dans la collection `posts` de la page « Le bureau il4n » {jour, heure, reseau, titre, accroche, legende, etat : « Brouillon » / « Programmé » / « Publié » / « À poster à la main » / « Pas prêt », chiffres}. L'état vient de Buffer, jamais supposé.
+
+## Ce qui est mis en avant (relevé du 30/12/2026, à revoir chaque mois par la veille)
+| Fait | Confiance | Ce qu'on en fait |
+|---|---|---|
+| Instagram regarde surtout le temps passé, les « j'aime » et les envois à un ami (Mosseri, janvier 2025) | parole du patron, rapportée | finir sur une chose qu'on a envie d'envoyer à un collègue commerçant |
+| Facebook pousse le contenu fait soi-même et réduit les reprises (Meta, mars 2026) https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/ | officiel | nos rendus, nos chantiers, jamais une vidéo reprise ; pas de logo d'une autre appli dans l'image |
+| Chez nous : l'objet qui se transforme et le problème dit cash (277 et 263 personnes) | mesuré, petit nombre | au moins 3 vidéos sur 7 |
+| « Un envoi vaut 3 à 5 j'aime », « 10 reprises = banni » | avis de blog | ne pas citer |
+
+## Quatre rendez-vous que les gens reconnaissent (une série vaut mieux que des posts isolés)
+- **Avant / après** : un support ordinaire devient le leur, sous nos yeux.
+- **Le défaut** : une erreur de commerçant montrée en 3 secondes, la correction ensuite.
+- **L'atelier** : comment un détail est fait (vrai écran, vraie main).
+- **Chez vous** : un métier du Vaucluse, un commerce imaginaire, dit comme tel.
+
+## Avant de programmer, quatre oui
+On comprend sans le son en 1 seconde · un commerçant l'enverrait à un autre · « il4n » écrit et dit dans les 5 premières secondes (en test) · une seule demande à la fin. Un non = on refait l'accroche, pas la vidéo entière.

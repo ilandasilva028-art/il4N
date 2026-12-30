@@ -1,0 +1,4 @@
+// node outils/moteur-reservation/test.js
+require('./moteur.js');const a=require('assert'),M=Moteur({cle:'t',maintenant:()=>({jour:'2027-01-04',min:600}),h:{jours:[1,1,1,1,1,0,0],ouvre:540,ferme:1080,pause:[720,780],delai:15,pas:15,avance:60}}),r=(m,d=60,j='2027-01-05')=>M.reserver({jour:j,min:m,duree:d});
+a(r(600));a(!r(600));a(!r(570));a(!r(630));a(!r(660),'délai');a(M.libre('2027-01-05',675,45));a(!M.libre('2027-01-05',690,45),'pause');a(!M.libre('2027-01-03',600,30),'passé');a(!M.libre('2027-01-04',630,30),'avance');a(!M.libre('2027-01-09',600,30),'samedi fermé');a(!M.libre('2027-01-05',1050,45),'fermeture');
+const x=M.D.rdv[0];a(M.annuler(x.id));a(!M.annuler(x.id));a(M.libre('2027-01-05',600,60),'annulation libère');M.D.bloques.push({de:'2027-01-06',a:'2027-01-08',m0:null});a(!M.heures('2027-01-07',30).length,'congé');console.log('OK 14/14');

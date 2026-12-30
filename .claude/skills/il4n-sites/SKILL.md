@@ -23,3 +23,24 @@ description: Créer une maquette ou un site client unique, animé et qui fait ap
 - **Vérité** : prix, horaires, adresse, qui est derrière, sinon « à compléter ».
 - **Technique** : titre + description + données structurées, mentions légales, confidentialité, formulaire testé, 404, 2 Mo, Lighthouse mobile ≥ 90.
 Exemple à ouvrir avant de coder : le site de la table ci-dessus le plus proche du métier, pour le niveau, pas pour le dessin.
+
+## Se faire trouver sur Google (fait en même temps que le dessin, jamais après)
+1. **Une phrase de recherche** choisie avant de coder : « métier + ville » comme le dit un client (« onglerie Vedène »). Titre : `Métier à Ville | Nom, service phare` (60 signes), un seul H1, description 150 signes qui donne envie de réserver.
+2. **Du vrai texte dans la page** : noms des services, ville, horaires lisibles sans JavaScript, jamais dans une image ni créés seulement par le code.
+3. **Données structurées** : le type le plus précis (`NailSalon`, `Bakery`, `DaySpa`, `Restaurant`, jamais `LocalBusiness` par paresse), faits confirmés seulement, aucune note Google recopiée. Vérifier avec le test des résultats enrichis.
+4. **Même nom, adresse, téléphone, horaires** au signe près que sur la fiche Google. Dire au client que la fiche compte autant que le site : catégorie principale juste, horaires tenus à jour, adresse visible, avis récents (jamais payés).
+5. Mise en ligne : canonical, sitemap, robots ouvert, `noindex` retiré, Search Console, 404.
+6. Ne jamais promettre une place sur Google. Une ville = une page seulement s'il y a quelque chose de vrai à dire dessus.
+Sources : https://developers.google.com/search/docs/appearance/structured-data/local-business · enquête d'experts, pas une preuve : https://whitespark.ca/local-search-ranking-factors
+
+## Un seul bouton
+Un verbe du client (« Prendre rendez-vous », « Commander »), le même partout : haut de page, après l'offre, après les preuves, avant la fin, fixe en bas sur téléphone (caché quand un autre est visible). Trois questions au plus avant la confirmation, erreurs en mots simples, récapitulatif visible.
+
+## Le geste signature, version photo (30/12/2026, Ilan : « les sites sont vraiment bien »)
+Plus fort qu'un dessin : agir **sur une vraie photo** (vernir les ongles d'une main, garnir la pizza), puis **le résultat part avec la commande**. Le relever à la main sur une grille, garder les reflets, prévoir un bouton « tout faire » pour le clavier.
+
+## Aller vite et consommer peu
+- Rendez-vous : `outils/moteur-reservation/moteur.js` (testé, `node outils/moteur-reservation/test.js`). On ne réécrit que l'habillage.
+- Photos : banque gratuite, une planche-contact regardée une fois, WebP, crédit dans les mentions. Écarter toute main ou visage d'enfant.
+- Écrire la page entière d'un coup, une planche ordinateur + une planche téléphone, corriger en un seul passage, tester en un seul script.
+- Livrer : lien privé, un fichier unique sans internet, la liste de ce qui manque.

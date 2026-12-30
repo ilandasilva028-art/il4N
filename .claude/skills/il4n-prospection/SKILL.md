@@ -5,6 +5,25 @@ description: Trouver de nouveaux commerces du Vaucluse, préparer mails et DM In
 # Prospection il4n
 Charger aussi `il4n-maison`. Script téléphone : skill `il4n-vente`.
 
+## 0. Le bon client d'abord (avant de chercher un nom)
+Chercher un **besoin visible**, pas un métier. Un signe = une offre :
+| Ce qu'on voit | Ce qu'on propose |
+|---|---|
+| Vient d'ouvrir, enseigne neuve, rien sur internet | site, ou carte de visite |
+| Beaucoup de publications, mais « prix en message privé » ou « réservez par message » | site avec rendez-vous (montrer la maquette onglerie) |
+| Menu photographié, flou ou écrit à la main | menu |
+| Pizzeria, snack : commande au téléphone seulement | site avec commande (montrer la maquette pizza) |
+| Événement, marché, portes ouvertes annoncé sous 6 semaines | flyer ou affiche |
+| Fiche Google vide ou horaires faux | le constat d'abord, puis le site |
+Le signe est **vu et daté** (lien gardé sur la page privée). Pas de signe = pas de contact.
+
+## La fiche d'un prospect (5 lignes, page privée)
+Qui · le signe vu (lien, date) · une offre · la première phrase, avec un détail que lui seul reconnaît · le canal. Si la première phrase marche pour un autre commerce, elle est à refaire.
+La maquette d'un vrai commerce se montre à lui seul. À un autre, on montre un commerce imaginaire ou un travail autorisé.
+
+## Rendre des comptes
+10 prospects vus, 3 gardés, c'est une bonne journée. Écrire pourquoi les autres sont écartés, en un mot chacun.
+
 ## 1. Trouver (10 bons valent mieux que 100)
 - Nouvelles ouvertures : `python3 -I outils/prospects/nouveaux.py 120 <fichier hors dépôt>` (registre officiel, refus de prospection déjà écartés). Garder `lieu = local`, 25 km au plus.
 - Sans site : recherche web `nom + ville`, page Facebook, Instagram, fiche provenceguide. Absence de site = « à vérifier sur Google Maps » tant qu'elle n'est pas vue.
