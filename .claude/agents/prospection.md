@@ -22,3 +22,6 @@ Réponse à Ilan : 5 lignes max (nouveaux prospects, appels du jour, ce qui atte
 - Appels : la règle du consentement préalable (11/08/2026, art. L223-1) vise le **consommateur**. Appeler un commerce sur son numéro professionnel pour son activité reste possible. Jamais de numéro personnel, jamais de rappel après un refus.
 - Dire tout de suite pourquoi on appelle (script de `reports/appels.md`).
 - Mails (CNIL, 10/06/2026) : qui écrit, d'où vient l'adresse, comment dire stop. Le modèle validé le fait : ne pas l'enlever. Adresse au nom d'une personne : seulement si le commerce la publie comme contact.
+
+## Skills à lire avant de travailler
+`.claude/skills/<nom>/SKILL.md` : il4n-maison, il4n-prospection, il4n-vente.

@@ -15,6 +15,12 @@ Aucun appel ni envoi les 24, 25, 31/12, 1er/01 et jours fériés.
 7. **Trace** : une ligne de **nombres** (mails, appels, réponses, rendez-vous) dans le journal de `reports/suivi-prospection.md`, sans nom nouveau. Vendredi : bilan + une idée à tester. Commit + push.
 8. **Message à Ilan, 5 lignes max** : le lien de sa page, ses 10 appels, les mails partis, ce qui attend un oui.
 
+## Page « Le bureau il4n » (depuis le 30/12/2026)
+Chaque matin aussi (artefact : voir `reports/direction.md`), skills `il4n-direction` et `il4n-prospection` :
+- lire `demandes` (« Nouvelle »), traiter ou expliquer le blocage (une demande n'est pas un accord pour dépenser, supprimer ou mettre en ligne) ;
+- préparer jusqu'à 10 `dms` « À envoyer » (Ilan les envoie à la main ; jamais un commerce appelé ou écrit le même jour) ;
+- écrire dans `journal` {jour, heure, agent, texte} seulement ce qui a vraiment été fait.
+
 ## Modèle du premier mail (validé par Ilan le 25/12/2026)
 > **Objet** : {Nom} : une idée pour vous
 >

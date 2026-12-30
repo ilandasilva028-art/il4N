@@ -36,3 +36,6 @@ Réponse à Ilan : 5 lignes au plus, l'idée en une phrase, l'aperçu, ce qui es
 ## Recherche du 26/12 (à appliquer)
 - Confiance : dès le premier écran, quoi, où, qui ; puis une partie « qui est derrière » avec le vrai nom et une vraie photo du commerçant (sinon « à compléter »). Preuves vraies seulement, jamais d'avis inventé.
 - Animations au défilement en CSS (`animation-timeline: view()`) : utilisables, mais en bonus. La page doit être complète et lisible sans elles (anciens navigateurs, mouvement réduit).
+
+## Skills à lire avant de travailler
+`.claude/skills/<nom>/SKILL.md` : il4n-maison, il4n-sites.

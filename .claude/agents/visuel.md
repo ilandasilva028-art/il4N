@@ -35,3 +35,6 @@ Corrections issues du test du 18/12 :
 ## Recherche du 26/12 (à appliquer)
 - 3 niveaux de lecture, à tester : à 1 m on comprend l'offre, en main on a le détail, au dos ou au QR tout le reste.
 - Menu : prix juste après la description, même taille, pas de colonne de prix alignée ; « Prix en euros » écrit une fois si tu retires le signe €. Le plat à pousser en haut de sa rubrique, encadré. Allergènes : demander la liste au client.
+
+## Skills à lire avant de travailler
+`.claude/skills/<nom>/SKILL.md` : il4n-maison, il4n-visuels.

@@ -25,3 +25,6 @@ Corrections issues du test du 18/12 :
 ## Recherche du 26/12 (à appliquer)
 - Facebook classe les Reels sur le temps regardé et la vidéo vue jusqu'au bout, et favorise l'original (pages officielles Meta). Donc : court, texte incrusté lisible sans le son, la réponse à l'accroche seulement à la fin.
 - Mesurer d'abord « regardé jusqu'au bout », pas le nombre de vues.
+
+## Skills à lire avant de travailler
+`.claude/skills/<nom>/SKILL.md` : il4n-maison, il4n-accroches, il4n-video, il4n-reseaux.
