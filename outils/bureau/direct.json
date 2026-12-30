@@ -1,44 +1,23 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Vidéos en motion design Blender et mails ciblés",
+   "demande": "Messages LinkedIn et Instagram chaque jour",
    "etat": "au travail",
-   "maj": 1798666243922,
+   "maj": 1798668781591,
    "etapes": [
-    {
-     "n": [
-      "video",
-      "s-video"
-     ],
-     "t": "Prépare la scène Blender de demain",
-     "ok": false,
-     "d": 1798666243922
-    },
     {
      "n": [
       "prospection",
       "s-prospection"
      ],
-     "t": "Un mail différent par commerce",
+     "t": "Vérifie ce qui peut partir tout seul",
      "ok": false,
-     "d": 1798666243922
+     "d": 1798668781591
     }
    ]
   }
  },
  "demandes": {
-  "n-tableau-de-bord-un-lien-toujours-à-jour": {
-   "court": "Tableau de bord : un lien toujours à jour",
-   "texte": "Tableau de bord : un lien toujours à jour",
-   "pour": "sites",
-   "agents": [
-    "direction",
-    "sites"
-   ],
-   "etat": "Faite",
-   "date": "2026-12-30",
-   "avance": 100
-  },
   "n-tableau-de-bord-à-mon-image": {
    "court": "Tableau de bord à mon image",
    "texte": "Tableau de bord à mon image",
@@ -164,6 +143,17 @@
    "agents": [
     "prospection",
     "video"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 0
+  },
+  "n-messages-linkedin-et-instagram-chaque-jo": {
+   "court": "Messages LinkedIn et Instagram chaque jour",
+   "texte": "Messages LinkedIn et Instagram chaque jour",
+   "pour": "prospection",
+   "agents": [
+    "prospection"
    ],
    "etat": "En cours",
    "date": "2026-12-30",
