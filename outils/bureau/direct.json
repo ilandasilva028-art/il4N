@@ -1,17 +1,31 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Améliorer les agents un par un",
+   "demande": "Le bureau devient un poste de pilotage",
    "etat": "au travail",
-   "maj": 1798664863895,
+   "maj": 1798665261086,
    "etapes": [
     {
      "n": [
-      "direction"
+      "prospection",
+      "vente",
+      "s-prospection",
+      "s-vente"
      ],
-     "t": "Plan dans l'ordre",
+     "t": "Consignes réécrites",
+     "ok": true,
+     "d": 1798665261086,
+     "f": 1798665261086
+    },
+    {
+     "n": [
+      "sites",
+      "s-sites",
+      "o-code"
+     ],
+     "t": "Réécrit la page du bureau",
      "ok": false,
-     "d": 1798664863895
+     "d": 1798665261086
     },
     {
      "n": [
@@ -19,26 +33,14 @@
       "s-video",
       "o-voix"
      ],
-     "t": "Six phrases à dire",
+     "t": "Refait trois phrases de la voix",
      "ok": false,
-     "d": 1798664646053
+     "d": 1798665261086
     }
    ]
   }
  },
  "demandes": {
-  "n-déclarer-le-site-à-google": {
-   "court": "Déclarer le site à Google",
-   "texte": "Déclarer le site à Google",
-   "pour": "sites",
-   "agents": [
-    "direction",
-    "sites"
-   ],
-   "etat": "Faite",
-   "date": "2026-12-30",
-   "avance": 100
-  },
   "n-tableau-de-bord-une-page-internet": {
    "court": "Tableau de bord : une page Internet",
    "texte": "Tableau de bord : une page Internet",
@@ -167,6 +169,19 @@
    "etat": "En cours",
    "date": "2026-12-30",
    "avance": 0
+  },
+  "n-le-bureau-devient-un-poste-de-pilotage": {
+   "court": "Le bureau devient un poste de pilotage",
+   "texte": "Le bureau devient un poste de pilotage",
+   "pour": "video",
+   "agents": [
+    "prospection",
+    "sites",
+    "video"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 33
   }
  },
  "jour": {
