@@ -1,48 +1,33 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Test de tous les agents",
+   "demande": "Voix off de la vidéo de demain",
    "etat": "au travail",
-   "maj": 1798663576459,
+   "maj": 1798664646053,
    "etapes": [
     {
      "n": [
-      "sites",
-      "s-sites",
-      "o-code"
+      "juge"
      ],
-     "t": "Page d'un commerce imaginaire",
+     "t": "Essais des agents notés",
      "ok": true,
-     "d": 1798663576459,
-     "f": 1798663576459
+     "d": 1798664646053,
+     "f": 1798664646053
     },
     {
      "n": [
-      "marketing",
       "video",
       "s-video",
       "o-voix"
      ],
-     "t": "Script, accroche et voix",
+     "t": "Six phrases à dire",
      "ok": false,
-     "d": 1798663576459
+     "d": 1798664646053
     }
    ]
   }
  },
  "demandes": {
-  "n-liens-vers-mon-site": {
-   "court": "Liens vers mon site",
-   "texte": "Liens vers mon site",
-   "pour": "prospection",
-   "agents": [
-    "direction",
-    "prospection"
-   ],
-   "etat": "Faite",
-   "date": "2026-12-30",
-   "avance": 100
-  },
   "n-tableau-de-bord-toujours-à-jour": {
    "court": "Tableau de bord toujours à jour",
    "texte": "Tableau de bord toujours à jour",
@@ -171,6 +156,18 @@
    "etat": "En cours",
    "date": "2026-12-30",
    "avance": 0
+  },
+  "n-voix-off-de-la-vidéo-de-demain": {
+   "court": "Voix off de la vidéo de demain",
+   "texte": "Voix off de la vidéo de demain",
+   "pour": "video",
+   "agents": [
+    "juge",
+    "video"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 50
   }
  },
  "jour": {
