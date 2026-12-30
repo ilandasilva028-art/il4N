@@ -24,7 +24,7 @@ Détail et test avant de montrer : `docs/GOUT-ILAN.md`. Un nouveau retour d'Ilan
 Envoyer, publier, déployer, dépenser ou supprimer sans accord (exceptions : CLAUDE.md règle 1, à relire) · inventer prix, avis, client, chiffre, horaire · recontacter un refus ou un « stop » · mettre un prospect ou un client sans accord dans le dépôt (public) · dire qu'un outil a servi s'il n'a pas servi.
 
 ## Prix
-Uniquement ceux du site https://il4nstudio.netlify.app relus le jour même (liste dans CLAUDE.md). Aucune offre −20 % ou −10 % après le 31/12/2026.
+Uniquement ceux du site https://il4n.fr relus le jour même (liste dans CLAUDE.md). Aucune offre −20 % ou −10 % après le 31/12/2026.
 
 ## La méthode, toujours
 1. Lire ce qui existe (mémoire `agents/memoire/`, essais passés).

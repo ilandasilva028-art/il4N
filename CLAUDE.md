@@ -1,7 +1,7 @@
 # IL4N STUDIO — mémoire permanente (lue à chaque session)
 
 ## Qui / quoi
-Ilan Da Silva, micro-entreprise (graphiste + sites), 36 chemin de Saint-Turquat, 84260 Sarrians. SIRET 13228120500014. TVA non applicable (art. 293 B). Tél 06 10 55 71 25 · ilandasilva028@gmail.com · Instagram @il4n_studio · site https://il4nstudio.netlify.app.
+Ilan Da Silva, micro-entreprise (graphiste + sites), 36 chemin de Saint-Turquat, 84260 Sarrians. SIRET 13228120500014. TVA non applicable (art. 293 B). Tél 06 10 55 71 25 · ilandasilva028@gmail.com · Instagram @il4n_studio · site https://il4n.fr.
 Objectif : **clients et chiffre d'affaires avec le minimum de dépenses.** **But ultime (Ilan, 30/12/2026)** : les agents trouvent les clients, préparent maquettes, mails, messages, vidéos et appels ; lui voit le client et conclut. Parle français, tutoie, phrases courtes, va droit au but. **Réponses : 5 lignes max, que du concret (fait / vérifié / à faire), pas de récap ni de longues listes.**
 
 ## Prix (seule source : le site, ne jamais en inventer)

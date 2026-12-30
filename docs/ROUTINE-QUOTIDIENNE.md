@@ -41,7 +41,7 @@ Prends la ligne suivante après le dernier thème livré (regarde `reels/` : le 
 ### Règles de contenu
 - L'accroche « Je crée votre site. Et je le gère pour vous. » est réservée aux vidéos **site web** ;
   pour les autres sujets, accroche « problème » propre au sujet, dite dès la première seconde.
-- **Prix** : seulement ceux affichés sur il4nstudio.netlify.app au moment de la vidéo (vérifier sur le
+- **Prix** : seulement ceux affichés sur il4n.fr au moment de la vidéo (vérifier sur le
   site ou les captures) ; sinon dire « tarifs affichés sur le site ». Jamais de remise inventée.
 - Images : vraies captures du site uniquement (les recapturer si besoin avec la skill motion-reel
   `gather.mjs` dans `reels/AAAA-MM-JJ/assets/`), badge Netlify recadré. Les créations marquées
@@ -89,7 +89,7 @@ Prends la ligne suivante après le dernier thème livré (regarde `reels/` : le 
 - Ne rien publier sur les réseaux sans accord explicite du client.
 
 ## Environnement nécessaire
-- Hôtes autorisés : il4nstudio.netlify.app, huggingface.co + CDN hf, download(-r2).pytorch.org.
+- Hôtes autorisés : il4n.fr, huggingface.co + CDN hf, download(-r2).pytorch.org.
 - Python 3.11 venv `/home/user/tts-env` : torch/torchaudio 2.6.0+cpu, chatterbox-tts,
   faster-whisper, setuptools<81 (installé par le script de démarrage de l'environnement « il4n »).
 

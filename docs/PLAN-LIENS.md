@@ -4,6 +4,8 @@
 ## Jamais
 Acheter ou échanger des liens, annuaires en masse, liens pleins de mots-clés en bas des sites clients : Google traite cela comme du spam (https://developers.google.com/search/docs/essentials/spam-policies).
 
+Textes prêts à coller : `docs/LIENS-TEXTES.md`.
+
 ## Dans l'ordre, après l'achat du .fr
 1. Mettre le .fr sur l'hébergement actuel, rediriger l'ancienne adresse, changer l'adresse dans les pages et le plan du site.
 2. Google Search Console : déclarer le .fr, envoyer `sitemap.xml`. Ilan se connecte lui-même.

@@ -11,6 +11,9 @@ for e in et:
 j=time.strftime("%Y-%m-%d");ag=[x["n"][0] for x in E] or ["direction"];pour=ag[-1]
 D["direct"]={"maintenant":{"demande":titre,"etat":"au travail" if mode=="travail" else "repos","maj":int(time.time()*1000),"etapes":E}}
 i="n-"+re.sub(r"\W+","-",titre.lower())[:40]
+if mode=="repos":
+    for d in D["demandes"].values():
+        if d["etat"]=="En cours":d.update(etat="Faite",avance=100)
 D["demandes"][i]={"court":titre,"texte":titre,"pour":pour,"agents":sorted(set(ag)),"etat":"En cours" if mode=="travail" else "Faite","date":j,"avance":round(100*sum(x["ok"] for x in E)/max(1,len(E)))}
 D["demandes"]=dict(list(D["demandes"].items())[-12:])
 F.write_text(json.dumps(D,ensure_ascii=False,indent=1))

@@ -59,8 +59,10 @@ function peindre(t){if(!gl)return;const s=calme?1:t/1000%600,k=calme?9:(t-depart
 initGL();
 $('.presse').addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();but={x:(e.clientX-r.left)/r.width,y:Math.max(.42,1-(e.clientY-r.top)/r.height)};souris=performance.now()},{passive:true});
 new IntersectionObserver(e=>{visible=e[0].isIntersecting;if(visible)boucle()}).observe(cv);
-let tourne=false,avantT=0,pair=0;function boucle(){if(tourne||!gl)return;tourne=true;requestAnimationFrame(tic)}
+/* appareil trop lent : une dernière image, puis le ciel reste fixe */
+let tourne=false,avantT=0,avantI=0,pair=0,lent=0,fige=false;function boucle(){if(tourne||!gl)return;if(fige){peindre(depart+15000);return}tourne=true;avantI=0;lent=0;requestAnimationFrame(tic)}
 function tic(t){if(!visible||!gl||document.hidden){tourne=false;return}
+ if(!calme&&avantI){lent=t-avantI>55?lent+1:0;if(lent>9){fige=true;tourne=false;peindre(depart+15000);return}}avantI=t;
  /* une image sur deux quand rien ne presse : la batterie dit merci */
  if(!calme&&t-depart>4200&&t-souris>900&&(pair^=1)){requestAnimationFrame(tic);return}
  const dt=Math.min(50,t-avantT);avantT=t;if(!calme&&t-souris>2200)but={x:.56+.34*Math.sin(t/5200),y:.56+.06*Math.cos(t/4100)};const k=1-Math.exp(-dt/300);lum.x+=(but.x-lum.x)*k;lum.y+=(but.y-lum.y)*k;peindre(t);

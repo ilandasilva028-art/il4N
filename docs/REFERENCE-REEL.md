@@ -6,7 +6,7 @@ Rendu : `out/reel/final.mp4` (non versionné, se régénère).
 
 ## Ce qui marche (à garder)
 - **Format** : 9:16, 1080×1920, 60 i/s, ~15-17 s, musique house synthétisée 128 bpm, drop au beat 8.
-- **Charte du site** il4nstudio.netlify.app : nuit `#111018` / `#1b1825`, papier `#f4f0e8`,
+- **Charte du site** il4n.fr : nuit `#111018` / `#1b1825`, papier `#f4f0e8`,
   blanc `#fffdf8`, **or `#d6a96a` = seul accent**, vert `#3f8a62` réservé à « En ligne ».
   Polices : Inter (900 titres, 500-700 UI) + Gelasio italique (= Georgia du site) pour le mot doré.
 - **Structure** (beats) : accroche typo 0-4 → téléphone qui défile le vrai site 4-8 →

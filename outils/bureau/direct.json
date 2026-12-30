@@ -2,8 +2,8 @@
  "direct": {
   "maintenant": {
    "demande": "Dernières vérifications et SEO",
-   "etat": "au travail",
-   "maj": 1798657469489,
+   "etat": "repos",
+   "maj": 1798658064954,
    "etapes": [
     {
      "n": [
@@ -17,14 +17,14 @@
       "sites"
      ],
      "t": "SEO, vitesse, liens",
-     "ok": false
+     "ok": true
     },
     {
      "n": [
       "direction"
      ],
      "t": "Contrôle en ligne",
-     "ok": false
+     "ok": true
     }
    ]
   }
@@ -38,9 +38,9 @@
     "direction",
     "sites"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 33
+   "avance": 100
   },
   "n-techniques-de-site-skill-mon-site-procha": {
    "court": "Techniques de site : skill, mon site, prochains clients",
@@ -50,9 +50,9 @@
     "direction",
     "sites"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 50
+   "avance": 100
   },
   "n-ton-site-est-retouché-à-valider": {
    "court": "Ton site est retouché, à valider",
@@ -75,9 +75,9 @@
     "marketing",
     "sites"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 33
+   "avance": 100
   },
   "n-dossier-du-site-pizzeria": {
    "court": "Dossier du site pizzeria",
@@ -115,19 +115,6 @@
    "date": "2026-12-30",
    "avance": 100
   },
-  "n-site-en-ligne-en-fr": {
-   "court": "Site en ligne en .fr",
-   "texte": "Site en ligne en .fr",
-   "pour": "juge",
-   "agents": [
-    "direction",
-    "juge",
-    "sites"
-   ],
-   "etat": "En cours",
-   "date": "2026-12-30",
-   "avance": 33
-  },
   "n-site-en-ligne": {
    "court": "Site en ligne",
    "texte": "Site en ligne",
@@ -148,21 +135,9 @@
     "direction",
     "sites"
    ],
-   "etat": "En cours",
-   "date": "2026-12-30",
-   "avance": 33
-  },
-  "n-site-passé-en-fr": {
-   "court": "Site passé en .fr",
-   "texte": "Site passé en .fr",
-   "pour": "direction",
-   "agents": [
-    "direction",
-    "sites"
-   ],
    "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 67
+   "avance": 100
   },
   "n-dernières-vérifications-et-seo": {
    "court": "Dernières vérifications et SEO",
@@ -172,9 +147,33 @@
     "direction",
     "sites"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 33
+   "avance": 100
+  },
+  "n-tableau-de-bord-sur-cloudflare": {
+   "court": "Tableau de bord sur Cloudflare",
+   "texte": "Tableau de bord sur Cloudflare",
+   "pour": "sites",
+   "agents": [
+    "direction",
+    "sites"
+   ],
+   "etat": "Faite",
+   "date": "2026-12-30",
+   "avance": 100
+  },
+  "n-liens-vers-mon-site": {
+   "court": "Liens vers mon site",
+   "texte": "Liens vers mon site",
+   "pour": "prospection",
+   "agents": [
+    "direction",
+    "prospection"
+   ],
+   "etat": "Faite",
+   "date": "2026-12-30",
+   "avance": 100
   }
  },
  "jour": {

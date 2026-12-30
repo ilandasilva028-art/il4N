@@ -42,6 +42,6 @@ H=f'''<!doctype html><meta charset=utf8><style>
 <div class=sc id=D><div class=bg></div><div class=perf style="left:0"><i></i></div><div class=perf style="right:0"><i></i></div><div class=pill style="left:104px">Mon propre site, filmé en vrai</div><div class=t style="left:104px" data-y=226 data-s=104 data-k=D1><span>Votre vidéo</span></div><div class=prix data-k=D2 style="left:160px;top:372px;font-size:140px"><em>dès</em>90 €</div></div>
 <div class=per id=per><div class=tel id=tel><img id=im><i class=mk id=mk></i></div></div>
 <div id=onglet><div></div></div>
-<div class=sc id=E style="z-index:5"><div id=st></div><div class=pied style="left:190px"></div><div class=pied style="right:190px"></div>{night}<div class=sol></div><div class=ecr><div class=lo>{logo}</div><div class=u>il4nstudio.netlify.app</div><div class=cta>Écrivez-moi en privé</div><div class=off>Site −10 %, flyers −20 % jusqu’au 31 décembre</div></div></div>
+<div class=sc id=E style="z-index:5"><div id=st></div><div class=pied style="left:190px"></div><div class=pied style="right:190px"></div>{night}<div class=sol></div><div class=ecr><div class=lo>{logo}</div><div class=u>il4n.fr</div><div class=cta>Écrivez-moi en privé</div><div class=off>Site −10 %, flyers −20 % jusqu’au 31 décembre</div></div></div>
 <script>window.IC={json.dumps({k:ic(k) for k in ('site-internet','flyers-menus','video')})}</script><script src=film.js></script>'''
 open('film.html','w',encoding='utf8').write(H)

@@ -36,7 +36,7 @@ Chaque matin aussi (artefact : voir `reports/direction.md`), skills `il4n-direct
 > Je vous l'envoie ?
 >
 > Bonne journée,
-> Ilan Da Silva, il4n Studio · 06 10 55 71 25 · il4nstudio.netlify.app
+> Ilan Da Silva, il4n Studio · 06 10 55 71 25 · il4n.fr
 >
 > J'ai trouvé votre adresse sur {source}. Pour ne plus recevoir de message, répondez « stop ».
 
