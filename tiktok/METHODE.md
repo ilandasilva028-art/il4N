@@ -33,7 +33,7 @@ Ce sont des corrélations, pas des preuves : on teste, on mesure.
 7. On reprend la **mécanique**, jamais l'idée, le dessin, le texte ou le nom d'un autre. Pas de statistique inventée, pas de sujet santé/suicide.
 8. Une vidéo qui dépasse 5× la médiane du compte → sa « Partie 2 » dans les 48 h.
 
-9. **Accroche (demandes d'Ilan, 24/12)** : quelque chose casse, tombe ou claque **dès l'image 0**, avec le son au même instant ; titre de 6 mots maximum qui fait se demander « pourquoi ? » ; plan serré puis recul ; ne pas dévoiler la fin ; le titre suivant relance (compte à rebours). Modèles : 15 (« Sa mère n'appelle plus. », un lien casse) et 16 (« Il s'était fait une promesse. », les croix tombent). Les accroches de `SCRIPTS.md` sont à réécrire selon cette règle avant de fabriquer.
+9. **Accroche (demandes d'Ilan, 24/12)** : quelque chose casse, tombe ou claque **dès l'image 0**, avec le son au même instant ; titre de 6 mots maximum qui fait se demander « pourquoi ? » ; plan serré puis recul ; ne pas dévoiler la fin ; le titre suivant relance (compte à rebours). Modèles : 15 (« Sa mère n'appelle plus. », un lien casse) et 16 (« Il s'était fait une promesse. », les croix tombent). Les accroches de `SCRIPTS.md` sont à réécrire selon cette règle avant de fabriquer. **Méthode complète et contrôle : `ACCROCHES.md` (30/12).**
 10. **Un détail qui raconte** (lampe qui baisse avec la batterie, objet qui change), pas une foule de détails.
 
 ## Fabriquer

@@ -94,7 +94,7 @@ Toute la journée, on lui demande « Ça va ? » sans attendre la réponse. Un s
 #Shorts #amitié #émotion
 
 ## 31 · Niveau 999 (série 3D « La ville »)
-**TikTok** : Dans cette ville, chaque échec rapporte un niveau. Et lui, il a tout raté. Tu veux la suite ? Écris 999 👇 #histoire #animation3d #motivation #pourtoi
+**TikTok** : Il est nul. Regarde son niveau. 👀 Tu veux la suite ? Écris 999 👇 #histoire #animation3d #motivation #pourtoi
 **Instagram** :
 Tout le monde riait de lui.
 
@@ -112,7 +112,7 @@ Les plus forts s'enfuient. Lui, il a raté plus que tout le monde.
 #Shorts #animation #histoire
 
 ## 22 · À un mètre
-**TikTok** : Il a lâché à un mètre. Regarde ce que fait son pote. Tu l'envoies à qui ? 👇 #motivation #amitié #entrepreneur #pourtoi
+**TikTok** : L'un des deux va lâcher. Regarde ce que fait l'autre. Tu l'envoies à qui ? 👇 #motivation #amitié #entrepreneur #pourtoi
 **Instagram** :
 Cent jours à creuser. Rien.
 
@@ -123,7 +123,7 @@ Et il ne garde pas tout pour lui. 🧡
 Envoie-la à celui qui veut lâcher.
 
 #motivation #amitié #nelacherien #animation
-**YouTube, titre** : Il a lâché à un mètre du but ⛏️
+**YouTube, titre** : L'un des deux va lâcher ⛏️
 **YouTube, description** :
 Deux amis creusent. Un seul continue. Regarde ce qu'il fait ensuite.
 Qui t'a déjà rendu ta pioche ?

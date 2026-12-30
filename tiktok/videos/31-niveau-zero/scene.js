@@ -13,7 +13,7 @@
  const p0=window.pret;window.pret=(async()=>{await p0;await charge(0)})();
  window.image=async(t,ty)=>{await charge(t);X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;X.imageSmoothingQuality='high';X.drawImage(im,0,0,1080,1920);
   const g=X.createRadialGradient(540,900,620,540,960,1250);g.addColorStop(0,'rgba(8,8,20,0)');g.addColorStop(1,'rgba(8,8,20,.5)');X.fillStyle=g;X.fillRect(0,0,1080,1920);
-  if(t<3){gros('RATER',540,235,150,RO);gros('= +1 NIVEAU',540,375,112,OR,t<.55?0.001:pop(t,.55))}
+  if(t<3){gros('IL EST NUL.',540,190,132,RO);gros('REGARDE SON NIVEAU.',540,308,84,OR)}
   if(t>=14.2&&t<16.6)gros('NIVEAU',540,235,130,B,pop(t,14.25));
   if(t<18.3||t<19.45)mot(t);
   for(const c of[.13,6.75,14.2]){const f=Math.max(0,1-Math.abs(t-c-.03)*9);if(f>0){X.fillStyle=`rgba(255,244,214,${(c>14?.85:.45)*f})`;X.fillRect(0,0,1080,1920)}}
