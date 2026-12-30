@@ -17,6 +17,7 @@ description: Fabriquer des vidéos verticales de qualité avec une belle voix of
 ## Voix off (0 €)
 1. Meilleure : la vraie voix d'Ilan si un mémo existe (nettoyage, découpe, calage).
 2. Sinon moteur local Chatterbox **v3** (MIT) ou VoxCPM2 (Apache-2.0). Jamais la voix d'une personne sans accord.
+   **Si l'environnement a disparu** : `uv venv --python 3.11 /home/user/vox-env`, puis `uv pip install --python /home/user/vox-env/bin/python --torch-backend cpu voxcpm==2.0.3 torch==2.8.0 torchaudio==2.8.0 "torchcodec<0.8" soundfile` (torch plus récent = plantage, vu le 30/12). Voix : `outils/voix/voix_voxcpm.py`. Contrôle des mots et du débit : `outils/voix/controle.py` (avec `/home/user/tts-env/bin/python`).
 3. Texte parlé : phrases de 3 à 8 mots, nombres en lettres, silence avant le retournement. Écrire « flailleur » pour flyer.
 4. Prise entière d'abord (intonation), puis réparer les phrases ratées ; 4 prises, garder la juste et la plus vivante ; débit ≥ 2,5 mots/s ; accélération 1,15 au plus, jamais ralentie.
 5. Aucun bruitage de transition posé sur un mot clé.
