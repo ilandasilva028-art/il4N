@@ -1,16 +1,23 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Site prêt à valider",
-   "etat": "repos",
-   "maj": 1798652060873,
+   "demande": "Alléger le dossier du site",
+   "etat": "au travail",
+   "maj": 1798652121513,
    "etapes": [
+    {
+     "n": [
+      "direction"
+     ],
+     "t": "Demande reçue",
+     "ok": true
+    },
     {
      "n": [
       "sites"
      ],
-     "t": "Option votre nom retirée partout",
-     "ok": true
+     "t": "Vidéos et images plus légères",
+     "ok": false
     }
    ]
   }
@@ -67,6 +74,18 @@
   "n-retirer-l-option-votre-nom": {
    "court": "Retirer l'option votre nom",
    "texte": "Retirer l'option votre nom",
+   "pour": "sites",
+   "agents": [
+    "direction",
+    "sites"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 50
+  },
+  "n-alléger-le-dossier-du-site": {
+   "court": "Alléger le dossier du site",
+   "texte": "Alléger le dossier du site",
    "pour": "sites",
    "agents": [
     "direction",
