@@ -2,8 +2,8 @@
  "direct": {
   "maintenant": {
    "demande": "Dossier du site pizzeria",
-   "etat": "au travail",
-   "maj": 1798654529800,
+   "etat": "repos",
+   "maj": 1798654701637,
    "etapes": [
     {
      "n": [
@@ -17,14 +17,14 @@
       "sites"
      ],
      "t": "Dossier à déposer",
-     "ok": false
+     "ok": true
     },
     {
      "n": [
-      "juge"
+      "direction"
      ],
      "t": "Contrôle",
-     "ok": false
+     "ok": true
     }
    ]
   }
@@ -165,15 +165,14 @@
   "n-dossier-du-site-pizzeria": {
    "court": "Dossier du site pizzeria",
    "texte": "Dossier du site pizzeria",
-   "pour": "juge",
+   "pour": "direction",
    "agents": [
     "direction",
-    "juge",
     "sites"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 33
+   "avance": 100
   }
  },
  "jour": {

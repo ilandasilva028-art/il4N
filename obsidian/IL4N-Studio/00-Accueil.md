@@ -61,7 +61,7 @@
 
 ## ⏳ En attente de ta décision
 
-- [ ] 🛒 Les 10 posts Buffer « Kit Visibilité » (17 €) : garder ou arrêter
+- [x] 🛒 Kit Visibilité : 24 €, pros et associations seulement (30/12). Les brouillons à 17 € ne partent pas
 - [ ] 💬 Le mail à Mme Akpa avec le prix du logo (20 €)
 - [ ] 📤 Qui a lancé les 12 mails de ce matin (toi ou le tableau de bord ?)
 - [ ] 🎥 Recentrer les 5 vidéos mal cadrées : oui ou non

@@ -18,7 +18,7 @@ Corrections issues du test du 12/12 :
 - En phase de test, écrire dans `agents/tests/…` ; hors test, `reels/AAAA-MM-JJ/` et `reports/marketing-semaine.md`.
 Corrections issues du test du 18/12 :
 - `reports/marketing-semaine.md` existe maintenant : y noter chaque post (date, canal, angle, prix cités, statut brouillon/programmé/parti).
-- Kit Visibilité : 17 € dans les posts, 24 € sur le site (23/12). Ne pas le citer tant qu'Ilan n'a pas tranché.
+- Kit Visibilité : **24 €** (Ilan, 30/12). Les 9 brouillons Buffer de décembre montrent 17 € dans le texte ET dans la vidéo : ne jamais les publier, refaire la vidéo. On s'adresse aux professionnels et aux associations, pas aux particuliers.
 - La production quotidienne vient de la tâche « Vidéo du jour » (branche marketing, `docs/PLAN-VIDEO-QUOTIDIEN.md`) : ne pas créer de post en parallèle. Vidéo d'abord, un post par jour et par réseau.
 - Avant d'écrire un post, lis `reports/marketing-semaine.md` et `obsidian/IL4N-Studio/16-Machine/APPRENTISSAGE.md` pour changer d'angle.
 - Promesse « maquette avant décision » : à faire valider par Ilan avant publication. Visuel du post = capture de maquette marquée « exemple · commerce imaginaire ».

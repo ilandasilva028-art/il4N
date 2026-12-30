@@ -1,5 +1,7 @@
 # Conditions de vente : BROUILLON, ne pas publier ni envoyer
 
+> **30/12/2026, décision d'Ilan : professionnels et associations seulement.** La version à jour est dans `outils/site_luxe_legal.py`. Les passages sur les particuliers et le médiateur ci-dessous ne servent plus.
+
 Écrit par une IA, pas par un juriste. Les **[crochets]** sont des choix d'Ilan. À faire relire (CCI, CMA ou avocat) avant usage.
 
 **1. Vendeur.** Ilan Da Silva, entrepreneur individuel (EI), il4n Studio, 36 chemin de Saint-Turquat, 84260 Sarrians. SIRET 132 281 205 00014. 06 10 55 71 25, ilandasilva028@gmail.com.
