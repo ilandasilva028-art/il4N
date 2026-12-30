@@ -2,8 +2,8 @@
  "direct": {
   "maintenant": {
    "demande": "Tableau de bord à mon image",
-   "etat": "au travail",
-   "maj": 1798660801909,
+   "etat": "repos",
+   "maj": 1798661048154,
    "etapes": [
     {
      "n": [
@@ -17,14 +17,14 @@
       "visuel"
      ],
      "t": "Nouveau dessin",
-     "ok": false
+     "ok": true
     },
     {
      "n": [
       "juge"
      ],
      "t": "Contrôle",
-     "ok": false
+     "ok": true
     }
    ]
   }
@@ -171,9 +171,9 @@
     "juge",
     "visuel"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 33
+   "avance": 100
   }
  },
  "jour": {
