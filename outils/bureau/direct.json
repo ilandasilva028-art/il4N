@@ -1,26 +1,31 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Voir les tâches des agents en direct",
+   "demande": "Test de tous les agents",
    "etat": "au travail",
-   "maj": 1798663426622,
+   "maj": 1798663576459,
    "etapes": [
+    {
+     "n": [
+      "sites",
+      "s-sites",
+      "o-code"
+     ],
+     "t": "Page d'un commerce imaginaire",
+     "ok": true,
+     "d": 1798663576459,
+     "f": 1798663576459
+    },
     {
      "n": [
       "marketing",
       "video",
+      "s-video",
       "o-voix"
      ],
-     "t": "Essai, script et voix",
-     "ok": false
-    },
-    {
-     "n": [
-      "direction",
-      "o-code"
-     ],
-     "t": "Tâches en direct sur le tableau de bord",
-     "ok": false
+     "t": "Script, accroche et voix",
+     "ok": false,
+     "d": 1798663576459
     }
    ]
   }
@@ -133,15 +138,14 @@
   "n-test-de-tous-les-agents": {
    "court": "Test de tous les agents",
    "texte": "Test de tous les agents",
-   "pour": "veille",
+   "pour": "marketing",
    "agents": [
-    "direction",
-    "prospection",
-    "veille"
+    "marketing",
+    "sites"
    ],
    "etat": "En cours",
    "date": "2026-12-30",
-   "avance": 33
+   "avance": 50
   },
   "n-envois-clients-de-demain": {
    "court": "Envois clients de demain",
