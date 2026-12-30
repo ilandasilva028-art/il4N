@@ -1,5 +1,7 @@
 # Direction — état du studio
 **Mise à jour : 25/12/2026.** Historique : `archives/simplification-2026-12-23/reports/direction-historique.md`.
+**30/12 (nuit)** : bureau réécrit en poste de pilotage (onglet Posts avec vues et commentaires). Pour le 04/01 : 5 mails, un par commerce (rouvrir les 2 sites en panne le matin même : s'ils marchent, ne pas envoyer). Pour le 31/12 : 2 messages Instagram et 1 modèle LinkedIn à envoyer par Ilan, image des vœux refaite (brouillon FB et IG). Vidéo Blender du 31 en rendu (`reports/video-2026-12-31.md`). 2 brouillons Facebook bloqués : « 17 € » écrit dans l'image. Règle d'Ilan : vidéos en motion design Blender, un mail ciblé par prospect. Consignes des autres agents en pause.
+
 **30/12** : routine faite (29 non traité). 0 mail de moi : l'autre outil en a envoyé 10 ce jour, dont des 2es relances. 2 intéressés (brouillons sans adresse). Demande ACRE partie à l'Urssaf le 29.
 
 **30/12 (soir)** : nouveau site fini en local, 8 pages (`site-luxe/`, générateur `outils/site_luxe.py`, aperçu en un fichier `outils/apercu_site.py`), PAS en ligne. À valider par Ilan : conditions de vente, accords écrits des clients montrés. Reste : léger décalage de page mesuré sur ordinateur (0,10). Plan de liens : `docs/PLAN-LIENS.md`. Fouille des dossiers rangée dans 9 skills, détail privé hors dépôt. LinkedIn : 5 commentaires préparés par jour, collés par Ilan. **Le 01/01 : retirer les offres −20 %, −10 % et 90 € de CLAUDE.md, des skills et des dossiers.**

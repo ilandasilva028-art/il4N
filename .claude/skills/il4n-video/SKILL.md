@@ -6,7 +6,7 @@ description: Fabriquer des vidéos verticales de qualité avec une belle voix of
 **Charger d'abord `il4n-unique`** (carnet de matière, liste noire). Charger aussi `il4n-maison` et `il4n-accroches`. Code et outils sur la branche marketing (`claude/il4n-studio-marketing-campaign-6z7uld`) : `docs/PLAN-VIDEO-QUOTIDIEN.md`, `docs/AMELIORATION-CONTINUE.md`, `docs/VOIX-PRONONCIATION.md`.
 
 ## Image
-1080×1920, 60 i/s, 10 à 15 s, −14 LUFS. Rendu par code (canvas + Playwright + ffmpeg, skill motion-reel) ; Blender pour un décor 3D rendu une fois.
+1080×1920, 60 i/s, 10 à 15 s, −14 LUFS. **Motion design Blender par défaut (Ilan, 30/12/2026)** : un vrai objet du métier qui se transforme, matières et lumière réelles. Modèle prêt : `outils/video-blender/` (lire son README). Le rendu prend environ 2 h 30 : le lancer la veille, en arrière-plan. Si le temps manque : canvas (skill motion-reel), et le dire.
 - Une vraie matière au centre (photo d'Ilan, travail livré avec accord, capture réelle) ou un décor 3D, jamais que des cartes et du texte.
 - La couleur et la mise en page viennent du métier ; jamais deux jours de suite pareil.
 - Un changement visible toutes les 1,5 s au plus ; une idée par écran ; un fil (un objet qui devient le suivant).

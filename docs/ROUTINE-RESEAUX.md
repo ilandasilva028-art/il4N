@@ -6,6 +6,7 @@ Confirmé le 30/12/2026 : « tous les jours, des vidéos avec un potentiel de vi
 **Filtre « partageable », avant de fabriquer** (nos vidéos partagées 10 ou 11 fois ont toutes ça, voir skill `il4n-preuves`) : un objet ordinaire se transforme sous nos yeux · compris sans le son en 1 seconde · un commerçant l'enverrait à un collègue · la surprise arrive avant la 4e seconde · on voit un de nos produits. Un seul non = autre idée. La viralité ne se promet jamais : on la mesure.
 
 **Règles absolues** : aucune dépense ni outil payant · nom « il4n Studio » · prix relus sur https://il4n.fr le jour même (aucune offre −20 % ou −10 % après le 31/12/2026) · aucun faux avis, client, chiffre ou urgence · travail d'un client seulement avec son accord · « Exemple · commerce imaginaire » à l'écran · aucune musique protégée ni personne réelle recréée · on reprend le **format** d'un concurrent, jamais son texte, ses images ni sa musique.
+**Vidéos en motion design Blender (Ilan, 30/12/2026)** : partir de `outils/video-blender/`. Regarder d'abord `reports/video-AAAA-MM-JJ.md` : si la vidéo du jour y est déjà notée « en rendu » ou « prête », la finir, ne pas en refaire une.
 
 1. **Avant** : `git pull --rebase` sur la branche marketing, puis `git fetch origin claude/il4n-studio-direction-yjilkc`. Relire PLAN-VIDEO-QUOTIDIEN §3 et AMELIORATION-CONTINUE §10, §14, §15, §17. `list_posts` : un post déjà programmé compte dans les 2 du jour. Maximum 2 par jour et par réseau, 4 h d'écart.
 2. **Les 2 vidéos**
