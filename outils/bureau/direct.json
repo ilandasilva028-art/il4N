@@ -1,54 +1,37 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Test de tous les agents",
+   "demande": "Envois clients de demain",
    "etat": "au travail",
-   "maj": 1798662539959,
+   "maj": 1798662875148,
    "etapes": [
     {
      "n": [
-      "direction",
-      "o-buffer",
-      "o-gmail",
-      "o-netlify"
+      "direction"
      ],
-     "t": "Outils et tâches automatiques",
+     "t": "Demande reçue",
      "ok": true
     },
     {
      "n": [
-      "prospection",
-      "s-prospection",
-      "o-registre"
+      "vente",
+      "s-vente"
      ],
-     "t": "Essai, rien envoyé",
+     "t": "Préparer 2 envois pour demain",
      "ok": false
     },
     {
      "n": [
-      "veille",
-      "s-veille",
-      "o-web"
+      "sites",
+      "visuel"
      ],
-     "t": "Essai, une technique à trouver",
+     "t": "Essais en cours",
      "ok": false
     }
    ]
   }
  },
  "demandes": {
-  "n-dernières-vérifications-et-seo": {
-   "court": "Dernières vérifications et SEO",
-   "texte": "Dernières vérifications et SEO",
-   "pour": "direction",
-   "agents": [
-    "direction",
-    "sites"
-   ],
-   "etat": "Faite",
-   "date": "2026-12-30",
-   "avance": 100
-  },
   "n-tableau-de-bord-sur-cloudflare": {
    "court": "Tableau de bord sur Cloudflare",
    "texte": "Tableau de bord sur Cloudflare",
@@ -173,6 +156,19 @@
     "direction",
     "prospection",
     "veille"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 33
+  },
+  "n-envois-clients-de-demain": {
+   "court": "Envois clients de demain",
+   "texte": "Envois clients de demain",
+   "pour": "sites",
+   "agents": [
+    "direction",
+    "sites",
+    "vente"
    ],
    "etat": "En cours",
    "date": "2026-12-30",
