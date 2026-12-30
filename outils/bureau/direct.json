@@ -1,0 +1,81 @@
+{
+ "direct": {
+  "maintenant": {
+   "demande": "Le nouveau site : le Ventoux sous les étoiles",
+   "etat": "au travail",
+   "maj": 1798651049947,
+   "etapes": [
+    {
+     "n": [
+      "sites"
+     ],
+     "t": "Relief réel du Ventoux calculé",
+     "ok": true
+    },
+    {
+     "n": [
+      "sites",
+      "s-unique"
+     ],
+     "t": "Accueil avec étoiles et nom en or",
+     "ok": false
+    },
+    {
+     "n": [
+      "sites",
+      "s-sites"
+     ],
+     "t": "Dépliant qui s'ouvre et se ferme",
+     "ok": false
+    }
+   ]
+  }
+ },
+ "demandes": {
+  "n-le-nouveau-site-le-ventoux-sous-les-étoi": {
+   "court": "Le nouveau site : le Ventoux sous les étoiles",
+   "texte": "Le nouveau site : le Ventoux sous les étoiles",
+   "pour": "sites",
+   "agents": [
+    "sites"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 33
+  }
+ },
+ "jour": {
+  "2026-12-30": {
+   "priorite": "Tes tâches, tes clients et tes chiffres restent privés, dans le bureau de Claude.",
+   "taches": [],
+   "chiffres": [],
+   "lien": "JHR2NLRj3ysT9YDL5gxLVK"
+  }
+ },
+ "routines": {
+  "video": {
+   "heure": "6h53",
+   "nom": "Vidéo du jour",
+   "agent": "video",
+   "jours": "chaque jour",
+   "fait": "Une vidéo et ses textes.",
+   "dernier": "voir le journal"
+  },
+  "matin": {
+   "heure": "7h41",
+   "nom": "Machine du matin",
+   "agent": "prospection",
+   "jours": "du lundi au vendredi",
+   "fait": "Pistes, relances, appels à passer.",
+   "dernier": "voir le journal"
+  },
+  "veille": {
+   "heure": "13h23",
+   "nom": "Veille et posts",
+   "agent": "veille",
+   "jours": "chaque jour",
+   "fait": "Une technique nouvelle, posts vérifiés.",
+   "dernier": "voir le journal"
+  }
+ }
+}

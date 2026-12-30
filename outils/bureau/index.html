@@ -155,20 +155,21 @@ function maJournee(){const haut=vue==="jour"?$("panneau").scrollTop:0;vue="jour"
  z2.append(el("h2","Ma journée"),el("p",new Date().toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long",timeZone:"Europe/Paris"})+(doc&&doc.id!==auj?" · tâches pas encore préparées, voici les dernières":""),"doux"));
  if(!J)return z2.append(el("p","Rien de prêt pour l'instant."));
  z2.append(el("p",J.priorite,"chiffre"));
- const T=J.taches||[],reste=T.filter(x=>!x.fait).reduce((s,x)=>s+(x.min||0),0);z2.append(el("h3",`À faire par toi${reste?` · environ ${minutes(reste)}`:" · tout est fait"}`));
+ const T=J.taches||[],reste=T.filter(x=>!x.fait).reduce((s,x)=>s+(x.min||0),0);if(T.length)z2.append(el("h3",`À faire par toi${reste?` · environ ${minutes(reste)}`:" · tout est fait"}`));
  T.forEach((x,i)=>{const l=el("label",null,"tache"),c2=el("input"),d=el("span");c2.type="checkbox";c2.checked=!!x.fait;d.append(el("b",x.texte),el("small",[x.heure,x.min&&minutes(x.min),x.detail].filter(Boolean).join(" · ")));l.append(c2,d);if(x.fait)l.classList.add("fait");
   c2.onchange=()=>{const n=T.map((y,k)=>k===i?{...y,fait:c2.checked}:y);doc.ref.update({taches:n}).catch(()=>{c2.checked=!c2.checked;z2.prepend(el("p","Pas enregistré, réessaie.","chiffre"))})};z2.append(l)});
  const E=actives().sort((a,b)=>(a.ordre||99)-(b.ordre||99));z2.append(el("h3","En cours chez Claude"));if(!E.length)z2.append(el("p","Rien en cours.","doux"));
  E.forEach(d=>{const f=el("div",null,"ligne"),p=el("i");p.style.background=N[d.pour]?.couleur||"#fff";const s=el("span");s.append(el("b",d.court||d.texte),el("small",[nom(d.pour),d.etat==="Nouvelle"?"en attente":d.etat.toLowerCase(),d.duree?`environ ${minutes(d.duree)} de travail`:"durée pas encore estimée"].join(" · ")));if(d.reponse)s.append(el("small",d.reponse));if(d.avance!=null){const m=el("progress");m.max=100;m.value=d.avance;m.setAttribute("aria-label",`Avancement ${d.avance} %`);s.append(m)}f.append(p,s);z2.append(f)});
- const R=[...donnees.routines].map(d=>d.data()).sort((a,b)=>a.heure<b.heure?-1:1);z2.append(el("h3","Chaque jour, tout seul"));
+ const R=[...donnees.routines].map(d=>d.data()).sort((a,b)=>parseInt(a.heure)-parseInt(b.heure));z2.append(el("h3","Chaque jour, tout seul"));
  R.forEach(d=>{const f=el("div",null,"ligne"),s=el("span");s.append(el("b",`${d.heure} · ${d.nom}`),el("small",`${d.jours} · ${d.duree?`environ ${minutes(d.duree)}`:"durée pas encore mesurée"}`),el("small",d.fait),el("small",`Dernier passage : ${d.dernier}`));const p=el("i");p.style.background=N[d.agent]?.couleur||"#fff";f.append(p,s);z2.append(f)});
- z2.append(el("h3","Où tu en es"));(J.chiffres||[]).forEach(x=>z2.append(el("p",x)));
- const a=el("a","Mes 10 appels et mes mails");a.href="https://claude.ai/artifact/"+(J.lien||"");a.target="_blank";a.rel="noopener";a.className="bouton";if(J.lien)z2.append(el("p",""),a,el("p",""));$("panneau").scrollTop=haut}
+ if(J.chiffres?.length)z2.append(el("h3","Où tu en es"));(J.chiffres||[]).forEach(x=>z2.append(el("p",x)));
+ const a=el("a",db?.internet?"Ouvrir mon bureau privé":"Mes 10 appels et mes mails");a.href="https://claude.ai/artifact/"+(J.lien||"");a.target="_blank";a.rel="noopener";a.className="bouton";if(J.lien)z2.append(el("p",""),a,el("p",""));$("panneau").scrollTop=haut}
 document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>liste(b.dataset.v));
 
 let db=null;
 $("f").onsubmit=async e=>{e.preventDefault();const t=$("texte").value.trim();if(!t)return;++serie;if(innerWidth<901)fermer();N.direction.feu=1;$("fil").textContent="Message reçu par le PDG.";$("texte").value="";
  if(!db){$("fil").textContent="Animation seulement : ouvre la page dans Claude pour enregistrer la demande.";return}
+ if(db.internet){let ok=true;try{await navigator.clipboard.writeText(t)}catch{ok=false}$("fil").textContent=ok?"Copié. Colle-le dans la discussion avec Claude : cette page suit le travail, elle n'envoie pas de message.":"Cette page suit le travail. Écris ta demande dans la discussion avec Claude.";return}
  const d=new Date();try{await db.collection("demandes").doc("d"+d.getTime()).set({texte:t,pour:"direction",date:d.toLocaleDateString("sv"),etat:"Nouvelle"});$("fil").textContent+=" · Notée. Pour que je la prenne tout de suite, écris-moi dans la discussion."}catch{$("fil").textContent="Demande pas enregistrée, réessaie."}};
 (async()=>{window.claude?.use("downloads").then(x=>fichiers=x,()=>{});try{db=await window.claude?.use("db")}catch{}if(!db)return;
  ["journal","demandes","posts","dms","travail","jour","routines"].forEach(n=>db.collection(n).onSnapshot(s=>recevoir(n,s.docs),()=>{$("fil").textContent="Lecture impossible pour le moment."}));
