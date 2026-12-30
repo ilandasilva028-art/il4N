@@ -1,9 +1,9 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Dernières vérifications et SEO",
-   "etat": "repos",
-   "maj": 1798658064954,
+   "demande": "Tableau de bord toujours à jour",
+   "etat": "au travail",
+   "maj": 1798659105677,
    "etapes": [
     {
      "n": [
@@ -16,32 +16,13 @@
      "n": [
       "sites"
      ],
-     "t": "SEO, vitesse, liens",
-     "ok": true
-    },
-    {
-     "n": [
-      "direction"
-     ],
-     "t": "Contrôle en ligne",
-     "ok": true
+     "t": "Test de mise à jour",
+     "ok": false
     }
    ]
   }
  },
  "demandes": {
-  "n-prix-en-tableau-et-partie-avis": {
-   "court": "Prix en tableau et partie avis",
-   "texte": "Prix en tableau et partie avis",
-   "pour": "sites",
-   "agents": [
-    "direction",
-    "sites"
-   ],
-   "etat": "Faite",
-   "date": "2026-12-30",
-   "avance": 100
-  },
   "n-techniques-de-site-skill-mon-site-procha": {
    "court": "Techniques de site : skill, mon site, prochains clients",
    "texte": "Techniques de site : skill, mon site, prochains clients",
@@ -174,6 +155,18 @@
    "etat": "Faite",
    "date": "2026-12-30",
    "avance": 100
+  },
+  "n-tableau-de-bord-toujours-à-jour": {
+   "court": "Tableau de bord toujours à jour",
+   "texte": "Tableau de bord toujours à jour",
+   "pour": "sites",
+   "agents": [
+    "direction",
+    "sites"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 50
   }
  },
  "jour": {
