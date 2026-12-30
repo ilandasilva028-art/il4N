@@ -1,9 +1,9 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Site en ligne",
-   "etat": "repos",
-   "maj": 1798657129594,
+   "demande": "Passer le site en .fr",
+   "etat": "au travail",
+   "maj": 1798657355296,
    "etapes": [
     {
      "n": [
@@ -16,32 +16,20 @@
      "n": [
       "sites"
      ],
-     "t": "Mise en ligne",
-     "ok": true
+     "t": "Adresse .fr",
+     "ok": false
     },
     {
      "n": [
       "direction"
      ],
      "t": "Contrôle en ligne",
-     "ok": true
+     "ok": false
     }
    ]
   }
  },
  "demandes": {
-  "n-retirer-un-bloc-du-site": {
-   "court": "Retirer un bloc du site",
-   "texte": "Retirer un bloc du site",
-   "pour": "sites",
-   "agents": [
-    "direction",
-    "sites"
-   ],
-   "etat": "En cours",
-   "date": "2026-12-30",
-   "avance": 50
-  },
   "n-titre-du-début-sans-or-ni-relief": {
    "court": "Titre du début sans or ni relief",
    "texte": "Titre du début sans or ni relief",
@@ -175,6 +163,18 @@
    "etat": "Faite",
    "date": "2026-12-30",
    "avance": 100
+  },
+  "n-passer-le-site-en-fr": {
+   "court": "Passer le site en .fr",
+   "texte": "Passer le site en .fr",
+   "pour": "direction",
+   "agents": [
+    "direction",
+    "sites"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 33
   }
  },
  "jour": {
