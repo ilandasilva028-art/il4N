@@ -1,9 +1,9 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Tableau de bord : une page Internet",
-   "etat": "au travail",
-   "maj": 1798659517646,
+   "demande": "Tableau de bord : un lien toujours à jour",
+   "etat": "repos",
+   "maj": 1798659629518,
    "etapes": [
     {
      "n": [
@@ -16,26 +16,13 @@
      "n": [
       "sites"
      ],
-     "t": "Mise en ligne",
-     "ok": false
+     "t": "Page mise à jour",
+     "ok": true
     }
    ]
   }
  },
  "demandes": {
-  "n-kit-au-bon-prix-pros-et-associations": {
-   "court": "Kit au bon prix, pros et associations",
-   "texte": "Kit au bon prix, pros et associations",
-   "pour": "marketing",
-   "agents": [
-    "direction",
-    "marketing",
-    "sites"
-   ],
-   "etat": "Faite",
-   "date": "2026-12-30",
-   "avance": 100
-  },
   "n-dossier-du-site-pizzeria": {
    "court": "Dossier du site pizzeria",
    "texte": "Dossier du site pizzeria",
@@ -152,9 +139,9 @@
     "direction",
     "sites"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 50
+   "avance": 100
   },
   "n-tableau-de-bord-une-page-internet": {
    "court": "Tableau de bord : une page Internet",
@@ -164,9 +151,21 @@
     "direction",
     "sites"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 50
+   "avance": 100
+  },
+  "n-tableau-de-bord-un-lien-toujours-à-jour": {
+   "court": "Tableau de bord : un lien toujours à jour",
+   "texte": "Tableau de bord : un lien toujours à jour",
+   "pour": "sites",
+   "agents": [
+    "direction",
+    "sites"
+   ],
+   "etat": "Faite",
+   "date": "2026-12-30",
+   "avance": 100
   }
  },
  "jour": {
