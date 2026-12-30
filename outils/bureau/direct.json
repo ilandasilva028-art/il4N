@@ -1,9 +1,9 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Tableau de bord : un lien toujours à jour",
+   "demande": "Déclarer le site à Google",
    "etat": "repos",
-   "maj": 1798659629518,
+   "maj": 1798660784068,
    "etapes": [
     {
      "n": [
@@ -16,7 +16,7 @@
      "n": [
       "sites"
      ],
-     "t": "Page mise à jour",
+     "t": "Site validé par Google",
      "ok": true
     }
    ]
