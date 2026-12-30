@@ -1,9 +1,9 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Des bulles pour tout, en direct",
-   "etat": "repos",
-   "maj": 1798661331686,
+   "demande": "Des ronds plus simples",
+   "etat": "au travail",
+   "maj": 1798661396802,
    "etapes": [
     {
      "n": [
@@ -18,33 +18,13 @@
       "s-unique",
       "o-code"
      ],
-     "t": "Dessin des bulles et essais",
-     "ok": true
-    },
-    {
-     "n": [
-      "direction",
-      "o-github"
-     ],
-     "t": "Rangement et mise à jour",
-     "ok": true
+     "t": "Ronds plats",
+     "ok": false
     }
    ]
   }
  },
  "demandes": {
-  "n-brancher-le-nom-de-domaine": {
-   "court": "Brancher le nom de domaine",
-   "texte": "Brancher le nom de domaine",
-   "pour": "sites",
-   "agents": [
-    "direction",
-    "sites"
-   ],
-   "etat": "Faite",
-   "date": "2026-12-30",
-   "avance": 100
-  },
   "n-site-en-ligne": {
    "court": "Site en ligne",
    "texte": "Site en ligne",
@@ -174,6 +154,17 @@
    "etat": "Faite",
    "date": "2026-12-30",
    "avance": 100
+  },
+  "n-des-ronds-plus-simples": {
+   "court": "Des ronds plus simples",
+   "texte": "Des ronds plus simples",
+   "pour": "direction",
+   "agents": [
+    "direction"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 50
   }
  },
  "jour": {
