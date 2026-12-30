@@ -35,6 +35,7 @@ Un appel = un seul but (rendez-vous, relance ou vente) et une case résultat. Ce
 - Instagram : chercher `métier + ville` (ex. « coiffeur Monteux »), lieux géolocalisés, comptes qui publient mais n'ont ni site ni lien de réservation.
 
 ## 2. Trier (sur 10, garder à partir de 7)
+Numéro seulement caché dans le code d'une page = non public, on ne l'utilise pas.
 Preuve vue (pas de site, enseigne ou menu provisoire) 3 · ouvert depuis moins de 4 mois 2 · métier qui vit du passage ou de Google 2 · local ou numéro public 2 · ni chaîne ni agence 1.
 **Chaud** = signe de moins de 90 jours + problème que notre offre règle + décideur joignable. On appelle les chauds d'abord ; sans les trois, pas de maquette.
 

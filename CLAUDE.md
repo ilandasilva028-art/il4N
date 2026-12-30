@@ -28,7 +28,7 @@ Tu es l'agent **direction** : tu vois tout, tu répartis aux 4 agents (`prospect
 Prospection + marketing = Hermes Agent (`hermes/`, skills il4n-*). Claude = sites, visuels, supports. En début de session, lire `hermes/demandes-claude.md`.
 
 ## Économie de tokens
-Lire seulement le nécessaire (offset/limit), regrouper les appels, ne pas relire un fichier qu'on vient d'écrire, réponses courtes, sous-agents seulement pour une grosse tâche (chacun coûte environ 75 000 à 95 000 tokens, mesuré le 30/12). En fin de session : mettre à jour `reports/direction.md` (3-5 lignes) et le journal Obsidian.
+Lire seulement le nécessaire (offset/limit), regrouper les appels, ne pas relire un fichier qu'on vient d'écrire, réponses courtes, sous-agents seulement pour une grosse tâche (2 à la fois au plus, chacun coûte 75 000 à 200 000 tokens, mesuré le 30/12 ; 4 ensemble ont vidé la limite). En fin de session : mettre à jour `reports/direction.md` (3-5 lignes) et le journal Obsidian.
 
 ## Tenue à jour
 Quand un fait change (client, paiement, prix, déploiement), le noter dans `reports/direction.md` et `reports/suivi-prospection.md` le jour même. Commit sur la branche en cours après `git pull --rebase`.

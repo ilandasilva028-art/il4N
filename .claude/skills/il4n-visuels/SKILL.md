@@ -10,7 +10,8 @@ description: Flyers, menus, cartes, affiches, logos prêts à imprimer (fond per
 4. Style imprimé : multiply sur fond clair seulement, trame SVG, décalage 0,5 à 1 mm sur les gros titres.
 5. PDF Playwright : tout dans un conteneur `overflow:hidden`, mesurer (`pdfinfo` : A5 = 154×216 mm avec fond perdu), texte à 5 mm du bord, `pdftoppm` et REGARDER à 25 %.
 6. Menu : prix juste après la description, pas de colonne ; allergènes demandés au client.
-7. Un QR propre à chaque tirage pour compter.
+7. Un QR propre à chaque tirage pour compter. Service sur place = adresse et horaires au recto, ou « à compléter ».
+8. Pas de personnages ni d'animaux en aplats cernés de noir : Ilan trouve ça enfantin. Matière travaillée partout (comme la maille du flyer « Le Talon », 30/12), pas seulement sur l'objet principal.
 Refaire si : dégradé violet-bleu, emoji à la place d'un dessin, tout centré en 3 blocs, plus de 40 mots au recto.
 
 ## Niveau « professionnel »

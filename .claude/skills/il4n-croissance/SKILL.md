@@ -33,6 +33,7 @@ Contacts → réponses → intéressés → rendez-vous → devis → ventes →
 - **Fin de mois** : encaissé, dépensé (abonnements compris), temps passé, meilleur canal, un seul changement.
 
 ## 6. Un pari à la fois
+Le pari chiffre les heures d'Ilan et décide pour chaque résultat possible (zéro, entre les deux, réussi). Dire si l'offre visée a déjà été vendue ou non.
 Écrire dans `agents/memoire/ceo.md` : l'idée, pourquoi, le chiffre attendu, la date de fin, le résultat. À la date : garder, corriger ou jeter. Pas de nouveau pari avant.
 
 ## 7. À refuser

@@ -27,6 +27,7 @@ Faible : restaurant épisode 1 (77), carte faite sur Word (40), images fixes (3 
 Jamais : « Bonjour », « Découvrez », « N'hésitez pas », chiffre inventé, fausse urgence.
 
 ## Le script (10 à 15 s)
+**Une seule transformation. Aucune offre qui expire sous 7 jours** : la vidéo doit rester vraie. Dire de quoi on donne le prix (« Un flyer, dès… »).
 0-1 s : accroche + mouvement + son au même instant · 1-8 s : la preuve qui se transforme · 8-11 s : ce que le commerçant gagne · fin : une seule action (« Écrivez-moi en privé », ou une vraie question). Plus de « Commentez MENU » : Meta classe les demandes explicites de commentaires ou de partages comme appât à engagement (règle officielle, effet chez nous pas mesuré). La réponse à l'accroche arrive à la fin.
 **Même message partout** dans les 2 premières secondes : l'image, la voix et le texte écrit disent la même chose, avec un mot concret. Si l'accroche ne vient pas, c'est l'idée qui est faible : changer d'idée.
 Pour choisir : écrire 10 accroches, garder celle qu'un commerçant enverrait à un collègue. Contrôle : `docs/script_lint.py` (branche marketing), ≥ 85/100.

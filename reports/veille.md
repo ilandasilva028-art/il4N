@@ -18,3 +18,4 @@ Rien installé dans le dépôt. Licences vues : MIT, sauf mention. Reddit refuse
 - Voix : kyutai-labs/pocket-tts (code MIT, poids CC BY 4.0, une voix française, crédit obligatoire). Mesure de l'intonation : librosa (ISC).
 - Prospects : reprises de commerces au BODACC, outil écrit (`outils/prospects/reprises.py`). 1er essai : 76 ventes lues, 0 contact permis (presque tous refusent la prospection).
 État : règles rangées dans les skills et marquées « à essayer » quand rien ne le prouve chez nous.
+- Essai Pocket TTS 4.0.1 (30/12, même texte que la vidéo du jour, version légère, voix « estelle ») : intonation de 5,7 demi-tons d'amplitude contre 13,7 pour notre bande finale (mesure gonflée par la musique), et la machine d'écoute comprend « en prie, en contact » au lieu de « un prix, un contact ». Verdict provisoire : on garde Kyutai 1.6B. Version « 24 couches » pas essayée (téléchargement limité par le site). Ilan tranche à l'oreille.
