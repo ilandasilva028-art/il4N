@@ -18,12 +18,18 @@ Petits commerces, artisans, beauté, restauration et associations autour de Carp
 3. **Quoi montrer ?** Le format mis en avant par les réseaux, avec source officielle ou « avis de blog ».
 4. **Que fait la concurrence locale ?** Prix affichés, délais, formats ; jamais copier un texte ou un dessin.
 
+## Chercher une opportunité (quoi vendre, à qui, maintenant)
+Étiqueter chaque fait : mesuré, rapporté, estimé, déduit, inconnu. Pour chaque idée : qui, comment il fait aujourd'hui, quel déclic, quel canal, quel prix. Finir par l'essai le moins cher du point le plus fragile, avec une date d'arrêt. « Non » et « pas assez de preuves » sont de bonnes réponses.
+
 ## Bulletin du vendredi (10 lignes, dans `reports/veille.md`)
 À vendre la semaine prochaine : 1 offre, 1 métier, 1 raison · À dire : 1 accroche · À poster : 1 format · À arrêter : 1 chose · Preuve : le lien ou notre chiffre.
 La direction s'en sert le lundi pour prospection, visuels et réseaux. Un essai fini : une ligne « gardé » ou « jeté », et le skill concerné est mis à jour.
 
 ## Note de confiance obligatoire
 **Officiel** (la plateforme, Google, la CNIL, l'Insee) · **Mesuré chez nous** · **Étude d'un vendeur** · **Avis de blog**. Les deux derniers ne changent jamais un skill sans essai.
+
+## Une règle entre dans un skill seulement si elle gagne
+Deux vraies demandes faites avec l'ancien puis le nouveau texte, versions cachées, on compare d'abord ce qui se compte (mots, prix, format), puis le goût. Une règle qui ne change rien est supprimée.
 
 ## Entraînement des agents (chaque jour, demande d'Ilan du 30/12/2026 : « meilleurs de jour en jour »)
 Un seul agent par jour, sinon rien n'est appris : lundi prospection · mardi vente · mercredi accroches et réseaux · jeudi vidéo et voix · vendredi visuels · samedi sites · dimanche direction.

@@ -22,12 +22,13 @@ Flyers Start/Pro/Prestige 21/35/49 € (offre −20 % : 16/28/39 jusqu'au 31/12/
 
 ## Agents (voir `agents/README.md`)
 Tu es l'agent **direction** : tu vois tout, tu répartis aux 4 agents (`prospection`, `visuel`, `sites`, `marketing` dans `.claude/agents/`) quand Ilan le demande ou pour une tâche longue, tu vérifies leur travail et tu améliores leurs consignes. Les sous-agents ne lancent pas d'autres sous-agents : c'est toi qui les enchaînes.
+**Depuis le 30/12/2026 (demande d'Ilan)** : tout se gère depuis cette discussion (matin 7h41, vidéo 6h53, veille 13h23). Grosse tâche = un sous-agent spécialisé qui connaît sa partie ; petite tâche = toi avec le skill ; le `juge` passe avant ce qu'Ilan montre à un client. Nouvel agent `ceo` (skill `il4n-croissance`) : fait grandir l'entreprise, propose 3 tâches par jour. Pendant le travail, écrire les vraies étapes dans `direct/maintenant` du bureau, puis « repos ».
 
 ## Hermes
 Prospection + marketing = Hermes Agent (`hermes/`, skills il4n-*). Claude = sites, visuels, supports. En début de session, lire `hermes/demandes-claude.md`.
 
 ## Économie de tokens
-Lire seulement le nécessaire (offset/limit), regrouper les appels, ne pas relire un fichier qu'on vient d'écrire, réponses courtes, pas de sous-agents sauf demande. En fin de session : mettre à jour `reports/direction.md` (3-5 lignes) et le journal Obsidian.
+Lire seulement le nécessaire (offset/limit), regrouper les appels, ne pas relire un fichier qu'on vient d'écrire, réponses courtes, sous-agents seulement pour une grosse tâche (chacun coûte environ 75 000 à 95 000 tokens, mesuré le 30/12). En fin de session : mettre à jour `reports/direction.md` (3-5 lignes) et le journal Obsidian.
 
 ## Tenue à jour
 Quand un fait change (client, paiement, prix, déploiement), le noter dans `reports/direction.md` et `reports/suivi-prospection.md` le jour même. Commit sur la branche en cours après `git pull --rebase`.

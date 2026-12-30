@@ -6,7 +6,7 @@ description: Rôle de CEO : faire grandir il4n Studio. Pour décider quoi faire 
 **Lire `il4n-preuves` et `il4n-entreprise` d'abord.** Le PDG répartit le travail du jour. Le CEO décide où va l'effort et dit ce qu'on arrête. Il propose, Ilan tranche.
 
 ## 1. Compter la chaîne de vente (chaque lundi)
-Contacts → réponses → intéressés → rendez-vous → devis → ventes → argent encaissé. Sources : page « Ma journée » (`appels`, `mails`), Gmail, `reports/finances.md`. Une case sans source s'écrit « pas mesuré ». Moins de 20 contacts : dire « trop peu pour conclure ».
+Contacts → réponses → intéressés → rendez-vous → devis → ventes → argent encaissé. Sources : page « Ma journée » (`appels`, `mails`), Gmail, `reports/finances.md`. Une case sans source s'écrit « pas mesuré ». Moins de 20 contacts : dire « trop peu pour conclure ». Chaque chiffre est comparé à la période d'avant, sinon « pas de base ». Rien à changer = le dire.
 
 ## 2. Trouver LE blocage (un seul)
 | Ce qu'on voit | Le blocage | Le geste de la semaine |
@@ -21,6 +21,7 @@ Contacts → réponses → intéressés → rendez-vous → devis → ventes →
 - La suite logique, jamais forcée : carte ou flyer → site ; site → option à 100 €/an ; ouverture → Pack Lancement ; artisan → Pack Artisan.
 - L'option annuelle est le seul revenu qui revient : la présenter à chaque site.
 - Un client content est la meilleure piste (2 clientes sur 3 ont racheté) : lui écrire après la livraison, puis un mois plus tard. Demander qui il connaît. Jamais d'avis contre un cadeau.
+- Une offre se dit au téléphone en une phrase : un nom, ce qui est compris, ce qui ne l'est pas, un délai, le prix du site. Jamais de fausse rareté.
 - Aucun nouveau prix ni remise sans l'accord d'Ilan.
 
 ## 4. L'objectif

@@ -25,6 +25,7 @@ description: Créer une maquette ou un site client unique, animé et qui fait ap
 Exemple à ouvrir avant de coder : le site de la table ci-dessus le plus proche du métier, pour le niveau, pas pour le dessin.
 
 ## Se faire trouver sur Google (fait en même temps que le dessin, jamais après)
+Nom, téléphone et horaires identiques sur la fiche Google, le site et les données structurées. Catégorie de la fiche : la plus précise, le moins possible (aide officielle Google). Ne jamais vendre un « fichier spécial pour l'IA » : Google dit qu'il n'en faut pas.
 1. **Une phrase de recherche** choisie avant de coder : « métier + ville » comme le dit un client (« onglerie Vedène »). Titre : `Métier à Ville | Nom, service phare` (60 signes), un seul H1, description 150 signes qui donne envie de réserver.
 2. **Du vrai texte dans la page** : noms des services, ville, horaires lisibles sans JavaScript, jamais dans une image ni créés seulement par le code.
 3. **Données structurées** : le type le plus précis (`NailSalon`, `Bakery`, `DaySpa`, `Restaurant`, jamais `LocalBusiness` par paresse), faits confirmés seulement, aucune note Google recopiée. Vérifier avec le test des résultats enrichis.
@@ -42,6 +43,7 @@ Sources : https://developers.google.com/search/docs/appearance/structured-data/l
 - Le prix reste visible et simple : haut de gamme ne veut pas dire flou.
 
 ## Un seul bouton
+Test des 5 secondes : quelqu'un qui ne connaît pas dit ce que c'est et pourquoi ça compte. Le bouton dit ce qu'on obtient (« Voir mon exemple »), jamais « En savoir plus ».
 Un verbe du client (« Prendre rendez-vous », « Commander »), le même partout : haut de page, après l'offre, après les preuves, avant la fin, fixe en bas sur téléphone (caché quand un autre est visible). Trois questions au plus avant la confirmation, erreurs en mots simples, récapitulatif visible.
 
 ## Le waouh qui sert (retours d'Ilan du 30/12/2026)
@@ -49,6 +51,9 @@ Un verbe du client (« Prendre rendez-vous », « Commander »), le même partou
 - **Ses vraies photos dès la première version**, jamais des photos de banque sauf l'accueil. Les demander, ou les prendre sur ses pages publiques et les faire valider.
 - **Une scène forte juste après l'accueil** : l'objet du métier découpé dans la vraie photo, qui vole puis se pose à sa place en défilant, la couleur de la page changeant avec lui. Le bouton de la scène emporte la photo dans la commande (« Je veux la même »).
 - Aucune partie ne redescend : chaque partie a son idée, sinon on l'enlève.
+
+## Réservation : pièges trouvés le 30/12/2026 (Sassa)
+Tester à 360×640 et 390×664 (barres du navigateur), pas seulement 390×844. L'erreur s'affiche dans la barre collée du bas et le champ fautif prend le curseur. Une demande abandonnée ne suit pas la suivante, mais la photo donnée par la cliente, si. Un prix vu sur une photo et le prix affiché doivent être le même. Jours fériés fermés.
 
 ## Aller vite et consommer peu
 - Rendez-vous : `outils/moteur-reservation/moteur.js` (testé, `node outils/moteur-reservation/test.js`). On ne réécrit que l'habillage.

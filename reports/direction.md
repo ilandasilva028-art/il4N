@@ -8,6 +8,8 @@
 
 **30/12 (suite)** : vidéo head spa finale (Promenade 1 h 15, remise à Ilan). Nouveau site version luxe dans `site-luxe/` (accueil seul, aperçu privé `280a2454-52aa-469c-adde-c1969ff5d7ed`, PAS en ligne ; reste les pages site, flyers, vidéo, mentions au même style). il4nstudio.fr, il4n.fr et il4n-studio.fr libres au 30/12, achat par Ilan. Tâche du matin mise à jour (10 mails, 10 DM). Tâches vidéo et veille : texte non modifiable d'ici, à changer dans leur discussion (`docs/ROUTINE-RESEAUX.md`, `agents/ROUTINE-VEILLE.md`). Ensuite : test noté des agents.
 
+**30/12 (tout se gère ici)** : vidéo du jour (`trig_016S3VRoJgiMhbUuFSwVRoP3`, 6h53) et veille (`trig_015Tof4gtNL2vzNFDY6kmdWz`, 13h23) recréées dans la session direction ; les anciennes sont en pause, pas supprimées. Bureau : « Ma journée » (collections `jour`, `routines`), agent CEO, un seul champ « message au PDG », skills en .md, direct réel (`direct/maintenant`). Maquette onglerie : partie « à Vedène » retirée, 3 bugs de réservation corrigés (52/52, 6 téléphones simulés), fichier prêt pour Cloudflare Pages, à déposer par Ilan. Recherche GitHub rangée dans les skills. En cours : essai de voix Pocket TTS, épreuves notées de 4 agents.
+
 ## Qui fait quoi (un seul responsable par sujet)
 | Sujet | Où | Fichier |
 |---|---|---|

@@ -16,6 +16,7 @@ Refaire si : dégradé violet-bleu, emoji à la place d'un dessin, tout centré 
 ## Niveau « professionnel »
 - 3 compositions esquissées en petit avant de dessiner (objet géant, scène vue d'en haut, lettre qui devient objet…), jamais toujours titre en haut et image au milieu.
 - Lettrage : le titre est dessiné avec l'idée (sort du four, gravé dans le bois), pas posé dessus.
+- **Composition (à essayer)** : un seul élément dominant, de 35 à 70 % de la surface, qui touche ou dépasse un bord ; le plus grand texte fait au moins 10 fois le plus petit ; titre, date et action sur une zone calme, seul le dessin peut être coupé. Finir en affinant, pas en ajoutant.
 - Grille et marges constantes, mais un élément qui en sort exprès.
 - Couleurs en 2 ou 3 encres prises chez le client ; noir pur évité.
 - Logo : d'abord au noir sur blanc, lisible à 15 mm ; une seule idée ; pas de symbole générique (ampoule, fusée, feuille).

@@ -10,3 +10,11 @@ Technique : dans les 5 premières secondes, écrire le nom il4n et le message à
 Source : Blog du Modérateur (05/01/2026) qui cite une étude Meta + Toluna : https://www.blogdumoderateur.com/bonnes-pratiques-meta-reels-efficaces/ (page Meta d'origine non lue, échantillon non donné). Chiffres sur des PUBLICITÉS (1,7x et 1,8x plus de chances d'être dans le top 20 %), pas sur des Reels gratuits.
 Test : 4 sujets, chacun en 2 versions (texte seul au début / texte + voix + nom), publiées à la même heure sur des jours comparables. Ne pas mélanger avec le test du matin (gâchis / transformation).
 Mesure : part des gens qui passent dans les 3 premières secondes, vues et messages reçus à 7 jours. État : à tester.
+
+## 30/12 · recherche GitHub complète (3 agents veille), à la demande d'Ilan
+Rien installé dans le dépôt. Licences vues : MIT, sauf mention. Reddit refuse la lecture : rien n'en vient.
+- Référencement : garrettjsmith/localseoskills. Pages et offres : coreyhaines31/marketingskills. Accroches : vyralcontent/content-skills. Tri des pistes et analyste : anthropics/knowledge-work-plugins (Apache 2.0). Opportunités : levnikolaevich/claude-code-skills. Affiches : adewale/swiss-poster-skill. Progrès des skills : anthropics/skills, skill-creator (Apache 2.0). Idée de tableau en direct : NikiforovAll/claude-code-kanban.
+- Vidéo : flou de mouvement réel (ffmpeg tmix), matières Poly Haven et ambientCG (CC0), lumière produit d'EL4CTEO/blender-skills, finitions d'emilkowalski/skills.
+- Voix : kyutai-labs/pocket-tts (code MIT, poids CC BY 4.0, une voix française, crédit obligatoire). Mesure de l'intonation : librosa (ISC).
+- Prospects : reprises de commerces au BODACC, outil écrit (`outils/prospects/reprises.py`). 1er essai : 76 ventes lues, 0 contact permis (presque tous refusent la prospection).
+État : règles rangées dans les skills et marquées « à essayer » quand rien ne le prouve chez nous.

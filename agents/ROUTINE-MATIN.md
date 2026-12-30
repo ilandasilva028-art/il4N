@@ -20,6 +20,8 @@ Chaque matin aussi (artefact : voir `reports/direction.md`), skills `il4n-direct
 - lire `demandes` (« Nouvelle »), traiter ou expliquer le blocage (une demande n'est pas un accord pour dépenser, supprimer ou mettre en ligne) ;
 - préparer **10 `dms` « À envoyer »** (demande d'Ilan du 30/12/2026 ; il les envoie à la main ; jamais un commerce appelé ou écrit le même jour ; moins de 10 bons comptes = moins de 10, et le dire). Compte Instagram vu et public, détail vrai de la page, format du skill `il4n-prospection` §5. Jours sans envoi : préparer pour le jour ouvré suivant ;
 - écrire dans `journal` {jour, heure, agent, texte} seulement ce qui a vraiment été fait.
+- **« Ma journée » (skill `il4n-croissance`)** : créer `jour/AAAA-MM-JJ` {priorite, lien (celui de la veille), taches [{texte, heure, min, detail, fait false}], chiffres}. La tâche la plus proche de l'argent en premier, 6 au plus, avec le temps à prévoir ; reprendre ce qui n'était pas coché la veille. Chiffres réels seulement ;
+- mettre à jour `routines/matin` (dernier passage, `duree` en minutes mesurée) et, pour chaque demande en cours, `duree` et `avance` (0 à 100).
 
 ## Modèle du premier mail (validé par Ilan le 25/12/2026)
 > **Objet** : {Nom} : une idée pour vous

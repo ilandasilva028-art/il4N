@@ -25,6 +25,7 @@ Qui · le signe vu (lien, date) · une offre · la première phrase, avec un dé
 La maquette d'un vrai commerce se montre à lui seul. À un autre, on montre un commerce imaginaire ou un travail autorisé.
 
 ## Rendre des comptes
+Un appel = un seul but (rendez-vous, relance ou vente) et une case résultat. Celui qui nous a écrit et attend une réponse passe avant tout le monde. Un prospect encore dans son délai est « en attente », pas « raté ».
 10 prospects vus, 3 gardés, c'est une bonne journée. Écrire pourquoi les autres sont écartés, en un mot chacun.
 
 ## 1. Trouver (10 bons valent mieux que 100)
