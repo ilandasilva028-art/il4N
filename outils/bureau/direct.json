@@ -1,29 +1,29 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Référencement, pages légales et liens vers le site",
+   "demande": "Commentaires LinkedIn chaque jour",
    "etat": "au travail",
-   "maj": 1798651235277,
+   "maj": 1798651900926,
    "etapes": [
+    {
+     "n": [
+      "direction"
+     ],
+     "t": "Demande reçue",
+     "ok": true
+    },
     {
      "n": [
       "veille"
      ],
-     "t": "Recherche sur les règles de Google et la loi",
-     "ok": false
-    },
-    {
-     "n": [
-      "sites"
-     ],
-     "t": "Pages légales et référencement du nouveau site",
+     "t": "Règles de LinkedIn et posts à commenter",
      "ok": false
     },
     {
      "n": [
       "marketing"
      ],
-     "t": "Plan de liens vers le site",
+     "t": "Rédiger les commentaires",
      "ok": false
     }
    ]
@@ -53,6 +53,19 @@
    "etat": "En cours",
    "date": "2026-12-30",
    "avance": 0
+  },
+  "n-commentaires-linkedin-chaque-jour": {
+   "court": "Commentaires LinkedIn chaque jour",
+   "texte": "Commentaires LinkedIn chaque jour",
+   "pour": "marketing",
+   "agents": [
+    "direction",
+    "marketing",
+    "veille"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 33
   }
  },
  "jour": {
