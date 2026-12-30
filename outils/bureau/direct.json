@@ -1,9 +1,9 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Site passé en .fr",
-   "etat": "repos",
-   "maj": 1798657439537,
+   "demande": "Dernières vérifications et SEO",
+   "etat": "au travail",
+   "maj": 1798657469489,
    "etapes": [
     {
      "n": [
@@ -16,32 +16,20 @@
      "n": [
       "sites"
      ],
-     "t": "Adresse .fr",
-     "ok": true
+     "t": "SEO, vitesse, liens",
+     "ok": false
     },
     {
      "n": [
       "direction"
      ],
-     "t": "Cadenas à vérifier",
+     "t": "Contrôle en ligne",
      "ok": false
     }
    ]
   }
  },
  "demandes": {
-  "n-améliorer-la-partie-avis": {
-   "court": "Améliorer la partie avis",
-   "texte": "Améliorer la partie avis",
-   "pour": "sites",
-   "agents": [
-    "direction",
-    "sites"
-   ],
-   "etat": "En cours",
-   "date": "2026-12-30",
-   "avance": 50
-  },
   "n-prix-en-tableau-et-partie-avis": {
    "court": "Prix en tableau et partie avis",
    "texte": "Prix en tableau et partie avis",
@@ -175,6 +163,18 @@
    "etat": "Faite",
    "date": "2026-12-30",
    "avance": 67
+  },
+  "n-dernières-vérifications-et-seo": {
+   "court": "Dernières vérifications et SEO",
+   "texte": "Dernières vérifications et SEO",
+   "pour": "direction",
+   "agents": [
+    "direction",
+    "sites"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 33
   }
  },
  "jour": {
