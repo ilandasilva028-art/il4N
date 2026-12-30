@@ -2,8 +2,8 @@
  "direct": {
   "maintenant": {
    "demande": "Bulles attirées par le PDG",
-   "etat": "au travail",
-   "maj": 1798662252753,
+   "etat": "repos",
+   "maj": 1798662323695,
    "etapes": [
     {
      "n": [
@@ -18,7 +18,15 @@
       "o-code"
      ],
      "t": "Mouvement et essais",
-     "ok": false
+     "ok": true
+    },
+    {
+     "n": [
+      "direction",
+      "o-github"
+     ],
+     "t": "Rangement",
+     "ok": true
     }
    ]
   }
@@ -160,9 +168,9 @@
    "agents": [
     "direction"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 50
+   "avance": 100
   }
  },
  "jour": {
