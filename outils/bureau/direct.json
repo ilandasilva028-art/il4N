@@ -1,23 +1,23 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Site prêt à valider",
-   "etat": "repos",
-   "maj": 1798651946284,
+   "demande": "Retirer l'option votre nom",
+   "etat": "au travail",
+   "maj": 1798651957251,
    "etapes": [
     {
      "n": [
-      "sites"
+      "direction"
      ],
-     "t": "8 pages terminées",
+     "t": "Demande reçue",
      "ok": true
     },
     {
      "n": [
-      "veille"
+      "sites"
      ],
-     "t": "Dossiers fouillés, skills mis à jour",
-     "ok": true
+     "t": "Accueil sans champ, nouveau texte doré",
+     "ok": false
     }
    ]
   }
@@ -71,6 +71,18 @@
    "etat": "Faite",
    "date": "2026-12-30",
    "avance": 100
+  },
+  "n-retirer-l-option-votre-nom": {
+   "court": "Retirer l'option votre nom",
+   "texte": "Retirer l'option votre nom",
+   "pour": "sites",
+   "agents": [
+    "direction",
+    "sites"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 50
   }
  },
  "jour": {
