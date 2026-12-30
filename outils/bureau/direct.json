@@ -1,34 +1,41 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Vidéo du 31 en motion design",
+   "demande": "Remonter 3 projets au-dessus de 8",
    "etat": "au travail",
-   "maj": 1798668797839,
+   "maj": 1798668822641,
    "etapes": [
     {
      "n": [
-      "video",
-      "s-video"
+      "sites",
+      "s-sites"
      ],
-     "t": "Fabrique les images",
+     "t": "Reprend la note du juge",
      "ok": false,
-     "d": 1798668797839
+     "d": 1798668822641
+    },
+    {
+     "n": [
+      "marketing",
+      "s-reseaux"
+     ],
+     "t": "Reprend la note du juge",
+     "ok": false,
+     "d": 1798668822641
+    },
+    {
+     "n": [
+      "prospection",
+      "s-prospection"
+     ],
+     "t": "Reprend la note du juge",
+     "ok": false,
+     "d": 1798668822641
     }
    ]
   }
  },
  "demandes": {
-  "n-des-bulles-pour-tout-en-direct": {
-   "court": "Des bulles pour tout, en direct",
-   "texte": "Des bulles pour tout, en direct",
-   "pour": "direction",
-   "agents": [
-    "direction"
-   ],
-   "etat": "Faite",
-   "date": "2026-12-30",
-   "avance": 100
-  },
   "n-des-ronds-plus-simples": {
    "court": "Des ronds plus simples",
    "texte": "Des ronds plus simples",
@@ -154,6 +161,19 @@
    "pour": "video",
    "agents": [
     "video"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 0
+  },
+  "n-remonter-3-projets-au-dessus-de-8": {
+   "court": "Remonter 3 projets au-dessus de 8",
+   "texte": "Remonter 3 projets au-dessus de 8",
+   "pour": "prospection",
+   "agents": [
+    "marketing",
+    "prospection",
+    "sites"
    ],
    "etat": "En cours",
    "date": "2026-12-30",
