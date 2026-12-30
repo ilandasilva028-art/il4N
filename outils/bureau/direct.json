@@ -1,9 +1,9 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Kit au bon prix, pros et associations",
+   "demande": "Dossier du site pizzeria",
    "etat": "au travail",
-   "maj": 1798654455723,
+   "maj": 1798654529800,
    "etapes": [
     {
      "n": [
@@ -16,33 +16,20 @@
      "n": [
       "sites"
      ],
-     "t": "Conditions de vente",
+     "t": "Dossier à déposer",
      "ok": false
     },
     {
      "n": [
-      "marketing"
+      "juge"
      ],
-     "t": "Prix dans les posts",
+     "t": "Contrôle",
      "ok": false
     }
    ]
   }
  },
  "demandes": {
-  "n-commentaires-linkedin-chaque-jour": {
-   "court": "Commentaires LinkedIn chaque jour",
-   "texte": "Commentaires LinkedIn chaque jour",
-   "pour": "marketing",
-   "agents": [
-    "direction",
-    "marketing",
-    "veille"
-   ],
-   "etat": "En cours",
-   "date": "2026-12-30",
-   "avance": 33
-  },
   "n-site-prêt-à-valider": {
    "court": "Site prêt à valider",
    "texte": "Site prêt à valider",
@@ -169,6 +156,19 @@
    "agents": [
     "direction",
     "marketing",
+    "sites"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 33
+  },
+  "n-dossier-du-site-pizzeria": {
+   "court": "Dossier du site pizzeria",
+   "texte": "Dossier du site pizzeria",
+   "pour": "juge",
+   "agents": [
+    "direction",
+    "juge",
     "sites"
    ],
    "etat": "En cours",
