@@ -1,7 +1,7 @@
 """Génère les pages de site-luxe/ autour de l'accueil. Usage : python3 outils/site_luxe.py [https://domaine]
 L'accueil (index.html) reste écrit à la main ; en-tête, pied et logo en sont repris."""
 import re,sys,json,pathlib
-R=pathlib.Path(__file__).parent.parent/"site-luxe";U=(sys.argv[1] if len(sys.argv)>1 else "https://il4nstudio.netlify.app").rstrip("/");JOUR="2026-12-30"
+R=pathlib.Path(__file__).parent.parent/"site-luxe";U=(sys.argv[1] if len(sys.argv)>1 else "https://il4n.fr").rstrip("/");JOUR="2026-12-30"
 A=(R/"index.html").read_text();LOGO=re.search(r'<svg width="0".*?</svg>',A,re.S)[0];PIED=re.search(r'<footer><span>©.*?</footer>',A,re.S)[0]
 TEL='<a class="tel" href="tel:+33610557125">06 10 55 71 25</a>'
 def page(f,titre,desc,corps,pour="",ld=None,index=True,questions=(),classe=""):
@@ -43,7 +43,7 @@ def page(f,titre,desc,corps,pour="",ld=None,index=True,questions=(),classe=""):
 <script src="/pages.js" defer></script>
 </body></html>
 '''
-    (R/(f+".html")).write_text(t.replace("https://il4nstudio.netlify.app",U))
+    (R/(f+".html")).write_text(t.replace("https://il4n.fr",U))
 def tete(h1,p,prix,pour):return f'''<section class="tete"><div><h1>{h1}</h1><p>{p}</p></div><div class="cote"><p class="montant">{prix}</p><a class="btn" href="/?pour={pour}#contact">Demander un devis gratuit</a></div></section>'''
 def film(n,texte,son=False,l=600,h=768):return f'''<div class="film"><video src="/films/{n}.mp4" poster="/films/{n}.webp" width="{l}" height="{h}" muted loop playsinline preload="none" aria-label="{texte}"></video><button type="button" class="pause">Lire</button>{'<button type="button" class="son" aria-pressed="false">Mettre le son</button>' if son else ''}</div>'''
 PAIE=("Comment se passe le paiement ?","Rien n’est payé sur ce site. Vous validez la création, puis vous recevez une facture à régler par virement.")

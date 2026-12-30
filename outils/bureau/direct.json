@@ -1,9 +1,9 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Passer le site en .fr",
-   "etat": "au travail",
-   "maj": 1798657355296,
+   "demande": "Site passé en .fr",
+   "etat": "repos",
+   "maj": 1798657439537,
    "etapes": [
     {
      "n": [
@@ -17,31 +17,19 @@
       "sites"
      ],
      "t": "Adresse .fr",
-     "ok": false
+     "ok": true
     },
     {
      "n": [
       "direction"
      ],
-     "t": "Contrôle en ligne",
+     "t": "Cadenas à vérifier",
      "ok": false
     }
    ]
   }
  },
  "demandes": {
-  "n-titre-du-début-sans-or-ni-relief": {
-   "court": "Titre du début sans or ni relief",
-   "texte": "Titre du début sans or ni relief",
-   "pour": "sites",
-   "agents": [
-    "direction",
-    "sites"
-   ],
-   "etat": "En cours",
-   "date": "2026-12-30",
-   "avance": 50
-  },
   "n-améliorer-la-partie-avis": {
    "court": "Améliorer la partie avis",
    "texte": "Améliorer la partie avis",
@@ -175,6 +163,18 @@
    "etat": "En cours",
    "date": "2026-12-30",
    "avance": 33
+  },
+  "n-site-passé-en-fr": {
+   "court": "Site passé en .fr",
+   "texte": "Site passé en .fr",
+   "pour": "direction",
+   "agents": [
+    "direction",
+    "sites"
+   ],
+   "etat": "Faite",
+   "date": "2026-12-30",
+   "avance": 67
   }
  },
  "jour": {
