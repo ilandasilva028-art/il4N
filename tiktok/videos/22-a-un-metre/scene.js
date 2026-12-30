@@ -88,7 +88,7 @@ dessine(t){const X=E.X,q=t<.02?1:secousse(t),l2=S(seg(t,PERCE,PERCE+.5)),l1=S(se
  for(const c of[PERCE,PERCE2]){const fl=Math.max(0,1-Math.abs(t-c-.05)*4);if(fl>0){X.fillStyle=`rgba(255,236,190,${.65*fl})`;X.fillRect(0,0,1080,1920)}}
  {const g=X.createLinearGradient(0,0,0,480);g.addColorStop(0,'rgba(7,9,20,.86)');g.addColorStop(.75,'rgba(7,9,20,.55)');g.addColorStop(1,'rgba(7,9,20,0)');X.fillStyle=g;X.fillRect(0,0,1080,480)}
  const b=(a,c,f)=>E.bloc(t,a,c,f);
- b(0,2.95,k=>{E.texte('Cent jours qu’ils creusent.',540,205,72,BLANC,{k});if(t>1.55)E.texte('Rien.',540,320,120,OR,{k:outBack(seg(t,1.55,1.8))})});
+ b(0,2.95,k=>{E.texte('Ils creusent depuis 100 jours.',540,205,66,BLANC,{k});if(t>1.55)E.texte('Rien.',540,320,120,OR,{k:outBack(seg(t,1.55,1.8))})});
  b(FINAL,99,k=>E.texte('ENCORE UN COUP.',540,215,112,BLANC,{k}));b(QUEST,99,k=>E.texte('Envoie-la à celui qui veut lâcher.',540,335,56,OR,{k}));
  if(t>2.95&&t<FINAL-.05)E.soustitres(t,215,{sz:80,reste:.3});
  E.signature();E.grain(t)}}})();
