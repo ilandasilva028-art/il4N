@@ -6,6 +6,8 @@
 
 **30/12 (après-midi)** : livrés à Ilan, rien publié ni envoyé : maquette pizzeria et brief du rendez-vous de 17h, vidéo head spa 23 s (une durée à confirmer avec la cliente), maquette onglerie version 2 (52 contrôles sur 52). Skills des bulles renforcés. À suivre : résultat du 17h, bureau complet, réseaux, puis phase de test notée des agents.
 
+**30/12 (suite)** : vidéo head spa finale (Promenade 1 h 15, remise à Ilan). Nouveau site version luxe dans `site-luxe/` (accueil seul, aperçu privé `280a2454-52aa-469c-adde-c1969ff5d7ed`, PAS en ligne ; reste les pages site, flyers, vidéo, mentions au même style). il4nstudio.fr, il4n.fr et il4n-studio.fr libres au 30/12, achat par Ilan. Tâche du matin mise à jour (10 mails, 10 DM). Tâches vidéo et veille : texte non modifiable d'ici, à changer dans leur discussion (`docs/ROUTINE-RESEAUX.md`, `agents/ROUTINE-VEILLE.md`). Ensuite : test noté des agents.
+
 ## Qui fait quoi (un seul responsable par sujet)
 | Sujet | Où | Fichier |
 |---|---|---|
