@@ -8,7 +8,7 @@ Scripts complets : `SCRIPTS.md`. Depuis le 27/12, niche « Le premier » : LANCE
 | 27/12 | 20 « J'ouvre bientôt. » (LANCE-TOI) | **envoyée le 26/12** | 21 La porte (LE PREMIER) | **envoyée le 26/12** |
 | 27/12 (bonus) | 30 Le monstre (série 3D « La ville ») | envoyée à Ilan, à publier quand il veut | | |
 | 28 au 30/12 | rien (session arrêtée par une erreur) | | | |
-| 31/12 | 31 Niveau 999 (3D « La ville », mécanique de référence) | en cours | 22 À un mètre (LÂCHE PAS) | envoyée le 30/12 |
+| 31/12 | 31 Niveau 999 (3D « La ville », mécanique de référence) | envoyée le 31/12 | 22 À un mètre (LÂCHE PAS) | envoyée le 30/12 |
 | 01/01 | suite 3D si Ilan valide la 31 | à faire | 23 « Tu te prends pour qui ? » (LANCE-TOI, fin : au dos de la feuille, ils étaient deux) | à faire |
 | 02/01 | suite 3D | à faire | 24 Zéro vue (LÂCHE PAS) | à faire |
 | ensuite | 25 Le frigo · 26 Le plan B · 27 Lundi · 28 La chaise du chef · 29 Les spectateurs | à faire | | |
