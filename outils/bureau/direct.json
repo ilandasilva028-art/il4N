@@ -1,9 +1,9 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Bulles attirées par le PDG",
-   "etat": "repos",
-   "maj": 1798662323695,
+   "demande": "Test de tous les agents",
+   "etat": "au travail",
+   "maj": 1798662503430,
    "etapes": [
     {
      "n": [
@@ -15,35 +15,15 @@
     {
      "n": [
       "direction",
-      "o-code"
+      "s-direction"
      ],
-     "t": "Mouvement et essais",
-     "ok": true
-    },
-    {
-     "n": [
-      "direction",
-      "o-github"
-     ],
-     "t": "Rangement",
-     "ok": true
+     "t": "Consignes, outils et tâches automatiques",
+     "ok": false
     }
    ]
   }
  },
  "demandes": {
-  "n-passer-le-site-en-fr": {
-   "court": "Passer le site en .fr",
-   "texte": "Passer le site en .fr",
-   "pour": "direction",
-   "agents": [
-    "direction",
-    "sites"
-   ],
-   "etat": "Faite",
-   "date": "2026-12-30",
-   "avance": 100
-  },
   "n-dernières-vérifications-et-seo": {
    "court": "Dernières vérifications et SEO",
    "texte": "Dernières vérifications et SEO",
@@ -171,6 +151,17 @@
    "etat": "Faite",
    "date": "2026-12-30",
    "avance": 100
+  },
+  "n-test-de-tous-les-agents": {
+   "court": "Test de tous les agents",
+   "texte": "Test de tous les agents",
+   "pour": "direction",
+   "agents": [
+    "direction"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 50
   }
  },
  "jour": {
