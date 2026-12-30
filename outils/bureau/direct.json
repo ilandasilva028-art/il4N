@@ -1,41 +1,35 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Ton site est retouché, à valider",
-   "etat": "repos",
-   "maj": 1798654112647,
+   "demande": "Kit au bon prix, pros et associations",
+   "etat": "au travail",
+   "maj": 1798654455723,
    "etapes": [
-    {
-     "n": [
-      "sites"
-     ],
-     "t": "Avis, prix et kits",
-     "ok": true
-    },
     {
      "n": [
       "direction"
      ],
-     "t": "Skill enrichi",
+     "t": "Demande reçue",
      "ok": true
+    },
+    {
+     "n": [
+      "sites"
+     ],
+     "t": "Conditions de vente",
+     "ok": false
+    },
+    {
+     "n": [
+      "marketing"
+     ],
+     "t": "Prix dans les posts",
+     "ok": false
     }
    ]
   }
  },
  "demandes": {
-  "n-référencement-pages-légales-et-liens-ver": {
-   "court": "Référencement, pages légales et liens vers le site",
-   "texte": "Référencement, pages légales et liens vers le site",
-   "pour": "marketing",
-   "agents": [
-    "marketing",
-    "sites",
-    "veille"
-   ],
-   "etat": "En cours",
-   "date": "2026-12-30",
-   "avance": 0
-  },
   "n-commentaires-linkedin-chaque-jour": {
    "court": "Commentaires LinkedIn chaque jour",
    "texte": "Commentaires LinkedIn chaque jour",
@@ -167,6 +161,19 @@
    "etat": "Faite",
    "date": "2026-12-30",
    "avance": 100
+  },
+  "n-kit-au-bon-prix-pros-et-associations": {
+   "court": "Kit au bon prix, pros et associations",
+   "texte": "Kit au bon prix, pros et associations",
+   "pour": "marketing",
+   "agents": [
+    "direction",
+    "marketing",
+    "sites"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 33
   }
  },
  "jour": {
