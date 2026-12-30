@@ -10,7 +10,7 @@
 
 **30/12 (suite)** : vidéo head spa finale (Promenade 1 h 15, remise à Ilan). Nouveau site version luxe dans `site-luxe/` (accueil seul, aperçu privé `280a2454-52aa-469c-adde-c1969ff5d7ed`, PAS en ligne ; reste les pages site, flyers, vidéo, mentions au même style). il4nstudio.fr, il4n.fr et il4n-studio.fr libres au 30/12, achat par Ilan. Tâche du matin mise à jour (10 mails, 10 DM). Tâches vidéo et veille : texte non modifiable d'ici, à changer dans leur discussion (`docs/ROUTINE-RESEAUX.md`, `agents/ROUTINE-VEILLE.md`). Ensuite : test noté des agents.
 
-**30/12 (soir, bulles)** : à la demande d'Ilan, le bureau repasse en bulles : 10 agents, 14 skills (.md), 16 outils, 40 en tout. Le trait s'allume quand Claude note l'étape avec le skill ou l'outil (règle ajoutée dans CLAUDE.md) ; plus aucun trajet de skill simulé. Testé de 360 à 1366 px, 40 bulles sur 40 répondent. Sitemap envoyé à Google (dit par Ilan) ; indexation de l'accueil à confirmer.
+**30/12 (soir, bulles)** : goût d'Ilan : bulles plates et simples, pas d'effet bille ; d'abord que ça marche. à la demande d'Ilan, le bureau repasse en bulles : 10 agents, 14 skills (.md), 16 outils, 40 en tout. Le trait s'allume quand Claude note l'étape avec le skill ou l'outil (règle ajoutée dans CLAUDE.md) ; plus aucun trajet de skill simulé. Testé de 360 à 1366 px, 40 bulles sur 40 répondent. Sitemap envoyé à Google (dit par Ilan) ; indexation de l'accueil à confirmer.
 
 **30/12 (soir, nouveau dessin du bureau)** : même lien, dessin repris du site (nuit, Ventoux, Gloock, cuivre, fiches crème) ; chaque agent est une constellation, le PDG est le 4 d'il4n. Nouvelle vue « L'équipe » et bloc « Claude attend ton geste ». Testé à 360, 390, 820 et 1366 px, 0 erreur. Pas encore vu sur l'iPhone d'Ilan.
 
