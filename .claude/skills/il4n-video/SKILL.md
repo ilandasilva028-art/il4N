@@ -3,7 +3,7 @@ name: il4n-video
 description: Fabriquer des vidéos verticales de qualité avec une belle voix off française, gratuitement. Pour vidéo, reel, TikTok, voix off, montage, son.
 ---
 # Vidéo et voix
-Charger aussi `il4n-maison` et `il4n-accroches`. Code et outils sur la branche marketing (`claude/il4n-studio-marketing-campaign-6z7uld`) : `docs/PLAN-VIDEO-QUOTIDIEN.md`, `docs/AMELIORATION-CONTINUE.md`, `docs/VOIX-PRONONCIATION.md`.
+**Charger d'abord `il4n-unique`** (carnet de matière, liste noire). Charger aussi `il4n-maison` et `il4n-accroches`. Code et outils sur la branche marketing (`claude/il4n-studio-marketing-campaign-6z7uld`) : `docs/PLAN-VIDEO-QUOTIDIEN.md`, `docs/AMELIORATION-CONTINUE.md`, `docs/VOIX-PRONONCIATION.md`.
 
 ## Image
 1080×1920, 60 i/s, 10 à 15 s, −14 LUFS. Rendu par code (canvas + Playwright + ffmpeg, skill motion-reel) ; Blender pour un décor 3D rendu une fois.
@@ -25,3 +25,11 @@ Choix de voix par Ilan : TikTok « Le premier » = narratrice « Femme intime »
 ## Contrôle avant envoi
 2 tours de planches **regardées** · transcription = texte exact · `docs/qa_video.py` 14/14 · prix relus sur le site. Raté = non publiée, et le dire.
 Écartés : vidIQ, ElevenLabs payant, tout outil à crédits.
+
+## Unique comme les sites
+- Avant le script : le carnet de matière, puis « la vidéo où… » (une transformation d'objet vue nulle part ailleurs dans nos vidéos ; lire la liste des vidéos passées).
+- Storyboard de 5 cases avant le code : image 0, bascule, preuve, gain, action.
+- Caméra qui a une raison (suit l'objet), mouvements à ressort avec léger dépassement, rythme irrégulier calé sur la voix, une coupe sèche, un silence.
+- Son du métier synthétisé (four, ciseaux, papier) plutôt qu'une nappe.
+- Voix : la vraie voix d'Ilan vaut mieux que tout clone. Sinon texte écrit comme on parle (« ça », « on », une hésitation voulue), une respiration avant la bascule, une phrase dite plus bas. Refuser une prise monocorde (mesurer chaque phrase).
+- Pas d'images ni de personnages générés par IA, pas de fausse personne filmée.

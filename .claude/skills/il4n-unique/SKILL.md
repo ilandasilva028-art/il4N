@@ -1,0 +1,43 @@
+---
+name: il4n-unique
+description: Obligatoire avant tout site, visuel, logo ou vidéo d'IL4N, et avant de le montrer. La signature d'Ilan et tout ce qui fait « fait par une IA » (interdit).
+---
+# Rien qui sente l'IA
+
+L'IA prend le choix le plus fréquent. Ta seule défense : partir d'un **fait que seul ce commerce a**, et décider exprès.
+
+## La signature il4n (tirée de ses travaux, les rouvrir avant de créer)
+| Travail | Ce qui ne pouvait exister que là |
+|---|---|
+| `site/` (le sien) | on écrit son nom, le site se met à ses couleurs |
+| `sites/bils-hair` | on passe la tondeuse, on essuie le miroir ; brun cuir, lettres Antonio et Caslon |
+| `sites/la-fabrique` | la maison en coupe, une pièce par prestation ; babyfoot, bar, tabliers avec prénoms |
+| `sites/menuiseries-garcin` | les volets s'ouvrent sur les chantiers ; le bleu de l'entreprise |
+| `sites/gourmandises-pellegrino` | le gâteau vole dans la boîte ; crème, framboise, chocolat |
+| flyer Chez Coco | la vraie pizza est le soleil, le village grouille de petites scènes |
+Point commun : **un geste du métier, des dessins faits pour lui, des couleurs prises chez lui, des détails à découvrir jusqu'en bas.** On reprend la méthode, jamais le dessin d'un client pour un autre.
+
+## Étape 0 : le carnet de matière (avant toute création)
+10 lignes, sourcées : 3 objets du métier vus chez lui · 2 couleurs relevées sur enseigne ou logo · ses mots à lui (avis, posts, ce qu'il dit) · un détail local (rue, place, fontaine, horaire drôle) · sa vraie photo. **Moins de 6 lignes remplies = on ne crée pas, on demande ou on cherche.**
+
+## Étape 1 : trois idées, jeter la première
+La première est celle que tout le monde aurait. Écrire 3 « c'est celui où… », garder celle qui utilise une ligne du carnet et qu'on ne peut pas coller à un autre commerce.
+
+## Liste noire
+**Image** : dégradé violet-bleu ou halo flou · fond noir + un accent fluo · crème + serif + terracotta par réflexe · cartes en verre · 3 cartes identiques à icône · tout centré, mêmes marges partout · emoji en guise de dessin · icônes de bibliothèque · coins arrondis et ombres identiques partout · image générée, mains ou textes déformés · Inter, Poppins, Roboto, Space Grotesk pour un titre.
+**Texte** : « Découvrez », « Bienvenue chez », « N'hésitez pas », « Votre partenaire », « Sublimez », « Au cœur de », « Plus qu'un… », « Alliant tradition et modernité », « Pourquoi nous choisir », « Une expérience unique », trio d'adjectifs, tirets longs, majuscule à chaque mot.
+**Mouvement** : tout apparaît en fondu vers le haut · particules · zoom lent sur image fixe · transitions à éclair.
+**Voix** : débit égal du début à la fin, aucune respiration, phrases écrites et non parlées.
+
+## Ce qui fait « fait main »
+Un dessin construit forme par forme avec une petite irrégularité voulue (trait, angle, hasard à graine fixe) · une asymétrie décidée · une échelle osée (le nom ou l'objet énorme) · un détail drôle caché · la vraie photo détourée · les mots du commerçant · un silence, une coupe sèche, un son réel du métier.
+
+## Avant de montrer
+1. `python3 outils/controle-site/anti-ia.py <dossier ou fichier>` : 0 alerte, ou chaque alerte justifiée en une phrase. Il repère des tics, **il ne juge pas la beauté**.
+2. Cacher le nom : devine-t-on le métier et ce commerce ?
+3. Mettre côte à côte avec les deux derniers travaux : si ça se ressemble, recommencer l'idée.
+4. Regarder le rendu, refaire la partie la plus faible.
+5. Juge (`.claude/agents/juge.md`), 8/10 partout, sinon on ne montre pas.
+
+## Sources des tics (avis de blogs, pas des preuves)
+https://www.925studios.co/blog/ai-slop-web-design-guide · https://21st.dev/blog/website-not-look-ai-generated · https://venngage.com/blog/ai-slop-in-design/

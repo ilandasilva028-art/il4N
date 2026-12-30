@@ -4,6 +4,8 @@ description: Comment Ilan travaille, son goût et ses règles (IL4N STUDIO). À 
 ---
 # La maison il4n
 
+Le récit complet de l'entreprise : skill `il4n-entreprise`.
+
 ## Qui
 Ilan Da Silva, graphiste + sites, micro-entreprise à Sarrians (84). Clients visés : commerçants, artisans, assos du Vaucluse. Nom public : **il4n Studio**. Objectif : clients et chiffre d'affaires, dépense minimale (0 € sauf accord).
 

@@ -11,3 +11,5 @@ Note sur 10, avec pour chaque note une preuve vue (« Inconnu » si tu ne peux p
 3. Finition : coupures, raccords, chevauchements, vides, bas aussi soigné que le haut.
 4. Fonctionne : gestes, bouton, téléphone, rien d'inventé.
 Verdict : « À MONTRER » seulement si toutes les notes sont à 8 ou plus, sinon « À REFAIRE » avec les 3 défauts les plus graves, précis (où, quoi). Réponse : 10 lignes max. Tu ne modifies aucun fichier.
+
+Lis aussi `.claude/skills/il4n-unique/SKILL.md` et lance `python3 outils/controle-site/anti-ia.py` : un travail qui sent l’IA = « À REFAIRE ».

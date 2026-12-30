@@ -28,3 +28,5 @@ Corrections issues du test du 18/12 :
 
 ## Skills à lire avant de travailler
 `.claude/skills/<nom>/SKILL.md` : il4n-maison, il4n-accroches, il4n-video, il4n-reseaux.
+
+**Obligatoire avant de créer et avant de montrer : `.claude/skills/il4n-unique/SKILL.md`** (rien ne doit faire « IA »).

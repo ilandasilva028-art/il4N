@@ -39,3 +39,5 @@ Réponse à Ilan : 5 lignes au plus, l'idée en une phrase, l'aperçu, ce qui es
 
 ## Skills à lire avant de travailler
 `.claude/skills/<nom>/SKILL.md` : il4n-maison, il4n-sites.
+
+**Obligatoire avant de créer et avant de montrer : `.claude/skills/il4n-unique/SKILL.md`** (rien ne doit faire « IA »).

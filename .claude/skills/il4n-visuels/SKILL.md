@@ -3,7 +3,7 @@ name: il4n-visuels
 description: Flyers, menus, cartes, affiches, logos prêts à imprimer (fond perdu 3 mm). Pour tout support graphique.
 ---
 # Visuels
-Charger aussi `il4n-maison`.
+**Charger d'abord `il4n-unique`** (carnet de matière, liste noire). Charger aussi `il4n-maison`.
 1. Trois lignes avant de dessiner : « c'est celui où… », 2 à 3 encres de l'enseigne, l'objet du métier dessiné en grand.
 2. Ordre : titre (7 mots, 36 pt au moins en A5) → grand dessin → une offre → une action (téléphone 18 pt ou QR).
 3. Vraie photo du produit détourée, au moins 8 petits détails autour, le bas vaut le haut.
@@ -12,3 +12,12 @@ Charger aussi `il4n-maison`.
 6. Menu : prix juste après la description, pas de colonne ; allergènes demandés au client.
 7. Un QR propre à chaque tirage pour compter.
 Refaire si : dégradé violet-bleu, emoji à la place d'un dessin, tout centré en 3 blocs, plus de 40 mots au recto.
+
+## Niveau « professionnel »
+- 3 compositions esquissées en petit avant de dessiner (objet géant, scène vue d'en haut, lettre qui devient objet…), jamais toujours titre en haut et image au milieu.
+- Lettrage : le titre est dessiné avec l'idée (sort du four, gravé dans le bois), pas posé dessus.
+- Grille et marges constantes, mais un élément qui en sort exprès.
+- Couleurs en 2 ou 3 encres prises chez le client ; noir pur évité.
+- Logo : d'abord au noir sur blanc, lisible à 15 mm ; une seule idée ; pas de symbole générique (ampoule, fusée, feuille).
+- Impression : 300 ppp, texte 7 pt au moins, fond perdu mesuré, épreuve regardée à 100 %.
+- Aucune photo ni illustration générée par IA : photo du client, photo libre créditée, ou dessin codé forme par forme.
