@@ -11,6 +11,7 @@ description: Fabriquer des vidéos verticales de qualité avec une belle voix of
 - La couleur et la mise en page viennent du métier ; jamais deux jours de suite pareil.
 - Un changement visible toutes les 1,5 s au plus ; une idée par écran ; un fil (un objet qui devient le suivant).
 - Zones sûres : rien d'utile dans les 8 % du haut, les 25 % du bas, les 16 % de droite.
+- **À essayer sur la prochaine vidéo (pas encore prouvé chez nous)** : flou de mouvement réel sur les objets rapides (4 sous-images par image, jamais sur le texte) ; matières et lumières photographiées Poly Haven ou ambientCG (CC0, téléchargées à la main) ; une grande lumière douce sur le côté, un appoint faible, un contre-jour étroit ; objectif de 50 à 85 mm ; usure seulement là où la main passe. Avant/après à montrer.
 - Sous-titres 2 à 4 mots, le mot dit s'allume.
 
 ## Voix off (0 €)

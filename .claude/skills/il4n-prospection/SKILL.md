@@ -15,6 +15,8 @@ Chercher un **besoin visible**, pas un métier. Un signe = une offre :
 | Menu photographié, flou ou écrit à la main | menu |
 | Pizzeria, snack : commande au téléphone seulement | site avec commande (montrer la maquette pizza) |
 | Événement, marché, portes ouvertes annoncé sous 6 semaines | flyer ou affiche |
+| Commerce repris, ou « Récemment ouvert » / ouverture à venir sur Google | ce qui sert le jour de l'ouverture : menu, carte, flyer, puis site |
+| Site cassé : page morte, bouton ou numéro qui ne marche pas | dire le fait, sans dramatiser ; vu sur téléphone, capture datée, revérifié le jour de l'appel |
 | Fiche Google vide ou horaires faux | le constat d'abord, puis le site |
 Le signe est **vu et daté** (lien gardé sur la page privée). Pas de signe = pas de contact.
 
@@ -27,11 +29,13 @@ La maquette d'un vrai commerce se montre à lui seul. À un autre, on montre un 
 
 ## 1. Trouver (10 bons valent mieux que 100)
 - Nouvelles ouvertures : `python3 -I outils/prospects/nouveaux.py 120 <fichier hors dépôt>` (registre officiel, refus de prospection déjà écartés). Garder `lieu = local`, 25 km au plus.
+- Reprises (lundi) : `python3 -I outils/prospects/reprises.py 60 <fichier hors dépôt>` (journal officiel BODACC). Le nouveau patron refait souvent son image : contact dans les 60 jours. Ne jamais parler du prix de vente ni de l'ancien patron.
 - Sans site : recherche web `nom + ville`, page Facebook, Instagram, fiche provenceguide. Absence de site = « à vérifier sur Google Maps » tant qu'elle n'est pas vue.
 - Instagram : chercher `métier + ville` (ex. « coiffeur Monteux »), lieux géolocalisés, comptes qui publient mais n'ont ni site ni lien de réservation.
 
 ## 2. Trier (sur 10, garder à partir de 7)
 Preuve vue (pas de site, enseigne ou menu provisoire) 3 · ouvert depuis moins de 4 mois 2 · métier qui vit du passage ou de Google 2 · local ou numéro public 2 · ni chaîne ni agence 1.
+**Chaud** = signe de moins de 90 jours + problème que notre offre règle + décideur joignable. On appelle les chauds d'abord ; sans les trois, pas de maquette.
 
 ## 3. Une seule offre d'entrée par métier
 Resto, snack, boulangerie : menu ou flyer · coiffure, beauté : carte fidélité + QR · artisan : carte de visite ou site. Le reste après le premier oui.

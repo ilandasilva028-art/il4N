@@ -14,7 +14,7 @@ nav{position:fixed;right:12px;top:12px;display:flex;gap:6px;flex-wrap:wrap;justi
 button,select,input{font:inherit;color:var(--encre);background:var(--carte);border:1px solid var(--trait);border-radius:999px;padding:6px 13px}
 button{cursor:pointer}button.plein{background:var(--or);color:#141414;border-color:var(--or);font-weight:700}
 :focus-visible{outline:2px solid var(--or);outline-offset:2px}
-footer{position:fixed;left:0;right:0;bottom:0;padding:10px 12px 14px;display:flex;flex-direction:column;align-items:center;gap:8px;pointer-events:none}
+body:has(aside:not([hidden])) nav{right:442px;max-width:calc(100% - 760px)}body:has(aside:not([hidden])) footer{right:430px}footer{position:fixed;left:0;right:0;bottom:0;padding:10px 12px 14px;display:flex;flex-direction:column;align-items:center;gap:8px;pointer-events:none}
 footer>*{pointer-events:auto}
 #fil{max-width:640px;text-align:center;background:#171c26e6;border:1px solid var(--trait);border-radius:14px;padding:6px 14px}
 form{display:flex;gap:6px;width:min(640px,100%);flex-wrap:wrap}#texte{flex:1 1 180px;min-width:0}
@@ -23,19 +23,20 @@ aside[hidden]{display:none}aside dt{color:var(--or);font-size:.78rem;font-weight
 #contenu h3{font-size:1rem;margin:18px 0 4px}#contenu ul,#contenu ol{margin:0;padding-left:20px;display:grid;gap:5px}#contenu h3+p{margin:0}#contenu .sert{font-size:1.05rem;margin:8px 0}#contenu .chiffre{border-left:3px solid var(--or);padding:2px 0 2px 10px;margin:14px 0 0}
 #contenu .liens{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}#contenu .liens button{padding:4px 11px;font-size:.88rem}#contenu details{border-top:1px solid var(--trait);padding:9px 0}#contenu summary{cursor:pointer;font-weight:700}#contenu .texte{font-size:.9rem;color:#cdd4e3}#contenu .texte h4{margin:14px 0 4px;color:var(--encre);font-size:.95rem}#contenu .texte p{margin:5px 0}
 #haut{position:sticky;top:-16px;background:var(--carte);padding:10px 0;margin:-10px 0 0;display:flex;gap:6px;z-index:1}
+.tache,.ligne{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start;border-top:1px solid var(--trait);padding:11px 0}.tache{cursor:pointer}.tache input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--or);padding:0}.tache b,.ligne b{display:block;line-height:1.3}.tache small,.ligne small{display:block;color:#aab2c5;font-size:.87rem;margin-top:2px}.tache.fait b{text-decoration:line-through;color:var(--doux)}.ligne i{width:11px;height:11px;border-radius:50%;margin:5px 0 0 5px}progress{width:100%;height:6px;margin-top:7px;accent-color:var(--or)}a.bouton{display:inline-block;background:var(--or);color:#141414;font-weight:700;text-decoration:none;border-radius:999px;padding:9px 16px}
 .fiche{border-top:1px solid var(--trait);padding:10px 0}.doux{color:var(--doux);font-size:.85rem}.fiche button{margin:4px 4px 0 0}
-@media (max-width:600px){header p{display:none}nav{max-width:100%;left:12px;top:44px;justify-content:flex-start}}
+@media(max-width:900px){body:has(aside:not([hidden])) footer{right:0}}@media (max-width:600px){header p{display:none}nav{max-width:100%;left:12px;top:44px;justify-content:flex-start}}
 #direct{position:fixed;left:16px;top:66px;margin:0;padding:0;list-style:none;display:grid;gap:6px;max-width:min(290px,calc(100vw - 32px));font-size:13px;pointer-events:none}
-#direct[hidden]{display:none}#direct li{display:grid;grid-template-columns:10px 1fr;gap:0 8px;align-items:baseline}#direct i{width:9px;height:9px;border-radius:50%;opacity:.55}#direct i.vif{opacity:1;animation:vif 1.3s infinite alternate}#direct span{grid-column:2;color:#aab2c5}
+#direct[hidden]{display:none}#direct li.titre{display:block;color:var(--or);font-weight:700;overflow:hidden;text-overflow:ellipsis}#direct li{display:grid;grid-template-columns:10px 1fr;gap:0 8px;align-items:baseline}#direct i{width:9px;height:9px;border-radius:50%;opacity:.55}#direct i.vif{opacity:1;animation:vif 1.3s infinite alternate}#direct span{grid-column:2;color:#aab2c5}
 @keyframes vif{to{transform:scale(1.5)}}@media(prefers-reduced-motion:reduce){#direct i.vif{animation:none}}
 @media(max-width:600px){nav{gap:4px}nav button{font-size:11.5px;padding:5px 7px}#direct{top:112px;font-size:12px;gap:2px}#direct b{display:none}#direct span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 </style></head><body>
 <canvas id="c" aria-label="Graphe des agents et des skills" role="img"></canvas>
 <header><h1>Le bureau il4n</h1><p>PDG, agents, skills, outils. Touche un point : il t'explique ce qu'il fait.</p></header>
-<nav><button id="rejouer">Revoir la journée</button><button data-v="travail">Mon travail</button><button data-v="demandes">Demandes</button><button data-v="posts">Posts</button><button data-v="dms">DM</button><button id="centrer">Recentrer</button></nav><ul id="direct" hidden aria-live="polite"></ul>
+<nav><button data-v="jour" class="plein">Ma journée</button><button data-v="travail">Mon travail</button><button data-v="demandes">Demandes</button><button data-v="skills">Skills .md</button><button data-v="posts">Posts</button><button data-v="dms">DM</button><button id="rejouer">Revoir</button><button id="centrer">Recentrer</button></nav><ul id="direct" hidden aria-live="polite"></ul>
 <aside id="panneau" hidden><div id="haut"><button id="fermer">Fermer</button><button id="avant" hidden>Retour</button></div><div id="contenu"></div></aside>
-<footer><div id="fil" role="status">Envoie une demande : tu la verras suivre les liens.</div>
-<form id="f"><select id="pour" aria-label="À qui"></select><input id="texte" required maxlength="300" placeholder="Ta demande au PDG" aria-label="Ta demande"><button class="plein">Envoyer</button></form></footer>
+<footer><div id="fil" role="status">Quand je travaille, les points s'allument ici.</div>
+<form id="f"><input id="texte" required maxlength="300" placeholder="Écris au PDG, il répartit" aria-label="Ton message au PDG"><button class="plein">Envoyer</button></form></footer>
 <script>
 const FICHES=/*FICHES*/{},TEXTES=/*TEXTES*/{};
 const $=i=>document.getElementById(i),calme=matchMedia("(prefers-reduced-motion:reduce)").matches;
@@ -43,16 +44,14 @@ const N={},L=[];
 function noeud(id,nom,type,couleur,info){N[id]={id,nom,type,couleur,info,x:0,y:0,vx:0,vy:0,feu:0,r:type==="pdg"?24:type==="agent"?16:type==="skill"?9:6}}
 const lien=(a,b)=>L.push([a,b]);
 noeud("direction","PDG","pdg","#ffc53d","Reçoit tes demandes, les confie, vérifie et te rend compte.");
-[["prospection","Prospection","#3ecf8e","Trouve des commerces, prépare mails et DM, une seule relance."],["vente","Vente","#ff6b57","Appels, objections, devis."],["marketing","Réseaux","#ff6fc2","Une vidéo, quatre textes, chiffres lus dans Buffer."],["video","Vidéo et voix","#a98bff","Vidéos verticales et voix off gratuite."],["sites","Sites","#35c6e6","Sites uniques qui font appeler."],["visuel","Visuels","#ff9f43","Flyers, menus, cartes, affiches."],["veille","Veille","#a6d854","Une technique nouvelle chaque jour."],["juge","Juge","#aab2c5","Note sévèrement avant que tu voies. Ne corrige rien."]].forEach(a=>{noeud(a[0],a[1],"agent",a[2],a[3]);lien("direction",a[0])});
-const S={direction:["Direction","Répartir, vérifier, écrire au journal."],entreprise:["Ton entreprise","Qui tu es, ce que tu vends, pourquoi et comment, raconté à ta place."],preuves:["Preuves","Ce qui a vraiment marché, avec les chiffres."],unique:["Rien d'IA","Ta signature, la liste noire et le contrôle avant de montrer."],maison:["Ta maison","Ton goût, tes règles, ta façon de travailler. Tous les métiers le lisent."],prospection:["Prospection","Trouver, trier sur 10, DM, mail, relance, stop."],vente:["Vente","Script, objections, du « oui » à la facture."],accroches:["Accroches","6 moules tirés de tes chiffres Facebook."],reseaux:["Posts","Facebook, Instagram, LinkedIn, TikTok chaque jour."],video:["Vidéo et voix off","Image, montage, voix française, contrôle 14/14."],sites:["Sites","Idée, dessin, contrôle, mise en ligne."],visuels:["Visuels","Impression à fond perdu 3 mm."],veille:["Veille","Un thème par jour, une technique à tester."]};
-const A={direction:["direction","entreprise","maison","preuves"],prospection:["entreprise","maison","preuves","prospection","vente"],vente:["entreprise","maison","preuves","vente"],marketing:["unique","maison","preuves","accroches","reseaux","video"],video:["unique","maison","video","accroches"],sites:["unique","maison","sites"],visuel:["unique","maison","visuels"],veille:["maison","preuves","veille"],juge:["unique","maison"]};
+[["prospection","Prospection","#3ecf8e","Trouve des commerces, prépare mails et DM, une seule relance."],["vente","Vente","#ff6b57","Appels, objections, devis."],["marketing","Réseaux","#ff6fc2","Une vidéo, quatre textes, chiffres lus dans Buffer."],["video","Vidéo et voix","#a98bff","Vidéos verticales et voix off gratuite."],["sites","Sites","#35c6e6","Sites uniques qui font appeler."],["visuel","Visuels","#ff9f43","Flyers, menus, cartes, affiches."],["veille","Veille","#a6d854","Une technique nouvelle chaque jour."],["ceo","CEO","#f4e9c8","Fait grandir l'entreprise : ce qui bloque, le pari de la semaine, tes 3 tâches."],["juge","Juge","#aab2c5","Note sévèrement avant que tu voies. Ne corrige rien."]].forEach(a=>{noeud(a[0],a[1],"agent",a[2],a[3]);lien("direction",a[0])});
+const S={direction:["Direction","Répartir, vérifier, écrire au journal."],entreprise:["Ton entreprise","Qui tu es, ce que tu vends, pourquoi et comment, raconté à ta place."],preuves:["Preuves","Ce qui a vraiment marché, avec les chiffres."],unique:["Rien d'IA","Ta signature, la liste noire et le contrôle avant de montrer."],maison:["Ta maison","Ton goût, tes règles, ta façon de travailler. Tous les métiers le lisent."],prospection:["Prospection","Trouver, trier sur 10, DM, mail, relance, stop."],vente:["Vente","Script, objections, du « oui » à la facture."],accroches:["Accroches","6 moules tirés de tes chiffres Facebook."],reseaux:["Posts","Facebook, Instagram, LinkedIn, TikTok chaque jour."],video:["Vidéo et voix off","Image, montage, voix française, contrôle 14/14."],sites:["Sites","Idée, dessin, contrôle, mise en ligne."],visuels:["Visuels","Impression à fond perdu 3 mm."],veille:["Veille","Un thème par jour, une technique à tester."],croissance:["Croissance","Trouver ce qui bloque les ventes et choisir un pari."]};
+const A={direction:["direction","entreprise","maison","preuves"],prospection:["entreprise","maison","preuves","prospection","vente"],vente:["entreprise","maison","preuves","vente"],marketing:["unique","maison","preuves","accroches","reseaux","video"],video:["unique","maison","video","accroches"],sites:["unique","maison","sites"],visuel:["unique","maison","visuels"],veille:["maison","preuves","veille"],juge:["unique","maison"],ceo:["croissance","preuves","entreprise"]};
 Object.entries(S).forEach(([k,v])=>noeud("s-"+k,v[0],"skill","#dfe5f2",v[1]+" (skill il4n-"+k+")"));
 Object.entries(A).forEach(([a,l])=>l.forEach(k=>lien(a,"s-"+k)));
 [["gmail","Gmail",["direction","s-prospection"]],["buffer","Buffer",["s-reseaux"]],["registre","Registre des entreprises",["s-prospection"]],["web","Recherche web",["s-veille","s-prospection"]],["code","Playwright et ffmpeg",["s-video","s-visuels","s-sites"]],["voix","Voix locale",["s-video"]],["blender","Blender",["s-video"]],["netlify","Netlify",["s-sites"]],["canva","Canva",["s-visuels"]],["journee","Ma journée",["s-vente","s-prospection"]]].forEach(t=>{noeud("o-"+t[0],t[1],"outil","#6f7a91","Outil.");t[2].forEach(x=>lien(x,"o-"+t[0]))});
 const voisins=id=>L.filter(l=>l.includes(id)).map(l=>l[0]===id?l[1]:l[0]);
 const nom=id=>N[id]?.nom||id;
-Object.values(N).filter(n=>n.type==="agent"||n.type==="skill").forEach(n=>$("pour").add(new Option((n.type==="skill"?"Skill : ":"Agent : ")+n.nom,n.id)));
-$("pour").value="marketing";
 
 /* placement de départ en étoile, puis ressorts */
 const agents=Object.values(N).filter(n=>n.type==="agent");
@@ -67,7 +66,7 @@ for(let i=0;i<400;i++)physique();
 const c=$("c"),g=c.getContext("2d");let W,H,z=1,ox=0,oy=0,libre=false,survol=null,impulsions=[];
 function taille(){const d=devicePixelRatio||1;W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;g.setTransform(d,0,0,d,0,0)}
 addEventListener("resize",taille);taille();setTimeout(()=>{if(!libre)cadrer()});
-function cadrer(){const xs=tous.map(n=>n.x),ys=tous.map(n=>n.y),x0=Math.min(...xs)-60,x1=Math.max(...xs)+60,y0=Math.min(...ys)-30,y1=Math.max(...ys)+40,haut=W<600?150:60,bas=W<600?150:110;z=Math.min(1.7,(W-16)/(x1-x0),(H-haut-bas)/(y1-y0));ox=W/2-(x0+x1)/2*z;oy=haut+(H-haut-bas)/2-(y0+y1)/2*z}
+function cadrer(){const xs=tous.map(n=>n.x),ys=tous.map(n=>n.y),x0=Math.min(...xs)-60,x1=Math.max(...xs)+60,y0=Math.min(...ys)-30,y1=Math.max(...ys)+40,haut=W<600?235:60,bas=W<600?150:110;const P=W>900&&!$("panneau").hidden?430:0;z=Math.min(1.7,(W-P-16)/(x1-x0),(H-haut-bas)/(y1-y0));ox=(W-P)/2-(x0+x1)/2*z;oy=haut+(H-haut-bas)/2-(y0+y1)/2*z}
 function dessiner(t){if(!calme)physique();if(!libre)cadrer();g.clearRect(0,0,W,H);
  const clair=survol?new Set([survol,...voisins(survol)]):null;
  g.save();g.translate(ox,oy);g.scale(z,z);
@@ -115,7 +114,7 @@ $("centrer").onclick=()=>{libre=false;survol=null};
 
 /* panneau */
 function el(tag,txt,cls){const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e}
-let vue=null;const donnees={demandes:[],posts:[],dms:[],travail:[]};
+let vue=null;const donnees={demandes:[],posts:[],dms:[],travail:[],jour:[],routines:[]};
 const fermer=()=>{$("panneau").hidden=true;vue=null;survol=null;chemin=[];$("avant").hidden=true};$("fermer").onclick=fermer;addEventListener("keydown",e=>e.key==="Escape"&&fermer());
 let chemin=[];$("avant").onclick=()=>{chemin.pop();const p=chemin.pop();if(p)fiche(p)};
 const gras=(e,s)=>{s.split(/(\*\*[^*]+\*\*|`[^`]+`)/).forEach(m=>e.append(m.startsWith("**")?el("b",m.slice(2,-2)):m.replace(/`/g,"")));return e};
@@ -130,9 +129,9 @@ function fiche(n){vue=null;survol=n.id;chemin.push(n);$("avant").hidden=chemin.l
  if(F.attend)z2.append(el("h3","Ce qu'il attend de toi"),el("p",F.attend));if(F.chiffre||F.exemple)z2.append(el("p",F.chiffre||F.exemple,"chiffre"));
  [["agent",n.type==="pdg"?"Son équipe":"Agents qui s'en servent"],["skill","Ce qu'il sait"],["outil","Ses outils"]].forEach(([ty,t])=>{const v=voisins(n.id).filter(x=>N[x].type===ty);if(!v.length)return;const d=el("div",null,"liens");v.forEach(x=>{const b=el("button",nom(x));b.onclick=()=>fiche(N[x]);d.append(b)});z2.append(el("h3",t),d)});
  const faits=journal.filter(e=>e.agent===n.id).sort((a,b)=>(a.jour+a.heure).localeCompare(b.jour+b.heure)).slice(-5).reverse();if(faits.length){z2.append(el("h3","Dernières actions"));faits.forEach(e=>z2.append(el("p",`${String(e.jour).split("-").reverse().slice(0,2).join("/")} · ${e.texte}`,"doux")))}
- if(n.type==="agent"||n.type==="skill"){const b=el("button","Lui demander quelque chose","plein");b.onclick=()=>{$("pour").value=n.id;fermer();$("texte").focus()};z2.append(el("p",""),b,el("p",""))}
- const md=TEXTES[n.id];if(md){const d=el("details");d.append(el("summary","Tout le texte que l'agent lit"),lire(md));z2.append(d)}}
-function liste(v){vue=v;chemin=[];$("avant").hidden=true;$("panneau").hidden=false;const z2=$("contenu");z2.textContent="";z2.append(el("h2",{demandes:"Demandes",posts:"Posts prévus",dms:"DM à envoyer",travail:"Tout ton travail"}[v]));
+ if(n.type==="agent"||n.type==="skill"){const b=el("button","En parler au PDG","plein");b.onclick=()=>{fermer();$("texte").value=`Pour ${n.nom} : `;$("texte").focus()};z2.append(el("p",""),b,el("p",""))}
+ const md=TEXTES[n.id];if(md){const d=el("details");d.append(el("summary","Tout le texte que l'agent lit"),lire(md.replace(/^---[^]*?---\n/,"")));z2.append(d);if(n.type==="skill")z2.append(el("p",""),boutonMd(n))}}
+function liste(v){if(v==="jour")return maJournee();if(v==="skills")return mesSkills();vue=v;chemin=[];$("avant").hidden=true;$("panneau").hidden=false;const z2=$("contenu");z2.textContent="";z2.append(el("h2",{demandes:"Demandes",posts:"Posts prévus",dms:"DM à envoyer",travail:"Tout ton travail"}[v]));
  if(v==="posts")z2.append(el("p","TikTok n'est pas relié à Buffer : à poster à la main.","doux"));
  if(v==="dms")z2.append(el("p","Préparés par les agents, envoyés par toi.","doux"));
  let docs=donnees[v];if(v==="dms")docs=docs.filter(d=>d.data().etat!=="Stop");
@@ -143,27 +142,59 @@ function liste(v){vue=v;chemin=[];$("avant").hidden=true;$("panneau").hidden=fal
   if(v==="posts"){f.append(el("h3",d.titre),el("p",`${d.etat} · ${d.reseau} · ${String(d.jour).split("-").reverse().join("/")} ${d.heure}`,"doux"),el("p",d.accroche||""));if(d.legende){const b=el("button","Copier le texte");b.onclick=()=>navigator.clipboard.writeText(d.legende).then(()=>b.textContent="Copié",()=>f.append(el("p",d.legende)));f.append(b)}}
   if(v==="dms"){f.append(el("h3",`${d.nom} · ${d.ville}`),el("p",`${d.etat} · ${d.compte} · ${d.constat}`,"doux"),el("p",d.message));[["Copier",()=>navigator.clipboard.writeText(d.message).catch(()=>{})],["Envoyé",()=>maj("Envoyé")],["A répondu",()=>maj("Répondu")],["Stop",()=>maj("Stop")]].forEach(([t,fn])=>{const b=el("button",t);b.onclick=fn;f.append(b)});function maj(etat){doc.ref.update({etat}).catch(()=>f.append(el("p","Pas enregistré, réessaie.","doux")))}}
   z2.append(f)})}
+/* chaque skill est un vrai fichier .md, à enregistrer */
+let fichiers=null;const nomMd=n=>`il4n-${n.id.slice(2)}.md`;
+function boutonMd(n){const b=el("button","Enregistrer "+nomMd(n)),etat=el("small","");b.onclick=async()=>{if(!fichiers){etat.textContent=" Ouvre la page dans Claude pour l'enregistrer.";return}try{await fichiers.save({filename:nomMd(n),data:TEXTES[n.id]});etat.textContent=" Enregistré."}catch{etat.textContent=" Pas enregistré."}};const w=el("span");w.append(b,etat);return w}
+function mesSkills(){vue="skills";chemin=[];survol=null;$("avant").hidden=true;$("panneau").hidden=false;$("panneau").scrollTop=0;const z2=$("contenu");z2.textContent="";z2.append(el("h2","Mes skills"),el("p","Un skill = un fichier .md que l'agent lit avant de travailler. Tu écris au PDG, il appelle les bons.","doux"));
+ tous.filter(n=>n.type==="skill").forEach(n=>{const f=el("div",null,"fiche"),l=el("button","Lire");l.onclick=()=>fiche(n);f.append(el("b",nomMd(n)),el("p",FICHES[n.id].sert),l,boutonMd(n));z2.append(f)})}
+/* ma journée : ce qu'Ilan fait, ce que Claude fait, les routines, avec le temps à prévoir */
+let ouvert=false;const minutes=m=>m<60?`${m} min`:`${Math.floor(m/60)} h${m%60?" "+String(m%60).padStart(2,"0"):""}`;
+const jourLocal=()=>new Date().toLocaleDateString("sv",{timeZone:"Europe/Paris"});
+function maJournee(){const haut=vue==="jour"?$("panneau").scrollTop:0;vue="jour";chemin=[];survol=null;$("avant").hidden=true;$("panneau").hidden=false;const z2=$("contenu");z2.textContent="";
+ const auj=jourLocal(),docs=[...donnees.jour].sort((a,b)=>a.id<b.id?-1:1),doc=docs.find(d=>d.id===auj)||docs.filter(d=>d.id<auj).pop(),J=doc?.data();
+ z2.append(el("h2","Ma journée"),el("p",new Date().toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long",timeZone:"Europe/Paris"})+(doc&&doc.id!==auj?" · tâches pas encore préparées, voici les dernières":""),"doux"));
+ if(!J)return z2.append(el("p","Rien de prêt pour l'instant."));
+ z2.append(el("p",J.priorite,"chiffre"));
+ const T=J.taches||[],reste=T.filter(x=>!x.fait).reduce((s,x)=>s+(x.min||0),0);z2.append(el("h3",`À faire par toi${reste?` · environ ${minutes(reste)}`:" · tout est fait"}`));
+ T.forEach((x,i)=>{const l=el("label",null,"tache"),c2=el("input"),d=el("span");c2.type="checkbox";c2.checked=!!x.fait;d.append(el("b",x.texte),el("small",[x.heure,x.min&&minutes(x.min),x.detail].filter(Boolean).join(" · ")));l.append(c2,d);if(x.fait)l.classList.add("fait");
+  c2.onchange=()=>{const n=T.map((y,k)=>k===i?{...y,fait:c2.checked}:y);doc.ref.update({taches:n}).catch(()=>{c2.checked=!c2.checked;z2.prepend(el("p","Pas enregistré, réessaie.","chiffre"))})};z2.append(l)});
+ const E=actives().sort((a,b)=>(a.ordre||99)-(b.ordre||99));z2.append(el("h3","En cours chez Claude"));if(!E.length)z2.append(el("p","Rien en cours.","doux"));
+ E.forEach(d=>{const f=el("div",null,"ligne"),p=el("i");p.style.background=N[d.pour]?.couleur||"#fff";const s=el("span");s.append(el("b",d.court||d.texte),el("small",[nom(d.pour),d.etat==="Nouvelle"?"en attente":d.etat.toLowerCase(),d.duree?`environ ${minutes(d.duree)} de travail`:"durée pas encore estimée"].join(" · ")));if(d.reponse)s.append(el("small",d.reponse));if(d.avance!=null){const m=el("progress");m.max=100;m.value=d.avance;m.setAttribute("aria-label",`Avancement ${d.avance} %`);s.append(m)}f.append(p,s);z2.append(f)});
+ const R=[...donnees.routines].map(d=>d.data()).sort((a,b)=>a.heure<b.heure?-1:1);z2.append(el("h3","Chaque jour, tout seul"));
+ R.forEach(d=>{const f=el("div",null,"ligne"),s=el("span");s.append(el("b",`${d.heure} · ${d.nom}`),el("small",`${d.jours} · ${d.duree?`environ ${minutes(d.duree)}`:"durée pas encore mesurée"}`),el("small",d.fait),el("small",`Dernier passage : ${d.dernier}`));const p=el("i");p.style.background=N[d.agent]?.couleur||"#fff";f.append(p,s);z2.append(f)});
+ z2.append(el("h3","Où tu en es"));(J.chiffres||[]).forEach(x=>z2.append(el("p",x)));
+ const a=el("a","Mes 10 appels et mes mails");a.href="https://claude.ai/artifact/"+(J.lien||"");a.target="_blank";a.rel="noopener";a.className="bouton";if(J.lien)z2.append(el("p",""),a,el("p",""));$("panneau").scrollTop=haut}
 document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>liste(b.dataset.v));
 
 let db=null;
-$("f").onsubmit=async e=>{e.preventDefault();const t=$("texte").value.trim(),cible=$("pour").value;if(!t)return;++serie;fermer();envoyer(cible,t);$("texte").value="";
+$("f").onsubmit=async e=>{e.preventDefault();const t=$("texte").value.trim();if(!t)return;++serie;if(innerWidth<901)fermer();N.direction.feu=1;$("fil").textContent="Message reçu par le PDG.";$("texte").value="";
  if(!db){$("fil").textContent="Animation seulement : ouvre la page dans Claude pour enregistrer la demande.";return}
- const d=new Date();try{await db.collection("demandes").doc("d"+d.getTime()).set({texte:t,pour:cible,date:d.toLocaleDateString("sv"),etat:"Nouvelle"});$("fil").textContent+=" · Notée, traitée au passage du matin."}catch{$("fil").textContent="Demande pas enregistrée, réessaie."}};
-(async()=>{try{db=await window.claude?.use("db")}catch{}if(!db)return;
- ["journal","demandes","posts","dms","travail"].forEach(n=>db.collection(n).onSnapshot(s=>recevoir(n,s.docs),()=>{$("fil").textContent="Lecture impossible pour le moment."}))})();
+ const d=new Date();try{await db.collection("demandes").doc("d"+d.getTime()).set({texte:t,pour:"direction",date:d.toLocaleDateString("sv"),etat:"Nouvelle"});$("fil").textContent+=" · Notée. Pour que je la prenne tout de suite, écris-moi dans la discussion."}catch{$("fil").textContent="Demande pas enregistrée, réessaie."}};
+(async()=>{window.claude?.use("downloads").then(x=>fichiers=x,()=>{});try{db=await window.claude?.use("db")}catch{}if(!db)return;
+ ["journal","demandes","posts","dms","travail","jour","routines"].forEach(n=>db.collection(n).onSnapshot(s=>recevoir(n,s.docs),()=>{$("fil").textContent="Lecture impossible pour le moment."}));
+ db.collection("direct").onSnapshot(s=>{const d=s.docs.find(x=>x.id==="maintenant");if(d)recevoirDirect(d.data())},()=>{})})();
 
 /* en direct : chaque changement de la base se voit sur le graphe */
 const file=[];let occupe=false;const connus={journal:null,demandes:null};
 async function defiler(){if(occupe)return;occupe=true;while(file.length){const f=file.shift();const ms=f();await pause((ms||0)+900)}occupe=false}
 function recevoir(n,docs){
- if(n==="journal")journal=docs.map(d=>d.data());else{donnees[n]=docs;if(vue===n)liste(n)}
+ if(n==="journal")journal=docs.map(d=>d.data());else{donnees[n]=docs;if(vue===n)liste(n);else if(vue==="jour"&&["demandes","routines","dms","posts"].includes(n))maJournee();if(n==="jour"&&!ouvert&&innerWidth>900&&docs.length){ouvert=true;maJournee()}}
  if(!(n in connus))return;
  const avant=connus[n],actuel=new Map(docs.map(d=>[d.id,n==="demandes"?d.data().etat:"x"]));connus[n]=actuel;
- if(n==="demandes"){direct();docs.map(d=>[d.id,d.data()]).filter(([id,d])=>avant?avant.get(id)!==d.etat:d.etat==="En cours").sort((a,b)=>a[0]<b[0]?-1:1).forEach(([id,d])=>file.push(()=>{if(d.etat==="Faite"||d.etat==="À toi")return retour(d.pour,`${d.etat==="Faite"?"Fini":"À toi"} : ${d.reponse||d.texte}`);return envoyer(d.pour,d.texte)}))}
+ if(n==="demandes"){docs.map(d=>[d.id,d.data()]).filter(([id,d])=>avant?avant.get(id)!==d.etat:d.etat==="En cours").sort((a,b)=>a[0]<b[0]?-1:1).forEach(([id,d])=>file.push(()=>{if(d.etat==="Faite"||d.etat==="À toi")return retour(d.pour,`${d.etat==="Faite"?"Fini":"À toi"} : ${d.reponse||d.texte}`);return Math.max(...(d.agents||[d.pour]).map(a=>envoyer(a,d.texte)))}))}
  else if(avant)docs.filter(d=>!avant.has(d.id)).map(d=>d.data()).forEach(d=>file.push(()=>retour(d.agent,d.texte)));
  defiler()}
 function retour(a,texte){if(!N[a])return 0;$("fil").textContent=`${nom(a)} → PDG : ${texte}`;N[a].feu=1;if(a!=="direction")impulsions.push({de:a,a:"direction",t0:performance.now()+200,duree:900,couleur:N[a].couleur});return 1800}
-const actives=()=>donnees.demandes.map(d=>d.data()).filter(d=>d.etat==="En cours"||d.etat==="Nouvelle"||d.etat==="À toi");
-function direct(){const z2=$("direct");z2.textContent="";const l=actives().sort((a,b)=>(a.ordre||99)-(b.ordre||99));z2.hidden=!l.length;l.forEach(d=>{const li=el("li"),p=el("i");p.style.background=N[d.pour]?.couleur||"#fff";p.className=d.etat==="En cours"?"vif":"";li.append(p,el("b",nom(d.pour)),el("span",`${d.court||d.texte} · ${d.etat.toLowerCase()}`));z2.append(li)})}
-if(!calme)setInterval(()=>{if(document.hidden||occupe)return;[...new Set(actives().filter(d=>d.etat==="En cours").map(d=>d.pour))].forEach((a,i)=>{const sk=voisins(a).filter(v=>N[v]?.type==="skill"),v=sk[Math.random()*sk.length|0];if(v)impulsions.push({de:a,a:v,t0:performance.now()+i*250,duree:800,couleur:N[a].couleur});N[a].feu=Math.max(N[a].feu,.8)})},2600);
+const actives=()=>donnees.demandes.map(d=>d.data()).filter(d=>["En cours","Nouvelle","À toi"].includes(d.etat));
+/* le direct : uniquement les étapes que Claude écrit pendant qu'il travaille (direct/maintenant). Rien n'est simulé. */
+let reel=null,vues=0;const HEURE=ts=>new Date(ts).toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"});
+const auTravail=()=>reel&&reel.etat==="au travail"&&Date.now()-reel.maj<45*6e4;
+function direct(){const z2=$("direct");z2.textContent="";z2.hidden=!reel;if(!reel)return;const vif=auTravail(),e=reel.etapes||[];
+ z2.append(el("li",vif?`En direct : ${reel.demande}`:`Au repos. Dernière activité à ${HEURE(reel.maj)}`,"titre"));
+ (vif?e.slice(-5):e.slice(-2)).forEach((s,i,l)=>{const li=el("li"),p=el("i"),a=N[s.n?.[0]],der=vif&&!s.ok;p.style.background=a?.couleur||"#fff";p.className=der?"vif":"";li.append(p,el("b",`${a?.nom||"PDG"}${s.sous?" (sous-agent)":""}`),el("span",(s.ok?"Fini : ":"")+s.t));z2.append(li)})}
+function etape(s){const l=(s.n||[]).filter(x=>N[x]);if(!l.length)return 0;const c2=N[l[0]].couleur,suite=l[0]==="direction"?l:["direction",...l],t0=performance.now();N.direction.feu=1;
+ for(let i=1;i<suite.length;i++){let de=suite[i-1];if(!L.some(x=>x.includes(de)&&x.includes(suite[i])))de=suite.slice(0,i).reverse().find(v=>L.some(x=>x.includes(v)&&x.includes(suite[i])))||suite[1]||"direction";impulsions.push({de,a:suite[i],t0:t0+(i-1)*650,duree:650,couleur:c2})}
+ $("fil").textContent=`${N[l[0]].nom} : ${s.t}`;return suite.length*650}
+function recevoirDirect(d){const neuf=!reel||reel.demande!==d.demande,av=neuf?0:vues;const premier=!reel;reel=d;vues=(d.etapes||[]).length;direct();if(auTravail())(d.etapes||[]).slice(premier?-1:av).forEach(s=>file.push(()=>etape(s)));defiler()}
+setInterval(()=>{if(document.hidden)return;if(!auTravail()){if(reel)direct();return}(reel.etapes||[]).filter(s=>!s.ok).flatMap(s=>s.n||[]).forEach(x=>{if(N[x])N[x].feu=Math.max(N[x].feu,.75)})},1800);
 </script></body></html>
