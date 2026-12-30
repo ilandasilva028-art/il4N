@@ -1,31 +1,29 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Le nouveau site : le Ventoux sous les étoiles",
+   "demande": "Référencement, pages légales et liens vers le site",
    "etat": "au travail",
-   "maj": 1798651077600,
+   "maj": 1798651235277,
    "etapes": [
     {
      "n": [
-      "sites"
+      "veille"
      ],
-     "t": "Relief réel du Ventoux calculé",
-     "ok": true
-    },
-    {
-     "n": [
-      "sites",
-      "s-unique"
-     ],
-     "t": "Accueil avec étoiles et nom en or",
+     "t": "Recherche sur les règles de Google et la loi",
      "ok": false
     },
     {
      "n": [
-      "sites",
-      "s-sites"
+      "sites"
      ],
-     "t": "Dépliant qui s'ouvre et se ferme",
+     "t": "Pages légales et référencement du nouveau site",
+     "ok": false
+    },
+    {
+     "n": [
+      "marketing"
+     ],
+     "t": "Plan de liens vers le site",
      "ok": false
     }
    ]
@@ -42,6 +40,19 @@
    "etat": "En cours",
    "date": "2026-12-30",
    "avance": 33
+  },
+  "n-référencement-pages-légales-et-liens-ver": {
+   "court": "Référencement, pages légales et liens vers le site",
+   "texte": "Référencement, pages légales et liens vers le site",
+   "pour": "marketing",
+   "agents": [
+    "marketing",
+    "sites",
+    "veille"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 0
   }
  },
  "jour": {
