@@ -1,9 +1,9 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Tableau de bord à mon image",
-   "etat": "repos",
-   "maj": 1798661058061,
+   "demande": "Des bulles pour tout, en direct",
+   "etat": "au travail",
+   "maj": 1798661172051,
    "etapes": [
     {
      "n": [
@@ -15,34 +15,16 @@
     {
      "n": [
       "direction",
-      "s-unique"
+      "s-unique",
+      "o-code"
      ],
-     "t": "Nouveau dessin",
-     "ok": true
-    },
-    {
-     "n": [
-      "direction"
-     ],
-     "t": "Contrôle téléphone et ordinateur",
-     "ok": true
+     "t": "Dessin des bulles et essais",
+     "ok": false
     }
    ]
   }
  },
  "demandes": {
-  "n-mon-site-prêt-à-poster": {
-   "court": "Mon site, prêt à poster",
-   "texte": "Mon site, prêt à poster",
-   "pour": "direction",
-   "agents": [
-    "direction",
-    "sites"
-   ],
-   "etat": "Faite",
-   "date": "2026-12-30",
-   "avance": 100
-  },
   "n-brancher-le-nom-de-domaine": {
    "court": "Brancher le nom de domaine",
    "texte": "Brancher le nom de domaine",
@@ -173,6 +155,17 @@
    "etat": "Faite",
    "date": "2026-12-30",
    "avance": 100
+  },
+  "n-des-bulles-pour-tout-en-direct": {
+   "court": "Des bulles pour tout, en direct",
+   "texte": "Des bulles pour tout, en direct",
+   "pour": "direction",
+   "agents": [
+    "direction"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 50
   }
  },
  "jour": {
