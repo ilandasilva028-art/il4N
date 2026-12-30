@@ -3,7 +3,7 @@ name: il4n-video
 description: Fabriquer des vidéos verticales de qualité avec une belle voix off française, gratuitement. Pour vidéo, reel, TikTok, voix off, montage, son.
 ---
 # Vidéo et voix
-**Charger d'abord `il4n-unique`** (carnet de matière, liste noire). Charger aussi `il4n-maison` et `il4n-accroches`. Code et outils sur la branche marketing (`claude/il4n-studio-marketing-campaign-6z7uld`) : `docs/PLAN-VIDEO-QUOTIDIEN.md`, `docs/AMELIORATION-CONTINUE.md`, `docs/VOIX-PRONONCIATION.md`.
+**Charger d'abord `il4n-unique`** (carnet de matière, liste noire). Charger aussi `il4n-maison`, `il4n-accroches` et `il4n-parler`. Code et outils sur la branche marketing (`claude/il4n-studio-marketing-campaign-6z7uld`) : `docs/PLAN-VIDEO-QUOTIDIEN.md`, `docs/AMELIORATION-CONTINUE.md`, `docs/VOIX-PRONONCIATION.md`.
 
 ## Image
 1080×1920, 60 i/s, 10 à 15 s, −14 LUFS. **Motion design Blender par défaut (Ilan, 30/12/2026)** : un vrai objet du métier qui se transforme, matières et lumière réelles. Modèle prêt : `outils/video-blender/` (lire son README). Le rendu prend environ 2 h 30 : le lancer la veille, en arrière-plan. Si le temps manque : canvas (skill motion-reel), et le dire.
@@ -23,6 +23,9 @@ description: Fabriquer des vidéos verticales de qualité avec une belle voix of
 5. Aucun bruitage de transition posé sur un mot clé.
 6. Voix générée = le signaler à la publication (étiquette IA).
 Choix de voix par Ilan : TikTok « Le premier » = narratrice « Femme intime » (clones jugés « bof »). il4n Studio : clone provisoire, **à trancher par Ilan**.
+
+## Le cadre
+Calculer où tombe l'objet principal sur la première image, la dernière et la plus serrée : dans la zone libre, et assez grand. Le vérifier à l'œil sur une image réduite à la taille d'un téléphone.
 
 ## Contrôle avant envoi
 2 tours de planches **regardées** · transcription = texte exact · `docs/qa_video.py` 14/14 · prix relus sur le site. Raté = non publiée, et le dire.

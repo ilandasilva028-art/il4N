@@ -19,3 +19,10 @@ Rien installé dans le dépôt. Licences vues : MIT, sauf mention. Reddit refuse
 - Prospects : reprises de commerces au BODACC, outil écrit (`outils/prospects/reprises.py`). 1er essai : 76 ventes lues, 0 contact permis (presque tous refusent la prospection).
 État : règles rangées dans les skills et marquées « à essayer » quand rien ne le prouve chez nous.
 - Essai Pocket TTS 4.0.1 (30/12, même texte que la vidéo du jour, version légère, voix « estelle ») : intonation de 5,7 demi-tons d'amplitude contre 13,7 pour notre bande finale (mesure gonflée par la musique), et la machine d'écoute comprend « en prie, en contact » au lieu de « un prix, un contact ». Verdict provisoire : on garde Kyutai 1.6B. Version « 24 couches » pas essayée (téléchargement limité par le site). Ilan tranche à l'oreille.
+
+## 30/12 (soir) · bien écrire et bien parler, demande d'Ilan · toutes les pages d'origine ouvertes
+- Mails (Hunter, 31 millions, étude de vendeur), appels et mails (Gong, étude de vendeur), LinkedIn (Belkins, agence), règles B2B (CNIL, officiel : pas d'accord préalable pour un pro si le message concerne son métier, dire qui écrit, arrêt simple). Chiffres et liens : skill `il4n-parler`.
+- À décider par Ilan : une adresse à son nom de domaine répond mieux qu'une adresse gmail dans cette étude (5,2 % contre 2,5 %).
+- Skills GitHub lus en entier ou en partie, **rien installé** : blader/humanizer (MIT, 86 000 étoiles : 26 tics, adaptés au français) · coreyhaines31/marketingskills (MIT : mails, LinkedIn, appels, offre) · agenceabondance/skills (MIT, français : fiche Google sourcée, 7 défauts repris dans `il4n-prospection`) · EL4CTEO/blender-skills (MIT : contrôle du cadre, repris dans `il4n-video`).
+- Reddit : pas lisible d'ici, rien n'en vient. Kits d'affiches et de scripts trouvés : peu d'étoiles, pas mieux que les nôtres.
+État : à mesurer chez nous dès le 4 janvier.

@@ -66,6 +66,12 @@ Un verbe du client (« Prendre rendez-vous », « Commander »), le même partou
 ## Réservation : pièges trouvés le 30/12/2026 (Sassa)
 Tester à 360×640 et 390×664 (barres du navigateur), pas seulement 390×844. L'erreur s'affiche dans la barre collée du bas et le champ fautif prend le curseur. Une demande abandonnée ne suit pas la suivante, mais la photo donnée par la cliente, si. Un prix vu sur une photo et le prix affiché doivent être le même. Jours fériés fermés.
 
+## La demande est une scène, pas un formulaire (essai retoucheuse, 30/12/2026 : 7,5 puis 8,1)
+- **Chaque réponse fait avancer l'objet du métier** : la couture avance d'une épingle. Une seule valeur pilote tout le dessin, donc rien ne se désaccorde.
+- Un titre ne passe jamais sous un objet qui bouge : il a sa place à lui.
+- **La fin dit ce qui s'est passé, sans défiler** : le titre change (« Ourlet fini. »), une ligne au-dessus du récapitulatif, l'objet choisi en grand à la place du vide.
+- Bouton « Continuer » visible sans défiler à 1366×768, même avec l'option ouverte.
+
 ## Aller vite et consommer peu
 - Rendez-vous : `outils/moteur-reservation/moteur.js` (testé, `node outils/moteur-reservation/test.js`). On ne réécrit que l'habillage.
 - Photos : banque gratuite, une planche-contact regardée une fois, WebP, crédit dans les mentions. Écarter toute main ou visage d'enfant.

@@ -3,7 +3,7 @@ name: il4n-prospection
 description: Trouver de nouveaux commerces du Vaucluse, préparer mails et DM Instagram, suivre les relances. Pour prospects, DM, mail, relance, liste du jour.
 ---
 # Prospection il4n
-Lire `il4n-maison` et `il4n-preuves` avant : nos vrais chiffres passent avant les conseils du web. Au téléphone et après un oui : skill `il4n-vente`.
+Lire `il4n-maison`, `il4n-preuves` et `il4n-parler` avant : nos vrais chiffres passent avant les conseils du web. Au téléphone et après un oui : skill `il4n-vente`.
 **La règle d'or : un besoin vu et daté, une seule offre, une phrase que lui seul peut recevoir.** Trois bons valent mieux que dix moyens.
 
 ## 1. Où chercher
@@ -26,6 +26,8 @@ Lire `il4n-maison` et `il4n-preuves` avant : nos vrais chiffres passent avant le
 **Le contre-test** : a-t-il déjà ce qu'on va lui proposer ? (Planity, Fresha, site, carte, menu propre.) Si oui, autre offre ou écarté. « J'ai déjà » est notre première cause de refus.
 Une preuve = lien + date + ce qu'on voit, en une phrase.
 
+**Vendre le kit page Google : regarder sa fiche avant (30 secondes sur Maps).** Un seul défaut vu suffit, on le nomme : horaires absents ou faux · pas de photo récente · catégorie trop vague · services ou produits vides · avis sans réponse · pas de site · nom rempli de mots-clés (interdit par Google, à corriger d'abord). Ne jamais promettre de monter : Google dit que rien ne s'achète. Source : https://support.google.com/business/answer/7091?hl=fr
+
 ## 3. Noter sur 10 (à partir de 7 on garde)
 Besoin prouvé et contre-test passé 4 · signe de moins de 90 jours 2 · contact public et décideur joignable 2 · métier qui vit du passage ou de Google 1 · ni chaîne ni agence 1.
 Besoin non prouvé = 6 au plus, même si le reste est parfait. **Chaud** = 8 et plus : on appelle d'abord ceux-là, eux seuls ont droit à une maquette.
@@ -39,9 +41,9 @@ Le détail vient de sa page, daté. Jamais une info privée, jamais un complimen
 
 **Mail** : modèle de `agents/ROUTINE-MATIN.md`, le remplir sans en changer le sens. Le détail personnel est obligatoire. Pas de prix. D'où vient l'adresse et comment dire « stop » : toujours. Adresse jamais devinée.
 
-**Message Instagram** (envoyé à la main par Ilan, aucun outil ne le fait) : 3 phrases, moins de 300 signes, aucun lien, aucun prix, une question oui/non.
-« Bonjour ! Je suis Ilan, graphiste à Sarrians. {Détail vrai}. Je peux vous montrer une idée de {offre} à votre nom, gratuitement ? »
-Avant : suivre le compte, un commentaire vrai. 10 par jour au plus, jamais deux fois le même texte.
+**Message Instagram** (envoyé à la main par Ilan, aucun outil ne le fait) : 5 par jour au plus. Il vend un kit, un seul : **Pack Canva Coiffure** (salons de coiffure uniquement) ou **kit page Google** (fiche regardée avant, défaut vu). Ni prix ni lien au premier message, une question oui/non. Exemple et longueur : `il4n-parler`. Avant : suivre le compte, un commentaire vrai.
+
+**Message LinkedIn** (à la main aussi) : 10 par jour au plus. But : faire connaissance avec des gens intéressants d'ici (imprimeurs, photographes, artisans, présidents d'association). Une vraie question sur leur métier, **rien à vendre**. Noter qui a répondu : c'est lui qu'on recontacte, pas les autres.
 
 **Appel**, phrase 3 : « Je peux vous montrer un exemple de {offre} à votre nom, ou passer 2 minutes ? » Script entier : `il4n-vente`.
 
@@ -50,7 +52,8 @@ Avant : suivre le compte, un commentaire vrai. 10 par jour au plus, jamais deux 
 ## 6. Relance
 Une seule par personne, tous canaux confondus : mail à J+7, message à J+5. Elle apporte du neuf : le visuel fait, ou une question plus simple. Jamais « je reviens vers vous ». Avant : liste stop et « Envoyés » (un autre outil d'Ilan écrit aussi). « Non » ou « stop » = plus jamais, sur aucun canal.
 
-## 7. Six questions avant de dire « prêt »
+## 7. Avant de dire « prêt »
+`python3 outils/messages/controle.py <mail|dm|linkedin|appel> <fichier>` : 0 alerte. Puis six questions :
 1. Si je change le nom, le texte marche encore ailleurs ? Alors il est à refaire.
 2. Le constat est-il revérifié aujourd'hui ?
 3. A-t-il déjà ce que je propose ?

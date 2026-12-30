@@ -4,7 +4,7 @@ description: Hooks, accroches, titres, légendes et scripts qui font vendre chez
 ---
 # Accroches qui vendent
 **Lire `il4n-preuves` : nos vrais chiffres passent avant les conseils du web.**
-Charger aussi `il4n-maison`.
+Charger aussi `il4n-maison` et `il4n-parler`.
 
 ## La règle (tirée de NOS chiffres Facebook, 2 au 29/12, petit échantillon)
 Ce qui marche : **un objet qu'on voit se transformer** et un problème de commerçant dit cash.

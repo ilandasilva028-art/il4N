@@ -27,6 +27,7 @@ La première est celle que tout le monde aurait. Écrire 3 « c'est celui où…
 **Image** : dégradé violet-bleu ou halo flou · fond noir + un accent fluo · crème + serif + terracotta par réflexe · cartes en verre · 3 cartes identiques à icône · tout centré, mêmes marges partout · emoji en guise de dessin · icônes de bibliothèque · coins arrondis et ombres identiques partout · image générée, mains ou textes déformés · Inter, Poppins, Roboto, Space Grotesk pour un titre.
 **Texte** : « Découvrez », « Bienvenue chez », « N'hésitez pas », « Votre partenaire », « Sublimez », « Au cœur de », « Plus qu'un… », « Alliant tradition et modernité », « Pourquoi nous choisir », « Une expérience unique », trio d'adjectifs, tirets longs, majuscule à chaque mot.
 **Mouvement** : tout apparaît en fondu vers le haut · particules · zoom lent sur image fixe · transitions à éclair.
+**Façon de parler** (mails, DM, scripts, appels) : `il4n-parler`.
 **Voix** : débit égal du début à la fin, aucune respiration, phrases écrites et non parlées.
 
 ## Ce qui fait « fait main »

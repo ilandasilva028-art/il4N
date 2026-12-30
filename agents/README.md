@@ -1,11 +1,18 @@
-# Les 5 agents d'IL4N STUDIO
-| Agent | Rôle | Où |
+# Les agents d'IL4N STUDIO
+| Agent | Rôle | Skills |
 |---|---|---|
-| **direction** | Chef : répartit, améliore les autres, accès à tout, tâches générales | la session principale (CLAUDE.md) |
-| **prospection** | Prospects, mails en brouillon, relances, appels du jour | `.claude/agents/prospection.md` |
-| **visuel** | Flyers, menus, cartes, affiches, identités | `.claude/agents/visuel.md` |
-| **sites** | Sites animés et uniques pour tout type d'activité | `.claude/agents/sites.md` |
-| **marketing** | Posts, reels motion design, calendrier | `.claude/agents/marketing.md` |
+| **direction** | répartit, vérifie, améliore les autres | session principale (`CLAUDE.md`), `il4n-direction` |
+| **prospection** | commerces, preuves, mails, DM, LinkedIn | `il4n-prospection`, `il4n-parler` |
+| **vente** | appels, réponses, devis | `il4n-vente`, `il4n-parler` |
+| **marketing** | sujet, accroche, script, légendes, chiffres | `il4n-reseaux`, `il4n-accroches`, `il4n-parler` |
+| **video** | fabrication Blender, voix, son, contrôle | `il4n-video`, `outils/video-blender/` |
+| **sites** | sites uniques | `il4n-sites` |
+| **visuel** | flyers, menus, cartes, logos | `il4n-visuels` |
+| **juge** | note avant qu'Ilan voie | `il4n-unique`, `agents/EPREUVES.md` |
+| **veille** | une technique par jour | `il4n-veille` |
+| **ceo** | le blocage et le pari | `il4n-croissance` |
+
+Format commun d'une fiche : Mission, Réussi si, Lire, Faire, Outils gratuits, Rendre, S'arrêter. 40 lignes au plus ; la méthode est dans le skill, pas en double.
 
 - Mémoire apprise (technique, source, date, résultat) : `agents/memoire/<agent>.md`.
 - Hermes (option) : reprend prospection + marketing, même consignes (`hermes/`).

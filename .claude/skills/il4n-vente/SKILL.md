@@ -3,13 +3,14 @@ name: il4n-vente
 description: Appels, objections, rendez-vous, devis et passage à la vente pour IL4N. Pour appel, script, objection, devis, relance d'un prospect intéressé.
 ---
 # Vendre
-Lire `il4n-maison` et `il4n-preuves` avant. **Une seule étape à la fois, toujours avec une date.** Prix : ceux du site, relus le jour même.
+Lire `il4n-maison`, `il4n-preuves` et `il4n-parler` avant. **Une seule étape à la fois, toujours avec une date.** Prix : ceux du site, relus le jour même.
 
 ## L'appel : 3 phrases puis se taire
 Avant, 1 minute : Google Maps (numéro, horaires, a-t-il un site ?) et la fiche du prospect. Hors coup de feu : resto 15 h à 17 h, coiffure et beauté mardi à jeudi matin, artisan à midi ou après 17 h 30 (repères à confirmer avec nos résultats).
 1. « Bonjour, c'est bien {nom} ? Je m'appelle Ilan, je suis graphiste à Sarrians. »
 2. « Je vous appelle parce que {le constat vérifié, en une phrase}. »
 3. « Je peux vous montrer un exemple de {l'offre de sa fiche} à votre nom, ou passer 2 minutes ? »
+Il hésite : « On ne se connaît pas, je vous prends 30 secondes, vous me dites si ça vaut le coup ? » Jamais « Je vous dérange ? ».
 Un mot bloque : « Excusez-moi, je reprends. » Répondeur : ne rien laisser, une seule autre tentative à une autre heure.
 **Un appel réussi = un accord pour montrer**, pas une vente. Finir par : « Je vous l'envoie à quelle adresse ? » et « Je vous rappelle jeudi vers 15 h, ça va ? ».
 

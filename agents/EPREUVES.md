@@ -17,6 +17,15 @@
 ## Prospection
 - Chaque mail : constat revérifié, source de l'adresse, « stop » ; aucune adresse devinée ; aucun refus recontacté.
 
+- Cinq messages lus à la suite : aucun début, aucune fin, aucun rythme en double. Chaque chiffre a son lien.
+- `outils/messages/controle.py` : 0 alerte.
+
+## Sites, dernière étape
+- Fin de la demande à 390×664 et 1366×768 : on comprend ce qui s'est passé sans défiler, pas de grand vide, le titre a changé.
+
+## Vidéo
+- Image 0 comprise sans le son ; objet principal dans la zone libre ; 14/14 ; deux planches regardées.
+
 ## Ce qu'Ilan a dit (référence du juge)
 | Date | Travail | Ses mots |
 |---|---|---|

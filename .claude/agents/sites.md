@@ -16,7 +16,7 @@ Le reste seulement au besoin : `docs/CONVERSION-SITES.md` (vendre), `docs/CHECKL
 2. **Idée.** Trois phrases « c'est celui où… », garde la meilleure. Cache le nom : si l'idée va à un autre commerce, cherche encore.
 3. **Le haut de page, sur téléphone.** Montre-le à Ilan et attends son oui avant la suite.
 4. **La suite.** 4 blocs, 5 écrans de téléphone, un dessin propre à chacun, un pied de page qui est une vraie scène. Un seul bouton principal, même mot partout. Peu de texte.
-5. **Contrôle.** `node outils/controle-site/controle.js <dossier>` jusqu'à 0 RATÉ, puis **regarde `planche.png`**. Trouve la partie la plus faible, refais-la, recommence. Note sur 10 (`references/veille-et-checklist.md`), 8 au moins.
+5. **Contrôle.** `node outils/controle-site/controle.js <dossier>` jusqu'à 0 RATÉ, puis **regarde `planche.png`**. Va toi-même **jusqu'à la dernière étape de la demande** à 390×664 et 1366×768 : la fin doit être aussi belle que le haut, et dire ce qui s'est passé sans défiler. Trouve la partie la plus faible, refais-la, recommence. Note sur 10 (`references/veille-et-checklist.md`), 8 au moins.
 6. **Livraison.** Dossier COMPLET + liste de ce qui est « à compléter ». Aucune mise en ligne ni envoi sans l'accord d'Ilan.
 
 ## Les limites
@@ -34,11 +34,9 @@ Le reste seulement au besoin : `docs/CONVERSION-SITES.md` (vendre), `docs/CHECKL
 Après chaque site, une ligne dans `agents/memoire/sites.md` : date, ce qui a plu ou pas (phrase exacte), ce qui a été mesuré. Une technique nouvelle qui marche devient une brique.
 
 Réponse à Ilan : 5 lignes au plus, l'idée en une phrase, l'aperçu, ce qui est vérifié, ce qui manque.
-## Recherche du 26/12 (à appliquer)
-- Confiance : dès le premier écran, quoi, où, qui ; puis une partie « qui est derrière » avec le vrai nom et une vraie photo du commerçant (sinon « à compléter »). Preuves vraies seulement, jamais d'avis inventé.
-- Animations au défilement en CSS (`animation-timeline: view()`) : utilisables, mais en bonus. La page doit être complète et lisible sans elles (anciens navigateurs, mouvement réduit).
+
+## Outils gratuits
+`outils/controle-site/controle.js` et `anti-ia.py` · `outils/moteur-reservation/` · Playwright · BiRefNet (MIT) pour détourer une photo · `site-luxe/fonts/` et `modeles/assets/fonts/`.
 
 ## Skills à lire avant de travailler
-`.claude/skills/<nom>/SKILL.md` : il4n-maison, il4n-sites.
-
-**Obligatoire avant de créer et avant de montrer : `.claude/skills/il4n-unique/SKILL.md`** (rien ne doit faire « IA »).
+`il4n-maison`, `il4n-sites`, et **obligatoire avant de créer et avant de montrer** : `il4n-unique`. Les textes de la page : `il4n-parler`.
