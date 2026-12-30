@@ -22,10 +22,14 @@ aside{position:fixed;right:0;top:0;bottom:0;width:min(360px,100%);background:var
 aside[hidden]{display:none}aside dt{color:var(--or);font-size:.78rem;font-weight:700;margin-top:12px}aside dd{margin:2px 0 0}
 .fiche{border-top:1px solid var(--trait);padding:10px 0}.doux{color:var(--doux);font-size:.85rem}.fiche button{margin:4px 4px 0 0}
 @media (max-width:600px){header p{display:none}nav{max-width:100%;left:12px;top:44px;justify-content:flex-start}}
+#direct{position:fixed;left:16px;top:66px;margin:0;padding:0;list-style:none;display:grid;gap:6px;max-width:min(290px,calc(100vw - 32px));font-size:13px;pointer-events:none}
+#direct[hidden]{display:none}#direct li{display:grid;grid-template-columns:10px 1fr;gap:0 8px;align-items:baseline}#direct i{width:9px;height:9px;border-radius:50%;opacity:.55}#direct i.vif{opacity:1;animation:vif 1.3s infinite alternate}#direct span{grid-column:2;color:#aab2c5}
+@keyframes vif{to{transform:scale(1.5)}}@media(prefers-reduced-motion:reduce){#direct i.vif{animation:none}}
+@media(max-width:600px){nav{gap:4px}nav button{font-size:11.5px;padding:5px 7px}#direct{top:80px;font-size:12px;gap:2px}#direct b{display:none}#direct span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 </style></head><body>
 <canvas id="c" aria-label="Graphe des agents et des skills" role="img"></canvas>
 <header><h1>Le bureau il4n</h1><p>PDG, agents, skills, outils. Touche un point, tire-le, zoome.</p></header>
-<nav><button id="rejouer">Revoir la journée</button><button data-v="demandes">Demandes</button><button data-v="posts">Posts</button><button data-v="dms">DM</button><button id="centrer">Recentrer</button></nav>
+<nav><button id="rejouer">Revoir la journée</button><button data-v="demandes">Demandes</button><button data-v="posts">Posts</button><button data-v="dms">DM</button><button id="centrer">Recentrer</button></nav><ul id="direct" hidden aria-live="polite"></ul>
 <aside id="panneau" hidden><button id="fermer">Fermer</button><div id="contenu"></div></aside>
 <footer><div id="fil" role="status">Envoie une demande : tu la verras suivre les liens.</div>
 <form id="f"><select id="pour" aria-label="À qui"></select><input id="texte" required maxlength="300" placeholder="Ta demande au PDG" aria-label="Ta demande"><button class="plein">Envoyer</button></form></footer>
@@ -58,8 +62,8 @@ for(let i=0;i<400;i++)physique();
 
 const c=$("c"),g=c.getContext("2d");let W,H,z=1,ox=0,oy=0,libre=false,survol=null,impulsions=[];
 function taille(){const d=devicePixelRatio||1;W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;g.setTransform(d,0,0,d,0,0)}
-addEventListener("resize",taille);taille();
-function cadrer(){const xs=tous.map(n=>n.x),ys=tous.map(n=>n.y),x0=Math.min(...xs)-60,x1=Math.max(...xs)+60,y0=Math.min(...ys)-30,y1=Math.max(...ys)+40,haut=W<600?92:60,bas=W<600?150:110;z=Math.min(1.7,(W-16)/(x1-x0),(H-haut-bas)/(y1-y0));ox=W/2-(x0+x1)/2*z;oy=haut+(H-haut-bas)/2-(y0+y1)/2*z}
+addEventListener("resize",taille);taille();setTimeout(()=>{if(!libre)cadrer()});
+function cadrer(){const xs=tous.map(n=>n.x),ys=tous.map(n=>n.y),x0=Math.min(...xs)-60,x1=Math.max(...xs)+60,y0=Math.min(...ys)-30,y1=Math.max(...ys)+40,haut=W<600?150:60,bas=W<600?150:110;z=Math.min(1.7,(W-16)/(x1-x0),(H-haut-bas)/(y1-y0));ox=W/2-(x0+x1)/2*z;oy=haut+(H-haut-bas)/2-(y0+y1)/2*z}
 function dessiner(t){if(!calme)physique();if(!libre)cadrer();g.clearRect(0,0,W,H);
  const clair=survol?new Set([survol,...voisins(survol)]):null;
  g.save();g.translate(ox,oy);g.scale(z,z);
@@ -96,7 +100,7 @@ const sous=e=>{const m=monde(e);return tous.find(n=>Math.hypot(n.x-m.x,n.y-m.y)<
 const doigts=new Map();let depart=null;
 function zoomer(f,x,y){libre=true;const k=Math.min(4,Math.max(.25,z*f))/z;ox=x-(x-ox)*k;oy=y-(y-oy)*k;z*=k}
 c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);doigts.set(e.pointerId,e);tire=doigts.size===1?sous(e)||null:null;depart={x:e.clientX,y:e.clientY,n:tire,bouge:false};libre=true};
-c.onpointermove=e=>{const av=doigts.get(e.pointerId);if(!av){survol=sous(e)?.id||null;return}
+c.onpointermove=e=>{const av=doigts.get(e.pointerId);if(!av){survol=e.pointerType==="mouse"&&(e.movementX||e.movementY)?sous(e)?.id||null:survol;return}
  const autre=[...doigts.values()].find(d=>d.pointerId!==e.pointerId);doigts.set(e.pointerId,e);
  if(autre){const d0=Math.hypot(av.clientX-autre.clientX,av.clientY-autre.clientY),d1=Math.hypot(e.clientX-autre.clientX,e.clientY-autre.clientY);if(d0)zoomer(d1/d0,(e.clientX+autre.clientX)/2,(e.clientY+autre.clientY)/2);if(depart)depart.bouge=true;return}
  if(depart&&Math.hypot(e.clientX-depart.x,e.clientY-depart.y)>5)depart.bouge=true;
@@ -130,5 +134,20 @@ $("f").onsubmit=async e=>{e.preventDefault();const t=$("texte").value.trim(),cib
  if(!db){$("fil").textContent="Animation seulement : ouvre la page dans Claude pour enregistrer la demande.";return}
  const d=new Date();try{await db.collection("demandes").doc("d"+d.getTime()).set({texte:t,pour:cible,date:d.toLocaleDateString("sv"),etat:"Nouvelle"});$("fil").textContent+=" · Notée, traitée au passage du matin."}catch{$("fil").textContent="Demande pas enregistrée, réessaie."}};
 (async()=>{try{db=await window.claude?.use("db")}catch{}if(!db)return;
- ["journal","demandes","posts","dms"].forEach(n=>db.collection(n).onSnapshot(s=>{if(n==="journal")journal=s.docs.map(d=>d.data());else{donnees[n]=s.docs;if(vue===n)liste(n)}},()=>{$("fil").textContent="Lecture impossible pour le moment."}))})();
+ ["journal","demandes","posts","dms"].forEach(n=>db.collection(n).onSnapshot(s=>recevoir(n,s.docs),()=>{$("fil").textContent="Lecture impossible pour le moment."}))})();
+
+/* en direct : chaque changement de la base se voit sur le graphe */
+const file=[];let occupe=false;const connus={journal:null,demandes:null};
+async function defiler(){if(occupe)return;occupe=true;while(file.length){const f=file.shift();const ms=f();await pause((ms||0)+900)}occupe=false}
+function recevoir(n,docs){
+ if(n==="journal")journal=docs.map(d=>d.data());else{donnees[n]=docs;if(vue===n)liste(n)}
+ if(!(n in connus))return;
+ const avant=connus[n],actuel=new Map(docs.map(d=>[d.id,n==="demandes"?d.data().etat:"x"]));connus[n]=actuel;
+ if(n==="demandes"){direct();docs.map(d=>[d.id,d.data()]).filter(([id,d])=>avant?avant.get(id)!==d.etat:d.etat==="En cours").sort((a,b)=>a[0]<b[0]?-1:1).forEach(([id,d])=>file.push(()=>{if(d.etat==="Faite"||d.etat==="À toi")return retour(d.pour,`${d.etat==="Faite"?"Fini":"À toi"} : ${d.reponse||d.texte}`);return envoyer(d.pour,d.texte)}))}
+ else if(avant)docs.filter(d=>!avant.has(d.id)).map(d=>d.data()).forEach(d=>file.push(()=>retour(d.agent,d.texte)));
+ defiler()}
+function retour(a,texte){if(!N[a])return 0;$("fil").textContent=`${nom(a)} → PDG : ${texte}`;N[a].feu=1;if(a!=="direction")impulsions.push({de:a,a:"direction",t0:performance.now()+200,duree:900,couleur:N[a].couleur});return 1800}
+const actives=()=>donnees.demandes.map(d=>d.data()).filter(d=>d.etat==="En cours"||d.etat==="Nouvelle"||d.etat==="À toi");
+function direct(){const z2=$("direct");z2.textContent="";const l=actives().sort((a,b)=>(a.ordre||99)-(b.ordre||99));z2.hidden=!l.length;l.forEach(d=>{const li=el("li"),p=el("i");p.style.background=N[d.pour]?.couleur||"#fff";p.className=d.etat==="En cours"?"vif":"";li.append(p,el("b",nom(d.pour)),el("span",`${d.court||d.texte} · ${d.etat.toLowerCase()}`));z2.append(li)})}
+if(!calme)setInterval(()=>{if(document.hidden||occupe)return;[...new Set(actives().filter(d=>d.etat==="En cours").map(d=>d.pour))].forEach((a,i)=>{const sk=voisins(a).filter(v=>N[v]?.type==="skill"),v=sk[Math.random()*sk.length|0];if(v)impulsions.push({de:a,a:v,t0:performance.now()+i*250,duree:800,couleur:N[a].couleur});N[a].feu=Math.max(N[a].feu,.8)})},2600);
 </script></body></html>
