@@ -1,58 +1,32 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Le bureau devient un poste de pilotage",
+   "demande": "Vidéos en motion design Blender et mails ciblés",
    "etat": "au travail",
-   "maj": 1798665261086,
+   "maj": 1798666243922,
    "etapes": [
     {
      "n": [
-      "prospection",
-      "vente",
-      "s-prospection",
-      "s-vente"
-     ],
-     "t": "Consignes réécrites",
-     "ok": true,
-     "d": 1798665261086,
-     "f": 1798665261086
-    },
-    {
-     "n": [
-      "sites",
-      "s-sites",
-      "o-code"
-     ],
-     "t": "Réécrit la page du bureau",
-     "ok": false,
-     "d": 1798665261086
-    },
-    {
-     "n": [
       "video",
-      "s-video",
-      "o-voix"
+      "s-video"
      ],
-     "t": "Refait trois phrases de la voix",
+     "t": "Prépare la scène Blender de demain",
      "ok": false,
-     "d": 1798665261086
+     "d": 1798666243922
+    },
+    {
+     "n": [
+      "prospection",
+      "s-prospection"
+     ],
+     "t": "Un mail différent par commerce",
+     "ok": false,
+     "d": 1798666243922
     }
    ]
   }
  },
  "demandes": {
-  "n-tableau-de-bord-une-page-internet": {
-   "court": "Tableau de bord : une page Internet",
-   "texte": "Tableau de bord : une page Internet",
-   "pour": "sites",
-   "agents": [
-    "direction",
-    "sites"
-   ],
-   "etat": "Faite",
-   "date": "2026-12-30",
-   "avance": 100
-  },
   "n-tableau-de-bord-un-lien-toujours-à-jour": {
    "court": "Tableau de bord : un lien toujours à jour",
    "texte": "Tableau de bord : un lien toujours à jour",
@@ -182,6 +156,18 @@
    "etat": "En cours",
    "date": "2026-12-30",
    "avance": 33
+  },
+  "n-vidéos-en-motion-design-blender-et-mails": {
+   "court": "Vidéos en motion design Blender et mails ciblés",
+   "texte": "Vidéos en motion design Blender et mails ciblés",
+   "pour": "prospection",
+   "agents": [
+    "prospection",
+    "video"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 0
   }
  },
  "jour": {
