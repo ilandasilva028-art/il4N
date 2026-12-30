@@ -1,23 +1,16 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Alléger le dossier du site",
-   "etat": "au travail",
-   "maj": 1798652121513,
+   "demande": "Site prêt à valider",
+   "etat": "repos",
+   "maj": 1798652413746,
    "etapes": [
-    {
-     "n": [
-      "direction"
-     ],
-     "t": "Demande reçue",
-     "ok": true
-    },
     {
      "n": [
       "sites"
      ],
-     "t": "Vidéos et images plus légères",
-     "ok": false
+     "t": "Dossier allégé d'un tiers",
+     "ok": true
     }
    ]
   }
