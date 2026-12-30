@@ -7,10 +7,11 @@ Scripts complets : `SCRIPTS.md`. Depuis le 27/12, niche « Le premier » : LANCE
 | 26/12 | 18 « Demain. » (B) | version 3D, envoyée le 26/12 | 19 « Ça va. » (A) | 3D puis version espace, envoyées le 26/12 |
 | 27/12 | 20 « J'ouvre bientôt. » (LANCE-TOI) | **envoyée le 26/12** | 21 La porte (LE PREMIER) | **envoyée le 26/12** |
 | 27/12 (bonus) | 30 Le monstre (série 3D « La ville ») | envoyée à Ilan, à publier quand il veut | | |
-| 28/12 | 22 À un mètre (LÂCHE PAS) | à faire | 23 « Tu te prends pour qui ? » (LANCE-TOI) | à faire |
-| 29/12 | 24 Zéro vue (LÂCHE PAS) | à faire | 25 Le frigo (LE PREMIER) | à faire |
-| 30/12 | 26 Le plan B (LÂCHE PAS) | à faire | 27 Lundi (LANCE-TOI) | à faire |
-| 31/12 | 28 La chaise du chef (LE PREMIER) | à faire | 29 Les spectateurs (LÂCHE PAS) | à faire |
+| 28 au 30/12 | rien (session arrêtée par une erreur) | | | |
+| 31/12 | 31 Niveau 999 (3D « La ville », mécanique de référence) | en cours | 22 À un mètre (LÂCHE PAS) | en cours |
+| 01/01 | suite 3D si Ilan valide la 31 | à faire | 23 « Tu te prends pour qui ? » (LANCE-TOI, fin : au dos de la feuille, ils étaient deux) | à faire |
+| 02/01 | suite 3D | à faire | 24 Zéro vue (LÂCHE PAS) | à faire |
+| ensuite | 25 Le frigo · 26 Le plan B · 27 Lundi · 28 La chaise du chef · 29 Les spectateurs | à faire | | |
 | 03/01 | **bilan des 3 familles (LANCE-TOI, LÂCHE PAS, LE PREMIER)** avec les captures d'Ilan | | | |
 
 Secours si une vidéo du jour n'est pas au niveau (déjà faites) : 02 Le feu · 03 Le sac · 05 Le parapluie · 08 L'ascenseur.
