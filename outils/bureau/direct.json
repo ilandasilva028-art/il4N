@@ -1,9 +1,9 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Retirer un bloc du site",
+   "demande": "Titre du début sans or ni relief",
    "etat": "au travail",
-   "maj": 1798653522155,
+   "maj": 1798653574844,
    "etapes": [
     {
      "n": [
@@ -16,7 +16,7 @@
      "n": [
       "sites"
      ],
-     "t": "Bloc enlevé, page revérifiée",
+     "t": "Étoiles gardées, lettres plates",
      "ok": false
     }
    ]
@@ -110,6 +110,18 @@
   "n-retirer-un-bloc-du-site": {
    "court": "Retirer un bloc du site",
    "texte": "Retirer un bloc du site",
+   "pour": "sites",
+   "agents": [
+    "direction",
+    "sites"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 50
+  },
+  "n-titre-du-début-sans-or-ni-relief": {
+   "court": "Titre du début sans or ni relief",
+   "texte": "Titre du début sans or ni relief",
    "pour": "sites",
    "agents": [
     "direction",
