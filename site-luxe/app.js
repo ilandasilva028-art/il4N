@@ -6,7 +6,7 @@ const nom='il4n Studio';
 /* ---------- 1. la nuit : le vrai relief du Ventoux vu de Sarrians, et les étoiles qui écrivent le nom ---------- */
 const cv=$('#ciel');let gl=null,U={},UP={},pf,pe,tex,relief,tri,pts,nb=0,lum={x:.7,y:.6},but={x:.7,y:.6},souris=0,visible=true,depart=0,cibles=null,M=[0,0,1,1];
 const VS='attribute vec2 a;varying vec2 v;void main(){v=a*.5+.5;gl_Position=vec4(a,0.,1.);}';
-const FS=`precision highp float;varying vec2 v;uniform sampler2D T,V;uniform vec2 R,L;uniform vec4 M;uniform float P,B,D,S;
+const FS=`precision highp float;varying vec2 v;uniform sampler2D T,V;uniform vec2 R,L;uniform vec4 M;uniform float P,D,S;
 float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
 float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
 float etoiles(vec2 p,float c,float seuil){vec2 i=floor(p/c),f=p/c-i;float r=h(i);if(r<seuil)return 0.;vec2 o=vec2(h(i+3.7),h(i+9.1))*.7+.15;float t=.6+.4*sin(S*(.6+r*1.7)+r*60.);return smoothstep(1.25/c+.05*h(i+5.),0.,length(f-o))*t*(.35+.65*h(i+1.3));}
@@ -17,12 +17,7 @@ void main(){vec2 px=v*R/D;float asp=R.x/R.y;vec2 q=vec2((v.x-L.x)*asp,v.y-L.y);
  float voie=exp(-lac*lac*26.)*smoothstep(.28,.85,br);c+=vec3(.20,.17,.19)*voie*.62;
  c+=vec3(1.,.95,.86)*(etoiles(px,34.,.72)*.95+etoiles(px+91.,13.,.9)*.5*(.5+voie*2.));
  c+=vec3(.84,.60,.33)*(exp(-dot(q*vec2(.8,1.5),q*vec2(.8,1.5))*7.)*.42+exp(-abs(v.y-hz)*9.)*.09);
- vec4 t=texture2D(T,v);vec2 e=1.6/(R/D);
- if(t.g>.01){vec2 g=-vec2(texture2D(T,v+vec2(e.x,0.)).g-texture2D(T,v-vec2(e.x,0.)).g,texture2D(T,v+vec2(0.,e.y)).g-texture2D(T,v-vec2(0.,e.y)).g);
-  vec2 f=vec2(n(px*.05)-.5,n(px*.05+9.)-.5);vec3 N=normalize(vec3(-g*3.4-f*.16,1.));
-  float b=q.x*1.15+q.y*.62+N.x*1.7+N.y*.9,s=.5+.5*sin(b*5.2+1.2);vec3 o=mix(vec3(.40,.26,.11),vec3(.86,.67,.41),pow(s,2.));o=mix(o,vec3(1.,.96,.86),pow(s,12.)*.95);
-  o+=vec3(1.,.9,.7)*smoothstep(.12,0.,abs(v.x*.86+v.y*.3-B))*.7;
-  float a=smoothstep(.35,.65,t.r)*smoothstep(0.,.22,P*1.25-n(px*.045)*.7-n(px*.2)*.3);c+=vec3(.5,.34,.16)*t.g*P*.22;c=mix(c,o,a);}
+ float t=texture2D(T,v).r;c=mix(c,vec3(.957,.941,.910),t*smoothstep(0.,.22,P*1.25-n(px*.045)*.7-n(px*.2)*.3));
  vec2 u=(v*R-M.xy)/M.zw;float bas=smoothstep(-.02,.0,u.y);
  float d=u.y<1.?couche(u,2.):0.,m=smoothstep(.05,.13,d)*step(u.y,.995);
  if(m>0.){vec3 N=vec3(couche(u,0.)*2.-1.,0.,couche(u,1.)*2.-1.);N.y=sqrt(max(0.,1.-dot(N.xz,N.xz)));float al=couche(u,3.);
@@ -39,7 +34,7 @@ function initGL(){try{gl=cv.getContext('webgl',{antialias:false,alpha:false,powe
  const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(o);return o},pro=(a,b)=>{const p=gl.createProgram();gl.attachShader(p,sh(35633,a));gl.attachShader(p,sh(35632,b));gl.linkProgram(p);return p};
  try{pf=pro(VS,FS);pe=pro(VP,FP)}catch(e){console.warn(e);gl=null;return}
  tri=gl.createBuffer();gl.bindBuffer(34962,tri);gl.bufferData(34962,new Float32Array([-1,-1,3,-1,-1,3]),35044);pts=gl.createBuffer();
- 'T V R L M P B D S'.split(' ').forEach(k=>U[k]=gl.getUniformLocation(pf,k));'R K D S'.split(' ').forEach(k=>UP[k]=gl.getUniformLocation(pe,k));
+ 'T V R L M P D S'.split(' ').forEach(k=>U[k]=gl.getUniformLocation(pf,k));'R K D S'.split(' ').forEach(k=>UP[k]=gl.getUniformLocation(pe,k));
  const nt=()=>{const x=gl.createTexture();gl.bindTexture(3553,x);[[10241,9729],[10240,9729],[10242,33071],[10243,33071]].forEach(([a,b])=>gl.texParameteri(3553,a,b));gl.texImage2D(3553,0,6408,1,1,0,6408,5121,new Uint8Array(4));return x};
  gl.pixelStorei(37440,true);tex=nt();relief=nt();const im=new Image();im.onload=()=>{if(!gl)return;gl.activeTexture(33985);gl.bindTexture(3553,relief);gl.texImage2D(3553,0,6408,6408,5121,im);boucle()};im.src='relief.webp';
  cv.addEventListener('webglcontextlost',()=>{gl=null;document.documentElement.classList.remove('gl')});document.documentElement.classList.add('gl')}
@@ -50,8 +45,7 @@ function graver(){if(!gl)return;const tel=innerWidth<821;D=Math.min(devicePixelR
  const o=document.createElement('canvas');o.width=W;o.height=H;const g=o.getContext('2d',{willReadFrequently:true}),tete=(tel?66:84)*D,fin=H-y0-mh*.985,zone=fin-tete-10*D,large=W*.88,mots=nom.split(/\s+/);
  let t=Math.min(zone*1.05,W*.34),L;for(;t>18;t*=.955){g.font=`${t}px Gloock,Georgia,serif`;L=enLignes(g,mots,large);if(L.length*t*.98<=zone*1.06&&L.every(x=>g.measureText(x).width<=large))break}
  const yt=tete+zone*.5+t*.02-(L.length-1)*t*.49;g.textAlign='center';g.textBaseline='middle';g.fillStyle='#000';g.fillRect(0,0,W,H);
- /* canal vert : le relief, flou ; canal rouge : la lettre, nette */
- g.shadowColor='#0f0';g.shadowBlur=Math.max(5,t*.045);g.shadowOffsetX=W*2;g.fillStyle='#0f0';L.forEach((x,i)=>g.fillText(x,W/2-W*2,yt+i*t*.98));g.shadowColor='transparent';g.shadowBlur=0;g.shadowOffsetX=0;g.globalCompositeOperation='lighter';g.fillStyle='#f00';L.forEach((x,i)=>g.fillText(x,W/2,yt+i*t*.98));
+ g.fillStyle='#f00';L.forEach((x,i)=>g.fillText(x,W/2,yt+i*t*.98));
  gl.activeTexture(33984);gl.bindTexture(3553,tex);gl.texImage2D(3553,0,6408,6408,5121,o);semer(g,W,H,Math.max(0,Math.floor(yt-t)),Math.min(H,Math.ceil(yt+L.length*t)),tel?1000:1700)}
 /* chaque étoile part du ciel, ou de l'ancien nom, et rejoint une lettre du nouveau */
 function semer(g,W,H,y0,y1,N){const im=g.getImageData(0,y0,W,Math.max(1,y1-y0)).data,l=[],pas=Math.max(2,Math.round(W/420));for(let y=0;y<y1-y0;y+=pas)for(let x=0;x<W;x+=pas)if(im[(y*W+x)*4]>140)l.push(x/W,1-(y+y0)/H);
@@ -60,7 +54,7 @@ function semer(g,W,H,y0,y1,N){const im=g.getImageData(0,y0,W,Math.max(1,y1-y0)).
 const presser=()=>{depart=performance.now()};
 function peindre(t){if(!gl)return;const s=calme?1:t/1000%600,k=calme?9:(t-depart)/1450,W=cv.width,H=cv.height;gl.viewport(0,0,W,H);
  gl.useProgram(pf);gl.disable(3042);gl.bindBuffer(34962,tri);let a=gl.getAttribLocation(pf,'a');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,5126,false,0,0);gl.uniform1i(U.T,0);gl.uniform1i(U.V,1);gl.activeTexture(33985);gl.bindTexture(3553,relief);gl.activeTexture(33984);gl.bindTexture(3553,tex);
- gl.uniform2f(U.R,W,H);gl.uniform2f(U.L,lum.x,lum.y);gl.uniform4f(U.M,...M);gl.uniform1f(U.D,D);gl.uniform1f(U.S,s);gl.uniform1f(U.P,borne((k-.72)/.75));gl.uniform1f(U.B,calme?-.3:mix(-.25,1.5,doux(borne((k-1.05)/1.5))));gl.drawArrays(4,0,3);
+ gl.uniform2f(U.R,W,H);gl.uniform2f(U.L,lum.x,lum.y);gl.uniform4f(U.M,...M);gl.uniform1f(U.D,D);gl.uniform1f(U.S,s);gl.uniform1f(U.P,borne((k-.72)/.75));gl.drawArrays(4,0,3);
  if(nb&&k<9&&!calme){gl.useProgram(pe);gl.enable(3042);gl.blendFunc(1,1);gl.bindBuffer(34962,pts);a=gl.getAttribLocation(pe,'a');const b=gl.getAttribLocation(pe,'b');gl.enableVertexAttribArray(a);gl.enableVertexAttribArray(b);gl.vertexAttribPointer(a,4,5126,false,28,0);gl.vertexAttribPointer(b,3,5126,false,28,16);gl.uniform2f(UP.R,W,H);gl.uniform1f(UP.K,k);gl.uniform1f(UP.D,D);gl.uniform1f(UP.S,s);gl.drawArrays(0,0,nb)}}
 initGL();
 $('.presse').addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();but={x:(e.clientX-r.left)/r.width,y:Math.max(.42,1-(e.clientY-r.top)/r.height)};souris=performance.now()},{passive:true});
@@ -103,7 +97,7 @@ function jouer(p){const n=5,q=borne(p)*(n-1),i=Math.min(n-2,Math.floor(q)),z=q-i
  page.style.transform=`translateY(${-borne((q-.02)/.3)*46}%)`}
 
 /* ---------- défilement ---------- */
-const pli=$('.pli'),tourneC=$('.tourne'),mass=$('.massicot'),bandes=$$('.bande'),prix=$('.prix'),mobile=$('.mobile');
+const pli=$('.pli'),tourneC=$('.tourne'),parole=$('.parole'),encre=[...parole.querySelectorAll('.cinq i,.mot')],mobile=$('.mobile');
 /* le dépliant : la couverture s'ouvre, puis le volet de droite. Le défilement l'ouvre, le doigt décide ensuite */
 let ouv=calme?1:0,main=false,anim=0;const feu=$('.feuillet'),pg=$('.pan.g'),pd=$('.pan.d'),sol=$('.solpli'),geste=$('.geste');
 function plier(o){ouv=o;const g=1-doux(borne(o/.62)),d=1-doux(borne((o-.38)/.62)),s=innerWidth<821?1.42:1.16;feu.style.setProperty('--g',g);feu.style.setProperty('--d',d);feu.style.setProperty('--p',mix(.4,1,Math.sin(o*Math.PI)));feu.style.setProperty('--e',mix(s,1,doux(o)));pg.style.setProperty('--o',Math.sin(g*Math.PI)*.3);pd.style.setProperty('--o',Math.sin(d*Math.PI)*.3);sol.style.setProperty('--s',mix(.42,1,doux(o)));const e=o>.5;if(pli.getAttribute('aria-expanded')!==String(e)){pli.setAttribute('aria-expanded',e);geste.textContent=e?'Replier le dépliant':'Déplier le dépliant'}}
@@ -114,8 +108,7 @@ function peindreTout(){prevu=false;const H=innerHeight,pres=e=>{const r=e.getBou
  if(r=pres(scene))jouer(borne(-r.top/(r.height-H)));
  if(!main&&(r=pres(pli)))plier(borne((H*.72-r.top)/(H*.55)));
  if(r=pres(tourneC))tourneC.style.setProperty('--ry',-14+194*doux(borne((H*.62-r.top)/(H*.5)))+'deg');
- if(r=pres(prix))prix.style.setProperty('--lx',borne((H-r.top)/(H+r.height))*100+'%');
- if(r=pres(mass)){const p=borne((-r.top/(r.height-H)-.12)/.7),c=[[0,-1],[0,1],[-1,0],[1,0]];bandes.forEach((b,i)=>{const t=doux(borne(p*2.6-i*.5)),[x,y]=c[i];b.style.transform=`translate(${x*t*26}vw,${y*t*34+(x?t*60:0)}vh) rotate(${(i%2?1:-1)*t*(x?9:5)}deg)`})}
+ if(r=pres(parole)){const p=borne((H*.86-r.top)/(H*.5));encre.forEach((m,i)=>m.classList.toggle('vu',(i+1)/encre.length<=p))}
  const f=$('.contact form').getBoundingClientRect(),cache=scrollY<H*.9||f.top<H&&f.bottom>0||$('.contact').getBoundingClientRect().top<H*.4;mobile.hidden=cache}
 addEventListener('scroll',suivre,{passive:true});
 if(calme){document.documentElement.classList.remove('js');mobile.hidden=true}
