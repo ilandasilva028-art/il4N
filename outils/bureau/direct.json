@@ -1,9 +1,9 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Mon site, prêt à poster",
-   "etat": "repos",
-   "maj": 1798655712712,
+   "demande": "Brancher le nom de domaine",
+   "etat": "au travail",
+   "maj": 1798656250987,
    "etapes": [
     {
      "n": [
@@ -16,32 +16,13 @@
      "n": [
       "sites"
      ],
-     "t": "Relecture complète",
-     "ok": true
-    },
-    {
-     "n": [
-      "direction"
-     ],
-     "t": "Contrôle",
-     "ok": true
+     "t": "Réglages OVH et Netlify",
+     "ok": false
     }
    ]
   }
  },
  "demandes": {
-  "n-retirer-l-option-votre-nom": {
-   "court": "Retirer l'option votre nom",
-   "texte": "Retirer l'option votre nom",
-   "pour": "sites",
-   "agents": [
-    "direction",
-    "sites"
-   ],
-   "etat": "En cours",
-   "date": "2026-12-30",
-   "avance": 50
-  },
   "n-alléger-le-dossier-du-site": {
    "court": "Alléger le dossier du site",
    "texte": "Alléger le dossier du site",
@@ -174,6 +155,18 @@
    "etat": "Faite",
    "date": "2026-12-30",
    "avance": 100
+  },
+  "n-brancher-le-nom-de-domaine": {
+   "court": "Brancher le nom de domaine",
+   "texte": "Brancher le nom de domaine",
+   "pour": "sites",
+   "agents": [
+    "direction",
+    "sites"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 50
   }
  },
  "jour": {
