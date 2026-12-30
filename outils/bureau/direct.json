@@ -1,30 +1,23 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Commentaires LinkedIn chaque jour",
-   "etat": "au travail",
-   "maj": 1798651900926,
+   "demande": "Site prêt à valider",
+   "etat": "repos",
+   "maj": 1798651946284,
    "etapes": [
     {
      "n": [
-      "direction"
+      "sites"
      ],
-     "t": "Demande reçue",
+     "t": "8 pages terminées",
      "ok": true
     },
     {
      "n": [
       "veille"
      ],
-     "t": "Règles de LinkedIn et posts à commenter",
-     "ok": false
-    },
-    {
-     "n": [
-      "marketing"
-     ],
-     "t": "Rédiger les commentaires",
-     "ok": false
+     "t": "Dossiers fouillés, skills mis à jour",
+     "ok": true
     }
    ]
   }
@@ -66,6 +59,18 @@
    "etat": "En cours",
    "date": "2026-12-30",
    "avance": 33
+  },
+  "n-site-prêt-à-valider": {
+   "court": "Site prêt à valider",
+   "texte": "Site prêt à valider",
+   "pour": "veille",
+   "agents": [
+    "sites",
+    "veille"
+   ],
+   "etat": "Faite",
+   "date": "2026-12-30",
+   "avance": 100
   }
  },
  "jour": {

@@ -32,3 +32,9 @@ Puis se taire. Avant : 1 min sur Google Maps (numéro, horaires, site). Jamais a
 7. Demander une recommandation avec un métier précis (« vous connaissez un fleuriste ou un coiffeur qui vient de s'installer ? ») et un visuel à transférer. Rien offert en échange. Chez nous, 2 clients sur 3 sont venus du bouche-à-oreille.
 
 Noter chaque issue sur « Ma journée ». Remise, litige, facture : toujours demander à Ilan.
+
+## Appris dans les dossiers d'Ilan (30/12/2026)
+- Avant de dessiner : taille exacte, endroit où ce sera vu, distance de lecture, textes obligatoires, et ce qui ne doit PAS y figurer (adresse, téléphone).
+- À une demande qui arrive seule : répondre le jour même avec un prix du site ou « à partir de », 3 questions au plus, une date. Des questions sans prix ont déjà été suivies d'un silence.
+- Pas de deuxième version complète sans un oui écrit sur le prix.
+- Site : demander dès le premier jour le statut, le SIRET et les photos.

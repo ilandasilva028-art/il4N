@@ -32,3 +32,7 @@ Uniquement ceux du site https://il4nstudio.netlify.app relus le jour même (list
 3. Faire, rendre, **regarder le rendu**, corriger la partie la plus faible.
 4. Juge (`.claude/agents/juge.md`) seulement pour une grosse livraison ou si Ilan le demande.
 5. Noter le résultat réel (vues, réponses, oui/non). Sans mesure : « à tester ».
+
+## Appris dans les dossiers d'Ilan (30/12/2026)
+- Client connu : « Coucou », tutoiement. Prospect : « Bonjour », vouvoiement. Ne pas changer en cours de route.
+- En renvoyant une version, dire ce qui a changé, ce qui est gardé, et poser une seule question.

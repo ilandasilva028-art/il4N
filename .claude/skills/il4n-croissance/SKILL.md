@@ -38,3 +38,6 @@ Le pari chiffre les heures d'Ilan et décide pour chaque résultat possible (zé
 
 ## 7. À refuser
 Acheter un outil pour éviter d'appeler · un nouveau métier pendant qu'une vente attend · plus de posts si personne ne contacte · un plan de plus de 5 lignes · un chiffre sans source.
+
+## Appris dans les dossiers d'Ilan (30/12/2026)
+- Un client satisfait qui a donné un mois (« on fait le site en janvier ») passe avant tout nouveau prospect : le noter avec une date de rappel.

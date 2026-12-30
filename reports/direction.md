@@ -2,6 +2,8 @@
 **Mise à jour : 25/12/2026.** Historique : `archives/simplification-2026-12-23/reports/direction-historique.md`.
 **30/12** : routine faite (29 non traité). 0 mail de moi : l'autre outil en a envoyé 10 ce jour, dont des 2es relances. 2 intéressés (brouillons sans adresse). Demande ACRE partie à l'Urssaf le 29.
 
+**30/12 (soir)** : nouveau site fini en local, 8 pages (`site-luxe/`, générateur `outils/site_luxe.py`, aperçu en un fichier `outils/apercu_site.py`), PAS en ligne. À valider par Ilan : conditions de vente, clients particuliers ou non, accords écrits des clients montrés. Reste : léger décalage de page mesuré sur ordinateur (0,10). Plan de liens : `docs/PLAN-LIENS.md`. Fouille des dossiers rangée dans 9 skills, détail privé hors dépôt. LinkedIn : 5 commentaires préparés par jour, collés par Ilan. **Le 01/01 : retirer les offres −20 %, −10 % et 90 € de CLAUDE.md, des skills et des dossiers.**
+
 **30/12 (organisation)** : 10 skills `.claude/skills/il4n-*`, agent veille (13h23 chaque jour), page « Le bureau il4n » (artefact `8bf61006-8014-4d5b-84e7-697f4190ce5e`, privée ; code `outils/bureau/`). À trancher : routine « Le premier » (autre niche), voix des vidéos il4n, TikTok à relier à Buffer.
 
 **30/12 (après-midi)** : livrés à Ilan, rien publié ni envoyé : maquette pizzeria et brief du rendez-vous de 17h, vidéo head spa 23 s (une durée à confirmer avec la cliente), maquette onglerie version 2 (52 contrôles sur 52). Skills des bulles renforcés. À suivre : résultat du 17h, bureau complet, réseaux, puis phase de test notée des agents.

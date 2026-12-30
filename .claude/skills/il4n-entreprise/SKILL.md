@@ -44,7 +44,7 @@ Unique, illustré, détaillé, aux couleurs du client, peu de texte, une grande 
 ## Ce que je veux pour mon entreprise
 Des clients et du chiffre d'affaires avec le moins de dépenses. Des agents qui font tourner le reste : vidéos qui vendent, mails, liste d'appels ; moi j'appelle et je valide. Repères : 300 € par mois (plan d'affaires).
 
-## Preuves que j'ai le droit de citer
+## Preuves à citer (accord écrit des clients pas encore retrouvé : à obtenir)
 Dépliant LUZO Head Spa et son avis Google (« très réactif, impliqué, il écoute et conseille ») · carte de l'association Les Souffre-Douleurs de l'École 63 · flyer d'événement (sans montrer la marque ni les coordonnées). Tout autre exemple = « commerce imaginaire ».
 
 ## À compléter par moi (à demander, une question à la fois)

@@ -60,3 +60,6 @@ Tester à 360×640 et 390×664 (barres du navigateur), pas seulement 390×844. L
 - Photos : banque gratuite, une planche-contact regardée une fois, WebP, crédit dans les mentions. Écarter toute main ou visage d'enfant.
 - Écrire la page entière d'un coup, une planche ordinateur + une planche téléphone, corriger en un seul passage, tester en un seul script.
 - Livrer : lien privé, un fichier unique sans internet, la liste de ce qui manque.
+
+## Appris dans les dossiers d'Ilan (30/12/2026)
+- Avant une maquette, chercher ce qui existe déjà pour ce client : mails, site d'essai, photos reçues.

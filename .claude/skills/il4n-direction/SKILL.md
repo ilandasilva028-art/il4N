@@ -26,3 +26,6 @@ La demande passe « En cours » dans le bureau **avant** le travail, « Faite »
 
 ## Noter les bulles (sur 10, preuve à l'appui)
 Résultat vu par Ilan ou le client 4 · unique et à son image 2 · contrôles passés 2 · consommation raisonnable 1 · erreur notée et corrigée 1. Une note sans preuve s'écrit « pas mesuré ». Sous 7 : une seule chose à changer dans son skill, et on remesure.
+
+## Appris dans les dossiers d'Ilan (30/12/2026)
+- Recopier l'adresse mail depuis le message du client. Après l'envoi, vérifier qu'aucun message « adresse introuvable » n'est revenu.

@@ -35,3 +35,7 @@ Refaire si : dégradé violet-bleu, emoji à la place d'un dessin, tout centré 
 ## Six constructions à tour de rôle (jamais deux fois la même d'affilée)
 L'objet géant qui sort du cadre · le village vu d'en haut plein de scènes · le flyer qui EST l'objet (étiquette, ticket, ardoise, enveloppe) · la coupe (on voit dedans) · la lettre qui devient produit · le recto question, verso réponse.
 Noter la construction utilisée dans `agents/memoire/visuel.md`.
+
+## Appris dans les dossiers d'Ilan (30/12/2026)
+- Livrer trois choses : PDF imprimeur (fond perdu 3 mm), aperçu image, fiche de commande pas à pas (papier, pli, quantité, épreuve à valider).
+- Affiche 40×60 lue debout : viser 21 pt au moins ; couper le texte avant de réduire la lettre. Deux versions au plus : complète et légère.

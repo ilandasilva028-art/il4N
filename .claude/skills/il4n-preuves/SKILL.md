@@ -17,7 +17,7 @@ Nos chiffres passent avant tout conseil trouvé sur internet. Relevé du 30/12/2
 | Canal | Mesuré | Résultat |
 |---|---|---|
 | Appel | 12 résultats notés, 28 et 29/12 | **2 intéressés, 2 à rappeler**, 2 refus, 5 sans réponse, 1 a déjà un site |
-| Mail froid | environ 200 envois début décembre | 0 réponse positive ; 1 seule depuis |
+| Mail froid | envois en masse depuis fin octobre, surtout hors Vaucluse (total non compté) | 0 réponse positive ; 1 seule depuis |
 | Message Instagram | rien d'envoyé | pas mesuré |
 **Leçon** : décrocher le téléphone vaut bien plus que le mail. Un appel « intéressé » reçoit sa maquette avant tout nouveau prospect. L'un des deux a donné un rendez-vous en moins de 48 h, préparé avec une maquette à son nom.
 **Ce qui a abîmé les mails** : villes lointaines, « je reviens vers vous » envoyé 2 ou 3 fois à la même personne, doublons à la même minute, texte trop long. Donc : local, un constat vrai, une seule relance, jamais « dernier message, promis ».
@@ -42,3 +42,8 @@ Nos chiffres passent avant tout conseil trouvé sur internet. Relevé du 30/12/2
 
 ## Tenir cette page
 Chaque vendredi, la direction met les nombres à jour (Buffer, « Ma journée », finances) et ajoute une ligne : gardé, jeté, à tester. Une affirmation sans nombre n'entre pas ici.
+
+## Appris dans les dossiers d'Ilan (30/12/2026)
+- Le seul oui par mail venait d'un manque simple, vrai, dit en deux phrases. Les mails qui pointent une faute ont surtout reçu des « stop », et une fois le constat était faux.
+- Première raison de refus : « j'ai déjà » (site, supports, identité). Vérifier avant d'écrire.
+- Délais réels : 2 à 3 jours pour un flyer ou un dépliant ; une affiche en 1 jour, mais 14 reprises faute d'avoir fixé la taille des textes.

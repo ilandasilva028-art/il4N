@@ -46,7 +46,7 @@ Resto, snack, boulangerie : menu ou flyer · coiffure, beauté : carte fidélit�
 1. **Passage** avec UN visuel à son nom (le plus fort, déjà écrit dans nos consignes).
 2. **Appel** (skill vente).
 3. **DM Instagram** (ci-dessous).
-4. **Mail** (environ 200 mails froids début décembre : 0 réponse positive).
+4. **Mail** (mails en masse depuis fin octobre, surtout hors Vaucluse : presque aucune réponse positive).
 
 ## 5. DM Instagram : préparé par l'agent, envoyé à la main par Ilan
 Aucun outil connecté n'envoie de DM, et les envois automatiques à froid risquent le blocage du compte. Ne jamais prétendre qu'un DM est parti.
@@ -77,3 +77,7 @@ Noms, téléphones, adresses, comptes : **seulement** sur les pages privées. Ja
 
 ## Sources
 Structure DM : https://swello.com/fr/blog/instagram-prospection/ (à tester chez nous) · mails et CNIL : https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique · aucune donnée fiable trouvée sur le taux de réponse des DM aux commerces.
+
+## Appris dans les dossiers d'Ilan (30/12/2026)
+- Jamais « je viens de finir un projet pour une cliente », « j'ai de la place cette semaine » ou « près de chez vous » si ce n'est pas vrai ce jour-là.
+- Une seule offre par mail.
