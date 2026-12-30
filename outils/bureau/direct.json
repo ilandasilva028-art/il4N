@@ -2,8 +2,8 @@
  "direct": {
   "maintenant": {
    "demande": "Des bulles pour tout, en direct",
-   "etat": "au travail",
-   "maj": 1798661172051,
+   "etat": "repos",
+   "maj": 1798661331686,
    "etapes": [
     {
      "n": [
@@ -19,7 +19,15 @@
       "o-code"
      ],
      "t": "Dessin des bulles et essais",
-     "ok": false
+     "ok": true
+    },
+    {
+     "n": [
+      "direction",
+      "o-github"
+     ],
+     "t": "Rangement et mise à jour",
+     "ok": true
     }
    ]
   }
@@ -163,9 +171,9 @@
    "agents": [
     "direction"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 50
+   "avance": 100
   }
  },
  "jour": {
