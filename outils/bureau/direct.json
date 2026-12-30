@@ -1,9 +1,9 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Brancher le nom de domaine",
-   "etat": "repos",
-   "maj": 1798656284794,
+   "demande": "Site en ligne en .fr",
+   "etat": "au travail",
+   "maj": 1798656987673,
    "etapes": [
     {
      "n": [
@@ -16,25 +16,20 @@
      "n": [
       "sites"
      ],
-     "t": "Réglages OVH et Netlify",
-     "ok": true
+     "t": "Adresse .fr et mise en ligne",
+     "ok": false
+    },
+    {
+     "n": [
+      "juge"
+     ],
+     "t": "Contrôle en ligne",
+     "ok": false
     }
    ]
   }
  },
  "demandes": {
-  "n-alléger-le-dossier-du-site": {
-   "court": "Alléger le dossier du site",
-   "texte": "Alléger le dossier du site",
-   "pour": "sites",
-   "agents": [
-    "direction",
-    "sites"
-   ],
-   "etat": "En cours",
-   "date": "2026-12-30",
-   "avance": 50
-  },
   "n-rendre-l-aperçu-du-site-facile-à-ouvrir": {
    "court": "Rendre l'aperçu du site facile à ouvrir",
    "texte": "Rendre l'aperçu du site facile à ouvrir",
@@ -167,6 +162,19 @@
    "etat": "Faite",
    "date": "2026-12-30",
    "avance": 100
+  },
+  "n-site-en-ligne-en-fr": {
+   "court": "Site en ligne en .fr",
+   "texte": "Site en ligne en .fr",
+   "pour": "juge",
+   "agents": [
+    "direction",
+    "juge",
+    "sites"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 33
   }
  },
  "jour": {
