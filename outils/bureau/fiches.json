@@ -424,5 +424,38 @@
    "Nos taux, jamais ceux du web",
    "Moins de 20 contacts : trop peu pour conclure"
   ]
+ },
+ "o-github": {
+  "sert": "Le coffre où sont rangés tous les fichiers du studio, avec chaque version. Si quelque chose casse, on revient en arrière.",
+  "regles": [
+   "Il est public : jamais de nom de client, de téléphone ni de facture dedans"
+  ]
+ },
+ "o-drive": {
+  "sert": "Tes dossiers Google Drive. Les agents y cherchent tes anciens documents et y rangent des copies.",
+  "regles": [
+   "Rien n'est supprimé sans ton oui"
+  ]
+ },
+ "o-obsidian": {
+  "sert": "Tes notes : le journal, les techniques et les bilans. Claude tient une copie à jour dans les fichiers du studio.",
+  "regles": [
+   "Ton ordinateur n'est pas relié : c'est une copie, pas ton Obsidian directement"
+  ]
+ },
+ "o-mobbin": {
+  "sert": "Une bibliothèque de vrais sites et de vraies applis. L'agent sites y regarde comment les autres présentent un prix ou un avis.",
+  "regles": [
+   "On s'inspire de la méthode, on ne copie jamais"
+  ]
+ },
+ "o-context7": {
+  "sert": "Les modes d'emploi à jour des outils de création de sites, pour ne pas coder avec de vieilles infos."
+ },
+ "o-orshot": {
+  "sert": "Une banque de photos et de fonds pour les visuels.",
+  "regles": [
+   "Une photo d'exemple n'est jamais présentée comme une vraie photo du client"
+  ]
  }
 }
