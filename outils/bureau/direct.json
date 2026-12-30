@@ -217,5 +217,55 @@
    "fait": "Une technique nouvelle, posts vérifiés.",
    "dernier": "voir le journal"
   }
+ },
+ "scores": {
+  "flyer": {
+   "projet": "Flyer",
+   "note": 8,
+   "agent": "visuel",
+   "maj": 1798664631000,
+   "defaut": ""
+  },
+  "site": {
+   "projet": "Site",
+   "note": 7.5,
+   "agent": "sites",
+   "maj": 1798664631000,
+   "defaut": "la scène forte s'arrête après l'accueil"
+  },
+  "reseaux": {
+   "projet": "Réseaux",
+   "note": 7,
+   "agent": "marketing",
+   "maj": 1798664631000,
+   "defaut": "essai rendu sans voix ni vidéo"
+  },
+  "prospection": {
+   "projet": "Prospection",
+   "note": 6.5,
+   "agent": "prospection",
+   "maj": 1798664631000,
+   "defaut": "mail trop général : une phrase propre au commerce manquait"
+  }
+ },
+ "echeances": {
+  "video-31": {
+   "jour": "2026-12-31",
+   "heure": "06:53",
+   "texte": "Vidéo du 31",
+   "agent": "video"
+  },
+  "offres": {
+   "jour": "2026-12-31",
+   "heure": "23:59",
+   "texte": "Fin des offres −20 % et −10 %",
+   "agent": "sites"
+  },
+  "reprise": {
+   "jour": "2027-01-04",
+   "heure": "07:41",
+   "texte": "Reprise des mails et des appels",
+   "agent": "prospection"
+  }
  }
 }
