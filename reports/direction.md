@@ -4,6 +4,8 @@
 
 **30/12 (organisation)** : 10 skills `.claude/skills/il4n-*`, agent veille (13h23 chaque jour), page « Le bureau il4n » (artefact `8bf61006-8014-4d5b-84e7-697f4190ce5e`, privée ; code `outils/bureau/`). À trancher : routine « Le premier » (autre niche), voix des vidéos il4n, TikTok à relier à Buffer.
 
+**30/12 (après-midi)** : livrés à Ilan, rien publié ni envoyé : maquette pizzeria et brief du rendez-vous de 17h, vidéo head spa 23 s (une durée à confirmer avec la cliente), maquette onglerie version 2 (52 contrôles sur 52). Skills des bulles renforcés. À suivre : résultat du 17h, bureau complet, réseaux, puis phase de test notée des agents.
+
 ## Qui fait quoi (un seul responsable par sujet)
 | Sujet | Où | Fichier |
 |---|---|---|

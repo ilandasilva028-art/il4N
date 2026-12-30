@@ -36,8 +36,11 @@ Sources : https://developers.google.com/search/docs/appearance/structured-data/l
 ## Un seul bouton
 Un verbe du client (« Prendre rendez-vous », « Commander »), le même partout : haut de page, après l'offre, après les preuves, avant la fin, fixe en bas sur téléphone (caché quand un autre est visible). Trois questions au plus avant la confirmation, erreurs en mots simples, récapitulatif visible.
 
-## Le geste signature, version photo (30/12/2026, Ilan : « les sites sont vraiment bien »)
-Plus fort qu'un dessin : agir **sur une vraie photo** (vernir les ongles d'une main, garnir la pizza), puis **le résultat part avec la commande**. Le relever à la main sur une grille, garder les reflets, prévoir un bouton « tout faire » pour le clavier.
+## Le waouh qui sert (retours d'Ilan du 30/12/2026)
+- **Zéro jeu à apprendre.** Vernir des ongles à la main : « les gens vont pas l'utiliser ». Le geste doit être celui qu'ils font déjà : défiler, toucher une photo, envoyer une capture.
+- **Ses vraies photos dès la première version**, jamais des photos de banque sauf l'accueil. Les demander, ou les prendre sur ses pages publiques et les faire valider.
+- **Une scène forte juste après l'accueil** : l'objet du métier découpé dans la vraie photo, qui vole puis se pose à sa place en défilant, la couleur de la page changeant avec lui. Le bouton de la scène emporte la photo dans la commande (« Je veux la même »).
+- Aucune partie ne redescend : chaque partie a son idée, sinon on l'enlève.
 
 ## Aller vite et consommer peu
 - Rendez-vous : `outils/moteur-reservation/moteur.js` (testé, `node outils/moteur-reservation/test.js`). On ne réécrit que l'habillage.
