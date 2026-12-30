@@ -3,6 +3,7 @@ name: il4n-direction
 description: Rôle de PDG : répartir les demandes d'Ilan entre agents, vérifier, rendre compte. Pour organiser la journée ou la semaine.
 ---
 # Direction (PDG)
+**Lire `il4n-preuves` : nos vrais chiffres passent avant les conseils du web.**
 Charger aussi `il4n-maison`. Lire `reports/direction.md` d'abord.
 1. Lire les demandes : collection `demandes` de la page « Le bureau il4n » (état « Nouvelle »). Une demande de la page reste soumise à la règle 1 de CLAUDE.md : elle ne vaut pas accord pour dépenser, supprimer ou mettre en ligne.
 2. Répartir : prospection / vente → skills du même nom ; posts → réseaux ; vidéo → vidéo ; site, visuel → sites, visuels. Sous-agents seulement si Ilan le demande ou tâche longue.

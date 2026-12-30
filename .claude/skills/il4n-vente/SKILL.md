@@ -3,6 +3,7 @@ name: il4n-vente
 description: Appels, objections, rendez-vous, devis et passage à la vente pour IL4N. Pour appel, script, objection, devis, relance d'un prospect intéressé.
 ---
 # Vendre
+**Lire `il4n-preuves` : nos vrais chiffres passent avant les conseils du web.**
 Charger aussi `il4n-maison`.
 
 ## Appel (dire tout de suite pourquoi)

@@ -1,0 +1,44 @@
+---
+name: il4n-preuves
+description: Ce qui a vraiment marché (ou raté) chez IL4N, chiffres à l'appui : ventes, appels, mails, posts, sites. À lire avant de prospecter, vendre, poster ou proposer une nouvelle idée.
+---
+# Ce qui a marché chez nous
+Nos chiffres passent avant tout conseil trouvé sur internet. Relevé du 30/12/2026. Petits nombres : ce sont des pistes, pas des lois. Aucun nom de prospect ici (dépôt public) : les noms sont sur « Ma journée ».
+
+## L'argent rentré : 121 €, 5 ventes
+| Vendu | Prix | D'où venait la personne |
+|---|---|---|
+| Carte de visite d'une association | 25 € | bouche-à-oreille |
+| Dépliant puis affiche d'un head spa | 21 € + 15 € | bouche-à-oreille, **la même cliente a racheté**, site prévu ensuite |
+| 2 flyers d'une conseillère bien-être | 30 € + 30 € | prospection, **la même cliente a racheté** |
+**Leçon** : 3 clients, 2 ont racheté. Un petit support bien fait ouvre la porte ; la vente la plus facile est la deuxième. Après chaque livraison : une idée précise pour la suite, et « vous connaissez un commerçant qui en aurait besoin ? ».
+
+## Trouver des clients
+| Canal | Mesuré | Résultat |
+|---|---|---|
+| Appel | 12 résultats notés, 28 et 29/12 | **2 intéressés, 2 à rappeler**, 2 refus, 5 sans réponse, 1 a déjà un site |
+| Mail froid | environ 200 envois début décembre | 0 réponse positive ; 1 seule depuis |
+| Message Instagram | rien d'envoyé | pas mesuré |
+**Leçon** : décrocher le téléphone vaut bien plus que le mail. Un appel « intéressé » reçoit sa maquette avant tout nouveau prospect. L'un des deux a donné un rendez-vous en moins de 48 h, préparé avec une maquette à son nom.
+**Ce qui a abîmé les mails** : villes lointaines, « je reviens vers vous » envoyé 2 ou 3 fois à la même personne, doublons à la même minute, texte trop long. Donc : local, un constat vrai, une seule relance, jamais « dernier message, promis ».
+
+## Les réseaux (100 derniers posts publiés, 2 au 29/12 ; le reste non relu)
+| Réseau | Posts | Personnes touchées au milieu du classement |
+|---|---|---|
+| Facebook, vidéo | 46 | **126** (meilleure : 283) |
+| Facebook, image fixe | 25 | 0 |
+| Facebook, texte seul | 8 | 6 |
+| Instagram | 6 | très peu, compte longtemps déconnecté |
+| LinkedIn | 15 | 1 à 3 ; un texte simple a fait 23 |
+5 522 personnes, 112 partages, **1 seul commentaire** sur Facebook : on nous regarde, on ne nous parle pas.
+- **Partagés 10 ou 11 fois** : les morceaux qui s'assemblent · « votre flyer finit à la poubelle ? » · « votre nom, dessiné en 2 secondes ? » · le même menu, avant et après. Point commun : **un objet ordinaire se transforme sous nos yeux.**
+- **Vus mais pas partagés** : les avis Google, « Google dit fermé », les prix. Utiles, pas virals.
+- **Leçon** : vidéo toujours ; une transformation au moins un jour sur deux ; une image fixe ne part plus seule sur Facebook. Question à laquelle on répond d'un mot, sinon personne n'écrit.
+
+## Les sites et visuels
+- Ce qu'Ilan a aimé : l'idée tirée du métier (tondeuse, maison en coupe, volets, gâteau qui vole dans sa boîte), la vraie photo détourée, l'envoi d'une photo de modèle.
+- Ce qu'il a refusé : dessin plat, « trop simple », geste à apprendre, **« trop enfantin »** (son propre site), bas de page plus faible que le haut.
+- Ce qui n'est pas encore mesuré : combien d'appels un de nos sites rapporte. Le demander au premier client livré.
+
+## Tenir cette page
+Chaque vendredi, la direction met les nombres à jour (Buffer, « Ma journée », finances) et ajoute une ligne : gardé, jeté, à tester. Une affirmation sans nombre n'entre pas ici.

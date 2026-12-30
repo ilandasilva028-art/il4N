@@ -13,6 +13,8 @@ Tiré de ses vrais retours, décembre 2026. En cas de doute, ce fichier passe av
 | « réduit la taille du site » | Viser 2 Mo au plus, images comprises. |
 | « mettre en avant les nouveautés… montrant ce qui est compris simplement » | Dire clairement ce que le client reçoit. |
 | « Plus de détail et des vrai pizza si possible » (25/12, flyer Chez Coco) | La vraie photo du produit en vedette, détourée ; le décor dessiné autour, avec des petites scènes à découvrir (le chat, le livreur, les cyclistes). |
+| « il fait trop enfantin… quelque chose de plus luxueux… toujours avec des animations, montrer qu'on peut faire plein de choses » (30/12, son propre site) | Matière, vide, lenteur, peu de couleurs, une prouesse par partie. Fini les contours noirs, les aplats vifs et les dessins rigolos. |
+| « beaucoup trop simple… rien qui fait waouh » (30/12, onglerie) | Une scène forte juste après l'accueil, avec les vraies photos. |
 
 ## Le test avant de montrer
 1. **Cache le nom** : devine-t-on encore le métier ET que c'est ce commerce-là ? Sinon, recommencer l'idée.

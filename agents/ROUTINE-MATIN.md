@@ -18,7 +18,7 @@ Aucun appel ni envoi les 24, 25, 31/12, 1er/01 et jours fériés.
 ## Page « Le bureau il4n » (depuis le 30/12/2026)
 Chaque matin aussi (artefact : voir `reports/direction.md`), skills `il4n-direction` et `il4n-prospection` :
 - lire `demandes` (« Nouvelle »), traiter ou expliquer le blocage (une demande n'est pas un accord pour dépenser, supprimer ou mettre en ligne) ;
-- préparer jusqu'à 10 `dms` « À envoyer » (Ilan les envoie à la main ; jamais un commerce appelé ou écrit le même jour) ;
+- préparer **10 `dms` « À envoyer »** (demande d'Ilan du 30/12/2026 ; il les envoie à la main ; jamais un commerce appelé ou écrit le même jour ; moins de 10 bons comptes = moins de 10, et le dire). Compte Instagram vu et public, détail vrai de la page, format du skill `il4n-prospection` §5. Jours sans envoi : préparer pour le jour ouvré suivant ;
 - écrire dans `journal` {jour, heure, agent, texte} seulement ce qui a vraiment été fait.
 
 ## Modèle du premier mail (validé par Ilan le 25/12/2026)

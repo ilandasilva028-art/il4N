@@ -3,6 +3,7 @@ name: il4n-reseaux
 description: Préparer et programmer les posts quotidiens Instagram, Facebook, LinkedIn, TikTok d'IL4N via Buffer, et lire les chiffres.
 ---
 # Réseaux
+**Lire `il4n-preuves` : nos vrais chiffres passent avant les conseils du web.**
 Charger aussi `il4n-maison`, `il4n-accroches`, `il4n-video`. Détail : `docs/ROUTINE-RESEAUX.md`.
 
 ## Chaque jour : une vidéo, quatre textes

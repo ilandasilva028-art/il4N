@@ -3,16 +3,18 @@ name: il4n-accroches
 description: Hooks, accroches, titres, légendes et scripts qui font vendre chez les commerçants. Pour hook, accroche, script de reel, légende, CTA.
 ---
 # Accroches qui vendent
+**Lire `il4n-preuves` : nos vrais chiffres passent avant les conseils du web.**
 Charger aussi `il4n-maison`.
 
-## La règle (tirée de NOS chiffres Facebook, 21 au 27/12, petit échantillon)
+## La règle (tirée de NOS chiffres Facebook, 2 au 29/12, petit échantillon)
 Ce qui marche : **un objet qu'on voit se transformer** et un problème de commerçant dit cash.
 | Accroche | Personnes touchées |
 |---|---|
-| Votre flyer finit à la poubelle ? | 277 (11 partages) |
-| Au début, ce sont juste des morceaux | 263 (10) |
-| Google dit « Fermé » | 248 |
-| Votre nom, dessiné en 2 secondes ? | 219 (10) |
+| Votre flyer finit à la poubelle ? | 281 (11 partages) |
+| Au début, ce sont juste des morceaux | 283 (10) |
+| Google dit « Fermé » | 249 (0) |
+| Votre nom, dessiné en 2 secondes ? | 227 (10) |
+| Même menu, mêmes plats, pas le même effet | 205 (11) |
 Faible : restaurant épisode 1 (77), carte faite sur Word (40), images fixes (3 à 26).
 
 ## 6 moules (7 mots au plus, lisibles sans le son)

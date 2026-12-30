@@ -33,6 +33,14 @@ Exemple à ouvrir avant de coder : le site de la table ci-dessus le plus proche 
 6. Ne jamais promettre une place sur Google. Une ville = une page seulement s'il y a quelque chose de vrai à dire dessus.
 Sources : https://developers.google.com/search/docs/appearance/structured-data/local-business · enquête d'experts, pas une preuve : https://whitespark.ca/local-search-ranking-factors
 
+## Haut de gamme (demande d'Ilan du 30/12/2026 : « plus luxueux », « toujours avec des animations », son site actuel est « trop enfantin »)
+- **Le luxe, c'est la matière et le vide** : papier, encre, métal, tissu, lumière rasante ; une seule chose par écran ; de grandes marges décidées, jamais du vide oublié.
+- **Peu de couleurs, une rare** : elle sert à l'action et à un détail, jamais au décor. Ni noir et or, ni crème et serif par réflexe.
+- **Lettre** : un caractère à fort contraste très grand, un texte courant sobre ; chiffres alignés, vraies apostrophes, aucune majuscule criarde.
+- **Mouvement lent et précis** : une chose bouge à la fois, longue fin de course (0,8 à 1,4 s), rien qui rebondit, pas de confettis, pas de personnage rigolo. L'effet montre un savoir-faire (gaufrage, dorure, pliage, coupe).
+- **Enfantin = à enlever** : contour noir épais, aplats vifs, étiquettes de prix en étoile, dessins de dessin animé, tout qui bouge ensemble.
+- Le prix reste visible et simple : haut de gamme ne veut pas dire flou.
+
 ## Un seul bouton
 Un verbe du client (« Prendre rendez-vous », « Commander »), le même partout : haut de page, après l'offre, après les preuves, avant la fin, fixe en bas sur téléphone (caché quand un autre est visible). Trois questions au plus avant la confirmation, erreurs en mots simples, récapitulatif visible.
 

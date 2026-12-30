@@ -3,6 +3,7 @@ name: il4n-prospection
 description: Trouver de nouveaux commerces du Vaucluse, préparer mails et DM Instagram, suivre les relances. Pour prospects, DM, mail, relance, liste du jour.
 ---
 # Prospection il4n
+**Lire `il4n-preuves` : nos vrais chiffres passent avant les conseils du web.**
 Charger aussi `il4n-maison`. Script téléphone : skill `il4n-vente`.
 
 ## 0. Le bon client d'abord (avant de chercher un nom)
@@ -49,6 +50,12 @@ Aucun outil connecté n'envoie de DM, et les envois automatiques à froid risque
 - S'il répond oui : préparer le visuel à son nom, puis le prix du site.
 - Jamais deux fois le même texte mot pour mot. 10 par jour au plus (repère maison, pas une règle Instagram).
 - Fiche : collection `dms` de la page « Le bureau il4n » {jour, nom, ville, compte, constat, message, etat : « À envoyer » / « Envoyé » / « Répondu » / « Stop »}.
+
+### Groupes Facebook : préparé par l'agent, publié à la main par Ilan
+Aucun outil connecté ne publie dans un groupe. Un message par jour au plus, jamais le même texte dans deux groupes, règles du groupe lues d'abord (beaucoup refusent la pub ou la limitent à un jour).
+- Une chose utile ou un avant/après, 4 lignes au plus, signé Ilan de Sarrians, une question facile. Pas de lien, pas de prix.
+- Une fois sur trois au plus on parle de ce qu'on vend. Le reste : conseil, coup de main, question aux commerçants.
+- Fiche : collection `posts` du bureau, reseau « Groupe Facebook », etat « À poster à la main ».
 
 ## 6. Mail
 Modèle validé : `agents/ROUTINE-MATIN.md` (ne pas changer le sens). Objet `{Nom} : une idée pour vous`. Source de l'adresse + « répondez stop » obligatoires. Adresse jamais devinée.

@@ -24,3 +24,12 @@ La direction s'en sert le lundi pour prospection, visuels et réseaux. Un essai 
 
 ## Note de confiance obligatoire
 **Officiel** (la plateforme, Google, la CNIL, l'Insee) · **Mesuré chez nous** · **Étude d'un vendeur** · **Avis de blog**. Les deux derniers ne changent jamais un skill sans essai.
+
+## Entraînement des agents (chaque jour, demande d'Ilan du 30/12/2026 : « meilleurs de jour en jour »)
+Un seul agent par jour, sinon rien n'est appris : lundi prospection · mardi vente · mercredi accroches et réseaux · jeudi vidéo et voix · vendredi visuels · samedi sites · dimanche direction.
+1. Lire sa mémoire (`agents/memoire/`), `agents/EPREUVES.md`, `il4n-preuves` et le dernier retour d'Ilan.
+2. Un exercice court sur un commerce **imaginaire** ou sur un vrai travail raté : une accroche, une réponse à une objection, un haut de page, un flyer. 20 minutes de travail au plus, rien d'envoyé.
+3. Comparer avec la version d'avant : garder la meilleure et dire pourquoi, preuve vue. Pas mieux = on le dit.
+4. Une ligne datée dans la mémoire de l'agent, puis **une seule règle** changée dans son skill si l'essai est meilleur. Une règle remplacée est effacée : un skill ne grossit pas sans fin (120 lignes au plus).
+5. Journal du bureau : agent, exercice, gardé ou jeté.
+Se noter soi-même ne prouve rien : ce qui compte, c'est les réponses, les partages, les ventes et les mots d'Ilan.

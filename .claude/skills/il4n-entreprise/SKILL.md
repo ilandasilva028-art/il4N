@@ -3,6 +3,7 @@ name: il4n-entreprise
 description: Tout le contexte d'il4n Studio, raconté par Ilan à la première personne (qui, quoi, à qui, pourquoi, comment, prix). À charger pour parler au nom de l'entreprise, écrire une offre, un texte, un script, ou comprendre une demande.
 ---
 # Mon entreprise, comme je l'explique
+**Lire `il4n-preuves` : nos vrais chiffres passent avant les conseils du web.**
 Tiré des mots de mon site et de mes consignes (30/12/2026). Ce qui est « à compléter » n'est pas à inventer.
 
 ## Qui je suis
