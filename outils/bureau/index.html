@@ -1,124 +1,134 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Le bureau il4n</title>
-<meta name="claude:search" content="Bureau illustré des agents d'il4n Studio. On y voit la direction distribuer les demandes, les posts et les messages à envoyer, et la fiche de chaque agent avec ses skills et ses outils.">
+<meta name="claude:search" content="Graphe des agents, skills et outils d'il4n Studio, à la manière d'Obsidian. On envoie une demande et on la voit suivre les liens du PDG vers l'agent, ses skills et ses outils.">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--mur:#e8eef7;--sol:#cbd8ea;--carte:#fff;--encre:#15203a;--doux:#5a6784;--bleu:#2f5bea;--jaune:#ffc53d;--rouge:#e5533c;--vert:#178a5a;--trait:#15203a22;--titre:'Bricolage Grotesque',system-ui,sans-serif;--texte:'Atkinson Hyperlegible',system-ui,sans-serif}
-/* bureau vu de face : le PDG en haut, les postes en grille, puis les listes et les fiches */
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--mur:#101728;--sol:#1b2540;--carte:#18213a;--encre:#eef2fb;--doux:#a3aecb;--trait:#eef2fb22;color-scheme:dark}}
-:root[data-theme="dark"]{--mur:#101728;--sol:#1b2540;--carte:#18213a;--encre:#eef2fb;--doux:#a3aecb;--trait:#eef2fb22;color-scheme:dark}
-*{box-sizing:border-box}body{margin:0;background:var(--mur);color:var(--encre);font:16px/1.5 var(--texte)}
-main{max-width:1080px;margin:auto;padding:24px 16px 64px}
-h1{font:800 clamp(2rem,6vw,3.2rem)/1 var(--titre);margin:0}h2{font:800 1.5rem var(--titre);margin:44px 0 12px}h3{font:600 1.1rem var(--titre);margin:0}
-p{margin:6px 0}.doux{color:var(--doux);font-size:.92rem}
-button,input,select,textarea{font:inherit;color:inherit}
-button{border:2px solid var(--encre);background:var(--jaune);color:#15203a;border-radius:999px;padding:6px 16px;font-weight:700;cursor:pointer}
-button.sec{background:var(--carte);color:var(--encre)}:focus-visible{outline:3px solid var(--bleu);outline-offset:2px}
-#salle{position:relative;margin-top:16px;background:linear-gradient(var(--mur) 0 28%,var(--sol) 28%);border:2px solid var(--trait);border-radius:20px;padding:14px}
-.postes{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
-.poste{background:none;border:0;border-radius:14px;padding:4px;text-align:center;color:var(--encre);font-weight:400}
-.poste svg{width:100%;max-width:150px;height:auto}.poste b{display:block;font-family:var(--titre)}
-.etat{display:inline-block;font-size:.75rem;border-radius:99px;padding:0 9px;background:var(--carte);color:var(--doux)}
-.poste.actif .etat{background:var(--vert);color:#fff}
-.poste.actif .bras{animation:tape .25s infinite alternate}.poste.actif .ecran{animation:lueur .9s infinite alternate}
-.poste .tete{animation:souffle 3.2s ease-in-out infinite alternate}
-@keyframes tape{to{transform:translateY(-4px)}}@keyframes lueur{to{opacity:.55}}@keyframes souffle{to{transform:translateY(2px)}}
-#pdg{display:block;margin:0 auto 6px;max-width:210px}
-#lettre{position:absolute;left:0;top:0;width:44px;pointer-events:none;opacity:0;transition:transform .9s cubic-bezier(.4,.1,.2,1),opacity .2s}
-#bulle{min-height:3.2em;background:var(--carte);border:2px solid var(--encre);border-radius:14px;padding:8px 14px;margin:8px auto;max-width:640px;text-align:center}
-.barre{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center}
-.liste{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
-.carte{background:var(--carte);border:1px solid var(--trait);border-radius:14px;padding:14px;min-width:0;overflow-wrap:anywhere}
-.tag{font-size:.75rem;font-weight:700;border:1px solid var(--trait);border-radius:99px;padding:0 8px}
-form{display:flex;flex-wrap:wrap;gap:8px}input,select{background:var(--carte);border:2px solid var(--trait);border-radius:10px;padding:8px 10px}#texte{flex:1 1 240px}
-dl{margin:8px 0 0}dt{font-weight:700;font-size:.8rem;color:var(--bleu);margin-top:8px}dd{margin:0;font-size:.92rem}
-.table{overflow-x:auto}table{border-collapse:collapse;min-width:560px;width:100%;font-size:.92rem}td,th{border-bottom:1px solid var(--trait);padding:8px;text-align:left;vertical-align:top}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-</style></head><body><main>
-<h1>Le bureau il4n</h1>
-<p class="doux">Tu regardes le <b>rejeu du journal</b> : seulement ce que les agents ont vraiment fait. Ce n'est pas du direct.</p>
-<section id="salle" aria-label="Les agents au travail">
-  <button class="poste" id="pdg" data-a="direction"></button>
-  <div id="bulle" role="status">La direction va distribuer le travail.</div>
-  <div class="barre"><button id="rejouer">Revoir la journée</button><select id="jour" aria-label="Jour affiché"></select></div>
-  <div class="postes" id="postes"></div>
-  <svg id="lettre" viewBox="0 0 44 32" aria-hidden="true"><rect x="2" y="2" width="40" height="28" rx="4" fill="#fff" stroke="#15203a" stroke-width="3"/><path d="M3 4l19 15L41 4" fill="none" stroke="#e5533c" stroke-width="3"/></svg>
-</section>
-
-<h2>Demander quelque chose au PDG</h2>
-<form id="f"><select id="pour" aria-label="Pour quel agent"></select><input id="texte" required maxlength="300" placeholder="Ex. : une vidéo pour les coiffeurs" aria-label="Ta demande"><button>Envoyer</button></form>
-<p class="doux">Lue au passage du matin (lundi à vendredi). Une demande ici ne vaut pas accord pour dépenser, supprimer ou mettre en ligne.</p>
-<div class="liste" id="demandes"></div>
-
-<h2>Posts prévus</h2>
-<p class="doux">Facebook, Instagram et LinkedIn sont reliés à Buffer. TikTok ne l'est pas : fichier et texte à poster à la main.</p>
-<div class="liste" id="posts"></div>
-
-<h2>Messages Instagram à envoyer</h2>
-<p class="doux">Les agents les préparent, c'est toi qui les envoies : aucun outil ne peut le faire sans risquer ton compte.</p>
-<div class="liste" id="dms"></div>
-
-<h2>Qui sait quoi, avec quoi</h2>
-<div class="liste" id="fiches"></div>
-
-<h2>Les outils</h2>
-<div class="table"><table><thead><tr><th>Outil</th><th>Qui</th><th>Comment</th></tr></thead><tbody id="outils"></tbody></table></div>
-
-<h2>Ce qui tourne tout seul</h2>
-<div class="table"><table><thead><tr><th>Quand (Paris)</th><th>Quoi</th><th>Envoie ou publie ?</th></tr></thead><tbody>
-<tr><td>Lundi à vendredi, 7h41</td><td>Routine du matin : réponses, appels, mails, DM, demandes</td><td>Réponses et relances du Vaucluse, 10 mails au plus</td></tr>
-<tr><td>Chaque jour, 6h53</td><td>Vidéo du jour il4n Studio, avec voix off</td><td>Non, brouillons Buffer</td></tr>
-<tr><td>Chaque jour, 11h12</td><td>2 vidéos « Le premier » (jeunes entrepreneurs, autre niche)</td><td>À revoir avec toi</td></tr>
-<tr><td>Chaque jour, 13h23</td><td>Veille, texte LinkedIn, mise à jour de cette page</td><td>Non</td></tr>
-</tbody></table></div>
-<p class="doux">Limite réelle : quand ton quota Claude est atteint, les tâches attendent. Les deux tâches vidéo étaient dans ce cas le 30/12.</p>
-</main>
+/* un seul monde sombre : le graphe plein écran, la demande en bas, les détails sur le côté */
+:root{--fond:#0e1117;--carte:#171c26;--encre:#e9edf5;--doux:#8e98ad;--trait:#2b3342;--or:#ffc53d;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:var(--fond);color:var(--encre);font:15px/1.45 'Atkinson Hyperlegible',system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;margin:0}
+header{position:fixed;left:16px;top:12px;pointer-events:none}header h1{font-size:1.35rem}header p{margin:0;color:var(--doux);font-size:.82rem}
+nav{position:fixed;right:12px;top:12px;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:62%}
+button,select,input{font:inherit;color:var(--encre);background:var(--carte);border:1px solid var(--trait);border-radius:999px;padding:6px 13px}
+button{cursor:pointer}button.plein{background:var(--or);color:#141414;border-color:var(--or);font-weight:700}
+:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+footer{position:fixed;left:0;right:0;bottom:0;padding:10px 12px 14px;display:flex;flex-direction:column;align-items:center;gap:8px;pointer-events:none}
+footer>*{pointer-events:auto}
+#fil{max-width:640px;text-align:center;background:#171c26e6;border:1px solid var(--trait);border-radius:14px;padding:6px 14px}
+form{display:flex;gap:6px;width:min(640px,100%);flex-wrap:wrap}#texte{flex:1 1 180px;min-width:0}
+aside{position:fixed;right:0;top:0;bottom:0;width:min(360px,100%);background:var(--carte);border-left:1px solid var(--trait);padding:16px;overflow:auto;z-index:2;overflow-wrap:anywhere}
+aside[hidden]{display:none}aside dt{color:var(--or);font-size:.78rem;font-weight:700;margin-top:12px}aside dd{margin:2px 0 0}
+.fiche{border-top:1px solid var(--trait);padding:10px 0}.doux{color:var(--doux);font-size:.85rem}.fiche button{margin:4px 4px 0 0}
+@media (max-width:600px){header p{display:none}nav{max-width:100%;left:12px;top:44px;justify-content:flex-start}}
+</style></head><body>
+<canvas id="c" aria-label="Graphe des agents et des skills" role="img"></canvas>
+<header><h1>Le bureau il4n</h1><p>PDG, agents, skills, outils. Touche un point, tire-le, zoome.</p></header>
+<nav><button id="rejouer">Revoir la journée</button><button data-v="demandes">Demandes</button><button data-v="posts">Posts</button><button data-v="dms">DM</button><button id="centrer">Recentrer</button></nav>
+<aside id="panneau" hidden><button id="fermer">Fermer</button><div id="contenu"></div></aside>
+<footer><div id="fil" role="status">Envoie une demande : tu la verras suivre les liens.</div>
+<form id="f"><select id="pour" aria-label="À qui"></select><input id="texte" required maxlength="300" placeholder="Ta demande au PDG" aria-label="Ta demande"><button class="plein">Envoyer</button></form></footer>
 <script>
-const $=i=>document.getElementById(i);
-const A=[
- ["direction","La direction (PDG)","#2f5bea","Répartit, vérifie, te rend compte.","État du projet, priorités, règles d'envoi","il4n-direction, il4n-maison","Gmail, Buffer, cette page","Lit les demandes, confie à un métier, note le résultat réel."],
- ["prospection","Prospection","#178a5a","Trouve des commerces et prépare les messages.","Ouvertures du Vaucluse, liste stop, modèle de mail validé","il4n-prospection","Registre officiel, recherche web, Gmail, « Ma journée »","Trie sur 10, prépare DM et mails, une seule relance."],
- ["vente","Vente","#e5533c","Script d'appel, objections, devis.","Prix du site, conditions (brouillon), registre des devis","il4n-vente","Script d'appel, « Ma journée »","Prépare tes appels et la suite d'un « oui, montrez-moi »."],
- ["marketing","Réseaux","#c2409a","Posts Instagram, Facebook, LinkedIn, TikTok.","Chiffres Facebook passés, accroches qui ont marché","il4n-accroches, il4n-reseaux","Buffer","Une vidéo, quatre textes différents."],
- ["video","Vidéo et voix","#7a4fe0","Vidéos verticales et voix off.","Règles de montage, pièges de la voix","il4n-video","Code, ffmpeg, Blender, Chatterbox et VoxCPM2 (gratuits)","Rend, regarde les planches, contrôle 14/14."],
- ["sites","Sites","#0e8fa8","Sites uniques qui font appeler.","Ton goût, techniques et pièges déjà payés","il4n-sites","Briques maison, contrôle 4 largeurs, Netlify","Idée, haut de page validé, puis la suite."],
- ["visuel","Visuels","#d97b14","Flyers, menus, cartes, affiches.","Impression à fond perdu 3 mm, style illustré","il4n-visuels","HTML et SVG, Playwright, Canva au besoin","Idée en 3 lignes, PDF mesuré et regardé."],
- ["veille","Veille","#5c7a1f","Une technique nouvelle chaque jour.","Ce qui a déjà été essayé","il4n-veille","Recherche web","Note source et façon de tester. N'achète et n'installe rien."],
- ["juge","Juge","#6b6f7d","Note sévèrement avant que tu voies.","Tes retours, les ratés passés","consignes agents/EPREUVES.md","Lecture et captures","Sur une grosse livraison. Ne corrige rien."]];
-const nom=Object.fromEntries(A.map(a=>[a[0],a[1]]));
-function perso(c,i){const peaux=["#f2c7a5","#c98d63","#8a5a3b","#eab38a"],p=peaux[i%4];
- return `<svg viewBox="0 0 120 110" aria-hidden="true"><g class="tete"><path d="M36 74q0-22 24-22t24 22z" fill="${c}"/><circle cx="60" cy="36" r="17" fill="${p}"/><path d="${["M43 34q0-22 20-18t15 17q-14-2-20-9-4 8-15 10z","M42 40q-4-26 18-26t19 26l-6-12q-14 6-25 0z","M45 24q15-14 30 0 4 8-2 6-13-8-26 0-6 2-2-6z"][i%3]}" fill="#2b1d18"/>${i%2?'<path d="M49 37h9m4 0h9M58 37h4" stroke="#15203a" stroke-width="2" fill="none"/>':''}<circle cx="54" cy="37" r="2" fill="#15203a"/><circle cx="66" cy="37" r="2" fill="#15203a"/><path d="M55 45q5 4 10 0" stroke="#15203a" stroke-width="2" fill="none"/></g><rect x="6" y="74" width="108" height="9" rx="4" fill="#b98455"/><path d="M16 83v24M104 83v24" stroke="#8a5f3c" stroke-width="6"/><g><rect x="70" y="50" width="34" height="23" rx="3" fill="#15203a"/><rect class="ecran" x="73" y="53" width="28" height="17" fill="${c}"/></g><g class="bras"><circle cx="44" cy="73" r="5" fill="${p}"/><circle cx="64" cy="73" r="5" fill="${p}"/></g><path d="M18 74v-12h11v12z" fill="${c}"/></svg>`}
-A.forEach((a,i)=>{const h=perso(a[2],i)+`<b>${a[1]}</b><span class="etat">au calme</span>`;
- if(a[0]==="direction")$("pdg").innerHTML=h;else{const b=document.createElement("button");b.className="poste";b.dataset.a=a[0];b.innerHTML=h;$("postes").append(b)}
- $("pour").add(new Option(a[1],a[0]));
- $("fiches").insertAdjacentHTML("beforeend",`<article class="carte" id="fiche-${a[0]}" tabindex="-1" style="border-top:5px solid ${a[2]}"><h3>${a[1]}</h3><p>${a[3]}</p><dl><dt>Connaît</dt><dd>${a[4]}</dd><dt>Skills</dt><dd>${a[5]}</dd><dt>Outils</dt><dd>${a[6]}</dd><dt>Comment</dt><dd>${a[7]}</dd></dl></article>`)});
-document.querySelectorAll(".poste").forEach(b=>b.onclick=()=>{const f=$("fiche-"+b.dataset.a);f.scrollIntoView({behavior:"smooth",block:"center"});f.focus({preventScroll:true})});
-[["Buffer","Réseaux, direction","Programme Facebook, Instagram, LinkedIn et lit les chiffres"],["Gmail","Prospection, direction","Lit les réponses, prépare ou envoie dans la limite de tes accords"],["Registre des entreprises","Prospection","outils/prospects/nouveaux.py, gratuit, commerces récents"],["Recherche web","Prospection, veille","Vérifie un constat, trouve une technique"],["Canvas, Playwright, ffmpeg","Vidéo, visuels","Image par image puis montage"],["Chatterbox v3, VoxCPM2","Vidéo et voix","Voix off française sur place, 0 €"],["Netlify","Sites","Mise en ligne après ton accord"],["« Ma journée »","Toi, prospection","Tes appels et mails du jour"]].forEach(r=>$("outils").insertAdjacentHTML("beforeend",`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td></tr>`));
+const $=i=>document.getElementById(i),calme=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const N={},L=[];
+function noeud(id,nom,type,couleur,info){N[id]={id,nom,type,couleur,info,x:0,y:0,vx:0,vy:0,feu:0,r:type==="pdg"?24:type==="agent"?16:type==="skill"?9:6}}
+const lien=(a,b)=>L.push([a,b]);
+noeud("direction","PDG","pdg","#ffc53d","Reçoit tes demandes, les confie, vérifie et te rend compte.");
+[["prospection","Prospection","#3ecf8e","Trouve des commerces, prépare mails et DM, une seule relance."],["vente","Vente","#ff6b57","Appels, objections, devis."],["marketing","Réseaux","#ff6fc2","Une vidéo, quatre textes, chiffres lus dans Buffer."],["video","Vidéo et voix","#a98bff","Vidéos verticales et voix off gratuite."],["sites","Sites","#35c6e6","Sites uniques qui font appeler."],["visuel","Visuels","#ff9f43","Flyers, menus, cartes, affiches."],["veille","Veille","#a6d854","Une technique nouvelle chaque jour."],["juge","Juge","#aab2c5","Note sévèrement avant que tu voies. Ne corrige rien."]].forEach(a=>{noeud(a[0],a[1],"agent",a[2],a[3]);lien("direction",a[0])});
+const S={direction:["Direction","Répartir, vérifier, écrire au journal."],maison:["Ta maison","Ton goût, tes règles, ta façon de travailler. Tous les métiers le lisent."],prospection:["Prospection","Trouver, trier sur 10, DM, mail, relance, stop."],vente:["Vente","Script, objections, du « oui » à la facture."],accroches:["Accroches","6 moules tirés de tes chiffres Facebook."],reseaux:["Posts","Facebook, Instagram, LinkedIn, TikTok chaque jour."],video:["Vidéo et voix off","Image, montage, voix française, contrôle 14/14."],sites:["Sites","Idée, dessin, contrôle, mise en ligne."],visuels:["Visuels","Impression à fond perdu 3 mm."],veille:["Veille","Un thème par jour, une technique à tester."]};
+const A={direction:["direction","maison"],prospection:["maison","prospection","vente"],vente:["maison","vente"],marketing:["maison","accroches","reseaux","video"],video:["maison","video","accroches"],sites:["maison","sites"],visuel:["maison","visuels"],veille:["maison","veille"],juge:["maison"]};
+Object.entries(S).forEach(([k,v])=>noeud("s-"+k,v[0],"skill","#dfe5f2",v[1]+" (skill il4n-"+k+")"));
+Object.entries(A).forEach(([a,l])=>l.forEach(k=>lien(a,"s-"+k)));
+[["gmail","Gmail",["direction","s-prospection"]],["buffer","Buffer",["s-reseaux"]],["registre","Registre des entreprises",["s-prospection"]],["web","Recherche web",["s-veille","s-prospection"]],["code","Playwright et ffmpeg",["s-video","s-visuels","s-sites"]],["voix","Voix locale",["s-video"]],["blender","Blender",["s-video"]],["netlify","Netlify",["s-sites"]],["canva","Canva",["s-visuels"]],["journee","Ma journée",["s-vente","s-prospection"]]].forEach(t=>{noeud("o-"+t[0],t[1],"outil","#6f7a91","Outil.");t[2].forEach(x=>lien(x,"o-"+t[0]))});
+const voisins=id=>L.filter(l=>l.includes(id)).map(l=>l[0]===id?l[1]:l[0]);
+const nom=id=>N[id]?.nom||id;
+Object.values(N).filter(n=>n.type==="agent"||n.type==="skill").forEach(n=>$("pour").add(new Option((n.type==="skill"?"Skill : ":"Agent : ")+n.nom,n.id)));
+$("pour").value="marketing";
 
-let journal=[],tour=0;
-const poste=a=>document.querySelector(`.poste[data-a="${a}"]`);
+/* placement de départ en étoile, puis ressorts */
+const agents=Object.values(N).filter(n=>n.type==="agent");
+agents.forEach((n,i)=>{const t=i/agents.length*6.283;n.x=Math.cos(t)*170;n.y=Math.sin(t)*170});
+Object.values(N).filter(n=>n.type==="skill"||n.type==="outil").forEach((n,i)=>{const p=voisins(n.id).map(v=>N[v]).filter(v=>v.x||v.y),k=n.type==="skill"?1.45:1.3;n.x=(p.reduce((s,v)=>s+v.x,0)/(p.length||1))*k+Math.cos(i*2.4)*30;n.y=(p.reduce((s,v)=>s+v.y,0)/(p.length||1))*k+Math.sin(i*2.4)*30});
+const tous=Object.values(N);let chaleur=1,tire=null;
+function physique(){for(let i=0;i<tous.length;i++){const a=tous[i];for(let j=i+1;j<tous.length;j++){const b=tous[j];let dx=a.x-b.x,dy=a.y-b.y,d=Math.max(dx*dx+dy*dy,100),f=2600/d/Math.sqrt(d)*chaleur;a.vx+=dx*f;a.vy+=dy*f;b.vx-=dx*f;b.vy-=dy*f}}
+ L.forEach(([x,y])=>{const a=N[x],b=N[y];if(x.includes("maison")||y.includes("maison"))return;const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,L0=a.type==="pdg"?150:80,f=(d-L0)/d*.018*chaleur;a.vx+=dx*f;a.vy+=dy*f;b.vx-=dx*f;b.vy-=dy*f});
+ tous.forEach(n=>{if(n.id==="direction"){n.x=n.y=n.vx=n.vy=0;return}const haut=innerHeight>innerWidth;n.vx-=n.x*(haut?.009:.0016)*chaleur;n.vy-=n.y*(haut?.0005:.0016)*chaleur;if(n===tire)return;n.x+=n.vx*=.82;n.y+=n.vy*=.82});chaleur=Math.max(.12,chaleur*.992)}
+for(let i=0;i<400;i++)physique();
+
+const c=$("c"),g=c.getContext("2d");let W,H,z=1,ox=0,oy=0,libre=false,survol=null,impulsions=[];
+function taille(){const d=devicePixelRatio||1;W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;g.setTransform(d,0,0,d,0,0)}
+addEventListener("resize",taille);taille();
+function cadrer(){const xs=tous.map(n=>n.x),ys=tous.map(n=>n.y),x0=Math.min(...xs)-60,x1=Math.max(...xs)+60,y0=Math.min(...ys)-30,y1=Math.max(...ys)+40,haut=W<600?92:60,bas=W<600?150:110;z=Math.min(1.7,(W-16)/(x1-x0),(H-haut-bas)/(y1-y0));ox=W/2-(x0+x1)/2*z;oy=haut+(H-haut-bas)/2-(y0+y1)/2*z}
+function dessiner(t){if(!calme)physique();if(!libre)cadrer();g.clearRect(0,0,W,H);
+ const clair=survol?new Set([survol,...voisins(survol)]):null;
+ g.save();g.translate(ox,oy);g.scale(z,z);
+ L.forEach(([x,y])=>{const a=N[x],b=N[y],on=survol&&(x===survol||y===survol),f=Math.min(a.feu,b.feu);g.strokeStyle=on?"#ffc53d":f>.05?a.feu<b.feu?a.couleur:b.couleur:"#8e98ad";g.globalAlpha=on?.9:f>.05?.35+f*.55:clair?.07:y.includes("maison")?.09:.24;g.lineWidth=(on||f>.05?2:1)/z;g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.stroke()});
+ impulsions=impulsions.filter(p=>{const k=(t-p.t0)/p.duree;if(k<0)return true;const a=N[p.de],b=N[p.a];if(k>=1){b.feu=1;p.fin?.();return false}
+  for(let i=0;i<6;i++){const q=Math.max(0,k-i*.035);g.globalAlpha=1-i*.16;g.fillStyle=p.couleur;g.beginPath();g.arc(a.x+(b.x-a.x)*q,a.y+(b.y-a.y)*q,(6-i*.7)/Math.sqrt(z),0,7);g.fill()}return true});
+ tous.forEach(n=>{g.globalAlpha=clair&&!clair.has(n.id)?.2:1;const r=n.r*(1+n.feu*.35);
+  g.shadowColor=n.couleur;g.shadowBlur=(n.feu*34+(n.type==="outil"?0:8))*z;g.fillStyle=n.couleur;g.beginPath();g.arc(n.x,n.y,r,0,7);g.fill();g.shadowBlur=0;
+  if(n.feu>.05){g.strokeStyle=n.couleur;g.lineWidth=2/z;g.globalAlpha=n.feu*.7;g.beginPath();g.arc(n.x,n.y,r+4+(1-n.feu)*26,0,7);g.stroke();g.globalAlpha=1}
+  if(n.type!=="outil"||z>.95||n.feu>.05||clair?.has(n.id)){const px=Math.max(n.type==="outil"?9:n.type==="skill"?10:13,(n.type==="outil"?9:n.type==="skill"?11:13)*z)/z;g.font=`${n.type==="pdg"||n.type==="agent"?"700 ":""}${px}px 'Atkinson Hyperlegible',system-ui`;g.textAlign="center";g.lineWidth=3/z;g.strokeStyle="#0e1117";g.strokeText(n.nom,n.x,n.y+r+px);g.fillStyle=n.type==="outil"?"#8e98ad":"#e9edf5";g.fillText(n.nom,n.x,n.y+r+px)}
+  if(n.feu)n.feu=n.feu<.02?0:n.feu*.985});
+ g.restore();g.globalAlpha=1;requestAnimationFrame(dessiner)}
+requestAnimationFrame(dessiner);
+
+/* une demande : PDG -> agent -> ses skills -> leurs outils -> retour */
+let serie=0;
+function envoyer(cible,texte,retour=true){const n=N[cible];if(!n)return 0;
+ const agent=n.type==="skill"?(Object.keys(A).find(a=>a!=="direction"&&"s-"+a===cible)||Object.keys(A).find(a=>A[a].includes(cible.slice(2)))||"direction"):cible;
+ const t=performance.now(),coul=N[agent].couleur,p=(de,a,d,duree=700)=>impulsions.push({de,a,t0:t+d,duree,couleur:coul});
+ N.direction.feu=1;let d=0;if(agent!=="direction"){p("direction",agent,0);d=700}
+ const skills=n.type==="skill"?[cible]:A[agent].map(k=>"s-"+k);
+ skills.forEach((s,i)=>{p(agent,s,d+i*220);voisins(s).filter(v=>N[v].type==="outil").forEach((o,j)=>p(s,o,d+i*220+700+j*120,500))});
+ const fin=d+skills.length*220+1400;if(retour&&agent!=="direction")p(agent,"direction",fin);
+ $("fil").textContent=`PDG → ${nom(agent)} → ${skills.map(nom).join(", ")}${texte?" : "+texte:""}`;return fin+800}
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
-async function rejouer(){const moi=++tour,j=$("jour").value,l=journal.filter(e=>e.jour===j).sort((a,b)=>(a.heure||"").localeCompare(b.heure||""));
- document.querySelectorAll(".poste").forEach(p=>{p.classList.remove("actif");p.querySelector(".etat").textContent=l.some(e=>e.agent===p.dataset.a)?"a travaillé":"au calme"});
- if(!l.length){$("bulle").textContent="Rien au journal pour ce jour.";return}
- const s=$("salle"),env=$("lettre");
- for(const e of l){if(moi!==tour)return;const c=poste(e.agent),d=poste("direction");if(!c)continue;
-  const pos=el=>{const r=el.getBoundingClientRect(),o=s.getBoundingClientRect();return `translate(${r.left-o.left+r.width/2-22}px,${r.top-o.top+r.height/3}px)`};
-  env.style.transition="none";env.style.transform=pos(d);env.style.opacity=1;env.getBoundingClientRect();env.style.transition="";env.style.transform=pos(c);
-  await pause(900);if(moi!==tour)return;env.style.opacity=0;c.classList.add("actif");c.querySelector(".etat").textContent="travaille";
-  $("bulle").textContent=`${e.heure||""} · ${nom[e.agent]||e.agent} : ${e.texte}`;await pause(2600);c.classList.remove("actif");c.querySelector(".etat").textContent="a travaillé"}}
-$("rejouer").onclick=rejouer;$("jour").onchange=rejouer;
+let journal=[];
+$("rejouer").onclick=async()=>{const moi=++serie,j=[...new Set(journal.map(e=>e.jour))].sort().pop(),l=journal.filter(e=>e.jour===j).sort((a,b)=>(a.heure||"").localeCompare(b.heure||""));
+ if(!l.length){$("fil").textContent="Rien au journal pour l'instant.";return}
+ for(const e of l){if(moi!==serie)return;const ms=envoyer(e.agent,"",false);if(!ms)continue;$("fil").textContent=`Fait le ${e.jour.split("-").reverse().join("/")} · ${nom(e.agent)} : ${e.texte}`;await pause(ms+700)}};
 
+/* souris et doigts */
+const monde=e=>({x:(e.clientX-ox)/z,y:(e.clientY-oy)/z});
+const sous=e=>{const m=monde(e);return tous.find(n=>Math.hypot(n.x-m.x,n.y-m.y)<n.r+10/z)};
+const doigts=new Map();let depart=null;
+function zoomer(f,x,y){libre=true;const k=Math.min(4,Math.max(.25,z*f))/z;ox=x-(x-ox)*k;oy=y-(y-oy)*k;z*=k}
+c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);doigts.set(e.pointerId,e);tire=doigts.size===1?sous(e)||null:null;depart={x:e.clientX,y:e.clientY,n:tire,bouge:false};libre=true};
+c.onpointermove=e=>{const av=doigts.get(e.pointerId);if(!av){survol=sous(e)?.id||null;return}
+ const autre=[...doigts.values()].find(d=>d.pointerId!==e.pointerId);doigts.set(e.pointerId,e);
+ if(autre){const d0=Math.hypot(av.clientX-autre.clientX,av.clientY-autre.clientY),d1=Math.hypot(e.clientX-autre.clientX,e.clientY-autre.clientY);if(d0)zoomer(d1/d0,(e.clientX+autre.clientX)/2,(e.clientY+autre.clientY)/2);if(depart)depart.bouge=true;return}
+ if(depart&&Math.hypot(e.clientX-depart.x,e.clientY-depart.y)>5)depart.bouge=true;
+ if(tire){const m=monde(e);tire.x=m.x;tire.y=m.y;chaleur=.5}else{ox+=e.clientX-av.clientX;oy+=e.clientY-av.clientY}};
+c.onpointerup=c.onpointercancel=e=>{doigts.delete(e.pointerId);if(depart&&!depart.bouge&&depart.n)fiche(depart.n);tire=null;if(!doigts.size)depart=null};
+c.onwheel=e=>{e.preventDefault();zoomer(Math.exp(-e.deltaY*.0015),e.clientX,e.clientY)};
+$("centrer").onclick=()=>{libre=false;survol=null};
+
+/* panneau */
 function el(tag,txt,cls){const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e}
-function lister(id,docs,vide,rendu){const z=$(id);z.textContent="";if(!docs.length){z.append(el("p",vide,"doux"));return}docs.forEach(d=>{const c=el("article",null,"carte");rendu(c,d.data(),d);z.append(c)})}
-(async()=>{let db=null;try{db=await window.claude?.use("db")}catch{}
- if(!db){$("bulle").textContent="Ouvre cette page dans Claude pour voir le journal.";$("f").querySelector("button").disabled=true;return}
- const ecoute=(n,f)=>db.collection(n).onSnapshot(s=>f(s.docs),()=>{$("bulle").textContent="Lecture impossible pour le moment."});
- ecoute("journal",docs=>{const avant=journal.length;journal=docs.map(d=>d.data());const js=[...new Set(journal.map(e=>e.jour))].sort().reverse(),s=$("jour"),v=s.value;s.textContent="";js.forEach(j=>s.add(new Option(j.split("-").reverse().join("/"),j)));if(js.includes(v)&&avant)s.value=v;if(!avant)rejouer()});
- ecoute("demandes",docs=>lister("demandes",[...docs].sort((a,b)=>String(b.data().date).localeCompare(a.data().date)),"Aucune demande.",(c,d)=>{c.append(el("span",d.etat,"tag"),el("p",d.texte),el("p",`${nom[d.pour]||d.pour} · ${d.date}${d.reponse?" · "+d.reponse:""}`,"doux"))}));
- ecoute("posts",docs=>lister("posts",[...docs].sort((a,b)=>String(a.data().jour+a.data().heure).localeCompare(b.data().jour+b.data().heure)),"Aucun post noté.",(c,d)=>{c.append(el("span",d.etat,"tag"),el("h3",d.titre),el("p",`${d.reseau} · ${String(d.jour).split("-").reverse().join("/")} à ${d.heure}`,"doux"),el("p",d.accroche||""));if(d.legende){const t=el("details"),b=el("button","Copier le texte","sec");b.type="button";b.onclick=()=>navigator.clipboard.writeText(d.legende).then(()=>b.textContent="Copié",()=>b.textContent="Sélectionne le texte");t.append(el("summary","Voir le texte"),el("p",d.legende),b);c.append(t)}}));
- ecoute("dms",docs=>lister("dms",docs.filter(d=>d.data().etat!=="Stop"),"Aucun message prêt. La routine du matin les préparera.",(c,d,doc)=>{c.append(el("span",d.etat,"tag"),el("h3",`${d.nom} · ${d.ville}`),el("p",`${d.compte} · ${d.constat}`,"doux"),el("p",d.message));const r=el("div",null,"barre"),maj=etat=>doc.ref.update({etat}).catch(()=>c.append(el("p","Pas enregistré, réessaie.","doux")));[["Copier",()=>navigator.clipboard.writeText(d.message).catch(()=>{})],["Envoyé",()=>maj("Envoyé")],["A répondu",()=>maj("Répondu")],["Stop",()=>maj("Stop")]].forEach(([t,f])=>{const b=el("button",t,"sec");b.type="button";b.onclick=f;r.append(b)});c.append(r)}));
- $("f").onsubmit=async e=>{e.preventDefault();const t=$("texte").value.trim();if(!t)return;const d=new Date();try{await db.collection("demandes").doc("d"+d.getTime()).set({texte:t,pour:$("pour").value,date:d.toLocaleDateString("sv"),etat:"Nouvelle"});$("texte").value="";$("bulle").textContent="Demande notée pour la direction."}catch{$("bulle").textContent="Demande pas enregistrée, réessaie."}};
-})();
+let vue=null;const donnees={demandes:[],posts:[],dms:[]};
+const fermer=()=>{$("panneau").hidden=true;vue=null;survol=null};$("fermer").onclick=fermer;addEventListener("keydown",e=>e.key==="Escape"&&fermer());
+function fiche(n){vue=null;survol=n.id;$("panneau").hidden=false;const z2=$("contenu");z2.textContent="";const h=el("h2",n.nom);h.style.color=n.couleur;z2.append(h,el("p",n.info));
+ const dl=el("dl");[["agent","Agents reliés"],["skill","Skills"],["outil","Outils"]].forEach(([ty,t])=>{const v=voisins(n.id).filter(x=>N[x].type===ty);if(v.length)dl.append(el("dt",t),el("dd",v.map(nom).join(", ")))});z2.append(dl);
+ const faits=journal.filter(e=>e.agent===n.id).slice(-5);if(faits.length){z2.append(el("h3","Dernières actions"));faits.forEach(e=>z2.append(el("p",e.texte,"doux")))}
+ if(n.type==="agent"||n.type==="skill"){const b=el("button","Lui demander quelque chose","plein");b.onclick=()=>{$("pour").value=n.id;fermer();$("texte").focus()};z2.append(el("p",""),b)}}
+function liste(v){vue=v;$("panneau").hidden=false;const z2=$("contenu");z2.textContent="";z2.append(el("h2",{demandes:"Demandes",posts:"Posts prévus",dms:"DM à envoyer"}[v]));
+ if(v==="posts")z2.append(el("p","TikTok n'est pas relié à Buffer : à poster à la main.","doux"));
+ if(v==="dms")z2.append(el("p","Préparés par les agents, envoyés par toi.","doux"));
+ let docs=donnees[v];if(v==="dms")docs=docs.filter(d=>d.data().etat!=="Stop");
+ if(!docs.length)z2.append(el("p","Rien pour l'instant.","doux"));
+ [...docs].sort((a,b)=>String(a.data().jour||a.data().date).localeCompare(b.data().jour||b.data().date)).forEach(doc=>{const d=doc.data(),f=el("div",null,"fiche");
+  if(v==="demandes")f.append(el("h3",d.texte),el("p",`${d.etat} · ${nom(d.pour)} · ${d.date}${d.reponse?" · "+d.reponse:""}`,"doux"));
+  if(v==="posts"){f.append(el("h3",d.titre),el("p",`${d.etat} · ${d.reseau} · ${String(d.jour).split("-").reverse().join("/")} ${d.heure}`,"doux"),el("p",d.accroche||""));if(d.legende){const b=el("button","Copier le texte");b.onclick=()=>navigator.clipboard.writeText(d.legende).then(()=>b.textContent="Copié",()=>f.append(el("p",d.legende)));f.append(b)}}
+  if(v==="dms"){f.append(el("h3",`${d.nom} · ${d.ville}`),el("p",`${d.etat} · ${d.compte} · ${d.constat}`,"doux"),el("p",d.message));[["Copier",()=>navigator.clipboard.writeText(d.message).catch(()=>{})],["Envoyé",()=>maj("Envoyé")],["A répondu",()=>maj("Répondu")],["Stop",()=>maj("Stop")]].forEach(([t,fn])=>{const b=el("button",t);b.onclick=fn;f.append(b)});function maj(etat){doc.ref.update({etat}).catch(()=>f.append(el("p","Pas enregistré, réessaie.","doux")))}}
+  z2.append(f)})}
+document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>liste(b.dataset.v));
+
+let db=null;
+$("f").onsubmit=async e=>{e.preventDefault();const t=$("texte").value.trim(),cible=$("pour").value;if(!t)return;++serie;fermer();envoyer(cible,t);$("texte").value="";
+ if(!db){$("fil").textContent="Animation seulement : ouvre la page dans Claude pour enregistrer la demande.";return}
+ const d=new Date();try{await db.collection("demandes").doc("d"+d.getTime()).set({texte:t,pour:cible,date:d.toLocaleDateString("sv"),etat:"Nouvelle"});$("fil").textContent+=" · Notée, traitée au passage du matin."}catch{$("fil").textContent="Demande pas enregistrée, réessaie."}};
+(async()=>{try{db=await window.claude?.use("db")}catch{}if(!db)return;
+ ["journal","demandes","posts","dms"].forEach(n=>db.collection(n).onSnapshot(s=>{if(n==="journal")journal=s.docs.map(d=>d.data());else{donnees[n]=s.docs;if(vue===n)liste(n)}},()=>{$("fil").textContent="Lecture impossible pour le moment."}))})();
 </script></body></html>
