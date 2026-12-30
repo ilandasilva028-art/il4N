@@ -1,34 +1,23 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Messages LinkedIn et Instagram chaque jour",
+   "demande": "Vidéo du 31 en motion design",
    "etat": "au travail",
-   "maj": 1798668781591,
+   "maj": 1798668797839,
    "etapes": [
     {
      "n": [
-      "prospection",
-      "s-prospection"
+      "video",
+      "s-video"
      ],
-     "t": "Vérifie ce qui peut partir tout seul",
+     "t": "Fabrique les images",
      "ok": false,
-     "d": 1798668781591
+     "d": 1798668797839
     }
    ]
   }
  },
  "demandes": {
-  "n-tableau-de-bord-à-mon-image": {
-   "court": "Tableau de bord à mon image",
-   "texte": "Tableau de bord à mon image",
-   "pour": "direction",
-   "agents": [
-    "direction"
-   ],
-   "etat": "Faite",
-   "date": "2026-12-30",
-   "avance": 100
-  },
   "n-des-bulles-pour-tout-en-direct": {
    "court": "Des bulles pour tout, en direct",
    "texte": "Des bulles pour tout, en direct",
@@ -154,6 +143,17 @@
    "pour": "prospection",
    "agents": [
     "prospection"
+   ],
+   "etat": "En cours",
+   "date": "2026-12-30",
+   "avance": 0
+  },
+  "n-vidéo-du-31-en-motion-design": {
+   "court": "Vidéo du 31 en motion design",
+   "texte": "Vidéo du 31 en motion design",
+   "pour": "video",
+   "agents": [
+    "video"
    ],
    "etat": "En cours",
    "date": "2026-12-30",
