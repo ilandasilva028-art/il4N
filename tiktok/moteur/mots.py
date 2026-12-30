@@ -3,7 +3,7 @@ Lit narration.json (l'orthographe vient du texte écrit) et voix.wav (les temps 
 import sys,json,re,unicodedata,difflib
 from faster_whisper import WhisperModel
 d=sys.argv[1];N=json.load(open(f'{d}/narration.json'))
-n=lambda s:re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',s.lower().replace('œ','oe')).encode('ascii','ignore').decode())
+n=lambda s:re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',s.lower().replace('œ','oe').replace('999','neufcentquatrevingtdixneuf')).encode('ascii','ignore').decode())
 W=[w for s in WhisperModel('small',device='cpu',compute_type='int8').transcribe(f'{d}/voix.wav',language='fr',word_timestamps=True,initial_prompt=' '.join(p['texte'] for p in N))[0] for w in s.words]
 # whisper coupe « l'enseigne » en deux : on compare lettre à lettre
 let=[(c,w.start+(w.end-w.start)*i/len(n(w.word)),w.start+(w.end-w.start)*(i+1)/len(n(w.word))) for w in W if n(w.word) for i,c in enumerate(n(w.word))]

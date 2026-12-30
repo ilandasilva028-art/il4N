@@ -12,6 +12,7 @@ U='zero un deux trois quatre cinq six sept huit neuf dix onze douze treize quato
 def let(n):
     if n<20:return U[n].replace('-',' ')
     if n==100:return 'cent'
+    if 100<n<1000:c,r=divmod(n,100);return ((U[c]+' ') if c>1 else '')+'cent'+(' '+let(r) if r else '')
     if n>100:return str(n)
     d,u=divmod(n,10)
     if d in(7,9):d-=1;u+=10
