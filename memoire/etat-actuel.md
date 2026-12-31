@@ -4,7 +4,7 @@
 - **Site** : https://il4n.fr en ligne depuis le 30/12, 8 pages. L'offre de Noël s'efface seule le 01/01.
 - **Prospection** : en pause jusqu'au 4 janvier (demande d'Ilan). 5 mails réécrits attendent son accord. Voir `prospection.md`.
 - **Réseaux** : la vidéo du 31/12 est finie (contrôles 14/14, juge 8,3). Elle est en **brouillon**, non programmée. Des posts plus anciens restent programmés, voir `questions-ouvertes.md`.
-- **Tâches automatiques** : fiche du jour 7h11 (lundi à vendredi ; relances le lundi), veille 13h23, posts de demain 19h23 (tous les soirs), bilan 19h52 le vendredi. Depuis ce jour elles **préparent seulement**.
+- **Tâches automatiques** : fiche du jour 7h11 (lundi à vendredi ; relances le lundi), veille 13h23, posts de demain 19h23 (tous les soirs), bilan 19h52 le vendredi. Depuis ce jour elles **préparent seulement**. En pause jusqu'au dimanche 3/01 à 20 h, puis rattachées à une session à part, « Bureau il4n : tâches de chaque jour » (Gmail, Buffer, bureau et dépôt lus le 31/12 ; premier vrai passage dimanche soir).
 
 - **Tests d'outils** : un à la fois, ordre et état dans `reports/veille.md` (31/12). `taste-skill` : 6 règles de dessin gardées dans `il4n-unique`, paquet non installé. Suivant : `claude-motion-design`.
 - **Organisation** : `AGENT.md`, 9 agents, 6 systèmes, 16 skills testés, 13 à 8 ou plus (31/12). Revue de tous les fichiers .md faite le 31/12 : les copies et l'ancien ont été retirés à la demande d'Ilan, récupérables (`archives/README.md`). **Ilan a 17 fiches** dans `obsidian/IL4N-Studio/Fiches/`.
