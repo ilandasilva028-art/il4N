@@ -8,7 +8,7 @@ Mise à jour : 24/12/2026. Historique complet : `archives/simplification-2026-12
 | **Bil's Hair** (Bilel) | Maquettes envoyées les 18 et 22/12, 3e mail le 24/12 à la demande d'Ilan (maquette v5, 290 € ou 261 € avant le 31/12), pas de réponse | Passer au salon avec la maquette (`sites/bils-hair/`). Plus de mail sans réponse | à partir du 29/12, une fois |
 | **Mme Akpa** (logo, marque de vêtements) | Pas de réponse ; brouillon « logo 20 € » du 10/12 toujours non envoyé | Ilan : l'envoyer ou l'abandonner | décision |
 | **Louis, Label Autolink** (Carpentras) | Même mail reçu 2 fois début décembre | Appeler ou passer, plus de mail | à partir du 29/12 |
-| **Terrassier** | RDV à fixer | SMS : `dossiers/rdv-site-prospect/05-message-fixer-rdv.md` | dès que possible |
+| **Terrassier** | RDV à fixer | SMS : `archives/dossiers/rdv-site-prospect/05-message-fixer-rdv.md` | dès que possible |
 | **Alex Pellegrino** (client) | Design 30 € + site 290 € à confirmer | Appeler pour la validation | dès que possible |
 
 ## 🚫 Ne plus jamais contacter

@@ -12,5 +12,6 @@ Des fichiers courts, un par thème. **Lire d'abord `etat-actuel.md`, puis un seu
 ## Règles
 - L'agent met à jour le bon fichier après chaque tâche, avec la date. 60 lignes au plus : on remplace, on n'empile pas.
 - Dépôt public : ni nom de prospect, ni téléphone, ni montant dû par quelqu'un. Les noms sont sur la page privée « Ma journée ».
-- Un fichier remplacé garde une ligne « Ancienne version » en haut, avec le chemin du nouveau.
+- Un fichier remplacé part dans `archives/`, jamais supprimé.
+- Prix, script ou règle modifiés : corriger aussi la fiche d'Ilan (`obsidian/IL4N-Studio/Fiches/`).
 - Ce que chaque agent apprend de son métier reste dans `agents/memoire/`.

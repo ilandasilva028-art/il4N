@@ -20,7 +20,7 @@ Prochains numéros : **FA-2026-005**, **DEV-2026-002**.
 
 ## 3. Estimation des cotisations (à confirmer sur l'URSSAF)
 - Taux BNC 2026 : **25,6 %** → 121 € × 25,6 % ≈ **31 €**.
-- Avec ACRE (25 % d'exonération) : ~19,2 % → ≈ **23 €**. Demande d'ACRE à déposer (voir `dossiers/plan-d-affaires/05-checklist-creation.md`).
+- Avec ACRE (25 % d'exonération) : ~19,2 % → ≈ **23 €**. Demande d'ACRE à déposer (voir `archives/dossiers/plan-d-affaires/05-checklist-creation.md`).
 - Périodicité de déclaration (mensuelle ou trimestrielle) : **à confirmer** dans l'espace URSSAF. Déclarer par **date d'encaissement**.
 
 ## 4. Points d'attention (à régler avant de déclarer)

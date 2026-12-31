@@ -7,12 +7,12 @@
 - **Tâches automatiques** : matin 7h41 (lundi à vendredi), vidéo 6h53, veille 13h23. Depuis ce jour elles **préparent seulement**.
 
 - **Tests d'outils** : un à la fois, ordre et état dans `reports/veille.md` (31/12). `taste-skill` : 6 règles de dessin gardées dans `il4n-unique`, paquet non installé. Suivant : `claude-motion-design`.
-- **Organisation** : `AGENT.md`, 9 agents, 6 systèmes, 15 skills testés, 13 à 8 ou plus (31/12). Revue de tous les fichiers .md faite le 31/12 : les anciens portent « Ancienne version ».
+- **Organisation** : `AGENT.md`, 9 agents, 6 systèmes, 15 skills testés, 13 à 8 ou plus (31/12). Revue de tous les fichiers .md faite le 31/12 : les anciens sont dans `archives/`. **Ilan a 17 fiches** dans `obsidian/IL4N-Studio/Fiches/`.
 - **Appels** : nouveau script, 25 réponses aux objections, ouverture avec humour. À tester dès le 4 janvier.
 
 ## Les prochains gestes
 1. Aujourd'hui : déclaration de CFE (`systemes/administratif/README.md`).
-2. 01/01 : retirer les offres finies de `memoire/offres-tarifs.md`. Les skills sont à jour, les vieux dossiers portent un avertissement.
+2. 01/01 : retirer les offres finies de `memoire/offres-tarifs.md`. Les skills sont à jour, les vieux dossiers sont dans `archives/`.
 3. 04/01 : montrer le lot de 5 mails à Ilan, avec le verdict du Gardien.
 4. Janvier : le site du head spa, promis par la cliente pour ce mois.
 

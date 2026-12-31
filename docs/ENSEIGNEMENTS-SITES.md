@@ -28,7 +28,7 @@ Trois sites exemples (restaurant, coiffeur, artisan) avec identité propre, logo
 - Polices Google Fonts chargées depuis Google : préférer des polices hébergées dans le dossier.
 - Un lien de menu doit mener à une page qui existe (mentions légales, llms.txt).
 
-## 5. Ce que dit le marché (étude du 09/12/2026, sources dans `dossiers/etude-de-marche/`)
+## 5. Ce que dit le marché (étude du 09/12/2026, sources dans `archives/dossiers/etude-de-marche/`)
 Site vitrine : 800–3 000 € chez un freelance généraliste, ~3 500 € en médiane, un indépendant local à 150 € (3 pages). IL4N : 290 € + 100 €/an. **Ne pas se battre sur le prix : se démarquer par la qualité, la preuve réelle, la gestion à l'année et la proximité.** Le site doit sembler sérieux malgré un prix bas : réalisations visibles, périmètre clair.
 
 ## 6. Journal des projets

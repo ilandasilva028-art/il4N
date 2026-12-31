@@ -13,7 +13,7 @@
 | En attente d'Ilan | `CONDITIONS-DE-VENTE-BROUILLON.md`, `OFFRE-REEL-ANIME.md` |
 | Sources lues | `RECHERCHE-VENTE-LOI-ANIMATION.md` |
 
-Les autres portent « Ancienne version » en haut : ne pas les suivre.
+Les anciennes méthodes sont dans `archives/docs/` : ne pas les suivre.
 
 ## Règles
 - En cas de désaccord, `AGENT.md` gagne, puis `systemes/`.

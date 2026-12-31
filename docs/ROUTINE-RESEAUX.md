@@ -15,7 +15,7 @@ Confirmé le 30/12/2026 : « tous les jours, des vidéos avec un potentiel de vi
    - **A, 12h30, tendance** : le script du jour dans `docs/SCRIPTS-TENDANCE.md` (branche direction). Moins de 3 restants : faire la veille décrite à la fin de ce fichier et écrire 14 scripts.
    - **B, 18h30** : la ligne du jour de PLAN-VIDEO-QUOTIDIEN (après le 31/01/2027, écrire le mois suivant). Une vidéo finie jamais publiée passe d'abord.
    - Script ≥ 85/100 sans ❌. 9:16, 10 à 15 s, une scène, un geste, mise en scène différente des deux jours précédents, mouvement dès l'image 0, tout centré. Réutiliser `kit3d` et `serie-crayon`. 2 tours de planches regardées, puis **QA 14/14** (3 essais) ; sinon non publiée, et le dire.
-3. **Après le oui d'Ilan**, sur les comptes déjà reliés à Buffer : commit + push, `upload_asset` avec l'adresse raw.githubusercontent.com du fichier, `create_post` programmé, puis `get_post` pour vérifier.
+3. **Après le oui d'Ilan**, sur les comptes déjà reliés à Buffer : commit + push, envoi direct du fichier à Buffer (`upload_asset` avec `file`, ou `upload_client_file` ; l'adresse raw.githubusercontent.com ne marche plus dès que le dépôt est privé), `create_post` programmé, puis `get_post` pour vérifier.
    - Facebook : A à 12h30, B à 18h30 · LinkedIn : une seule, la plus utile aux pros, du lundi au vendredi à 12h30 · Instagram : les 2 dès qu'il est reconnecté · TikTok, YouTube : dès qu'ils sont reliés.
    - Légende : 2 à 4 lignes, une question facile (oui/non, A ou B, un mot à commenter), 3 à 5 mots-dièse locaux.
    - Ne rien supprimer, ne pas toucher aux posts déjà programmés.

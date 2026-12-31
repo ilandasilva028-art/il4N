@@ -1,7 +1,9 @@
 # obsidian/
-**À quoi ça sert** : Copie des notes pour le coffre Obsidian d'Ilan.
-**Lire en premier** : `IL4N-Studio/`.
+**À quoi ça sert** : le coffre d'Ilan. Il ouvre `IL4N-Studio/00-Accueil.md`, puis ses 17 fiches dans `Fiches/`.
 
 ## Règles
-- C'est une copie : on corrige l'original, puis on recopie.
-- Journal du jour dans `IL4N-Studio/05-Journal`.
+- Les fiches sont la version courte, pour Ilan. Les agents travaillent avec `.claude/skills/`, `systemes/` et `memoire/`.
+- **Un prix, un script ou une règle change : corriger l'original ET la fiche, le même jour.**
+- Pas de nouvelle fiche sans en retirer ou en fusionner une : 20 au plus.
+- Journal du jour dans `IL4N-Studio/05-Journal`. Anciennes notes : `archives/obsidian-2026-12/`.
+- Aucun nom ni numéro de prospect.

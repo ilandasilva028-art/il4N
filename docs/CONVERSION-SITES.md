@@ -1,5 +1,5 @@
 # Conversion : transformer un visiteur en appel, devis ou réservation
-À lire par l'agent artistique AVANT de dessiner et AVANT de livrer. Complète `docs/AGENT-ARTISTIQUE-SITES.md` §3 et `docs/ENSEIGNEMENTS-SITES.md`.
+À lire par l'agent artistique AVANT de dessiner et AVANT de livrer. Complète `archives/docs/AGENT-ARTISTIQUE-SITES.md` §3 et `docs/ENSEIGNEMENTS-SITES.md`.
 Ici « convertir » = un visiteur fait **l'action voulue par le client** (appeler, demander un devis, réserver, commander). Pas de chiffre promis : on ne garantit jamais de résultat.
 
 ## 1. Une page = un objectif

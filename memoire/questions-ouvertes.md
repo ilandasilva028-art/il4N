@@ -8,7 +8,7 @@ Une question réglée s'enlève d'ici et va dans `decisions.md`.
 
 ## Cette semaine
 4. Les 5 mails du 4 janvier : accord sur le lot ?
-5. **Dépôt GitHub public** : le passer en privé ? D'anciens fichiers contiennent des noms et des centaines de numéros de prospects (compté le 31/12). Les effacer ne suffit pas, ils restent dans l'historique. Le passage en privé règle les deux. **À trancher en premier.**
+5. **Dépôt GitHub public** : Ilan a dit OUI au passage en privé (31/12). Refusé depuis cette session (réglage non autorisé) : c'est à lui de le faire sur GitHub, Settings, Danger Zone. D'anciens fichiers contiennent des noms et des centaines de numéros de prospects (compté le 31/12). Les effacer ne suffit pas, ils restent dans l'historique. Le passage en privé règle les deux. **À trancher en premier.**
 6. **Adresse du domicile** : retirée des documents du dépôt, mais toujours dans les mentions légales du site et dans l'historique Git. La loi demande une adresse à un entrepreneur individuel. Garder, ou prendre une domiciliation ?
 8. L'autre outil qui envoie des mails depuis Gmail : l'arrêter ?
 9. Le plafond de 10 nouveaux compte-t-il les messages LinkedIn sans rien à vendre ? En attendant : mails et Instagram ensemble, LinkedIn à part.
