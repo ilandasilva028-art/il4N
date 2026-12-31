@@ -6,7 +6,7 @@
 - [ ] Avancer un client en cours
 - [ ] Appeler : [[02 Appeler]]. 10 nouveaux et 10 relances au plus, mails et messages compris
 - [ ] Valider le lot préparé par Claude (textes, destinataires, canal, date)
-- [ ] Noter chaque résultat sur la page « Ma journée »
+- [ ] Noter chaque résultat sur la page « Le bureau il4n »
 
 **Les bons moments pour appeler** (à confirmer avec tes résultats)
 | Métier | Quand |

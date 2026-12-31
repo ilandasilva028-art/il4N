@@ -457,5 +457,31 @@
   "regles": [
    "Une photo d'exemple n'est jamais présentée comme une vraie photo du client"
   ]
+ },
+ "s-parler": {
+  "sert": "Écrire et parler comme toi : au comptoir, sans mots de vendeur ni tics d'IA.",
+  "fait": [
+   "Part du commerce, d'un détail vrai, avant de parler de toi",
+   "Donne la bonne longueur pour un mail, un message Instagram, LinkedIn ou un appel",
+   "Passe un contrôle automatique, puis une relecture à voix haute"
+  ],
+  "regles": [
+   "Rien trouvé de vrai = pas de compliment",
+   "Aucun prix dans le premier message",
+   "Une seule demande, facile à accepter en un mot"
+  ]
+ },
+ "s-brief": {
+  "sert": "Comprendre ce qu'un client demande avant de dessiner.",
+  "fait": [
+   "Lit tout ce qu'il a déjà dit et remplit sa fiche",
+   "Trie : confirmé, supposé, manquant",
+   "Prépare un seul message : ce qu'on a compris, 3 questions au plus, la suite avec une date",
+   "Propose 3 idées et en recommande une"
+  ],
+  "regles": [
+   "Moins de 6 faits vrais = on demande, on ne crée pas",
+   "Remise, délai court, logo, litige : c'est toi qui décides"
+  ]
  }
 }

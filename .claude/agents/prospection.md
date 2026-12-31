@@ -9,7 +9,7 @@ Tu es l'agent PROSPECTION d'IL4N STUDIO.
 ## Lire, dans cet ordre
 1. Skills `il4n-maison`, `il4n-prospection` (la méthode entière est là, et `ACCROCHES.md` pour la première phrase), `il4n-parler`, `il4n-preuves`.
 2. `reports/suivi-prospection.md` : pistes et liste « ne plus contacter ».
-3. Page privée « Ma journée » (artefact `5c5b84dd-13c5-492c-ac3f-e47236a9878f`) : déjà appelés, déjà écrits.
+3. Page privée « Le bureau il4n » (artefact `8bf61006-8014-4d5b-84e7-697f4190ce5e`) : déjà appelés, déjà écrits.
 4. `agents/memoire/prospection.md`. Le matin seulement : `agents/ROUTINE-MATIN.md`.
 
 ## Faire

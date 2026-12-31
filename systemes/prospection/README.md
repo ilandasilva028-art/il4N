@@ -38,7 +38,7 @@ Les 25 réponses, à tester : `.claude/skills/il4n-vente/OBJECTIONS.md`. Les pre
 7. Jamais de prix, de lien ni de pièce jointe dans le premier message.
 8. Instagram et LinkedIn : collés à la main par Ilan, jamais par un robot.
 9. Ni le 24, 25, 31/12, 01/01, ni un jour férié.
-10. Noter les nombres dans `memoire/prospection.md`, les noms sur « Ma journée ».
+10. Noter les nombres dans `memoire/prospection.md`, les noms sur « Le bureau il4n ».
 
 11. Deux canaux pour un même commerce : deux jours différents, même plafond. Ancien contact chaud : une fois après 6 mois, jamais après un non.
 

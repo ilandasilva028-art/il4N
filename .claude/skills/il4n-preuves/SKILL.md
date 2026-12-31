@@ -3,7 +3,7 @@ name: il4n-preuves
 description: Ce qui a vraiment marché (ou raté) chez IL4N, chiffres à l'appui (ventes, appels, mails, posts, sites). À lire avant de prospecter, vendre, poster ou proposer une nouvelle idée.
 ---
 # Ce qui a marché chez nous
-Nos chiffres passent avant tout conseil trouvé sur internet. Relevé du 30/12/2026. Petits nombres : ce sont des pistes, pas des lois. Aucun nom de prospect ici (dépôt public) : les noms sont sur « Ma journée ».
+Nos chiffres passent avant tout conseil trouvé sur internet. Relevé du 30/12/2026. Petits nombres : ce sont des pistes, pas des lois. Aucun nom de prospect ici (dépôt public) : les noms sont sur « Le bureau il4n ».
 
 ## L'argent rentré : 121 €, 5 ventes
 | Vendu | Prix | D'où venait la personne |
@@ -43,7 +43,7 @@ Nos chiffres passent avant tout conseil trouvé sur internet. Relevé du 30/12/2
 ## Tenir cette page
 Répondre à une question d'Ilan avec ces chiffres : la première phrase dit quoi faire (« On arrête les images fixes », pas « Non »), puis le nombre et la taille de l'échantillon, puis une seule décision. L'état d'un post se lit dans Buffer ou `memoire/`, jamais de mémoire.
 
-Chaque vendredi, la direction met les nombres à jour (Buffer, « Ma journée », finances) et ajoute une ligne : gardé, jeté, à tester. Une affirmation sans nombre n'entre pas ici.
+Chaque vendredi, la direction met les nombres à jour (Buffer, « Le bureau il4n », finances) et ajoute une ligne : gardé, jeté, à tester. Une affirmation sans nombre n'entre pas ici.
 
 ## Appris dans les dossiers d'Ilan (30/12/2026)
 - Le seul oui par mail venait d'un manque simple, vrai, dit en deux phrases. Les mails qui pointent une faute ont surtout reçu des « stop », et une fois le constat était faux.

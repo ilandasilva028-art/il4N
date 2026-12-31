@@ -1,5 +1,5 @@
 # Prospection : lots, réponses, exclusions
-Aucun nom ici (dépôt public). Noms, adresses et textes : page privée « Ma journée ». Méthode : `systemes/prospection/README.md`.
+Aucun nom ici (dépôt public). Noms, adresses et textes : page privée « Le bureau il4n ». Méthode : `systemes/prospection/README.md`.
 
 ## Lots
 | Lot | Contenu | Gardien | Ilan | Envoi |
@@ -16,7 +16,7 @@ Modèle de ligne : date et canal · nombre de nouveaux et de relances · verdict
 - Messages Instagram : aucun résultat mesuré.
 
 ## Exclusions verrouillées
-- La liste nominative est dans `reports/suivi-prospection.md` (« Ne plus jamais contacter ») et dans la collection `stop` de « Ma journée ». **Lire les deux avant chaque lot.**
+- La liste nominative est dans `reports/suivi-prospection.md` (« Ne plus jamais contacter ») et dans la collection `stop` de « Le bureau il4n ». **Lire les deux avant chaque lot.**
 - On ajoute, on n'enlève jamais. Refus, « stop », adresse morte, dernier message déjà envoyé.
 - Exclus aussi : hors Vaucluse et communes voisines, particuliers, numéros refusant la prospection.
 - Le head spa et l'onglerie : Ilan s'en occupe, aucun message d'agent.

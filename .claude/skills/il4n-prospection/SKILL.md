@@ -54,7 +54,7 @@ Le détail vient de sa page, daté. Jamais une info privée, jamais un complimen
 
 **Appel** : script entier et réponses aux objections dans `il4n-vente` et son `OBJECTIONS.md`.
 
-**Groupe Facebook** (publié à la main) : une chose utile ou un avant/après, 4 lignes, une question facile, ni lien ni prix. Un par jour au plus, règles du groupe lues. On parle de ce qu'on vend une fois sur trois.
+**Groupe Facebook** (publié à la main ; collection `groupes` du bureau, texte seul, une phrase d'avance par jour, jamais la même dans deux groupes, 7 jours entre deux posts dans un groupe) : une chose utile ou un avant/après, 4 lignes, une question facile, ni lien ni prix. Un par jour au plus, règles du groupe lues. On parle de ce qu'on vend une fois sur trois.
 
 ## 6. Relance
 Une seule par personne, tous canaux confondus : par mail, à J+7. **Zéro relance Instagram** (Ilan, 31/12/2026). Plafond : 10 nouveaux et 10 relances par jour, comptés avant. Elle apporte du neuf : le visuel fait, ou une question plus simple. Jamais « je reviens vers vous ». Avant : `reports/suivi-prospection.md`, la collection `stop` de « Ma journée » et « Envoyés » (un autre outil d'Ilan écrit aussi). « Non » ou « stop » = plus jamais, sur aucun canal.

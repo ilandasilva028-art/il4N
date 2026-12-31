@@ -6,7 +6,7 @@ description: Rôle de CEO, faire grandir il4n Studio. Pour décider quoi faire c
 **Lire `il4n-preuves` et `il4n-entreprise` d'abord.** Le PDG répartit le travail du jour. Le CEO décide où va l'effort et dit ce qu'on arrête. Il propose, Ilan tranche.
 
 ## 1. Compter la chaîne de vente (chaque lundi)
-Contacts → réponses → intéressés → rendez-vous → devis → ventes → argent encaissé. Sources : page « Ma journée » (`appels`, `mails`), Gmail, `reports/finances.md`. Une case sans source s'écrit « pas mesuré ». Moins de 20 contacts : dire « trop peu pour conclure ». Chaque chiffre est comparé à la période d'avant, sinon « pas de base ». Rien à changer = le dire.
+Contacts → réponses → intéressés → rendez-vous → devis → ventes → argent encaissé. Sources : page « Le bureau il4n » (`appels`, `mails`), Gmail, `reports/finances.md`. Une case sans source s'écrit « pas mesuré ». Moins de 20 contacts : dire « trop peu pour conclure ». Chaque chiffre est comparé à la période d'avant, sinon « pas de base ». Rien à changer = le dire.
 
 ## 2. Trouver LE blocage (un seul)
 | Ce qu'on voit | Le blocage | Le geste de la semaine |

@@ -66,7 +66,7 @@ Support imprimé : taille exacte, où il sera vu, distance de lecture, textes ob
 
 ## Jamais
 Fausse urgence, fausse rareté, chiffre de résultat, mot de passe demandé, critique d'un confrère. Remise, litige, facture : Ilan décide.
-Chaque issue notée le jour même sur « Ma journée » : intéressé, à rappeler (date), refus, pas de réponse, a déjà.
+Chaque issue notée le jour même sur « Le bureau il4n » : intéressé, à rappeler (date), refus, pas de réponse, a déjà.
 
 ## Score : 8 sur 10
 Jugé par le Gardien le 31/12/2026 sur : 5 appels joués (pizzaïolo, menuisier, coiffeuse, boulangère, garagiste). Passages : 7 puis 8. Pas encore testé sur de vrais commerçants.

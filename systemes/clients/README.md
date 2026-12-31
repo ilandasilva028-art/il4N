@@ -8,7 +8,7 @@ Une étape à la fois, une date vraie, une seule question. Client connu : « Cou
 ## Le trajet
 | Étape | Qui | Ce qu'on fait | Fini quand |
 |---|---|---|---|
-| 1. Il dit oui | Ilan ou Closer | noter son mail et sa réponse à « Qu'est-ce qu'on vous demande le plus au téléphone ? » | la fiche est sur « Ma journée » |
+| 1. Il dit oui | Ilan ou Closer | noter son mail et sa réponse à « Qu'est-ce qu'on vous demande le plus au téléphone ? » | la fiche est sur « Le bureau il4n » |
 | 2. La fiche | Closer | skill `il4n-brief`, dans `briefs/` (jamais dans Git). Manque : « à compléter » | 6 lignes vraies au moins |
 | 3. L'aperçu gratuit | Architecte ou Atelier, puis Gardien | étiqueté « Maquette », caché de Google | noté 8, Ilan a dit oui, envoyé |
 | 4. Le rappel | Ilan | au jour promis, une question : « Qu'est-ce que vous changeriez ? » | il a répondu |

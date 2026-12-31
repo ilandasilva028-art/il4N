@@ -27,6 +27,6 @@ if "--internet" in sys.argv:
     for motif,mot in ((r"sites/menuiseries-garcin","site d'un menuisier"),(r"(?i)luzo( head spa)?","un head spa"),(r"(?i)sassa( nails)?( 84)?","une onglerie"),(r"(?i)pellegrino|garcin","un artisan"),(r"(?i)pizza angelo","une pizzeria"),(r"(?i)bil.?s hair","un coiffeur"),(r"\bLa Fabrique\b","un salon")):page=re.sub(motif,mot,page)
     page=page.replace("https://il4nstudio.netlify.app","https://il4n.fr")
     page=page.replace("<script>\n","<script>"+(ici/"internet.js").read_text()+"</script>\n<script>\n",1)
-    cache='<style>[data-v="posts"],[data-v="dms"],[data-v="travail"]{display:none}</style><meta name="robots" content="noindex,nofollow">'
+    cache='<style>[data-v="appels"],[data-v="mails"],[data-v="groupes"],[data-v="posts"],[data-v="dms"],[data-v="travail"]{display:none}</style><meta name="robots" content="noindex,nofollow">'
     page=page.replace("</head>",cache+"</head>",1) if "</head>" in page else page.replace("<style>",cache+"<style>",1)
 pathlib.Path(sys.argv[1]).write_text(page);print(len(page),"signes,",len(fiches),"fiches,",len(textes),"textes")

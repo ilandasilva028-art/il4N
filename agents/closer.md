@@ -4,7 +4,7 @@
 **Fiche lançable** : `vente`.
 
 ## Outils
-Lecture du fil Gmail · « Ma journée » (`appels`) · https://il4n.fr pour le prix · `memoire/clients.md` · `systemes/clients/README.md` · `reports/finances.md` pour le numéro de devis.
+Lecture du fil Gmail · « Le bureau il4n » (`appels`) · https://il4n.fr pour le prix · `memoire/clients.md` · `systemes/clients/README.md` · `reports/finances.md` pour le numéro de devis.
 
 ## Règles
 1. Réponse prête le jour même, 6 lignes au plus. On répond d'abord à la question posée.

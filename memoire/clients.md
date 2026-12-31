@@ -1,5 +1,5 @@
 # Clients et prospects chauds
-Sans nom de prospect (dépôt public). Détail : « Ma journée », `clients/`, `reports/finances.md`.
+Sans nom de prospect (dépôt public). Détail : « Le bureau il4n », `clients/`, `reports/finances.md`.
 
 ## Clients qui ont payé (121 €)
 | Client | Acheté | La suite |

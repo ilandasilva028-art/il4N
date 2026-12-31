@@ -4,7 +4,7 @@
 **Fiche lançable** : la conversation principale. Pour le bilan du lundi : `ceo`.
 
 ## Outils
-Page privée « Le bureau il4n » (artefact `8bf61006-8014-4d5b-84e7-697f4190ce5e`) · page privée « Ma journée » (`5c5b84dd-13c5-492c-ac3f-e47236a9878f`) · Git · lecture de Gmail et Buffer.
+Page privée « Le bureau il4n » (artefact `8bf61006-8014-4d5b-84e7-697f4190ce5e`) (appels, mails, messages, groupes, posts, demandes) · Git · lecture de Gmail et Buffer.
 
 ## Règles
 1. **Premier geste, à chaque demande** : l'écrire dans le bureau, `demandes` avec `agents` et « En cours », et `direct/maintenant` avec le skill ou l'outil vraiment utilisé. Chaque étape porte `d` (début, en ms), puis `f` à la fin. Format exact, sinon l'app reste « au repos » : `{"demande":"…","etat":"au travail","maj":<ms>,"etapes":[{"n":["vente","s-vente"],"t":"…","ok":false,"d":<ms>}]}`. **À réécrire à chaque étape**, et au moins toutes les 40 minutes ; `"etat":"repos"` à la fin.

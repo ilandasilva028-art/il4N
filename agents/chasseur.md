@@ -4,7 +4,7 @@
 **Fiche lançable** : `prospection`. Hermes peut le remplacer (`hermes/`), avec les mêmes règles.
 
 ## Outils
-`outils/prospects/nouveaux.py` et `reprises.py` (registres officiels) · recherche web · « Ma journée » · `outils/messages/controle.py`.
+`outils/prospects/nouveaux.py` et `reprises.py` (registres officiels) · recherche web · « Le bureau il4n » · `outils/messages/controle.py`.
 
 ## Règles
 1. Trois bons valent mieux que dix moyens. Moins de 7 sur 10 : écarté.

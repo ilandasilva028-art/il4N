@@ -1,5 +1,6 @@
 # Direction — état du studio
 **Mise à jour : 31/12/2026.** Historique : `archives/simplification-2026-12-23/reports/direction-historique.md`.
+**31/12 (bureau)** : tout se pilote depuis « Le bureau il4n » : appels, mails, groupes Facebook, posts, réveil de Claude. « Ma journée » n'est plus utilisée. Un rappel (`.claude/hooks/bureau.py`) allume le bureau à chaque message. Reste à tester : un vrai envoi le 4, l'iPhone.
 **31/12 (test général)** : « Ma journée » refaite avec une fiche complète par appel, 4 appels prêts pour le 4. Bug du site trouvé et réparé en local (message du formulaire invisible). 4 routines réglées. Contrôle des messages : mode « réponse » ajouté. Fiche client unique : `briefs/_MODELE.md`.
 **31/12 (fin de nuit)** : scripts d'appel, objections et accroches refaits. Revue des 402 fichiers .md : nouveau système `clients/`, `AGENTS.md`, mémoire de la vente, Accueil Obsidian réécrit, Hermes remis aux bons prix, avertissement sur les anciens fichiers. Ensuite : 17 fiches pour Ilan, anciens dossiers et notes déplacés dans `archives/`, rien supprimé. Dépôt en privé : oui d'Ilan, reste à faire par lui sur GitHub.
 

@@ -58,7 +58,7 @@ Des phrases à dire, pas à réciter. Courtes exprès : une idée, un souffle. *
 - Par écrit (mail, Instagram) : la même réponse, 90 mots au plus, on répond d'abord à sa question.
 
 ## Apprendre
-Après chaque appel, noter **ses mots exacts** dans la fiche (« Ma journée »). Le vendredi : compter les objections. La première de la liste devient une vidéo ou une phrase du site, et on change **une** réponse, pas toutes. Une objection jamais entendue en 30 appels sort de cette page.
+Après chaque appel, noter **ses mots exacts** dans la fiche (« Le bureau il4n »). Le vendredi : compter les objections. La première de la liste devient une vidéo ou une phrase du site, et on change **une** réponse, pas toutes. Une objection jamais entendue en 30 appels sort de cette page.
 
 ## D'où ça vient
 Nos appels des 28 et 29/12 · trouvailles d'Ilan du 31/12 · coachs Hormozi, Clouet et Mickawu (`coachs/`, idées seulement) · Gong, 300 millions d'appels, surtout américains : la moitié des objections (49,5 %) sont des réflexes, d'où « être d'accord d'abord » (https://www.gong.io/blog/we-found-the-top-objections-across-300m-cold-calls-heres-how-to-handle-them-all) · Allo, en français : réflexe ou vraie raison, A ou B pour le mail (https://withallo.com/fr/formation/gerer-les-objections-en-cold-call). Vendeurs d'outils : des indices, pas des preuves.

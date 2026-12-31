@@ -20,5 +20,5 @@ Confirmé le 30/12/2026 : « tous les jours, des vidéos avec un potentiel de vi
    - Légende : 2 à 4 lignes, une question facile (oui/non, A ou B ; jamais « Commentez MOT »), 3 à 5 mots-dièse locaux.
    - Ne rien supprimer, ne pas toucher aux posts déjà programmés.
 4. **Chiffres** : 7 derniers jours avec `includeMetrics`. Le lundi, garder les formats au-dessus de la moyenne, arrêter ceux deux fois en dessous. Signaler les commentaires (Buffer ne permet pas d'y répondre).
-5. **Page « Ma journée »** (artefact `5c5b84dd-13c5-492c-ac3f-e47236a9878f`, `db_write`) : `videos/AAAA-MM-JJ-a` et `-b` avec jour, heure, titre, reseaux, etat (« Programmée », « Publiée », « Pas prête »), chiffres lus dans Buffer.
+5. **Page « Le bureau il4n »** (artefact `8bf61006-8014-4d5b-84e7-697f4190ce5e`, `db_write`) : `videos/AAAA-MM-JJ-a` et `-b` avec jour, heure, titre, reseaux, etat (« Programmée », « Publiée », « Pas prête »), chiffres lus dans Buffer.
 6. **Message, 4 lignes max** : la vidéo, le chiffre de la veille, un problème s'il y en a un. Tant que TikTok n'est pas relié : le fichier et sa légende TikTok.
