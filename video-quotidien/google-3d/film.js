@@ -12,6 +12,7 @@ function draw(ctx, u, t) {
   { pt ||= Object.assign(document.createElement('canvas'), { width: 216, height: 384 }); const q = pt.getContext('2d'); q.filter = 'brightness(.6) contrast(3) blur(4px)'; q.drawImage(ctx.canvas, 0, 0, 216, 384); ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = 0.09; ctx.drawImage(pt, 0, 0, W, H); ctx.restore(); } // halo léger
   const jour = 1 - 0.9 * prog(t, ECR - 0.1, ECR + 0.2);
   let g = ctx.createLinearGradient(0, 0, 0, 580); g.addColorStop(0, `rgba(5,6,10,${0.9 * jour})`); g.addColorStop(0.62, `rgba(5,6,10,${0.74 * jour})`); g.addColorStop(1, 'rgba(5,6,10,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, 580);
+  const vc = Math.max(0, Math.min(1, (t - K.concurrent + 0.1) / 0.25, (T[3] + 0.05 - t) / 0.25)); if (vc > 0) { g = ctx.createLinearGradient(0, 0, 0, 640); g.addColorStop(0, `rgba(5,6,10,${0.96 * vc})`); g.addColorStop(0.66, `rgba(5,6,10,${0.94 * vc})`); g.addColorStop(1, 'rgba(5,6,10,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, 640); }
   g = ctx.createLinearGradient(0, 1340, 0, H); g.addColorStop(0, 'rgba(4,4,7,0)'); g.addColorStop(0.35, 'rgba(4,4,7,.6)'); g.addColorStop(1, 'rgba(4,4,7,.82)'); ctx.fillStyle = g; ctx.fillRect(0, 1340, W, H - 1340);
   if (t < ECR + 0.2) C.titres(ctx, t, TITRES, jour);
   const fin = t > ECR; C.mention(ctx, 'Exemple · commerce imaginaire', fin ? 1700 : 1672); C.appel(ctx, t, ECR, 'Écrivez-moi en privé', 1405); if (!fin) C.legende(ctx, t, SUBS, 1580); C.signature(ctx, t, ECR + 0.2, 1555);
