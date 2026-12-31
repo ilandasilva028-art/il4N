@@ -2,7 +2,7 @@
 Lu à chaque session, par Claude comme par Codex. Si un autre fichier dit le contraire, **celui-ci gagne**. Version du 31/12/2026, demandée par Ilan.
 
 ## Qui, quoi
-Ilan Da Silva, graphiste et créateur de sites à Sarrians (Vaucluse), micro-entreprise. SIRET 13228120500014, TVA non applicable (art. 293 B). 06 10 55 71 25 · ilandasilva028@gmail.com · @il4n_studio · https://il4n.fr
+Ilan Da Silva, graphiste et créateur de sites à Sarrians (Vaucluse), micro-entreprise. SIRET 13228120500014, TVA non applicable (art. 293 B). 06 10 55 71 25 · ilandasilva028@gmail.com · @il4n.studio · https://il4n.fr
 **Priorité : il4n Studio, 300 € par mois**, avec le moins de dépenses possible. Site vitrine **290 €**, Option Tranquillité **100 €/an**. Autres prix : `memoire/offres-tarifs.md`.
 Clients : commerces, artisans, associations. Pas de particuliers.
 **Positionnement** : un site à l'image du commerce, unique, mieux référencé en local, un seul bouton d'action, des animations si elles servent. On ne dit jamais « site simple ». On ne garantit jamais une place sur Google.
