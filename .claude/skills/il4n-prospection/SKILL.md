@@ -49,16 +49,16 @@ Le détail vient de sa page, daté. Jamais une info privée, jamais un complimen
 
 **Message Instagram** (envoyé à la main par Ilan, aucun outil ne le fait) : 5 par jour au plus. Il vend un kit, un seul : **Pack Canva Coiffure** (salons de coiffure uniquement) ou **kit page Google** (fiche regardée avant, défaut vu). Ni prix ni lien au premier message, une question oui/non ou pas de question (formes : `il4n-parler`). Exemple et longueur : `il4n-parler`. Avant : suivre le compte, un commentaire vrai.
 
-**Message LinkedIn** (à la main aussi) : 10 par jour au plus. But : faire connaissance avec des gens intéressants d'ici (imprimeurs, photographes, artisans, présidents d'association). Une vraie question sur leur métier, **rien à vendre**. Noter qui a répondu : c'est lui qu'on recontacte, pas les autres.
+**Message LinkedIn** (à la main aussi) : 5 par jour. But : faire connaissance avec des gens intéressants d'ici (imprimeurs, photographes, artisans, présidents d'association). Une vraie question sur leur métier, **rien à vendre**. Noter qui a répondu : c'est lui qu'on recontacte, pas les autres.
 
 **La première phrase** (appel, mail, message) : `ACCROCHES.md`, une par situation. Ce que j'ai cherché + ce que son client ne trouve pas + je peux vous le montrer. Jamais « votre seule page est Facebook, je crée des sites ».
 
 **Appel** : script entier et réponses aux objections dans `il4n-vente` et son `OBJECTIONS.md`.
 
-**Groupe Facebook** (publié à la main ; collection `groupes` du bureau, texte seul, une phrase d'avance par jour, jamais la même dans deux groupes, 7 jours entre deux posts dans un groupe) : une chose utile ou un avant/après, 4 lignes, une question facile, ni lien ni prix. Un par jour au plus, règles du groupe lues. On parle de ce qu'on vend une fois sur trois.
+**Groupe Facebook** (publié à la main ; collection `groupes` du bureau, texte seul, **5 par jour** (Ilan, 31/12), cinq textes et cinq groupes différents, le groupe conseillé écrit dans `angle`) : une chose utile ou un avant/après, 4 lignes, une question facile, ni lien ni prix. Espacées dans la journée, règles du groupe lues ; un groupe qui supprime ou refuse : on le retire. On parle de ce qu'on vend une fois sur trois.
 
 ## 6. Relance
-Une seule par personne, tous canaux confondus : par mail, à J+7. **Zéro relance Instagram** (Ilan, 31/12/2026). Plafond : 10 nouveaux et 10 relances par jour, comptés avant. Elle apporte du neuf : le visuel fait, ou une question plus simple. Jamais « je reviens vers vous ». Avant : `reports/suivi-prospection.md`, la collection `stop` de « Ma journée » et « Envoyés » (un autre outil d'Ilan écrit aussi). « Non » ou « stop » = plus jamais, sur aucun canal.
+Une seule par personne, tous canaux confondus : par mail, à J+7. **Zéro relance Instagram** (Ilan, 31/12/2026). Les nombres du jour : `AGENT.md`, comptés avant. Elle apporte du neuf : le visuel fait, ou une question plus simple. Jamais « je reviens vers vous ». Avant : `reports/suivi-prospection.md`, la collection `stop` de « Ma journée » et « Envoyés » (un autre outil d'Ilan écrit aussi). « Non » ou « stop » = plus jamais, sur aucun canal.
 **Ancien contact chaud ou devis sans réponse** : une dernière fois après 6 mois, une seule, avec du neuf, si la personne n'a jamais dit non et n'est pas exclue. Compte dans les 10 relances.
 **Le patron et le commerce sur deux canaux** : c'est la même personne pour nous. Deux jours différents, chaque message compte dans le plafond, et un « non » de l'un vaut pour les deux.
 **Le guide gratuit « 5 erreurs Google »** : proposé dans les posts, ou envoyé après une réponse. Jamais de lien dans un premier message.

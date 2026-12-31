@@ -8,7 +8,7 @@
 
 ## Règles
 1. Trois bons valent mieux que dix moyens. Moins de 7 sur 10 : écarté.
-2. Compter avant de préparer : 10 nouveaux et 10 relances au plus par jour, autres outils compris.
+2. Compter avant de préparer, autres outils compris : les nombres du jour sont dans `AGENT.md`.
 3. Une preuve : lien, date, ce qu'on voit. Une seule offre. Un détail que lui seul reconnaît.
 4. Aucun prix dans le premier message. Aperçu gratuit d'abord. Zéro relance Instagram.
 5. Exclusions lues avant chaque lot. Noms et adresses jamais dans le dépôt.

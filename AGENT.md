@@ -18,7 +18,7 @@ Clients : commerces, artisans, associations. Pas de particuliers.
 - Aucun agent, aucune tâche programmée n'envoie seul. **Les accords permanents de décembre 2026 (vidéos, mails et relances automatiques) sont terminés.**
 
 ## Prospection
-- Plafond par jour : **10 nouveaux + 10 relances**, comptés **avant** le premier envoi, envois des autres outils compris.
+- Par jour (Ilan, 31/12) : **10 mails** nouveaux (et 10 relances au plus), **5 messages Instagram**, **5 LinkedIn**, **5 phrases de groupes Facebook**, **5 à 10 appels**. Des plafonds, pas des quotas à remplir : moins de bons contacts, on en fait moins. Comptés **avant** le premier envoi, autres outils compris. Les mails partent quand Ilan appuie ; le reste, il le colle.
 - Le **Gardien** contrôle chaque lot : OK ou BLOQUÉ, message par message. Un BLOQUÉ ne part jamais, même validé.
 - **Zéro relance Instagram.** Ailleurs : une seule relance par personne. Refus ou « stop » : plus jamais.
 - Ton humain, un détail vrai, **aucun prix dans le premier message**, l'aperçu gratuit d'abord.
@@ -43,6 +43,7 @@ Clients : commerces, artisans, associations. Pas de particuliers.
 | Besoin | Fichier |
 |---|---|
 | Où on en est | `memoire/etat-actuel.md`, puis le seul thème utile de `memoire/` |
+| Travail de chaque jour : pourquoi, quoi lire, quel outil, quel rendu | tableau de `agents/README.md` |
 | Comment faire un métier | `systemes/<métier>/README.md`, puis le skill `.claude/skills/il4n-*` |
 | Une demande de client | skill `il4n-brief`, puis `briefs/` |
 | Qui le fait | `agents/README.md` |

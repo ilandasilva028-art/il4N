@@ -17,6 +17,19 @@ Ilan → **Chef d'orchestre** → les huit autres. **Aucun agent n'envoie seul :
 ## Le trajet d'un travail
 Chasseur, Architecte, Atelier ou Réalisateur → **Gardien** (deux reprises au plus) → Chef d'orchestre → **Ilan valide le lot exact** → exécution → `memoire/`.
 
+## Le travail de chaque jour (lire sa ligne avant de commencer, rien de plus)
+| Travail | Pourquoi | Lire | Outil | Rendu attendu |
+|---|---|---|---|---|
+| Appels, 5 à 10 | le plus près de l'argent | `il4n-prospection`, `il4n-vente` + `OBJECTIONS.md` | `outils/prospects/nouveaux.py`, recherche web, pages sources | qui c'est, ce qu'on a vu et où, numéro public, offre, script à lire, réponses s'il bloque |
+| Mails, 10 au plus | montrer un aperçu gratuit | `il4n-prospection`, `il4n-parler` | Gmail, `outils/messages/controle.py` | un détail que lui seul reconnaît, 50 à 90 mots, aucun prix, une question, « stop » |
+| Instagram, 5 | vendre un kit | `il4n-parler` | bureau, « Copier et ouvrir » | 12 à 50 mots, cinq débuts différents |
+| LinkedIn, 5 | connaître des gens d'ici | `il4n-parler` | recherche web, bureau | une vraie question sur son métier, rien à vendre |
+| Groupes Facebook, 5 | être connu près d'ici | `il4n-parler` | bureau | 4 lignes, utile ou question, cinq textes et cinq groupes différents |
+| Posts du lendemain | montrer les vrais travaux | `il4n-preuves`, `il4n-accroches`, `il4n-reseaux` | Buffer ; vidéo : `il4n-video` ; image et diapo : `il4n-visuels` | vidéo, diapo, image ou texte seul, prêt à valider |
+| Site, visuel | ce qu'on vend | `docs/GOUT-ILAN.md`, `il4n-unique`, `il4n-sites` ou `il4n-visuels` | `outils/controle-site/` | une seule version propre, regardée sur téléphone |
+
+**Pour ne pas travailler comme une IA** : partir d'une chose vue, pas d'un modèle · relire les cinq derniers textes pour ne pas refaire le même · en jeter un sur trois · dire « je n'ai pas trouvé » · le Gardien passe avant Ilan.
+
 ## Où en sont les skills (31/12/2026)
 16 skills : 13 à 8 ou plus. `il4n-prospection` et `il4n-parler` : 7,9, à repasser sur le lot du 4 janvier. `il4n-brief` : réécrit, à noter sur la première vraie demande.
 

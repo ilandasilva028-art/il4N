@@ -3,7 +3,7 @@ name: il4n-veille
 description: Veille quotidienne des techniques et outils (prospection, scripts, vidéos, factures, réseaux, sites). Utilisé par l'agent veille.
 ---
 # Veille du jour
-**Tâche de 13h23** : suivre aussi `agents/ROUTINE-VEILLE.md` (entraînement d'un agent, message de groupe Facebook, 5 commentaires LinkedIn à coller par Ilan).
+**Tâche de 13h23** : `agents/ROUTINE-VEILLE.md` gagne pour l'ordre et le skill du jour.
 Un thème par jour : lundi prospection · mardi scripts d'appel et vente · mercredi vidéos, voix et accroches · jeudi factures, devis, comptabilité et administratif · vendredi réseaux et concurrents locaux (formats, jamais copier) · samedi sites et visuels · dimanche tri des essais, sans recherche.
 **Outil** : gratuit, MacBook Pro Intel 16 Go ou iPhone, licence, où vont les données, mieux que ce qu'on a. **Facture, impôt, Urssaf** : source officielle et date, sinon on ne garde pas. Un seul essai ouvert à la fois.
 1. Lire `reports/veille.md` (ne pas répéter).
@@ -43,7 +43,7 @@ Le réflexe : « 10 tendances 2027 », et répéter le premier résultat. À la 
 Deux vraies demandes faites avec l'ancien puis le nouveau texte, versions cachées, on compare d'abord ce qui se compte (mots, prix, format), puis le goût. Une règle qui ne change rien est supprimée.
 
 ## Entraînement des agents (chaque jour, demande d'Ilan du 30/12/2026 : « meilleurs de jour en jour »)
-Un seul agent par jour, sinon rien n'est appris : lundi prospection · mardi vente · mercredi accroches et réseaux · jeudi vidéo et voix · vendredi visuels · samedi sites · dimanche direction.
+Un seul skill par jour, sinon rien n'est appris : tableau de `agents/ROUTINE-VEILLE.md`.
 1. Lire sa mémoire (`agents/memoire/`), `agents/EPREUVES.md`, `il4n-preuves` et le dernier retour d'Ilan.
 2. Un exercice court sur un commerce **imaginaire** ou sur un vrai travail raté : une accroche, une réponse à une objection, un haut de page, un flyer. 20 minutes de travail au plus, rien d'envoyé.
 3. Comparer avec la version d'avant : garder la meilleure et dire pourquoi, preuve vue. Pas mieux = on le dit.

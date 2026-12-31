@@ -16,6 +16,7 @@ La plus récente en haut. Une décision nouvelle remplace l'ancienne : barrer ou
 | 31/12/2026 | Un outil testé à la fois ; pas de packs complets ; pas de publicité payante | budget et simplicité |
 | 31/12/2026 | Ancien contact chaud : une relance après 6 mois | ne pas perdre un devis |
 | 31/12/2026 | Rien ne part sans validation du lot exact. **Fin des envois et publications automatiques** (accords des 23 et 25/12) | garder la main sur ce qui porte son nom |
+| 31/12/2026 | Chaque jour : 10 mails, 5 Instagram, 5 LinkedIn, 5 phrases de groupes, 5 à 10 appels. Une veille en deux parties | demande d'Ilan, départ le 4 janvier |
 | 31/12/2026 | 10 nouveaux + 10 relances par jour, comptés avant l'envoi. Remplace « 10 mails, relances comprises » | un plafond clair |
 | 31/12/2026 | Zéro relance Instagram | ne pas insister en privé |
 | 31/12/2026 | `AGENT.md` est la règle unique, mémoire découpée | lire moins, se contredire moins |

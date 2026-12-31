@@ -12,7 +12,7 @@ Une question réglée s'enlève d'ici et va dans `decisions.md`.
 5. **Dépôt GitHub public** : Ilan a dit OUI au passage en privé (31/12). Refusé depuis cette session (réglage non autorisé) : c'est à lui de le faire sur GitHub, Settings, Danger Zone. D'anciens fichiers contiennent des noms et des centaines de numéros de prospects (compté le 31/12). Les effacer ne suffit pas, ils restent dans l'historique. Le passage en privé règle les deux. **À trancher en premier.**
 6. **Adresse du domicile** : réglé le 31/12. Ilan la laisse dans les pages légales du site (la loi demande une adresse). Nulle part ailleurs.
 8. L'autre outil qui envoie des mails depuis Gmail : l'arrêter ? Vu le 31/12 : jusqu'à 3 relances aux mêmes personnes en décembre, la règle en permet une.
-9. Le plafond de 10 nouveaux compte-t-il les messages LinkedIn sans rien à vendre ? En attendant : mails et Instagram ensemble, LinkedIn à part.
+9. Plafond : réglé le 31/12. Mails, Instagram, LinkedIn et groupes comptés à part, nombres dans `AGENT.md`.
 
 10. Barbier de Lyon : l'offre à 261 € lui a été proposée avant le 31/12. Tenir ce prix, oui ou non, avant l'appel ? Et mettre en ligne la nouvelle maquette ?
 
