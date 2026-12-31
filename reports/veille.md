@@ -50,3 +50,11 @@ Rien installé dans le dépôt. Licences vues : MIT, sauf mention. Reddit refuse
 - Skills GitHub lus en entier ou en partie, **rien installé** : blader/humanizer (MIT, 86 000 étoiles : 26 tics, adaptés au français) · coreyhaines31/marketingskills (MIT : mails, LinkedIn, appels, offre) · agenceabondance/skills (MIT, français : fiche Google sourcée, 7 défauts repris dans `il4n-prospection`) · EL4CTEO/blender-skills (MIT : contrôle du cadre, repris dans `il4n-video`).
 - Reddit : pas lisible d'ici, rien n'en vient. Kits d'affiches et de scripts trouvés : peu d'étoiles, pas mieux que les nôtres.
 État : à mesurer chez nous dès le 4 janvier.
+
+## 31/12/2026 · Contacter au bon moment (recherche apportée par Ilan)
+- **Vérifié** : un concurrent en ligne vend aussi 290 € avec maquette gratuite sous 72 h, puis 99 € par mois dès le deuxième mois (https://webialy.fr/maquette-gratuite, lu le 31/12). Le prix et l'aperçu gratuit ne suffisent donc plus à nous distinguer.
+- **Vérifié chez un site qui cite l'enquête** : 35,4 % des petites entreprises sans site, Baromètre France Num 2025 (https://www.mon-site-artisan.net/blog/tpe-pme-site-web-statistiques-france-num-2025).
+- **Étude de vendeurs** : réponses aux mails froids 3,43 % ou 0,45 % selon la méthode (https://traxy.ai/blog/cold-email-reply-rate).
+- **Contre** : comparer 50 contacts avec signe à d'anciens mails ne prouve rien, le texte, la zone et le canal ont changé aussi. On compare deux groupes de la même semaine.
+- **Pas vérifié** : les chiffres Afnic, Solocal, BrightLocal et Prospectio.
+- État : à tester du 4 au 17 janvier.

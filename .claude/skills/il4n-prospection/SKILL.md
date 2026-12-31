@@ -13,6 +13,7 @@ Lire `il4n-maison`, `il4n-preuves` et `il4n-parler` avant : nos vrais chiffres p
 - **Zone** : 25 km autour de Sarrians, Vaucluse et communes voisines. Professionnels et associations seulement.
 
 - **Le bon moment** (Ilan, 31/12) : écrire la semaine où le commerce change de patron, recrute, ouvre ou refait sa vitrine. Le signe est daté et on a le lien.
+- **Test du 4 au 17 janvier** : chercher d'abord un signe de moins de 30 jours (ouverture, reprise, nouveau service, événement, saison qui arrive). Noter sur chaque fiche « signe récent » ou « besoin vu ». Les deux partent, on compare les réponses : ne pas jeter un vrai défaut constaté le jour même (site en panne, horaires faux).
 - **Les jumeaux** : même métier que nos vrais clients et cas réels, autre ville de la zone. Ne jamais nommer un client sans son accord écrit.
 - **Ceux qui commentent** chez les graphistes et agences d'ici : un commentaire public montre un intérêt, pas un accord. On vérifie le besoin comme pour les autres, et on ne dit pas « je vous ai vu chez… ».
 
