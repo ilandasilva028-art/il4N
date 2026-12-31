@@ -45,10 +45,10 @@ Réponse le jour même, 6 lignes : le prix du site ou « à partir de » · 3 qu
 **Quatre cas à part** (testés le 31/12/2026 sur 10 demandes imaginaires) :
 | Cas | Réponse |
 |---|---|
-| **Urgent** (moins d'une semaine) | Rien promettre : demander à Ilan. Oui : les textes ce soir, l'heure de la première version, l'heure du fichier. Non : « C'est trop court pour vous faire quelque chose de propre. Je préfère vous le dire tout de suite. » |
+| **Urgent** (moins d'une semaine) | 12 h minimum une fois tout reçu, et Ilan confirme avant. Oui : les textes ce soir, l'heure de la première version, l'heure du fichier. Non : « C'est trop court pour vous faire quelque chose de propre. Je préfère vous le dire tout de suite. » |
 | **Hors offre** (particulier, faire-part) | « Je travaille seulement avec les commerces, les artisans et les associations. » Un mot gentil, rien d'autre. |
-| **Client déçu** | « Merci de me le dire franchement. Vous n'avez rien à payer tant que vous n'avez pas validé. Qu'est-ce qui ne vous ressemble pas : les couleurs, la photo, le texte, ou l'idée entière ? » Puis un appel. Nouvelle version complète : Ilan décide. |
-| **Petit changement sans l'option** | « Oui, je peux le faire. Envoyez-moi {les nouveaux horaires}. Je vous donne le prix avant de toucher au site. » Prix : Ilan. |
+| **Client déçu** | « Merci de me le dire franchement. Vous n'avez rien à payer tant que vous n'avez pas validé. Qu'est-ce qui ne vous ressemble pas : les couleurs, la photo, le texte, ou l'idée entière ? » Puis un appel. On refait une version complète, une fois. |
+| **Petit changement sans l'option** | « Oui, je peux le faire. Envoyez-moi {les nouveaux horaires}. Je vous donne le prix avant de toucher au site. » Sur devis, Ilan chiffre. |
 
 Réservation ou commande : **bouton ou formulaire compris** dans les 290 € ; système intégré, paiement en ligne, boutique : devis d'Ilan.
 

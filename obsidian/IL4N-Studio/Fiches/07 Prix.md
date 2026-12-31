@@ -10,7 +10,7 @@ Relus le 31/12/2026. **Le site https://il4n.fr fait foi : relis-le le jour même
 | Menu ou affiche | 39 € |
 | Plaquette | 45 € |
 | Visuel réseaux | 15 € (5 pour 59 €) |
-| Carte fidélité + QR, design seul (prix pas trouvé sur le site) | 30 € |
+| Carte de fidélité, design seul (pas encore sur le site) | 25 € |
 | Vidéo motion design / 3D avec voix | 90 / 140 € |
 | Pack Lancement / Pack Artisan | 97 / 129 € |
 | Pack Canva Coiffure | 39 € |

@@ -3,6 +3,9 @@ La plus récente en haut. Une décision nouvelle remplace l'ancienne : barrer ou
 
 | Date | Décision d'Ilan | Pourquoi |
 |---|---|---|
+| 31/12/2026 | Carte de fidélité 25 € ; logo seul, petit changement sans l'Option et boutique en ligne : sur devis | prix fixés par Ilan |
+| 31/12/2026 | Urgence : 12 h minimum. Première version refusée : on refait une fois | règles client |
+| 31/12/2026 | Vidéo du flyer en chapeau refusée ; les 5 autres vidéos du 4 au 10/01 validées | son choix |
 | 31/12/2026 | Dépôt GitHub à passer en privé ; 17 fiches utiles pour Ilan, tout l'ancien dans `archives/` | numéros de prospects visibles ; trop de fichiers |
 | 31/12/2026 | Ouverture d'appel avec ses mots : « Si je vous dis que c'est un appel de prospection, vous jetez le téléphone par la fenêtre, ou vous me laissez 20 secondes ? » | plus accrocheur, à tester un appel sur deux |
 | 31/12/2026 | Appels : on dit ce qu'on a cherché et pas trouvé, plus jamais « je crée des sites pour les commerces » ; la maquette se fait après un oui | l'ancienne phrase est un reproche puis une pub |
