@@ -27,7 +27,6 @@ def bande(p,a,b,act,fin):
         for n,i in enumerate(l):
             s=('' if n==0 or mot(p,i).startswith('-') else ' ')+mot(p,i); d.text((x,y),s,font=F,fill=(255,203,82) if i==act else (255,247,230)); x+=d.textlength(s,font=F)
         y+=92
-    if fin: w=d.textlength('il4n.fr',font=F2); d.rounded_rectangle((cx-w/2-30,h+14,cx+w/2+30,h+90),24,fill=(255,203,82,255)); d.text((cx-w/2,h+20),'il4n.fr',font=F2,fill=(20,24,58))
     C[k]=im; return im
 def dispo(f):
     try: return Image.open(f'img/a_{f:03d}.jpg')
@@ -43,7 +42,10 @@ def image(t):
     if t>t1+.12: act=None
     o=bande(p,tuple(a),b,act,p==5 and t>11.6); s=1 if t0<=.1 else 1+.10*max(0,1-(t-t0)/.12)
     if s>1.001: o=o.resize((int(W*s),int(300*s)),Image.BILINEAR)
-    im.paste(o,(int((W-o.width)/2),int(196-(s-1)*110)),o); return im
+    im.paste(o,(int((W-o.width)/2),int(196-(s-1)*110)),o)
+    if p==5 and t>11.6:
+        d=ImageDraw.Draw(im); w=d.textlength('il4n.fr',font=F2); cx=W/2-6; d.rounded_rectangle((cx-w/2-30,1196,cx+w/2+30,1270),24,fill=(20,24,58)); d.text((cx-w/2,1201),'il4n.fr',font=F2,fill=(255,203,82))
+    return im
 if __name__=='__main__':
     if len(sys.argv)>2:
         for t in sys.argv[2].split(','): image(float(t)).save(f't/s_{float(t):05.2f}.png')

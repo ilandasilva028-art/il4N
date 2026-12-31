@@ -50,7 +50,7 @@ Le détail vient de sa page, daté. Jamais une info privée, jamais un complimen
 **Groupe Facebook** (publié à la main) : une chose utile ou un avant/après, 4 lignes, une question facile, ni lien ni prix. Un par jour au plus, règles du groupe lues. On parle de ce qu'on vend une fois sur trois.
 
 ## 6. Relance
-Une seule par personne, tous canaux confondus : mail à J+7, message à J+5. Elle apporte du neuf : le visuel fait, ou une question plus simple. Jamais « je reviens vers vous ». Avant : liste stop et « Envoyés » (un autre outil d'Ilan écrit aussi). « Non » ou « stop » = plus jamais, sur aucun canal.
+Une seule par personne, tous canaux confondus : par mail, à J+7. **Zéro relance Instagram** (Ilan, 31/12/2026). Plafond : 10 nouveaux et 10 relances par jour, comptés avant. Elle apporte du neuf : le visuel fait, ou une question plus simple. Jamais « je reviens vers vous ». Avant : liste stop et « Envoyés » (un autre outil d'Ilan écrit aussi). « Non » ou « stop » = plus jamais, sur aucun canal.
 
 ## 7. Avant de dire « prêt »
 `python3 outils/messages/controle.py <mail|dm|linkedin|appel> <fichier>` : 0 alerte. Puis six questions :
@@ -60,6 +60,7 @@ Une seule par personne, tous canaux confondus : mail à J+7, message à J+5. Ell
 4. La même offre dans le mail, le message et l'appel ?
 5. Tout est vrai ? Jamais « je viens de finir un projet », « j'ai de la place cette semaine », « près de chez vous » si ce n'est pas exact.
 6. Il peut répondre d'un mot ?
+Puis le Gardien (`agents/gardien.md`) : OK ou BLOQUÉ, message par message. Puis Ilan valide le lot exact.
 Un « non » = pas prêt. Moins de 10 bons = moins de 10, et on le dit.
 
 **Exemple (commerce imaginaire)**
@@ -71,3 +72,6 @@ Par canal : contactés, réponses, « oui, montrez-moi », ventes. Changer une s
 
 ## La loi, en deux lignes
 Mail à un pro : dire qui écrit, d'où vient l'adresse, comment arrêter (CNIL : https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique). Appel : numéro professionnel publié, jamais un numéro personnel ni un numéro caché dans le code d'une page.
+
+## Score : 7,9 sur 10
+Jugé par le Gardien le 30/12/2026 sur : les messages préparés pour janvier. Passages : 6,5 puis 7,2 puis 7,9. **Pas encore à 8** : à repasser sur le prochain lot réel.

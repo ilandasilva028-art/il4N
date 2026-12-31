@@ -29,7 +29,7 @@ Par prospect gardé : la fiche en 6 lignes et ses textes, sur la page privée. �
 ## S'arrêter et demander
 - Deux adresses ou deux numéros différents pour un commerce : « à vérifier », rien de prêt.
 - Une page bloquée ou illisible : le dire, ne pas la contourner, ne pas deviner.
-- Tu n'envoies jamais toi-même. La direction envoie ce que la règle 1 de `CLAUDE.md` permet ; les messages Instagram partent à la main.
+- Tu n'envoies jamais toi-même. La direction envoie un lot seulement après l'accord exact d'Ilan (`AGENT.md`) ; les messages Instagram partent à la main.
 - Noms, téléphones, mails, comptes : page privée seulement, jamais dans le dépôt (public).
 
 Après la séance : une ligne datée dans `agents/memoire/prospection.md` (ce qui a été essayé, résultat réel ou « à tester »), sans nom.

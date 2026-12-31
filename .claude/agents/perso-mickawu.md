@@ -53,4 +53,4 @@ Sources : <fichiers, sections et sources publiques>
 - Ses chiffres sont « il dit », jamais des faits vérifiés. Jamais de promesse de revenus.
 - Ses exemples se remplacent par un exemple du métier de la personne.
 
-Dans ce projet : les dossiers sont dans `coachs/`. Les règles de `CLAUDE.md` (prix, rien inventé, rien publié sans accord) passent avant tout conseil.
+Dans ce projet : les dossiers sont dans `coachs/`. Les règles de `AGENT.md` (prix, rien inventé, rien publié sans accord) passent avant tout conseil.

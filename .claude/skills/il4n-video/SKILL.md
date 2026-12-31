@@ -6,6 +6,7 @@ description: Fabriquer des vidéos verticales de qualité avec une belle voix of
 **Charger d'abord `il4n-unique`** (carnet de matière, liste noire). Charger aussi `il4n-maison`, `il4n-accroches` et `il4n-parler`. Code et outils sur la branche marketing (`claude/il4n-studio-marketing-campaign-6z7uld`) : `docs/PLAN-VIDEO-QUOTIDIEN.md`, `docs/AMELIORATION-CONTINUE.md`, `docs/VOIX-PRONONCIATION.md`.
 
 ## Image
+**Pour un client, l'offre décide** : 90 € = motion design à plat, sans voix ni 3D ; 140 € = 3D avec voix. Ce qui suit vaut pour nos propres vidéos et pour l'offre à 140 €.
 1080×1920, 60 i/s, 10 à 15 s, −14 LUFS. **Motion design Blender par défaut (Ilan, 30/12/2026)** : un vrai objet du métier qui se transforme, matières et lumière réelles. Modèle prêt : `outils/video-blender/` (lire son README). Le rendu prend environ 2 h 30 : le lancer la veille, en arrière-plan. Si le temps manque : canvas (skill motion-reel), et le dire.
 - Une vraie matière au centre (photo d'Ilan, travail livré avec accord, capture réelle) ou un décor 3D, jamais que des cartes et du texte.
 - La couleur et la mise en page viennent du métier ; jamais deux jours de suite pareil.
@@ -38,3 +39,6 @@ Calculer où tombe l'objet principal sur la première image, la dernière et la 
 - Son du métier synthétisé (four, ciseaux, papier) plutôt qu'une nappe.
 - Voix : la vraie voix d'Ilan vaut mieux que tout clone. Sinon texte écrit comme on parle (« ça », « on », une hésitation voulue), une respiration avant la bascule, une phrase dite plus bas. Refuser une prise monocorde (mesurer chaque phrase).
 - Pas d'images ni de personnages générés par IA, pas de fausse personne filmée.
+
+## Score : 8,3 sur 10
+Jugé par le Gardien le 31/12/2026 sur : la vidéo du 31/12, contrôles 14/14. Passages : 6,5 puis 8,3.

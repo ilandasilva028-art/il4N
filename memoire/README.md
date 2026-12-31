@@ -1,0 +1,15 @@
+# memoire/ : ce que le studio sait
+Des fichiers courts, un par thème. **Lire d'abord `etat-actuel.md`, puis un seul autre fichier.**
+| Fichier | Quand l'ouvrir |
+|---|---|
+| `etat-actuel.md` | au début de chaque session |
+| `decisions.md` | avant de changer une habitude |
+| `prospection.md` | avant tout message |
+| `clients.md` | dès qu'un client ou un intéressé est concerné |
+| `offres-tarifs.md` | avant d'écrire un prix |
+| `questions-ouvertes.md` | avant de demander quelque chose à Ilan |
+
+## Règles
+- L'agent met à jour le bon fichier après chaque tâche, avec la date. 60 lignes au plus : on remplace, on n'empile pas.
+- Dépôt public : ni nom de prospect, ni téléphone, ni montant dû par quelqu'un. Les noms sont sur la page privée « Ma journée ».
+- Ce que chaque agent apprend de son métier reste dans `agents/memoire/`.

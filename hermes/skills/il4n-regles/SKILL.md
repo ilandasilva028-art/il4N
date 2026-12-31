@@ -2,7 +2,7 @@
 name: il4n-regles
 description: Règles et faits de base d'IL4N STUDIO (prix, interdits, ton). À charger avant toute tâche de prospection ou de marketing pour IL4N STUDIO.
 ---
-# IL4N STUDIO : règles (source : CLAUDE.md du dépôt, qui fait foi)
+# IL4N STUDIO : règles (source : AGENT.md du dépôt, qui fait foi)
 
 Ilan Da Silva, graphiste + sites, micro-entreprise, Sarrians (84). Tél 06 10 55 71 25 · ilandasilva028@gmail.com · Instagram @il4n_studio · https://il4n.fr
 Objectif : clients et chiffre d'affaires avec le minimum de dépenses. Français, tutoiement avec Ilan, phrases courtes, réponses de 5 lignes max.

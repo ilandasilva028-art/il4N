@@ -1,19 +1,24 @@
-# IL4N STUDIO — plan du dépôt (mis à jour le 23/12/2026)
+# il4n Studio : plan du dépôt
+Les règles : **`AGENT.md`**. Où on en est : `memoire/etat-actuel.md`.
 
-| Dossier | Contenu |
+| Dossier | À quoi il sert |
 |---|---|
-| `reports/` | **Direction** (`direction.md` = état et priorités), `appels.md` (liste + script), `suivi-prospection.md` (pistes, refus), finances |
-| `site-noel/` | Site il4nstudio.netlify.app prêt à déployer (SEO, mentions légales, llms.txt). Déposer le dossier COMPLET sur Netlify |
-| `sites/` | Sites clients (maquette Alex Pellegrino) |
-| `demos/`, `reels/` | Faux sites de démonstration, posts, vidéos de promotion |
-| `clients/` | Dossiers clients (Aloe Vera) |
-| `affiches/`, `cartes/` | Affiche LuZo 40×60, cartes de fidélité et autocollant Alex |
-| `posts/`, `visuel/`, `reel/`, `voix/` | Contenus Noël, visuels, reel de référence, voix |
-| `taches/` | Prompts des agents. **Fichier à donner à l'agent artistique : `AGENT-ARTISTIQUE-TOUT-EN-UN.md`** |
-| `docs/` | Consignes permanentes, routine, référence reel |
-| `obsidian/` | Coffre Obsidian (copie des textes) |
-| `comptabilite/` | Factures, registre, URSSAF : **privé, non versionné** (contient l'IBAN) |
+| `memoire/` | ce que le studio sait, un fichier par thème |
+| `systemes/` | comment on fait chaque métier |
+| `agents/` | qui fait quoi |
+| `.claude/skills/` | les 15 skills il4n · `.claude/agents/` : les agents lançables |
+| `docs/` | méthodes détaillées, goût d'Ilan |
+| `reports/` | suivi : direction, prospection, finances, veille |
+| `site-luxe/` | **le site en ligne**, il4n.fr, fabriqué par `outils/site_luxe.py` |
+| `site/`, `site-noel/` | anciennes versions du site, ne plus déployer |
+| `sites/`, `clients/` | maquettes et fiches clients |
+| `modeles/`, `demos/` | modèles de sites et commerces imaginaires |
+| `affiches/`, `cartes/`, `visuel/` | travaux imprimés et visuels |
+| `posts/`, `reel/`, `reels/`, `voix/` | contenus, vidéos, voix |
+| `outils/` | programmes de contrôle et de fabrication |
+| `dossiers/`, `documents/`, `taches/` | plan d'affaires, PDF, consignes longues |
+| `coachs/`, `hermes/` | avis d'inspiration ; agent de prospection en option |
+| `obsidian/`, `archives/` | copie des notes ; anciennes versions |
+| `comptabilite/`, `.prive/` | **privés, jamais dans le dépôt** |
 
-Règles : rien n'est envoyé ni publié sans validation d'Ilan · prix = grille du site · Netlify glisser-déposer remplace tout le site.
-
-**`archives/`** : anciens zips (régénérables), plan d'envoi du 17/11. `affiches/luzo-head-spa/archives/` : anciennes versions de l'affiche (rien n'est supprimé). Fichiers finaux de l'affiche : les 2 PDF « IMPRIMEUR-fond-perdu-3mm ».
+Chaque dossier commence par son `README.md`. Exception voulue : `site-luxe/`, `site/` et `site-noel/` n'en ont pas, parce que tout leur contenu part en ligne.

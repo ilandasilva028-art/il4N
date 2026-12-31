@@ -39,3 +39,6 @@ Noter la construction utilisée dans `agents/memoire/visuel.md`.
 ## Appris dans les dossiers d'Ilan (30/12/2026)
 - Livrer trois choses : PDF imprimeur (fond perdu 3 mm), aperçu image, fiche de commande pas à pas (papier, pli, quantité, épreuve à valider).
 - Affiche 40×60 lue debout : viser 21 pt au moins ; couper le texte avant de réduire la lettre. Deux versions au plus : complète et légère.
+
+## Score : 8 sur 10
+Jugé par le Gardien le 30/12/2026 sur : flyer d'un cordonnier imaginaire. Passages : 7 puis 8.

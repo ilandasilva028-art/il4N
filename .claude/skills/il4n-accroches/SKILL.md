@@ -15,7 +15,7 @@ Ce qui marche : **un objet qu'on voit se transformer** et un problème de commer
 | Google dit « Fermé » | 249 (0) |
 | Votre nom, dessiné en 2 secondes ? | 227 (10) |
 | Même menu, mêmes plats, pas le même effet | 205 (11) |
-Faible : restaurant épisode 1 (77), carte faite sur Word (40), images fixes (3 à 26).
+Faible : restaurant épisode 1 (77), carte faite sur Word (40), images fixes (les meilleures : 3 à 26 ; la moitié : 0).
 
 ## 6 moules (7 mots au plus, lisibles sans le son)
 1. Le gâchis : « Votre {support} finit à la poubelle ? »
@@ -30,7 +30,11 @@ Jamais : « Bonjour », « Découvrez », « N'hésitez pas », chiffre inventé
 **Une seule transformation. Aucune offre qui expire sous 7 jours** : la vidéo doit rester vraie. Dire de quoi on donne le prix (« Un flyer, dès… »).
 0-1 s : accroche + mouvement + son au même instant · 1-8 s : la preuve qui se transforme · 8-11 s : ce que le commerçant gagne · fin : une seule action (« Écrivez-moi en privé », ou une vraie question). Plus de « Commentez MENU » : Meta classe les demandes explicites de commentaires ou de partages comme appât à engagement (règle officielle, effet chez nous pas mesuré). La réponse à l'accroche arrive à la fin.
 **Même message partout** dans les 2 premières secondes : l'image, la voix et le texte écrit disent la même chose, avec un mot concret. Si l'accroche ne vient pas, c'est l'idée qui est faible : changer d'idée.
-Pour choisir : écrire 10 accroches, garder celle qu'un commerçant enverrait à un collègue. Contrôle : `docs/script_lint.py` (branche marketing), ≥ 85/100.
+Pour choisir : écrire 10 accroches, garder celle qu'un commerçant enverrait à un collègue. **La promesse** : l'offre règle-t-elle vraiment le problème de l'accroche, demain aussi ? Sinon, changer d'accroche. (Raté : « Encore un prix corrigé au stylo ? » pour vendre un menu imprimé, qui se rature aussi.) Une phrase du script dit ce que le commerçant y gagne, avec un mot concret.
+**Longueur** : 2,5 mots par seconde au plus, soit 30 mots pour 12 secondes. **Doublon** : lire Buffer et `memoire/etat-actuel.md` avant de choisir et `docs/SCRIPTS-TENDANCE.md` pour les scripts déjà écrits (l'inventaire `reports/videos-inventaire.md` s'arrête au 10/12). Meilleure accroche sur le même sujet : elle **remplace** l'ancien script, le dire. **Un plat, un produit montré = une vraie photo détourée**, jamais un dessin ; même objet ou même idée = autre accroche. Contrôle en option, sur la branche marketing : `git show origin/claude/il4n-studio-marketing-campaign-6z7uld:docs/script_lint.py`, 85 sur 100 au moins.
 
 ## Apprendre
 Chaque lundi : garder les moules au-dessus de la moyenne, arrêter ceux deux fois en dessous. Ligne datée dans `agents/memoire/marketing.md`.
+
+## Score : 8 sur 10
+Jugé par le Gardien le 31/12/2026 sur : 10 accroches et un script de menu. Passages : 6,5 puis 7 puis 8.

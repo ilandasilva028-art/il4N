@@ -34,6 +34,9 @@ Objet : 3 à 6 mots, son nom ou son sujet, sans promesse. Corps : **50 à 90 mot
 200 signes au plus. Une vraie question sur **son** métier, dont la réponse intéresse Ilan. Pas d'offre, pas de site, pas de « j'aide les… ». Une fois sur trois, pas de question du tout : une raison simple de se connaître. Dix questions malignes d'affilée, ça se voit. S'il répond : répondre à ce qu'il dit, encore sans vendre. On parle travail quand **lui** demande.
 > Bonjour, question de graphiste à imprimeur : quelle erreur voyez-vous le plus dans les fichiers qu'on vous envoie ? Autant l'apprendre de vous. Ilan, à Sarrians
 
+## Réponse à quelqu'un qui nous écrit
+Le prix est permis, et même attendu. `controle.py` n'a pas de mode « réponse » : ses alertes sur le prix ne comptent pas ici. 90 mots au plus, on répond d'abord à sa question.
+
 ## Appel
 Nom, ville, raison vraie, question, silence. Dire qu'on ne se connaît pas, c'est permis. Jamais « Je vous dérange ? » ni « Comment allez-vous ? » (il entend un vendeur).
 > Bonjour, c'est bien le 17 ? Je m'appelle Ilan, je suis graphiste à Sarrians, on ne se connaît pas. Je vous appelle pour une chose précise : {ce que j'ai vu}. Je peux vous montrer un exemple à votre nom ?
@@ -52,6 +55,9 @@ Après la question, se taire. Il parle plus que toi. Réponses aux « non » : `
 - Mails : hunter.io/the-state-of-cold-email, 31 millions de mails de 2025. 4,5 % de réponses en moyenne ; 1 ou 2 personnes par entreprise 5,1 %, 3 et plus 3,5 % ; mails retouchés à la main 5,2 %, tout automatiques 4,4 % ; petites listes (21 à 50) 6,2 %, plus de 500 : 2,4 % ; **adresse à son nom de domaine 5,2 %, adresse gratuite (gmail) 2,5 %**.
 - gong.io, 28 millions de mails : 100 mots ou moins, 3 ou 4 phrases ; vendre dès le 1er mail fait chuter les réponses, jusqu'à 57 %.
 - Appels : gong.io, 300 millions d'appels, surtout américains : « Je vous dérange ? » 2,15 % de réussite, dire pourquoi on appelle puis demander la permission 11,18 %.
-- LinkedIn : belkins.io, 11,5 millions de demandes : avec un mot personnel 8,2 % de réponses, sans 5,3 %.
+- LinkedIn : belkins.io, 11,5 millions de demandes : avec un mot personnel 8,2 % de réponses, sans 5,3 % ; mais un peu moins d'invitations acceptées, 25,3 % contre 27,6 % (https://belkins.io/blog/linkedin-outreach-study).
 - Tics d'IA : github.com/blader/humanizer (MIT), lu et adapté au français. Mails : github.com/coreyhaines31/marketingskills (MIT), lu, pas installé.
 Chez nous : à mesurer chaque vendredi. Dès 20 contacts par canal, nos chiffres remplacent ceux-ci.
+
+## Score : 7,9 sur 10
+Jugé par le Gardien le 30/12/2026 sur : les mêmes messages, notés ensemble. Passages : 7,9. **Pas encore à 8** : à repasser sur le prochain lot réel.

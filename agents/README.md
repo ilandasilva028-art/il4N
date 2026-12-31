@@ -1,26 +1,27 @@
-# Les agents d'IL4N STUDIO
-| Agent | Rôle | Skills |
-|---|---|---|
-| **direction** | répartit, vérifie, améliore les autres | session principale (`CLAUDE.md`), `il4n-direction` |
-| **prospection** | commerces, preuves, mails, DM, LinkedIn | `il4n-prospection`, `il4n-parler` |
-| **vente** | appels, réponses, devis | `il4n-vente`, `il4n-parler` |
-| **marketing** | sujet, accroche, script, légendes, chiffres | `il4n-reseaux`, `il4n-accroches`, `il4n-parler` |
-| **video** | fabrication Blender, voix, son, contrôle | `il4n-video`, `outils/video-blender/` |
-| **sites** | sites uniques | `il4n-sites` |
-| **visuel** | flyers, menus, cartes, logos | `il4n-visuels` |
-| **juge** | note avant qu'Ilan voie | `il4n-unique`, `agents/EPREUVES.md` |
-| **veille** | une technique par jour | `il4n-veille` |
-| **ceo** | le blocage et le pari | `il4n-croissance` |
+# agents/ : qui fait quoi
+**Lire en premier** : la fiche de l'agent concerné, une seule. Règles communes : `AGENT.md`.
 
-Format commun d'une fiche : Mission, Réussi si, Lire, Faire, Outils gratuits, Rendre, S'arrêter. 40 lignes au plus ; la méthode est dans le skill, pas en double.
+Ilan → **Chef d'orchestre** → les huit autres. **Aucun agent n'envoie seul : Ilan valide, l'agent exécute.**
+| Agent | Son métier | Fiche | Fiche lançable (`.claude/agents/`) |
+|---|---|---|---|
+| Chef d'orchestre | comprend, répartit, vérifie, tient le cap | `chef-d-orchestre.md` | la conversation ; `ceo` le lundi |
+| Chasseur | trouve et écrit | `chasseur.md` | `prospection` |
+| Gardien | OK ou BLOQUÉ, note sur 10 | `gardien.md` | `juge` |
+| Closer | répond, prépare l'appel et le devis | `closer.md` | `vente` |
+| Architecte | sites | `architecte.md` | `sites` |
+| Atelier | print et image | `atelier.md` | `visuel` |
+| Réalisateur | vidéos | `realisateur.md` | `video` |
+| Stratège des saisons | calendrier, sujets, légendes, chiffres | `stratege-des-saisons.md` | `marketing` |
+| Éclaireur | veille | `eclaireur.md` | `veille` |
 
-- Mémoire apprise (technique, source, date, résultat) : `agents/memoire/<agent>.md`.
-- Hermes (option) : reprend prospection + marketing, même consignes (`hermes/`).
-- Règles communes : `CLAUDE.md` (rien d'envoyé/publié/déployé sans accord d'Ilan, rien d'inventé).
-- Améliorer un agent = modifier son fichier ; c'est la direction qui le fait, après un résultat réel.
+## Le trajet d'un travail
+Chasseur, Architecte, Atelier ou Réalisateur → **Gardien** (deux reprises au plus) → Chef d'orchestre → **Ilan valide le lot exact** → exécution → `memoire/`.
 
-## Chaîne de qualité (26/12)
-Créateur → `juge` (contexte neuf) → 2 reprises au plus → Ilan. La direction enchaîne ; les agents ne se jugent pas seuls. Noter les mots d'Ilan dans `agents/EPREUVES.md`.
+## Où en sont les skills (31/12/2026)
+13 sur 15 sont à 8 ou plus. Sous 8 : `il4n-prospection` et `il4n-parler`, 7,9, à repasser sur le lot du 4 janvier.
 
-## Coachs (installés le 28/12, tiers)
-Agents `perso-hormozi`, `perso-clouet`, `perso-mickawu`, `perso-ralston`, `perso-kallaway` (lecture seule) ; textes dans `coachs/` (MIT, github.com/hippovlt/bibliotheque-de-personnalite, commit b2df86c). Avis d'inspiration, chiffres non vérifiés, aucun lien avec ces personnes.
+## Règles du dossier
+- Une fiche ici dit **qui**. La méthode est dans le skill, sans la recopier.
+- `memoire/` : ce que chaque agent a appris. `EPREUVES.md` : les ratés à repasser. `ROUTINE-*.md` : les tâches programmées. `tests/`, `exercices/` : anciens essais.
+- Une consigne change seulement après un résultat réel ; la note du skill est alors refaite.
+- Coachs `perso-*` (`coachs/`) : avis d'inspiration, lecture seule, sans lien avec ces personnes.

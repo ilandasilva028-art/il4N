@@ -1,0 +1,17 @@
+# État actuel, au 31/12/2026
+- **Argent** : 121 € encaissés depuis le début (registre du 09/12, `reports/finances.md`). Objectif 300 € par mois : pas encore atteint.
+- **Clients** : 3 ont payé, 2 ont racheté. Voir `clients.md`.
+- **Site** : https://il4n.fr en ligne depuis le 30/12, 8 pages. L'offre de Noël s'efface seule le 01/01.
+- **Prospection** : en pause jusqu'au 4 janvier (demande d'Ilan). 5 mails réécrits attendent son accord. Voir `prospection.md`.
+- **Réseaux** : la vidéo du 31/12 est finie (contrôles 14/14, juge 8,3). Elle est en **brouillon**, non programmée. Des posts plus anciens restent programmés, voir `questions-ouvertes.md`.
+- **Tâches automatiques** : matin 7h41 (lundi à vendredi), vidéo 6h53, veille 13h23. Depuis ce jour elles **préparent seulement**.
+
+- **Organisation** : `AGENT.md`, 9 agents, 5 systèmes, 15 skills testés, 13 à 8 ou plus (31/12).
+
+## Les prochains gestes
+1. Aujourd'hui : déclaration de CFE (`systemes/administratif/README.md`).
+2. 01/01 : retirer les offres −20 %, −10 % et 90 € encore écrites dans les skills et dossiers.
+3. 04/01 : montrer le lot de 5 mails à Ilan, avec le verdict du Gardien.
+4. Janvier : le site du head spa, promis par la cliente pour ce mois.
+
+Historique détaillé : `reports/direction.md`.

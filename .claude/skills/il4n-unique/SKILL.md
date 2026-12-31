@@ -42,3 +42,6 @@ Un dessin construit forme par forme avec une petite irrégularité voulue (trait
 
 ## Sources des tics (avis de blogs, pas des preuves)
 https://www.925studios.co/blog/ai-slop-web-design-guide · https://21st.dev/blog/website-not-look-ai-generated · https://venngage.com/blog/ai-slop-in-design/
+
+## Score : 8,2 sur 10
+Jugé par le Gardien le 30/12/2026 sur : jugé à travers le même site, pas à part. Passages : 8,2.

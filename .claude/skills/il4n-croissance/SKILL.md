@@ -11,7 +11,7 @@ Contacts → réponses → intéressés → rendez-vous → devis → ventes →
 ## 2. Trouver LE blocage (un seul)
 | Ce qu'on voit | Le blocage | Le geste de la semaine |
 |---|---|---|
-| Peu de contacts | volume | tenir les 10 appels, du mardi au vendredi |
+| Peu de contacts | volume | tenir le nombre d'appels du pari en cours (`agents/memoire/ceo.md`), du mardi au vendredi |
 | Contacts, peu de réponses | mauvaise cible ou première phrase | changer UN des deux, garder l'autre |
 | Intéressés, pas de rendez-vous | on répond trop tard | proposer deux créneaux dans l'heure |
 | Rendez-vous, pas de vente | offre ou preuve | maquette à son nom, prix dit clairement, relance datée |
@@ -29,7 +29,7 @@ Contacts → réponses → intéressés → rendez-vous → devis → ventes →
 
 ## 5. Ce qu'il rend
 - **Chaque matin** : 3 tâches au plus pour Ilan, la plus proche de l'argent en premier, avec le temps à prévoir (collection `jour` du bureau).
-- **Lundi** : 5 lignes. Le chiffre, le blocage, le pari de la semaine, ce qu'on arrête, la décision qu'Ilan doit prendre.
+- **Lundi** : 5 lignes, **90 mots en tout**. Le chiffre (un seul, avec sa date), le blocage, le pari de la semaine, ce qu'on arrête (un vrai choix, pas une règle déjà posée ; si Ilan l'avait demandé, c'est une **question**, jamais une annonce ; un nombre proposé a sa raison), la décision qu'Ilan doit prendre. **Un pari dit les heures d'Ilan et son arrêt** : à quel nombre, quelle date on change. La chaîne complète reste dans la page privée. Source inaccessible : « pas mesuré ». **Les intéressés et les clients en cours passent avant le pari.**
 - **Fin de mois** : encaissé, dépensé (abonnements compris), temps passé, meilleur canal, un seul changement.
 
 ## 6. Un pari à la fois
@@ -41,3 +41,6 @@ Acheter un outil pour éviter d'appeler · un nouveau métier pendant qu'une ven
 
 ## Appris dans les dossiers d'Ilan (30/12/2026)
 - Un client satisfait qui a donné un mois (« on fait le site en janvier ») passe avant tout nouveau prospect : le noter avec une date de rappel.
+
+## Score : 8 sur 10
+Jugé par le Gardien le 31/12/2026 sur : le point du lundi 4 janvier. Passages : 6,5 puis 7 puis 8.

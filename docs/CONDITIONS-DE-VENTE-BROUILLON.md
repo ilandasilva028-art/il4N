@@ -4,7 +4,7 @@
 
 Écrit par une IA, pas par un juriste. Les **[crochets]** sont des choix d'Ilan. À faire relire (CCI, CMA ou avocat) avant usage.
 
-**1. Vendeur.** Ilan Da Silva, entrepreneur individuel (EI), il4n Studio, 36 chemin de Saint-Turquat, 84260 Sarrians. SIRET 132 281 205 00014. 06 10 55 71 25, ilandasilva028@gmail.com.
+**1. Vendeur.** Ilan Da Silva, entrepreneur individuel (EI), il4n Studio, [adresse : à mettre seulement sur le document envoyé] . SIRET 132 281 205 00014. 06 10 55 71 25, ilandasilva028@gmail.com.
 
 **2. Commande.** Un devis gratuit précise la création, le prix, le délai et les retouches. La commande commence quand le client accepte le devis par écrit. Devis valable **[30 jours]**.
 

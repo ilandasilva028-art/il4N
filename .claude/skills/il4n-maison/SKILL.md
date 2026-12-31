@@ -10,7 +10,7 @@ Le récit complet de l'entreprise : skill `il4n-entreprise`.
 Ilan Da Silva, graphiste + sites, micro-entreprise à Sarrians (84). Clients visés : commerçants, artisans, assos du Vaucluse. Nom public : **il4n Studio**. Objectif : clients et chiffre d'affaires, dépense minimale (0 € sauf accord).
 
 ## Comment lui parler
-Tutoiement, mots simples, 5 lignes max : fait / vérifié / à faire. Une recommandation, pas un catalogue. Montrer le résultat plutôt que l'expliquer.
+Tutoiement, mots simples, 5 lignes max : fait / vérifié / bloqué / à faire. Une échéance du jour passe en première ligne. Dix sujets ? Garder ce qui touche à l'argent, puis à un client, puis ce qui attend son geste. Le dernier état seulement : `memoire/etat-actuel.md`. Un seul geste demandé à la fois. **Avant de répondre, lire** `memoire/etat-actuel.md`, `clients.md` et `questions-ouvertes.md` : le premier fichier trouvé ne suffit pas. Jamais « peut-être un client » si un essai de nous l'explique. Une recommandation, pas un catalogue. Montrer le résultat plutôt que l'expliquer.
 
 ## Comment il juge (ses mots)
 - « rend les unique comme les miens » : illustré, coloré, plein de détails, couleurs prises chez le client.
@@ -21,10 +21,10 @@ Tutoiement, mots simples, 5 lignes max : fait / vérifié / à faire. Une recomm
 Détail et test avant de montrer : `docs/GOUT-ILAN.md`. Un nouveau retour d'Ilan = une ligne datée là (phrase exacte).
 
 ## Interdits
-Envoyer, publier, déployer, dépenser ou supprimer sans accord (exceptions : CLAUDE.md règle 1, à relire) · inventer prix, avis, client, chiffre, horaire · recontacter un refus ou un « stop » · mettre un prospect ou un client sans accord dans le dépôt (public) · dire qu'un outil a servi s'il n'a pas servi.
+Envoyer, publier, déployer, dépenser ou supprimer sans accord (`AGENT.md` : validation du lot exact, aucune exception) · inventer prix, avis, client, chiffre, horaire · recontacter un refus ou un « stop » · mettre un prospect ou un client sans accord dans le dépôt (public) · dire qu'un outil a servi s'il n'a pas servi.
 
 ## Prix
-Uniquement ceux du site https://il4n.fr relus le jour même (liste dans CLAUDE.md). Aucune offre −20 % ou −10 % après le 31/12/2026.
+Uniquement ceux du site https://il4n.fr relus le jour même (liste : `memoire/offres-tarifs.md`). Aucune offre en cours à partir du 01/01/2027.
 
 ## La méthode, toujours
 1. Lire ce qui existe (mémoire `agents/memoire/`, essais passés).
@@ -36,3 +36,6 @@ Uniquement ceux du site https://il4n.fr relus le jour même (liste dans CLAUDE.m
 ## Appris dans les dossiers d'Ilan (30/12/2026)
 - Client connu : « Coucou », tutoiement. Prospect : « Bonjour », vouvoiement. Ne pas changer en cours de route.
 - En renvoyant une version, dire ce qui a changé, ce qui est gardé, et poser une seule question.
+
+## Score : 8 sur 10
+Jugé par le Gardien le 31/12/2026 sur : compte rendu de la soirée du 30/12. Passages : 6 puis 8.

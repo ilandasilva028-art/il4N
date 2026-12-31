@@ -63,7 +63,7 @@ Un verbe du client (« Prendre rendez-vous », « Commander »), le même partou
 - **Une scène forte juste après l'accueil** : l'objet du métier découpé dans la vraie photo, qui vole puis se pose à sa place en défilant, la couleur de la page changeant avec lui. Le bouton de la scène emporte la photo dans la commande (« Je veux la même »).
 - Aucune partie ne redescend : chaque partie a son idée, sinon on l'enlève.
 
-## Réservation : pièges trouvés le 30/12/2026 (Sassa)
+## Réservation : pièges trouvés le 30/12/2026 (onglerie)
 Tester à 360×640 et 390×664 (barres du navigateur), pas seulement 390×844. L'erreur s'affiche dans la barre collée du bas et le champ fautif prend le curseur. Une demande abandonnée ne suit pas la suivante, mais la photo donnée par la cliente, si. Un prix vu sur une photo et le prix affiché doivent être le même. Jours fériés fermés.
 
 ## La demande est une scène, pas un formulaire (essai retoucheuse, 30/12/2026 : 7,5 puis 8,1)
@@ -80,3 +80,6 @@ Tester à 360×640 et 390×664 (barres du navigateur), pas seulement 390×844. L
 
 ## Appris dans les dossiers d'Ilan (30/12/2026)
 - Avant une maquette, chercher ce qui existe déjà pour ce client : mails, site d'essai, photos reçues.
+
+## Score : 8,2 sur 10
+Jugé par le Gardien le 30/12/2026 sur : site d'une retoucheuse imaginaire. Passages : 7,5 puis 8,1 puis 8,2.

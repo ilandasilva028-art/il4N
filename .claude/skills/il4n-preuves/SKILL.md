@@ -26,7 +26,7 @@ Nos chiffres passent avant tout conseil trouvé sur internet. Relevé du 30/12/2
 | Réseau | Posts | Personnes touchées au milieu du classement |
 |---|---|---|
 | Facebook, vidéo | 46 | **126** (meilleure : 283) |
-| Facebook, image fixe | 25 | 0 |
+| Facebook, image fixe | 25 | 0 (au moins la moitié affichent 0 dans Buffer ; les meilleures : 3 à 26) |
 | Facebook, texte seul | 8 | 6 |
 | Instagram | 6 | très peu, compte longtemps déconnecté |
 | LinkedIn | 15 | 1 à 3 ; un texte simple a fait 23 |
@@ -41,9 +41,14 @@ Nos chiffres passent avant tout conseil trouvé sur internet. Relevé du 30/12/2
 - Ce qui n'est pas encore mesuré : combien d'appels un de nos sites rapporte. Le demander au premier client livré.
 
 ## Tenir cette page
+Répondre à une question d'Ilan avec ces chiffres : la première phrase dit quoi faire (« On arrête les images fixes », pas « Non »), puis le nombre et la taille de l'échantillon, puis une seule décision. L'état d'un post se lit dans Buffer ou `memoire/`, jamais de mémoire.
+
 Chaque vendredi, la direction met les nombres à jour (Buffer, « Ma journée », finances) et ajoute une ligne : gardé, jeté, à tester. Une affirmation sans nombre n'entre pas ici.
 
 ## Appris dans les dossiers d'Ilan (30/12/2026)
 - Le seul oui par mail venait d'un manque simple, vrai, dit en deux phrases. Les mails qui pointent une faute ont surtout reçu des « stop », et une fois le constat était faux.
 - Première raison de refus : « j'ai déjà » (site, supports, identité). Vérifier avant d'écrire.
 - Délais réels : 2 à 3 jours pour un flyer ou un dépliant ; une affiche en 1 jour, mais 14 reprises faute d'avoir fixé la taille des textes.
+
+## Score : 8 sur 10
+Jugé par le Gardien le 31/12/2026 sur : « plus d'images fixes en janvier ? ». Passages : 6 puis 8.

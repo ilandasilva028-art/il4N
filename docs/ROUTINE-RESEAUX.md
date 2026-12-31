@@ -1,6 +1,8 @@
 # Routine réseaux : 2 vidéos par jour, de A à Z
+> **Règle du 31/12/2026, elle gagne sur tout ce qui suit : rien n'est publié ni programmé sans qu'Ilan valide le lot exact** (vidéo, texte, réseau, heure). La routine fabrique, contrôle, enregistre en brouillon et lui montre. Après son oui, tout le lot est programmé sans redemander.
+
 Demande d'Ilan, 25/12/2026, mot pour mot : « mon but à la fin, c'est que je n'ai plus besoin de rien faire et que ça cherche deux vidéos par jour avec des scripts de tendance qui marchent, que les concurrents ont fait, qui vendent, qui ont de l'interaction » · « Que sa gère les réseau de a a z ».
-Ilan n'a rien à faire : ne pas lui demander de voix, de photo ni de validation (s'il en envoie, les utiliser).
+Ne pas lui demander de voix ni de photo (s'il en envoie, les utiliser). Sa validation du lot, elle, est obligatoire.
 
 Confirmé le 30/12/2026 : « tous les jours, des vidéos avec un potentiel de viralité élevé partent sur tous mes réseaux sociaux, avec une belle qualité d'image ». **Une vidéo excellente vaut mieux que deux moyennes** : la B ne part que si elle est du même niveau que la A.
 **Filtre « partageable », avant de fabriquer** (nos vidéos partagées 10 ou 11 fois ont toutes ça, voir skill `il4n-preuves`) : un objet ordinaire se transforme sous nos yeux · compris sans le son en 1 seconde · un commerçant l'enverrait à un collègue · la surprise arrive avant la 4e seconde · on voit un de nos produits. Un seul non = autre idée. La viralité ne se promet jamais : on la mesure.
@@ -13,7 +15,7 @@ Confirmé le 30/12/2026 : « tous les jours, des vidéos avec un potentiel de vi
    - **A, 12h30, tendance** : le script du jour dans `docs/SCRIPTS-TENDANCE.md` (branche direction). Moins de 3 restants : faire la veille décrite à la fin de ce fichier et écrire 14 scripts.
    - **B, 18h30** : la ligne du jour de PLAN-VIDEO-QUOTIDIEN (après le 31/01/2027, écrire le mois suivant). Une vidéo finie jamais publiée passe d'abord.
    - Script ≥ 85/100 sans ❌. 9:16, 10 à 15 s, une scène, un geste, mise en scène différente des deux jours précédents, mouvement dès l'image 0, tout centré. Réutiliser `kit3d` et `serie-crayon`. 2 tours de planches regardées, puis **QA 14/14** (3 essais) ; sinon non publiée, et le dire.
-3. **Publier seul** sur les comptes déjà reliés à Buffer : commit + push, `upload_asset` avec l'adresse raw.githubusercontent.com du fichier, `create_post` programmé, puis `get_post` pour vérifier.
+3. **Après le oui d'Ilan**, sur les comptes déjà reliés à Buffer : commit + push, `upload_asset` avec l'adresse raw.githubusercontent.com du fichier, `create_post` programmé, puis `get_post` pour vérifier.
    - Facebook : A à 12h30, B à 18h30 · LinkedIn : une seule, la plus utile aux pros, du lundi au vendredi à 12h30 · Instagram : les 2 dès qu'il est reconnecté · TikTok, YouTube : dès qu'ils sont reliés.
    - Légende : 2 à 4 lignes, une question facile (oui/non, A ou B, un mot à commenter), 3 à 5 mots-dièse locaux.
    - Ne rien supprimer, ne pas toucher aux posts déjà programmés.

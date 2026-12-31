@@ -1,19 +1,21 @@
 # Routine du matin (lundi au vendredi, 7h41) — tout au même endroit
+> **Règle du 31/12/2026, elle gagne sur tout ce qui suit : cette routine PRÉPARE, elle n'envoie rien.** 10 nouveaux + 10 relances au plus, comptés avant. Gardien : OK ou BLOQUÉ. Ilan valide le lot exact, puis on envoie tout le lot. Zéro relance Instagram.
+
 But d'Ilan (25/12/2026) : « je n'ai plus besoin de rien faire » sauf **10 appels**. Tout est réuni sur sa page privée **« Ma journée »** (artefact `5c5b84dd-13c5-492c-ac3f-e47236a9878f`, outils `db_query` / `db_write` du serveur claude-artifacts). Le dépôt est public : noms, téléphones et adresses mail des nouveaux prospects vont **seulement** sur cette page.
 
 Aucun appel ni envoi les 24, 25, 31/12, 1er/01 et jours fériés.
 
 1. **Résultats d'hier** : lire `appels`. « Refus » → liste « Ne plus jamais contacter ». « Intéressé » → piste chaude + mail promis en brouillon. « Rappeler » → nouvelle fiche `<nom>-r2` dans 3 jours. « Pas de réponse » → une seule nouvelle fiche `<nom>-r2` à une autre heure, puis stop. « A un site » → stop pour le site.
-2. **Gmail** (toutes les pages) : `in:inbox -category:promotions -category:social`, `from:mailer-daemon`, `in:sent`. Lire le fil entier avant d'agir. Réponse positive ou question du Vaucluse → répondre soi-même, prix du site, rien promis de nouveau. Remise, litige, facture, hors Vaucluse, doute → brouillon + question. Stop ou refus → liste stop. Échec → adresse morte.
-3. **10 mails par jour maximum, relances comprises**, Vaucluse et communes voisines seulement, dans cet ordre :
-   - relances : une seule par prospect, 7 jours après le premier mail sans réponse (5 au plus) → **envoyées** ;
-   - premiers mails → **envoyés seuls à partir du 29/12/2026** (oui d'Ilan le 25/12/2026), avec le modèle ci-dessous, sans en changer le sens. Avant le 29/12 : préparer seulement. Autre texte, pièce jointe, prix ou remise = brouillon + question.
+2. **Gmail** (toutes les pages) : `in:inbox -category:promotions -category:social`, `from:mailer-daemon`, `in:sent`. Lire le fil entier avant d'agir. Réponse positive ou question → brouillon prêt le jour même, prix du site, rien promis de nouveau. Remise, litige, facture, hors Vaucluse, doute → brouillon + question. Stop ou refus → liste stop. Échec → adresse morte.
+3. **Préparer le lot de mails : 10 nouveaux et 10 relances au plus**, Vaucluse et communes voisines seulement, dans cet ordre :
+   - relances : une seule par prospect, 7 jours après le premier mail sans réponse → préparées ;
+   - premiers mails → préparés avec le modèle ci-dessous. **Tout le lot passe au Gardien, puis à Ilan. Envoi seulement après son oui sur ce lot.**
    Avant chaque mail : liste stop, « Envoyés » (un autre outil d'Ilan écrit aussi), constat revérifié le jour même. Jamais les commerces à appeler le même jour. Moins de 10 bons contacts = moins de 10 mails, et le dire.
 4. **10 appels par jour** : compléter les fiches `appels` pour qu'il y en ait 10 aujourd'hui et 10 demain. Sources : `python3 -I outils/prospects/nouveaux.py 120 <fichier hors dépôt>` puis recherche web du numéro public. Pour les mails : `WebSearch` limité à facebook.com avec nom + ville (l'adresse est souvent dans la page), puis la fiche provenceguide.com. Deux adresses différentes pour un commerce = ne pas envoyer, demander au téléphone. Garder : note 7 et plus (skill `il4n-prospection` §3), Vaucluse, à 25 km au plus, numéro vu sur une page publique, pas dans la liste stop. Champs : jour, heure (hors coup de feu), nom, ville, tel, constat, phrase, resultat "", chaud 0 ou 1. Le lundi : artisans et bureaux (beaucoup de commerces sont fermés).
 5. **Réseaux** : gérés par la tâche vidéo (`docs/ROUTINE-RESEAUX.md`). Ici, lecture seule de Buffer : signaler un prix différent du site, un post raté ou plus de 2 posts par jour et par réseau.
-6. **Page** : `mails/<jour>-<nom>` (jour, nom, ville, type « Premier mail », « Relance » ou « Réponse », email, source, sujet, corps, etat « Prêt », « À vérifier », « Brouillon » ou « Envoyé ») : les fiches « Prêt » du jour partent en premier, après les contrôles ; « À vérifier » ne part jamais tel quel et `etat/jour` (message : une phrase simple). Lire la version d'une fiche avant de la modifier.
+6. **Page** : `mails/<jour>-<nom>` (jour, nom, ville, type « Premier mail », « Relance » ou « Réponse », email, source, sujet, corps, etat « Prêt », « À vérifier », « Brouillon » ou « Envoyé ») : les fiches « Prêt » forment le lot montré à Ilan ; « À vérifier » ne part jamais tel quel et `etat/jour` (message : une phrase simple). Lire la version d'une fiche avant de la modifier.
 7. **Trace** : une ligne de **nombres** (mails, appels, réponses, rendez-vous) dans le journal de `reports/suivi-prospection.md`, sans nom nouveau. Vendredi : bilan + une idée à tester. Commit + push.
-8. **Message à Ilan, 5 lignes max** : le lien de sa page, ses 10 appels, les mails partis, ce qui attend un oui.
+8. **Message à Ilan, 5 lignes max** : le lien de sa page, ses 10 appels, le lot de mails à valider (nombre, noms, verdict), ce qui attend un oui.
 
 ## Page « Le bureau il4n » (depuis le 30/12/2026)
 Chaque matin aussi (artefact : voir `reports/direction.md`), skills `il4n-direction` et `il4n-prospection` :

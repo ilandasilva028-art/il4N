@@ -4,3 +4,4 @@
 3. `son.py` : voix calée, sons fabriqués, −14 LUFS. 4. `monte.py final.mp4` : 1080×1920, 60 i/s, sous-titres mot à mot. 5. `qa_video.py` : 14 contrôles.
 Environnement : `uv venv --python 3.11 /home/user/bpy-env`, puis `uv pip install --python /home/user/bpy-env/bin/python bpy fonttools brotli pillow skia-pathops`.
 Avant le rendu complet : 6 images d'essai en 270×480, 6 échantillons, regardées, puis 2 en grand.
+Mesuré le 31/12 : 396 images en 2 h 05 (la tâche de fond s'arrête à 2 h, relancer). Deux pièges vus au dernier contrôle : un bruitage posé sur un mot le rend incompréhensible (rien pendant la voix, ou très bas) ; une étiquette ajoutée au montage ne cache jamais un mot de l'image. Écouter la transcription mot à mot, même quand la note est bonne.

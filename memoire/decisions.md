@@ -1,0 +1,17 @@
+# Décisions prises, et pourquoi
+La plus récente en haut. Une décision nouvelle remplace l'ancienne : barrer ou retirer l'ancienne.
+
+| Date | Décision d'Ilan | Pourquoi |
+|---|---|---|
+| 31/12/2026 | Rien ne part sans validation du lot exact. **Fin des envois et publications automatiques** (accords des 23 et 25/12) | garder la main sur ce qui porte son nom |
+| 31/12/2026 | 10 nouveaux + 10 relances par jour, comptés avant l'envoi. Remplace « 10 mails, relances comprises » | un plafond clair |
+| 31/12/2026 | Zéro relance Instagram | ne pas insister en privé |
+| 31/12/2026 | `AGENT.md` est la règle unique, mémoire découpée | lire moins, se contredire moins |
+| 31/12/2026 | Adresse du domicile jamais publiée | vie privée |
+| 30/12/2026 | Il s'occupe lui-même du head spa et de l'onglerie | relation directe |
+| 30/12/2026 | Appels et mails reprennent le 4 janvier | fêtes |
+| 30/12/2026 | LinkedIn sert à rencontrer des gens ; le message Instagram propose le Pack Canva ou le kit Google | un but par canal |
+| 30/12/2026 | Vidéos en motion design Blender, une grande idée | qualité d'image |
+| 30/12/2026 | Pros et associations seulement ; Kit Visibilité à 24 € | cible et prix fixés |
+| 30/12/2026 | Pas de Netlify pour le tableau de bord ; page privée à la place | plus simple pour lui |
+| 30/12/2026 | Son site : nuit, papier, or, le Ventoux, les étoiles. Plus rien d'enfantin | c'est son image |

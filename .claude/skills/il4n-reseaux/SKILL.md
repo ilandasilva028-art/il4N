@@ -19,7 +19,7 @@ Charger aussi `il4n-maison`, `il4n-accroches`, `il4n-video`. Détail : `docs/ROU
 3 avant/après · 1 à 2 preuves vraies (avec accord) · 1 à 2 conseils ou humour · 1 offre claire.
 
 ## Buffer
-`list_posts` d'abord (éviter les doublons) → `upload_asset` (adresse raw du fichier) → `create_post` → `get_post` pour vérifier. Publication seule autorisée dans les limites de CLAUDE.md règle 1, QA 14/14. Ne rien supprimer. Buffer ne répond pas aux commentaires : les signaler.
+`list_posts` d'abord (éviter les doublons) → `upload_asset` (adresse raw du fichier) → `create_post` → `get_post` pour vérifier. **Aucune publication seule** : montrer à Ilan le lot exact (vidéo, texte, réseau, heure), attendre son oui, puis tout programmer. En attendant : brouillon. QA 14/14. Ne rien supprimer. Buffer ne répond pas aux commentaires : les signaler.
 
 ## Trace
 Chaque post dans la collection `posts` de la page « Le bureau il4n » {jour, heure, reseau, titre, accroche, legende, etat : « Brouillon » / « Programmé » / « Publié » / « À poster à la main » / « Pas prêt », chiffres}. L'état vient de Buffer, jamais supposé.
@@ -40,3 +40,6 @@ Chaque post dans la collection `posts` de la page « Le bureau il4n » {jour, he
 
 ## Avant de programmer, quatre oui
 On comprend sans le son en 1 seconde · un commerçant l'enverrait à un autre · « il4n » écrit et dit dans les 5 premières secondes (en test) · une seule demande à la fin. Un non = on refait l'accroche, pas la vidéo entière.
+
+## Score : 8,3 sur 10
+Jugé par le Gardien le 31/12/2026 sur : les textes de la vidéo du 31/12, notés avec elle, pas à part. Passages : 8,3.

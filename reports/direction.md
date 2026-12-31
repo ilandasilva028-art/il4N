@@ -1,5 +1,6 @@
 # Direction — état du studio
-**Mise à jour : 25/12/2026.** Historique : `archives/simplification-2026-12-23/reports/direction-historique.md`.
+**Mise à jour : 31/12/2026.** Historique : `archives/simplification-2026-12-23/reports/direction-historique.md`.
+**31/12 (nuit)** : nouvelle structure demandée par Ilan : `AGENT.md` (règle unique), `memoire/`, `systemes/`, 9 fiches d'agents, un README par dossier, 15 skills notés. **Fin des envois et publications automatiques** : tout lot exact est validé par Ilan. Vidéo LinkedIn du 31/12 remise en brouillon. À faire ce jour par Ilan : déclaration de CFE. L'état du jour est désormais dans `memoire/etat-actuel.md`.
 **30/12 (nuit)** : bureau réécrit en poste de pilotage (onglet Posts avec vues et commentaires). Pour le 04/01 : 5 mails, un par commerce (rouvrir les 2 sites en panne le matin même : s'ils marchent, ne pas envoyer). Pour le 31/12 : 2 messages Instagram et 1 modèle LinkedIn à envoyer par Ilan, image des vœux refaite (brouillon FB et IG). Vidéo Blender du 31 en rendu (`reports/video-2026-12-31.md`). 2 brouillons Facebook bloqués : « 17 € » écrit dans l'image. Règle d'Ilan : vidéos en motion design Blender, un mail ciblé par prospect. Consignes des autres agents en pause.
 
 **30/12** : routine faite (29 non traité). 0 mail de moi : l'autre outil en a envoyé 10 ce jour, dont des 2es relances. 2 intéressés (brouillons sans adresse). Demande ACRE partie à l'Urssaf le 29.
