@@ -18,9 +18,8 @@ Les règles : **`AGENT.md`** (`CLAUDE.md` et `AGENTS.md` y renvoient). Où on en
 | `outils/` | programmes de contrôle et de fabrication |
 | **`obsidian/IL4N-Studio/Fiches/`** | **les 17 fiches d'Ilan**, à ouvrir en premier |
 | `documents/` | PDF |
-| `coachs/`, `hermes/` | avis d'inspiration ; agent de prospection en option |
 | `obsidian/` | le coffre d'Ilan : fiches, clients, journal |
-| `archives/` | tout l'ancien, à ne pas suivre (dossiers, tâches, vieilles notes) |
+| `archives/` | le peu d'ancien encore utile, à ne pas suivre pour les prix |
 | `comptabilite/`, `.prive/` | **privés, jamais dans le dépôt** |
 
 Chaque dossier commence par son `README.md`. Exception voulue : `site-luxe/`, `site/` et `site-noel/` n'en ont pas, parce que tout leur contenu part en ligne.

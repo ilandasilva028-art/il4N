@@ -1,7 +1,7 @@
 # Reel de référence IL4N — « Votre site web, de A à Z »
 
-Validé par le client le 10/11/2026 (« parfait, le montage j'aime trop »). Toute nouvelle vidéo
-reprend cette recette. Source : `reel/` (film.js, audio/vo_edit.py, docs/shotlist.md).
+Validé par le client le 10/11/2026 (« parfait, le montage j'aime trop »). Recette du motion design
+à plat (offre à 90 €). Pour nos propres vidéos, Blender par défaut : skill `il4n-video`. Source : `reel/` (film.js, audio/vo_edit.py, docs/shotlist.md).
 Rendu : `out/reel/final.mp4` (non versionné, se régénère).
 
 ## Ce qui marche (à garder)

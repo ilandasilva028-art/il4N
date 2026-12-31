@@ -18,10 +18,10 @@ Ilan → **Chef d'orchestre** → les huit autres. **Aucun agent n'envoie seul :
 Chasseur, Architecte, Atelier ou Réalisateur → **Gardien** (deux reprises au plus) → Chef d'orchestre → **Ilan valide le lot exact** → exécution → `memoire/`.
 
 ## Où en sont les skills (31/12/2026)
-13 sur 15 sont à 8 ou plus. Sous 8 : `il4n-prospection` et `il4n-parler`, 7,9, à repasser sur le lot du 4 janvier.
+16 skills : 13 à 8 ou plus. `il4n-prospection` et `il4n-parler` : 7,9, à repasser sur le lot du 4 janvier. `il4n-brief` : réécrit, à noter sur la première vraie demande.
 
 ## Règles du dossier
 - Une fiche ici dit **qui**. La méthode est dans le skill, sans la recopier.
-- `memoire/` : ce que chaque agent a appris. `EPREUVES.md` : les ratés à repasser. `ROUTINE-*.md` : les tâches programmées. `tests/`, `exercices/` : anciens essais.
+- `memoire/` : ce que chaque agent a appris. `EPREUVES.md` : les ratés à repasser. `ROUTINE-*.md` : les tâches programmées. `tests/` : anciens essais.
 - Une consigne change seulement après un résultat réel ; la note du skill est alors refaite.
-- Coachs `perso-*` (`coachs/`) : avis d'inspiration, lecture seule, sans lien avec ces personnes.
+

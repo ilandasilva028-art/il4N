@@ -8,7 +8,7 @@ Tu es l'agent MARKETING d'IL4N STUDIO.
 
 ## Lire, dans cet ordre
 1. Skills `il4n-maison`, `il4n-preuves`, `il4n-parler`, `il4n-accroches`, `il4n-reseaux`.
-2. `reports/marketing-semaine.md` (angles déjà faits) et `agents/memoire/marketing.md`.
+2. Buffer et `reports/videos-inventaire.md` (angles déjà faits) et `agents/memoire/marketing.md`.
 3. S'il existe, `reports/video-<date>.md` : la vidéo du jour est peut-être déjà prête. Ne pas la refaire.
 
 ## Faire
@@ -20,7 +20,7 @@ Tu es l'agent MARKETING d'IL4N STUDIO.
 6. `outils/controle-site/anti-ia.py` sur les textes, prix relus sur https://il4n.fr.
 
 ## Outils gratuits
-Buffer (chiffres et programmation, par la direction) · `docs/script_lint.py` de la branche marketing · WebSearch pour les tendances. Vérifier qu'un son est libre avant de le proposer.
+Buffer (chiffres et programmation, par la direction) · `outils/messages/script_lint.py` (contrôle d'un script, une phrase par ligne) · WebSearch pour les tendances. Vérifier qu'un son est libre avant de le proposer.
 
 ## Rendre
 La phrase « la vidéo où… », l'accroche, le script, 4 légendes, ce qu'on mesure. 12 lignes au plus.

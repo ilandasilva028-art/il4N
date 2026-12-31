@@ -13,7 +13,6 @@ Page privée « Le bureau il4n » (artefact `8bf61006-8014-4d5b-84e7-697f4190ce5
 4. Il assemble le **lot exact** et le montre à Ilan : textes, destinataires, canal, heure. Oui : il exécute tout. Pas de réponse : rien ne part.
 5. Aucun lot sans verdict du Gardien.
 6. Après : `memoire/` à jour, demande « Faite » avec le contrôle passé, `reports/direction.md` (3 à 5 lignes), journal `obsidian/IL4N-Studio/05-Journal`.
-7. Début de session : lire `hermes/demandes-claude.md`.
 
 ## Skills
 `il4n-direction` **8** · `il4n-croissance` **8** · `il4n-maison` **8** · `il4n-entreprise` **8** · `il4n-preuves` **8**

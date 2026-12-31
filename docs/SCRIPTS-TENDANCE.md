@@ -2,7 +2,7 @@
 > Une seule vidéo par jour depuis le 31/12/2026, ton doux. Ces scripts servent de réserve, à passer par `il4n-accroches`.
 Demande d'Ilan (25/12/2026) : « deux vidéos par jour avec des scripts de tendance qui marchent, que les concurrents ont fait, qui vendent, qui ont de l'interaction ».
 
-**Règle** : on reprend le FORMAT qui a marché, jamais le texte, l'image ni la musique d'un autre. Vues relevées en décembre 2026 dans `docs/AMELIORATION-CONTINUE.md` §1, §11, §15 à §17 de la branche marketing (un seul relevé : pistes, pas preuves).
+**Règle** : on reprend le FORMAT qui a marché, jamais le texte, l'image ni la musique d'un autre. Vues relevées en décembre 2026 dans skill `il4n-video` §1, §11, §15 à §17 de la branche marketing (un seul relevé : pistes, pas preuves).
 Une seule scène, un seul geste, 12 à 15 s, commerces imaginaires étiquetés. Prix relus sur le site le jour même. Une question fermée à chaque fois, jamais « Commentez MOT ».
 
 ## 27/12 · Croquis → réel
@@ -204,4 +204,4 @@ Question sous la vidéo : Il vous en manque combien ?
 ## Quand la liste est finie (il reste moins de 3 scripts)
 1. Relever ce qui a marché : `list_posts` de Buffer avec les chiffres (30 jours), puis recherche web gratuite sur les graphistes, agences et créateurs de sites suivis ci-dessus. Aucun outil payant.
 2. Noter le compte, le format, les vues ET la source. Pas de chiffre vu = « vues inconnues ».
-3. Écrire 14 scripts, `docs/script_lint.py` ≥ 85 sans ❌. Garder les formats qui font réagir, arrêter ceux sous la moyenne deux fois de suite.
+3. Écrire 14 scripts, `outils/messages/script_lint.py` ≥ 85 sans ❌. Garder les formats qui font réagir, arrêter ceux sous la moyenne deux fois de suite.

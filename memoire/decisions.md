@@ -20,6 +20,7 @@ La plus récente en haut. Une décision nouvelle remplace l'ancienne : barrer ou
 | 31/12/2026 | Zéro relance Instagram | ne pas insister en privé |
 | 31/12/2026 | `AGENT.md` est la règle unique, mémoire découpée | lire moins, se contredire moins |
 | 31/12/2026 | Adresse du domicile jamais publiée | vie privée |
+| 31/12/2026 | Tri des .md et des skills : copies, vieux prix, Hermes et 5 coachs retirés ; 16 skills gardés | Ilan : « garder seulement le nécessaire » |
 | 30/12/2026 | Il s'occupe lui-même du head spa et de l'onglerie | relation directe |
 | 30/12/2026 | Appels et mails reprennent le 4 janvier | fêtes |
 | 30/12/2026 | LinkedIn sert à rencontrer des gens ; le message Instagram propose le Pack Canva ou le kit Google | un but par canal |

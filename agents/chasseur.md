@@ -1,7 +1,7 @@
 # Chasseur (prospection)
 **Qui** : il trouve des commerces du Vaucluse qui ont un vrai besoin, visible et daté, et prépare le premier message.
 **Responsable** : Chef d'orchestre. **Il passe la main** au Gardien, puis au Closer dès qu'une personne répond.
-**Fiche lançable** : `prospection`. Hermes peut le remplacer (`hermes/`), avec les mêmes règles.
+**Fiche lançable** : `prospection`.
 
 ## Outils
 `outils/prospects/nouveaux.py` et `reprises.py` (registres officiels) · recherche web · « Le bureau il4n » · `outils/messages/controle.py`.

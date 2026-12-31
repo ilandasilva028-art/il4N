@@ -3,16 +3,45 @@ name: il4n-brief
 description: Répondre à un brief ou à une demande client et remplir sa fiche avant de créer. À charger dès qu'un client demande un flyer, un menu, une carte, un logo, une identité ou un site.
 ---
 # Répondre à un brief
-1. Lire tout ce qui existe : ses messages, `clients/`, `briefs/`.
-2. Copier `briefs/_MODELE.md`. Remplir avec ses mots et la source.
-3. Trier : confirmé, supposé, manquant. Une supposition se demande.
-4. Demande floue ou contradictoire : le dire avant de dessiner.
-5. Préparer UN message : ce qu'on a compris en 2 lignes, 3 questions au plus,
-   la prochaine étape avec une date. S'il demande le prix, il vient en premier.
-6. Proposer 3 idées « c'est celui où… », en recommander une.
-7. Ilan valide le message et l'idée. Ensuite seulement :
-   imprimé ou identité → `il4n-visuels`, site → `il4n-sites`.
+Charger aussi `il4n-parler` (le ton). But : une réponse le jour même, et rien de dessiné avant d'avoir compris.
 
-Moins de 6 lignes vraies au carnet : on demande, on ne crée pas.
-Remise, délai court, logo, litige : Ilan décide.
-Score : pas encore noté.
+## Les étapes
+1. Lire tout ce qui existe : ses messages, `clients/`, `briefs/`, sa page publique.
+2. Copier `briefs/_MODELE.md`. Remplir avec **ses mots** et la source.
+3. Trier : confirmé, supposé, manquant. Une supposition se demande, elle ne s'écrit pas comme un fait.
+4. Demande floue ou contradictoire : le dire avant de dessiner.
+5. Préparer UN message (ci-dessous). S'il a demandé le prix, il vient en premier, relu le jour même sur https://il4n.fr.
+6. Préparer 3 idées « c'est celui où… », en recommander une à Ilan.
+7. Ilan valide le message et l'idée. Ensuite : imprimé ou identité → `il4n-visuels`, site → `il4n-sites`.
+
+## Les questions qui comptent
+Trois au plus par message. Commencer par ce qui bloque, ne jamais demander ce qu'on peut lire sur sa page.
+| Il demande | À demander en premier |
+|---|---|
+| Flyer, affiche | Pour quelle date ? Où sera-t-il donné ou posé ? Que doit faire la personne qui le lit ? |
+| Menu | La carte à jour avec prix et allergènes ? Quel format, combien ? Elle change souvent ? |
+| Carte de visite ou de fidélité | Le texte exact ? Votre logo en bon fichier ? Fidélité : combien de passages, quel cadeau ? |
+| Logo, identité | Le nom exact à écrire ? Où le verra-t-on d'abord ? Un logo que vous aimez, un que vous refusez ? |
+| Site | Qu'est-ce qu'on vous demande le plus au téléphone ? Vous avez déjà un nom de domaine ? Vos photos ? |
+
+## Le message
+Ce qu'on a compris en 2 lignes, les questions, la suite avec une date tenable. 90 mots au plus. « Coucou » et « tu » pour un client connu, « Bonjour » et « vous » sinon.
+
+**Exemple (commerce imaginaire)**
+Il écrit : « Salut il me faudrait un flyer pour notre soirée, un truc sympa, c'est combien ? »
+Raté : « Bonjour, merci pour votre demande ! Pouvez-vous m'en dire plus sur votre projet ? »
+Bon :
+> Bonjour, un flyer c'est {prix lu sur il4n.fr}, et vous le voyez avant de payer.
+> J'ai compris : une soirée chez vous, et vous voulez que les gens viennent. Il me manque trois choses : la date, ce qu'on y mange ou écoute, et s'il faut réserver.
+> Avec ça, je vous montre une idée {jour validé par Ilan}. Ilan
+
+## On s'arrête et on demande à Ilan
+- Moins de 6 lignes vraies au carnet : on demande, on ne crée pas.
+- Remise, délai court, logo, identité, litige, prix absent du site : Ilan décide.
+- Photo ou logo sans accord écrit, information de santé, prix ou allergène incertain.
+
+## Avant de dire « prêt »
+`python3 outils/messages/controle.py reponse <fichier>` : 0 alerte. Puis : ai-je répondu à sa question en premier ? Chaque question sert-elle au dessin ? La date est-elle tenable ? Le Gardien, puis Ilan.
+
+## Score : pas encore noté
+Réécrit le 31/12/2026. À noter par le Gardien sur la première vraie demande de janvier.

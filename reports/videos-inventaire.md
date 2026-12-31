@@ -10,7 +10,7 @@ Planche de contrôle (3 images par vidéo à 1 s, 5 s, 8 s) : `obsidian/IL4N-Stu
 | 5 | Story animée « Votre site web, de A à Z » | `visuel/v2/il4n-story-anime.mp4` | 9:16 | 11 s | 10/11 | Non vérifiable (des vidéos sont parties sur Facebook le 02/12 et le 07/12, sans que je sache lesquelles) |
 | 6 | Post animé « de A à Z » | `visuel/v2/il4n-post-anime.mp4` | 4:5 1080×1350 | 9 s | 10/11 | idem |
 
-Légendes prêtes : `archives/obsidian-2026-12/09-Posts/Vidéos démos - livraison.md`. Outils de fabrication : `reels/2026-12-demos/outils/` et `reel/`.
+Légendes : `reels/2026-12-demos/LIVRAISON.md` (prix de décembre, à refaire). Outils de fabrication : `reels/2026-12-demos/outils/` et `reel/`.
 
 ## Cadrage (constaté sur la planche)
 - **Vidéos 1 à 4** : le téléphone est petit (environ 40 % de la largeur) et placé bas, entre 55 et 80 % de la hauteur. Son titre (« La carte en onglets »…) tombe vers 80–88 % de la hauteur, **sous la zone où Instagram/Facebook affichent la légende et les boutons** (les 20 % du bas). Au début (1 s), l'accroche occupe le haut et les deux tiers du bas sont vides.

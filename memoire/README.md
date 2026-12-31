@@ -15,6 +15,6 @@ Des fichiers courts, un par thème. **Lire d'abord `etat-actuel.md`, puis un seu
 ## Règles
 - L'agent met à jour le bon fichier après chaque tâche, avec la date. 60 lignes au plus : on remplace, on n'empile pas.
 - Dépôt public : ni nom de prospect, ni téléphone, ni montant dû par quelqu'un. Les noms sont sur la page privée « Le bureau il4n ».
-- Un fichier remplacé part dans `archives/`, jamais supprimé.
+- Un fichier remplacé est retiré avec l'accord d'Ilan : Git garde l'ancien (`archives/README.md`). Pas de copie.
 - Prix, script ou règle modifiés : corriger aussi la fiche d'Ilan (`obsidian/IL4N-Studio/Fiches/`).
 - Ce que chaque agent apprend de son métier reste dans `agents/memoire/`.

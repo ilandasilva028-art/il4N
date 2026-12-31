@@ -3,7 +3,7 @@ name: il4n-video
 description: Fabriquer des vidéos verticales de qualité avec une belle voix off française, gratuitement. Pour vidéo, reel, TikTok, voix off, montage, son.
 ---
 # Vidéo et voix
-**Charger d'abord `il4n-unique`** (carnet de matière, liste noire). Charger aussi `il4n-maison`, `il4n-accroches` et `il4n-parler`. Code et outils sur la branche marketing (`claude/il4n-studio-marketing-campaign-6z7uld`) : `docs/PLAN-VIDEO-QUOTIDIEN.md`, `docs/AMELIORATION-CONTINUE.md`, `docs/VOIX-PRONONCIATION.md`.
+**Charger d'abord `il4n-unique`** (carnet de matière, liste noire). Charger aussi `il4n-maison`, `il4n-accroches` et `il4n-parler`. Tout l'utile est ici et dans `outils/`. Le long journal des essais (branche `claude/il4n-studio-marketing-campaign-6z7uld`, `docs/AMELIORATION-CONTINUE.md`) n'est à ouvrir que pour une panne.
 
 ## Image
 **Pour un client, l'offre décide** : 90 € = motion design à plat, sans voix ni 3D ; 140 € = 3D avec voix. Ce qui suit vaut pour nos propres vidéos et pour l'offre à 140 €.
@@ -19,7 +19,7 @@ description: Fabriquer des vidéos verticales de qualité avec une belle voix of
 1. Meilleure : la vraie voix d'Ilan si un mémo existe (nettoyage, découpe, calage).
 2. Sinon moteur local Chatterbox **v3** (MIT) ou VoxCPM2 (Apache-2.0). Jamais la voix d'une personne sans accord.
    **Si l'environnement a disparu** : `uv venv --python 3.11 /home/user/vox-env`, puis `uv pip install --python /home/user/vox-env/bin/python --torch-backend cpu voxcpm==2.0.3 torch==2.8.0 torchaudio==2.8.0 "torchcodec<0.8" soundfile` (torch plus récent = plantage, vu le 30/12). Voix : `outils/voix/voix_voxcpm.py`. Contrôle des mots et du débit : `outils/voix/controle.py` (avec `/home/user/tts-env/bin/python`).
-3. Texte parlé : phrases de 3 à 8 mots, nombres en lettres, silence avant le retournement. Écrire « flailleur » pour flyer.
+3. Texte parlé : phrases de 3 à 8 mots, nombres en lettres, silence avant le retournement. Écrire « flailleur » pour flyer et « vingt-té-un » pour vingt et un, dans le texte de la voix seulement. Contrôle du script : `python3 outils/messages/script_lint.py <fichier>`, une phrase par ligne.
 4. Prise entière d'abord (intonation), puis réparer les phrases ratées ; 4 prises, garder la juste et la plus vivante ; débit ≥ 2,5 mots/s ; accélération 1,15 au plus, jamais ralentie.
 5. Aucun bruitage de transition posé sur un mot clé.
 6. Voix générée = le signaler à la publication (étiquette IA).

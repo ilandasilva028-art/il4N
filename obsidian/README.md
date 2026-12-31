@@ -5,5 +5,5 @@
 - Les fiches sont la version courte, pour Ilan. Les agents travaillent avec `.claude/skills/`, `systemes/` et `memoire/`.
 - **Un prix, un script ou une règle change : corriger l'original ET la fiche, le même jour.**
 - Pas de nouvelle fiche sans en retirer ou en fusionner une : 20 au plus.
-- Journal du jour dans `IL4N-Studio/05-Journal`. Anciennes notes : `archives/obsidian-2026-12/`.
+- Journal du jour dans `IL4N-Studio/05-Journal`. Les notes d'avant le 31/12 ont été retirées : `archives/README.md` dit comment les retrouver.
 - Aucun nom ni numéro de prospect.
