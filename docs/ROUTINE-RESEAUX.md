@@ -1,6 +1,8 @@
 # Routine réseaux : 2 posts par jour (Ilan, 31/12 au soir)
 > **2 posts différents par jour, vers 12h30 et 18h30 : vidéo, photo, image ou diapo, avec une accroche forte.** Deux formats différents dans la journée, une vidéo par jour au plus. Cette ligne gagne sur les points 1 et 2 plus bas.
 > **Règle du 31/12/2026, elle gagne sur tout ce qui suit : rien n'est publié ni programmé sans qu'Ilan valide le lot exact** (vidéo, texte, réseau, heure). La routine fabrique, contrôle, enregistre en brouillon et lui montre. Après son oui, tout le lot est programmé sans redemander.
+> **Le Juge passe avant Ilan** (31/12) : agent `juge` sur les fichiers finis, les légendes et les 5 phrases de groupes, en un seul passage. BLOQUÉ : corrigé puis rejugé, ou pas montré. Verdict et texte exact dans la fiche (`agents/gardien.md`), légende complète dans `legende`.
+> **D'abord lire `arret/bureau`** : si `actif` est vrai, ne rien faire.
 
 Demande d'Ilan, 25/12/2026, mot pour mot : « mon but à la fin, c'est que je n'ai plus besoin de rien faire et que ça cherche deux vidéos par jour avec des scripts de tendance qui marchent, que les concurrents ont fait, qui vendent, qui ont de l'interaction » · « Que sa gère les réseau de a a z ».
 Ne pas lui demander de voix ni de photo (s'il en envoie, les utiliser). Sa validation du lot, elle, est obligatoire.

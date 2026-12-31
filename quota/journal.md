@@ -30,6 +30,7 @@ Le bonus « x2 » finit le 4/01 : ensuite le compteur peut monter plus vite. Ré
 | 31/12 | Recherche acquisition triée, test du bon moment | 3 % (estimé) | |
 | 31/12 | Brief IA trié, semaine d'essai préparée | 3 % (estimé) | |
 | 31/12 | Bureau refait (accueil, plus d'or), groupes espacés, 2 vidéos, tâches rattachées | 4 % (estimé) | |
+| 31/12 | Tableau de bord entier (3 lots), Juge avant tout envoi, 22 posts et 20 textes jugés | 7 % (estimé) | |
 
 ## Ce qui coûte (mesuré le 31/12 sur la longue conversation)
 Chaque geste relit toute la conversation : 290 000 jetons en moyenne, 360 000 à la fin, sur 1 772 réponses.

@@ -15,6 +15,7 @@ Clients : commerces, artisans, associations. Pas de particuliers.
 ## Rien ne part sans Ilan
 - Rien n'est envoyé, publié, posté ni mis en ligne sans sa validation du **lot exact** : textes, destinataires, canal, date.
 - Lot validé : l'exécuter en entier, sans redemander à chaque clic. Un mot ou un destinataire change : nouveau lot.
+- **Le Juge passe avant tout** ce qui part sur les réseaux ou chez un client : posts, messages, phrases de groupes, mails, maquettes, réponses (Ilan, 31/12). Son verdict porte sur le texte et le fichier exacts ; un mot change, il relit. Pas de OK : pas montré comme prêt, pas programmé, pas envoyé. L'ordre : fait, Juge, Ilan, départ.
 - Aucun agent, aucune tâche programmée n'envoie seul. **Les accords permanents de décembre 2026 (vidéos, mails et relances automatiques) sont terminés.**
 
 ## Prospection

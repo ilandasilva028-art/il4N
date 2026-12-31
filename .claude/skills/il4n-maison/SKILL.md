@@ -37,7 +37,7 @@ Uniquement ceux du site https://il4n.fr relus le jour même (liste : `memoire/of
 1. Lire ce qui existe (mémoire `agents/memoire/`, essais passés).
 2. L'idée en une phrase : « c'est celui où… ».
 3. Faire, rendre, **regarder le rendu**, corriger la partie la plus faible.
-4. Juge (`.claude/agents/juge.md`) seulement pour une grosse livraison ou si Ilan le demande.
+4. Juge (`.claude/agents/juge.md`) avant tout ce qui part sur les réseaux ou chez un client, un passage pour tout le lot. Le travail interne n'en a pas besoin.
 5. Noter le résultat réel (vues, réponses, oui/non). Sans mesure : « à tester ».
 
 ## Appris dans les dossiers d'Ilan (30/12/2026)

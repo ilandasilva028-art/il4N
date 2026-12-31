@@ -20,6 +20,7 @@ La plus récente en haut. Une décision nouvelle remplace l'ancienne : barrer ou
 | 31/12/2026 | Chaque jour : 10 mails, 5 Instagram, 5 LinkedIn, 5 phrases de groupes, 5 à 10 appels. Une veille en deux parties | demande d'Ilan, départ le 4 janvier |
 | 31/12/2026 | 10 nouveaux + 10 relances par jour, comptés avant l'envoi. Remplace « 10 mails, relances comprises » | un plafond clair |
 | 31/12/2026 | Zéro relance Instagram | ne pas insister en privé |
+| 31/12/2026 | Le Juge passe avant tout ce qui part sur les réseaux ou chez un client | Ilan : « je veux que le juge passe avant » |
 | 31/12/2026 | `AGENT.md` est la règle unique, mémoire découpée | lire moins, se contredire moins |
 | 31/12/2026 | Adresse du domicile : seulement dans les pages légales du site, jamais ailleurs | la loi en demande une ; Ilan : « adresse laisse la » |
 | 31/12/2026 | Tâches automatiques en sessions neuves (éteintes tant que dépôt et connecteurs manquent) | chaque réveil relisait toute la conversation |

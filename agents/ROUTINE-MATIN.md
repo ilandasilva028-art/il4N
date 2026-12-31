@@ -7,6 +7,8 @@
 
 Skills : `il4n-prospection`, `il4n-vente`, `il4n-parler`, `il4n-direction`. Lire la version d'une fiche avant de la modifier.
 
+**D'abord lire `arret/bureau`** : si `actif` est vrai, Ilan a tout arrêté. Ne rien préparer, le dire en une ligne, finir.
+
 ## Dans l'ordre (l'argent proche d'abord)
 1. **Résultats d'hier** (`appels`) et demandes (`demandes`, « Nouvelle ») :
    | Résultat | On fait |
@@ -17,6 +19,7 @@ Skills : `il4n-prospection`, `il4n-vente`, `il4n-parler`, `il4n-direction`. Lire
    | Pas de réponse | une seule fiche `<nom>-r2` à une autre heure, puis stop |
    | A un site | stop pour le site |
 2. **Gmail**, toutes les pages : `in:inbox -category:promotions -category:social`, `from:mailer-daemon`, `in:sent`. Lire le fil entier. Réponse positive ou question : brouillon le jour même, prix du site. Remise, litige, facture, hors Vaucluse, doute : brouillon et question à Ilan. Stop : liste `stop`. Échec : adresse morte.
+   Sur le bureau : `reponses/<nom>` {nom, canal, recuLe (heure en millisecondes), dit, texte (la réponse prête, vue par le Juge), lien (le fil), etat « À répondre »} · `promesses/<nom>` {nom, texte, jour, etat « À tenir »} pour toute promesse écrite dans un mail · `clients` {etape : Contact, Maquette, Devis, Signé ou Livré ; prochain ; jour} · `argent` {nom, montant, jour, etat : Encaissé, Attendu ou Devis}. Seulement ce qui est vu ou dit par Ilan.
 3. **Le lot de mails**. D'abord les relances (le lundi, une seule par personne, 7 jours après, tous canaux confondus), puis les premiers mails avec le modèle plus bas. Avant chacun : liste `stop`, `reports/suivi-prospection.md`, « Envoyés », constat revu le jour même. Jamais un commerce appelé le même jour.
 4. **Les appels** : 5 à 10 fiches complètes pour aujourd'hui, et demain déjà commencé.
    - **Trouver** : `python3 -I outils/prospects/nouveaux.py 120 <fichier hors dépôt>`, puis recherche web. Mail : `WebSearch` limité à facebook.com avec nom + ville, puis provenceguide.com. Deux adresses différentes : ne pas écrire, demander au téléphone.
@@ -32,7 +35,7 @@ Skills : `il4n-prospection`, `il4n-vente`, `il4n-parler`, `il4n-direction`. Lire
 7. **Une maquette au plus**, si une piste a dit oui ou est notée 8 et plus. Skill `il4n-sites`, dans `.prive/`, note du Gardien 8 au moins, envoyée à Ilan par `SendUserFile`, jamais au commerce. Aucune piste chaude ou quota court : pas de maquette, et le dire.
 8. **Contrôle, page, trace, message** :
    - `python3 outils/messages/controle.py <type> <fichier>` à 0 alerte, les 6 questions de `il4n-prospection` §7, puis le Gardien, message par message.
-   - `mails/<jour>-<nom>` : jour, nom, ville, type (« Premier mail », « Relance », « Réponse »), email, source, sujet, corps, etat (« À valider », « À vérifier », « Brouillon », « Envoyé »). `gardien` = « OK » et `gardienLe` = date du jour seulement après un vrai contrôle : sans eux, pas de bouton Envoyer. « À vérifier » ne part jamais tel quel.
+   - `mails/<jour>-<nom>` : jour, nom, ville, type (« Premier mail », « Relance », « Réponse »), email, source, sujet, corps, etat (« À valider », « À vérifier », « Brouillon », « Envoyé »). `gardien` = « OK » et `gardienLe` = date du jour seulement après un vrai contrôle : sans eux, pas de bouton Envoyer. `note20` : sa note sur 20. `signal` : le fait récent qui a fait choisir ce commerce (essai du 4 au 17/01, gardé à 3 réponses positives sur 50). `dms` : verdict du Juge, champs dans `agents/gardien.md`. « À vérifier » ne part jamais tel quel.
    - `jour/AAAA-MM-JJ` {priorite, lien, taches [{texte, heure, min, detail, fait false}], chiffres} : 6 tâches au plus, la plus proche de l'argent en premier, avec ce qui n'était pas coché hier. `etat/jour` (message : une phrase). `journal` {jour, heure, agent, texte} : seulement ce qui a été fait. `routines/matin` : dernier passage et `duree` mesurée.
    - `reports/suivi-prospection.md` : une ligne de nombres, sans nom. Une ligne dans `quota/journal.md`. Commit et push.
    - **À Ilan, 5 lignes** : ses appels prêts, le lot à valider (nombre, verdict), ce qui attend son oui.
