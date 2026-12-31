@@ -26,3 +26,4 @@ Le bonus « x2 » finit le 4/01 : ensuite le compteur peut monter plus vite. Ré
 | 31/12 | Les 16 skills : réflexes d'IA et nos propres tics | 4 % (estimé) | |
 | 31/12 | Plan IA et Google comparé au site | 2 % (estimé) | |
 | 31/12 | Recherche acquisition triée, test du bon moment | 3 % (estimé) | |
+| 31/12 | Brief IA trié, semaine d'essai préparée | 3 % (estimé) | |

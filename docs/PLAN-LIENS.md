@@ -24,3 +24,6 @@ Search Console : visites venues de Google et sites qui font un lien. Formulaire 
 **Test du 1er du mois** : les mêmes 5 questions dans ChatGPT et Perplexity, sans être connecté ; noter cité ou non, prix juste ou faux.
 1. Un graphiste à Sarrians ? 2. Qui fait un site pour un commerce près de Carpentras ? 3. Combien coûte un site pour un petit commerce dans le Vaucluse ? 4. Qui peut refaire le menu de mon restaurant à Carpentras ? 5. Un site avec rendez-vous pour une onglerie près d'Avignon ?
 On ne promet jamais d'être cité, ni à nous ni à un client.
+
+**Fiches Bing et Apple (vérifié le 31/12)** : Bing permet de cacher l'adresse au public mais la demande pour vérifier, selon des guides (https://www.brightlocal.com/learn/how-to-optimize-your-bing-listing/). Apple demande l'adresse où l'on reçoit les clients (https://support.apple.com/guide/apple-business-connect/abcb98816a34/web) et aucun moyen officiel de la cacher n'a été trouvé : on ne crée pas de fiche Apple. Si Bing veut montrer l'adresse du domicile : on s'arrête.
+**Pas de nouvelle page « graphiste à Sarrians »** pour l'instant : l'accueil et les pages site et flyers répondent déjà. On décide après deux tests mensuels.

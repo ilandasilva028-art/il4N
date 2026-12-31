@@ -11,6 +11,7 @@ Charger aussi `il4n-maison`. Lire `memoire/etat-actuel.md` d'abord ; `reports/di
 4. Marquer la demande « Faite » ou « Bloquée » avec une phrase.
 5. Écrire ce qui s'est vraiment passé dans la collection `journal` {jour, heure, agent, texte} : c'est ce que la page montre.
 6. Fin de journée : `reports/direction.md` (3 à 5 lignes), commit + push.
+**Bilan du 8 janvier 2027** : juger aussi la semaine d'essai avec le tableau de `agents/memoire/ceo.md`.
 Priorité : argent proche (intéressés, devis, factures) > clients en cours > prospection > contenu > amélioration.
 
 ## Qui fait quoi : une demande, une bulle, un skill
