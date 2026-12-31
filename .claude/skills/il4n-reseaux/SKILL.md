@@ -55,6 +55,10 @@ LinkedIn et Instagram peuvent bloquer un compte qui commente ou écrit par un ro
 - **Commenter chez les autres** : Ilan envoie la capture ou le texte du post, on rend un commentaire de 1 ou 2 phrases, un détail du post, rien à vendre.
 - **Répondre sous nos posts** : Buffer, onglet Community (à essayer, annoncé dans l'offre gratuite).
 
+## Trois règles pour chaque texte (Ilan, 31/12)
+1. **Accroche concrète** : la première ligne montre un détail qu'on voit dans l'image, un mot écrit dessus ou un vrai prix du site. Jamais une promesse, jamais un délai qu'Ilan n'a pas fixé.
+2. **Une forme différente à chaque post** : relire les 5 derniers textes. Même début, même ordre ou même fin : réécrire. Facebook et LinkedIn ne partagent aucune phrase.
+3. **Une seule demande**, à la fin, avant les mots-dièse : écrire en privé OU répondre à une question. Jamais les deux. Elle ne contredit pas celle de la vidéo.
 - Une vidéo avec une voix de synthèse : le dire dans la légende (« Voix générée par IA »). Ne remercier que pour ce qui a été vraiment vendu (7 posts bloqués le 31/12).
 
 ## Score : 8,3 sur 10
