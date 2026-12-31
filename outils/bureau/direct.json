@@ -1,41 +1,32 @@
 {
  "direct": {
   "maintenant": {
-   "demande": "Agents améliorés un par un, vidéo du 31 en rendu",
-   "etat": "au travail",
-   "maj": 1798669733235,
+   "demande": "Structure des agents",
+   "etat": "repos",
+   "maj": 1798682627430,
    "etapes": [
+    {
+     "n": [
+      "direction"
+     ],
+     "t": "Règles et mémoire rangées",
+     "ok": true,
+     "d": 1798682627430,
+     "f": 1798682627430
+    },
     {
      "n": [
       "juge"
      ],
-     "t": "Il relit le site et les messages",
-     "ok": false,
-     "d": 1798669733235
-    },
-    {
-     "n": [
-      "video"
-     ],
-     "t": "Rendu Blender en cours",
-     "ok": false,
-     "d": 1798669733235
+     "t": "15 skills notés",
+     "ok": true,
+     "d": 1798669733235,
+     "f": 1798682627430
     }
    ]
   }
  },
  "demandes": {
-  "n-bulles-attirées-par-le-pdg": {
-   "court": "Bulles attirées par le PDG",
-   "texte": "Bulles attirées par le PDG",
-   "pour": "direction",
-   "agents": [
-    "direction"
-   ],
-   "etat": "Faite",
-   "date": "2026-12-30",
-   "avance": 100
-  },
   "n-test-de-tous-les-agents": {
    "court": "Test de tous les agents",
    "texte": "Test de tous les agents",
@@ -44,9 +35,9 @@
     "marketing",
     "sites"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 50
+   "avance": 100
   },
   "n-envois-clients-de-demain": {
    "court": "Envois clients de demain",
@@ -57,9 +48,9 @@
     "sites",
     "vente"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 33
+   "avance": 100
   },
   "n-voir-les-tâches-des-agents-en-direct": {
    "court": "Voir les tâches des agents en direct",
@@ -69,9 +60,9 @@
     "direction",
     "marketing"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 0
+   "avance": 100
   },
   "n-voix-off-de-la-vidéo-de-demain": {
    "court": "Voix off de la vidéo de demain",
@@ -81,9 +72,9 @@
     "juge",
     "video"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 50
+   "avance": 100
   },
   "n-améliorer-les-agents-un-par-un": {
    "court": "Améliorer les agents un par un",
@@ -93,9 +84,9 @@
     "direction",
     "video"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 0
+   "avance": 100
   },
   "n-le-bureau-devient-un-poste-de-pilotage": {
    "court": "Le bureau devient un poste de pilotage",
@@ -106,9 +97,9 @@
     "sites",
     "video"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 33
+   "avance": 100
   },
   "n-vidéos-en-motion-design-blender-et-mails": {
    "court": "Vidéos en motion design Blender et mails ciblés",
@@ -118,9 +109,9 @@
     "prospection",
     "video"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 0
+   "avance": 100
   },
   "n-messages-linkedin-et-instagram-chaque-jo": {
    "court": "Messages LinkedIn et Instagram chaque jour",
@@ -129,9 +120,9 @@
    "agents": [
     "prospection"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 0
+   "avance": 100
   },
   "n-vidéo-du-31-en-motion-design": {
    "court": "Vidéo du 31 en motion design",
@@ -140,9 +131,9 @@
    "agents": [
     "video"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 0
+   "avance": 100
   },
   "n-remonter-3-projets-au-dessus-de-8": {
    "court": "Remonter 3 projets au-dessus de 8",
@@ -153,9 +144,9 @@
     "prospection",
     "sites"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 0
+   "avance": 100
   },
   "n-agents-améliorés-un-par-un-vidéo-du-31-e": {
    "court": "Agents améliorés un par un, vidéo du 31 en rendu",
@@ -165,9 +156,21 @@
     "juge",
     "video"
    ],
-   "etat": "En cours",
+   "etat": "Faite",
    "date": "2026-12-30",
-   "avance": 0
+   "avance": 100
+  },
+  "n-structure-des-agents": {
+   "court": "Structure des agents",
+   "texte": "Structure des agents",
+   "pour": "juge",
+   "agents": [
+    "direction",
+    "juge"
+   ],
+   "etat": "Faite",
+   "date": "2026-12-31",
+   "avance": 100
   }
  },
  "jour": {
