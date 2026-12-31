@@ -6,7 +6,7 @@
 - **Réseaux** : la vidéo du 31/12 est finie (contrôles 14/14, juge 8,3). Elle est en **brouillon**, non programmée. Des posts plus anciens restent programmés, voir `questions-ouvertes.md`.
 - **Tâches automatiques** : matin 7h41 (lundi à vendredi), vidéo 6h53, veille 13h23. Depuis ce jour elles **préparent seulement**.
 
-- **Tests d'outils** : un à la fois, ordre et état dans `reports/veille.md` (31/12). Prochain : `taste-skill` sur une section de maquette.
+- **Tests d'outils** : un à la fois, ordre et état dans `reports/veille.md` (31/12). `taste-skill` testé : 5,3 → 6,7, Ilan doit choisir. Suivant : `claude-motion-design`.
 - **Organisation** : `AGENT.md`, 9 agents, 5 systèmes, 15 skills testés, 13 à 8 ou plus (31/12).
 
 ## Les prochains gestes

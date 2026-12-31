@@ -6,7 +6,7 @@ Vu sur TikTok : beaucoup de démonstration, presque pas de preuves. **Un test à
 | Trouvaille | Pour quoi | État |
 |---|---|---|
 | Structure en fichiers texte (@hippo_vlt) | toute l'organisation | **gardé**, en place le 31/12 |
-| `taste-skill` (dépôt Leonxlnx, licence MIT déclarée sur GitHub) | rendu des sites | **test n° 1**, code pas encore lu |
+| `taste-skill` (dépôt Leonxlnx, licence MIT déclarée sur GitHub) | rendu des sites | **testé**, +1,4 point, attend l'avis d'Ilan |
 | `ui-ux-pro-max` (dépôt nextlevelbuilder, MIT déclarée) | palettes, polices | remplaçant du n° 1, pas les deux |
 | `claude-motion-design` (HTML, Playwright, ffmpeg) | vidéos sans quota | **test n° 2**, licence à relire |
 | 3 familles d'accroches (@marc.vgt_) | vidéos | **test n° 3**, dans `il4n-accroches` |
@@ -19,6 +19,10 @@ Vu sur TikTok : beaucoup de démonstration, presque pas de preuves. **Un test à
 | Packs complets, publicité payante | | **écarté** |
 
 **Protocole du test n° 1** : une seule section d'une maquette existante, même contenu, mêmes photos, téléphone et ordinateur. Avant, après, le Gardien note les deux sans savoir lequel est lequel. Gardé si +0,5 point au moins **et** si Ilan préfère l'après. Sinon supprimé.
+
+**Résultat du test n° 1 (31/12)** : section « fauteuil » d'une maquette privée, dessin refait avec `references/craft.md` seulement. Gardien à l'aveugle : avant 5,3, après **6,7**. Pas encore 8. Deux défauts corrigés ensuite (briques décalées, texte lisible sur téléphone), pas renotés. Reste : les dessins voisins sont encore à plat.
+**À ne pas installer en entier** : il ajoute un programme lancé tout seul à chaque fin de réponse, pèse 228 Mo, ses outils veulent des textes anglais ou allemands. Il conseille aussi de descendre les prix et de faire 8 sections : contraire à nos règles.
+**À garder si Ilan dit oui**, dans `il4n-unique` : une seule lumière, trois tons par forme, reflet et ombre de contact, une matière reconnaissable, détails à trois tailles, silhouette lisible en noir. Licence MIT, lu le 31/12 (version 033b4aa).
 
 ## 30/12 · accroches (première entrée, faite par la direction)
 Technique : regarder dans les statistiques Instagram la part des gens qui passent dans les 3 premières secondes, et tester 2 débuts différents pour le même sujet.
