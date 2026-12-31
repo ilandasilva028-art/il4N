@@ -12,6 +12,10 @@ Lire `il4n-maison`, `il4n-preuves` et `il4n-parler` avant : nos vrais chiffres p
 - **Vus en ligne** : `métier + ville` sur le web, Facebook, Instagram ; provenceguide.
 - **Zone** : 25 km autour de Sarrians, Vaucluse et communes voisines. Professionnels et associations seulement.
 
+- **Le bon moment** (Ilan, 31/12) : écrire la semaine où le commerce change de patron, recrute, ouvre ou refait sa vitrine. Le signe est daté et on a le lien.
+- **Les jumeaux** : même métier que nos vrais clients et cas réels, autre ville de la zone. Ne jamais nommer un client sans son accord écrit.
+- **Ceux qui commentent** chez les graphistes et agences d'ici : un commentaire public montre un intérêt, pas un accord. On vérifie le besoin comme pour les autres, et on ne dit pas « je vous ai vu chez… ».
+
 ## 2. Prouver le besoin (sinon on n'écrit pas)
 | Ce qu'on a VU | L'offre, une seule |
 |---|---|
@@ -51,6 +55,9 @@ Le détail vient de sa page, daté. Jamais une info privée, jamais un complimen
 
 ## 6. Relance
 Une seule par personne, tous canaux confondus : par mail, à J+7. **Zéro relance Instagram** (Ilan, 31/12/2026). Plafond : 10 nouveaux et 10 relances par jour, comptés avant. Elle apporte du neuf : le visuel fait, ou une question plus simple. Jamais « je reviens vers vous ». Avant : liste stop et « Envoyés » (un autre outil d'Ilan écrit aussi). « Non » ou « stop » = plus jamais, sur aucun canal.
+**Ancien contact chaud ou devis sans réponse** : une dernière fois après 6 mois, une seule, avec du neuf, si la personne n'a jamais dit non et n'est pas exclue. Compte dans les 10 relances.
+**Le patron et le commerce sur deux canaux** : c'est la même personne pour nous. Deux jours différents, chaque message compte dans le plafond, et un « non » de l'un vaut pour les deux.
+**Le guide gratuit « 5 erreurs Google »** : proposé dans les posts, ou envoyé après une réponse. Jamais de lien dans un premier message.
 
 ## 7. Avant de dire « prêt »
 `python3 outils/messages/controle.py <mail|dm|linkedin|appel> <fichier>` : 0 alerte. Puis six questions :

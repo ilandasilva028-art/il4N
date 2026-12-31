@@ -81,5 +81,7 @@ Tester à 360×640 et 390×664 (barres du navigateur), pas seulement 390×844. L
 ## Appris dans les dossiers d'Ilan (30/12/2026)
 - Avant une maquette, chercher ce qui existe déjà pour ce client : mails, site d'essai, photos reçues.
 
+**Être cité par les IA** (ChatGPT et autres) : métier, ville et prix écrits en clair dans la page, mêmes nom et téléphone partout, avis réels, `llms.txt`. On le fait, on ne promet jamais d'y apparaître.
+
 ## Score : 8,2 sur 10
 Jugé par le Gardien le 30/12/2026 sur : site d'une retoucheuse imaginaire. Passages : 7,5 puis 8,1 puis 8,2.

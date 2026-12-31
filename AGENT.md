@@ -19,7 +19,7 @@ Clients : commerces, artisans, associations. Pas de particuliers.
 
 ## Prospection
 - Plafond par jour : **10 nouveaux + 10 relances**, comptés **avant** le premier envoi, envois des autres outils compris.
-- Le **Gardien** contrôle chaque lot : OK ou BLOQUÉ, message par message. Un BLOQUÉ ne part jamais.
+- Le **Gardien** contrôle chaque lot : OK ou BLOQUÉ, message par message. Un BLOQUÉ ne part jamais, même validé.
 - **Zéro relance Instagram.** Ailleurs : une seule relance par personne. Refus ou « stop » : plus jamais.
 - Ton humain, un détail vrai, **aucun prix dans le premier message**, l'aperçu gratuit d'abord.
 - Vaucluse et communes voisines. Mail : dire d'où vient l'adresse et comment dire stop.
@@ -27,7 +27,8 @@ Clients : commerces, artisans, associations. Pas de particuliers.
 ## Toujours
 - Dire ce qui est fait, vérifié, et ce qui ne l'est pas. Un outil n'a servi que s'il a vraiment servi.
 - Relire les prix sur https://il4n.fr le jour même. Info absente : « à compléter ».
-- Regarder le rendu avant de montrer. **Une version propre**, pas dix.
+- Regarder le rendu avant de montrer. **Une version propre**, pas dix. Une identité par métier, les vrais travaux d'abord.
+- Outils : gratuits, compatibles MacBook Pro Intel 16 Go et iPhone. **Un test à la fois**, sur un cas réel, gardé seulement si le gain se voit et se mesure. Licence et code lus avant.
 - Parler à Ilan en français, « tu », mots simples, 5 lignes au plus.
 
 ## Jamais

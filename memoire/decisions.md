@@ -3,6 +3,10 @@ La plus récente en haut. Une décision nouvelle remplace l'ancienne : barrer ou
 
 | Date | Décision d'Ilan | Pourquoi |
 |---|---|---|
+| 31/12/2026 | Un BLOQUÉ ne part jamais, même si le lot est validé | aucun trou dans le contrôle |
+| 31/12/2026 | Une vidéo par jour, 3 familles d'accroches, ton doux. Remplace « deux par jour » | comparer proprement |
+| 31/12/2026 | Un outil testé à la fois ; pas de packs complets ; pas de publicité payante | budget et simplicité |
+| 31/12/2026 | Ancien contact chaud : une relance après 6 mois | ne pas perdre un devis |
 | 31/12/2026 | Rien ne part sans validation du lot exact. **Fin des envois et publications automatiques** (accords des 23 et 25/12) | garder la main sur ce qui porte son nom |
 | 31/12/2026 | 10 nouveaux + 10 relances par jour, comptés avant l'envoi. Remplace « 10 mails, relances comprises » | un plafond clair |
 | 31/12/2026 | Zéro relance Instagram | ne pas insister en privé |

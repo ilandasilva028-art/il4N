@@ -40,4 +40,8 @@ Autres réponses prêtes, pas encore entendues chez nous : skill `il4n-vente`.
 9. Ni le 24, 25, 31/12, 01/01, ni un jour férié.
 10. Noter les nombres dans `memoire/prospection.md`, les noms sur « Ma journée ».
 
+11. Deux canaux pour un même commerce : deux jours différents, même plafond. Ancien contact chaud : une fois après 6 mois, jamais après un non.
+
+**Où trouver, dans l'ordre** : le bon moment (reprise, ouverture, embauche, vitrine refaite), les jumeaux de nos clients, ceux qui commentent chez les graphistes d'ici.
+
 Agents : Chasseur, Gardien, Closer. Skills : `il4n-prospection`, `il4n-parler`, `il4n-vente`.

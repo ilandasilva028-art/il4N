@@ -26,6 +26,18 @@ Faible : restaurant épisode 1 (77), carte faite sur Word (40), images fixes (le
 6. Le choix : « A ou B, vous entrez chez qui ? »
 Jamais : « Bonjour », « Découvrez », « N'hésitez pas », chiffre inventé, fausse urgence.
 
+## 3 familles à tester (Ilan, 31/12), une vidéo par jour, les chiffres décident
+**Ton doux** : l'accroche rend curieux, puis on montre ce qu'on sait faire, effet waouh. Ni agressif, ni douleur. Le moule 1 (le gâchis) a nos meilleurs chiffres mais il pique : seulement avec le oui d'Ilan.
+| Famille | Ce qu'elle fait | Son idée | À l'antenne |
+|---|---|---|---|
+| Mise en garde | « Suis-je concerné ? » | « Si ton commerce n'a toujours pas de site en 2026, lis ça. » | « Toujours pas de site en 2027 ? Regardez. » |
+| Contre-intuitif | contredit ce qu'il croit | « Moins de posts, plus de clientes. Voilà le système. » | « Postez moins. Montrez mieux. » |
+| Prédiction | peur de rater | « Dans 3 mois, tous les salons de ta ville auront ça. » | « En 2027, on vous trouve où ? » |
+
+Pourquoi changées : « plus de clientes » et « tous les salons auront ça » sont des promesses qu'on ne peut pas prouver. Une prédiction s'écrit en question.
+**Test** : même format, même heure, une famille par jour, à tour de rôle. On compare au bout de 4 vidéos par famille (personnes touchées, partages, messages). Moins de 4 : c'est un essai, pas une preuve.
+**L'offre dite simplement** (Facebook, Instagram, après son oui) : « Votre site a vieilli ? Envoyez-le-moi en privé, je vous prépare un aperçu gratuit du nouveau. » On dit **aperçu**, jamais « je vous le refais gratuitement » : le site coûte 290 €. « Les 10 premiers » seulement si Ilan s'arrête vraiment à 10.
+
 ## Le script (10 à 15 s)
 **Une seule transformation. Aucune offre qui expire sous 7 jours** : la vidéo doit rester vraie. Dire de quoi on donne le prix (« Un flyer, dès… »).
 0-1 s : accroche + mouvement + son au même instant · 1-8 s : la preuve qui se transforme · 8-11 s : ce que le commerçant gagne · fin : une seule action (« Écrivez-moi en privé », ou une vraie question). Plus de « Commentez MENU » : Meta classe les demandes explicites de commentaires ou de partages comme appât à engagement (règle officielle, effet chez nous pas mesuré). La réponse à l'accroche arrive à la fin.

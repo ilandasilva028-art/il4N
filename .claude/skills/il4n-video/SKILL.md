@@ -26,6 +26,7 @@ description: Fabriquer des vidéos verticales de qualité avec une belle voix of
 Choix de voix par Ilan : TikTok « Le premier » = narratrice « Femme intime » (clones jugés « bof »). il4n Studio : clone provisoire, **à trancher par Ilan**.
 
 ## Le cadre
+**Un seul texte à l'écran, en haut** (sous les 8 % du bord), sujet compris sans le son. **Une voix validée par Ilan est verrouillée** : on n'en change plus sans lui.
 Calculer où tombe l'objet principal sur la première image, la dernière et la plus serrée : dans la zone libre, et assez grand. Le vérifier à l'œil sur une image réduite à la taille d'un téléphone.
 
 ## Contrôle avant envoi

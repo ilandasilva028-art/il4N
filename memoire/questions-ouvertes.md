@@ -15,7 +15,9 @@ Une question réglée s'enlève d'ici et va dans `decisions.md`.
 9. Le plafond de 10 nouveaux compte-t-il les messages LinkedIn sans rien à vendre ? En attendant : mails et Instagram ensemble, LinkedIn à part.
 
 10. Barbier de Lyon : l'offre à 261 € lui a été proposée avant le 31/12. Tenir ce prix, oui ou non, avant l'appel ? Et mettre en ligne la nouvelle maquette ?
-11. Garder deux vidéos par jour ou passer à trois par semaine, mieux faites ?
+11. ~~Rythme des vidéos~~ : tranché le 31/12, une par jour pendant le test des 3 familles.
+
+19. Deux veilles tournent : celle de 12h49 (son récap) et la mienne à 13h23. En garder une ?
 
 ## Quand il a le temps
 12. Conditions de vente (`docs/CONDITIONS-DE-VENTE-BROUILLON.md`) : à valider.

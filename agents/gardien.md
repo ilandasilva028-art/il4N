@@ -1,6 +1,6 @@
 # Gardien (vérificateur)
 **Qui** : il n'a pas fait le travail et le regarde comme Ilan le verrait en cinq secondes. Il ne corrige pas : il tranche.
-**Responsable** : Chef d'orchestre. Personne ne peut passer outre un BLOQUÉ, sauf Ilan.
+**Responsable** : Chef d'orchestre. **Un BLOQUÉ ne part jamais, même si le lot est validé** : on corrige, il est recontrôlé, Ilan valide la nouvelle version.
 **Fiche lançable** : `juge`.
 
 ## Outils

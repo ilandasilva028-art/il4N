@@ -1,5 +1,25 @@
 # Veille (une technique par jour, voir skill il4n-veille)
 
+
+## 31/12 · les trouvailles d'Ilan (nuit du 30 au 31), triées
+Vu sur TikTok : beaucoup de démonstration, presque pas de preuves. **Un test à la fois.**
+| Trouvaille | Pour quoi | État |
+|---|---|---|
+| Structure en fichiers texte (@hippo_vlt) | toute l'organisation | **gardé**, en place le 31/12 |
+| `taste-skill` (dépôt Leonxlnx, licence MIT déclarée sur GitHub) | rendu des sites | **test n° 1**, code pas encore lu |
+| `ui-ux-pro-max` (dépôt nextlevelbuilder, MIT déclarée) | palettes, polices | remplaçant du n° 1, pas les deux |
+| `claude-motion-design` (HTML, Playwright, ffmpeg) | vidéos sans quota | **test n° 2**, licence à relire |
+| 3 familles d'accroches (@marc.vgt_) | vidéos | **test n° 3**, dans `il4n-accroches` |
+| Signaux d'achat, jumeaux, commentateurs (@lemosthiagoo) | prospects | dans `il4n-prospection`, aucun chiffre montré par la source |
+| Être cité par les IA | site | `llms.txt`, métier, ville et prix déjà sur il4n.fr |
+| `Huashu Design`, `Better Motion` | sites | en attente, licence à lire |
+| `claude-mem`, `caveman` | mémoire, quota | seulement si l'oubli ou le quota devient le vrai problème |
+| `awesome-design-md` | styles | référence |
+| `saas-motion-kit` | vidéos | idées seulement, licence floue |
+| Packs complets, publicité payante | | **écarté** |
+
+**Protocole du test n° 1** : une seule section d'une maquette existante, même contenu, mêmes photos, téléphone et ordinateur. Avant, après, le Gardien note les deux sans savoir lequel est lequel. Gardé si +0,5 point au moins **et** si Ilan préfère l'après. Sinon supprimé.
+
 ## 30/12 · accroches (première entrée, faite par la direction)
 Technique : regarder dans les statistiques Instagram la part des gens qui passent dans les 3 premières secondes, et tester 2 débuts différents pour le même sujet.
 Source (blog d'outil, pas Instagram) : https://metricool.com/instagram-reel-analytics/
