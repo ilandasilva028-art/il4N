@@ -26,6 +26,14 @@ Refaire si : dégradé violet-bleu, emoji à la place d'un dessin, tout centré 
 - Impression : 300 ppp, texte 7 pt au moins, fond perdu mesuré, épreuve regardée à 100 %.
 - Aucune photo ni illustration générée par IA : photo du client, photo libre créditée, ou dessin codé forme par forme.
 
+## Dessiner comme un graphiste, pas comme un générateur
+- **Aller voir l'endroit** (ou sa photo) : le flyer sera scotché sur une vitre, posé près de la caisse, plié dans une poche ? La forme en découle.
+- **Sortir une chose de chez lui** : le carrelage, le tampon, la forme de l'enseigne, le papier d'emballage. Elle devient la trame ou le cadre.
+- **Une erreur choisie** : une encre décalée, un mot coupé par le bord, un vide trop grand. Une seule, assumée, dite à Ilan.
+- **Le réflexe à barrer** : l'objet au centre, le titre au-dessus, une pastille de prix en bas à droite.
+- **Rétrécir l'histoire** : pas « la boulangerie », mais « la fournée de 16 h ».
+- Tout est au même niveau de détail ? C'est le signe du générateur. Une zone très travaillée, une zone presque nue.
+
 ## Faire vendre (avant le dessin)
 1. **Une personne, un moment** : « elle sort de l'école, 16 h 30, elle a faim ». Le flyer lui parle à elle.
 2. **Une raison de le garder** : horaires au dos, carte de fidélité, menu, règle, recette, plan. Un flyer utile reste sur le frigo.
@@ -44,3 +52,4 @@ Noter la construction utilisée dans `agents/memoire/visuel.md`.
 
 ## Score : 8 sur 10
 Jugé par le Gardien le 30/12/2026 sur : flyer d'un cordonnier imaginaire. Passages : 7 puis 8.
+Texte changé le 31/12/2026 après cette note : à renoter sur un vrai travail.

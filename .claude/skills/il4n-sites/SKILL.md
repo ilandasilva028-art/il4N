@@ -38,6 +38,17 @@ Exemple à ouvrir avant de coder : le site de la table ci-dessus le plus proche 
 
 **Selon le besoin** : `references/lecons-ilan.md` (luxe, réservation, formulaire), `references/seo-performance-accessibilite.md` (Google).
 
+## Le site qu'une IA ferait, et le nôtre
+| Réflexe | Chez nous |
+|---|---|
+| Titre qui promet (« L'art du pain ») | ce qu'on demande au comptoir : « Pain chaud à 7 h et à 16 h » |
+| Accueil, services, avis, contact, dans cet ordre | l'ordre de SES appels : la question la plus posée arrive en premier |
+| Trois services de même taille | celui qui fait vivre la maison prend la place, les autres tiennent en une ligne |
+| Un effet sur chaque partie | un geste fort, et une partie qui ne bouge pas du tout |
+| Fond crème, lettres à empattements, doré | relire « Nos tics à nous » dans `il4n-unique` |
+Avant de coder, écrire à Ilan : l'idée, **les deux qu'on a jetées**, et ce que ce site ne fera pas.
+Les textes viennent de ses phrases à lui. Une phrase qu'il ne dirait pas à un client sort de la page.
+
 ## Un seul bouton
 Test des 5 secondes : quelqu'un qui ne connaît pas dit ce que c'est et pourquoi ça compte. Le bouton dit ce qu'on obtient (« Voir mon exemple »), jamais « En savoir plus ».
 Un verbe du client (« Prendre rendez-vous », « Commander »), le même partout : haut de page, après l'offre, après les preuves, avant la fin, fixe en bas sur téléphone (caché quand un autre est visible). Trois questions au plus avant la confirmation, erreurs en mots simples, récapitulatif visible.
@@ -55,3 +66,4 @@ Un verbe du client (« Prendre rendez-vous », « Commander »), le même partou
 
 ## Score : 8,2 sur 10
 Jugé par le Gardien le 30/12/2026 sur : site d'une retoucheuse imaginaire. Passages : 7,5 puis 8,1 puis 8,2.
+Texte changé le 31/12/2026 après cette note : à renoter sur un vrai travail.

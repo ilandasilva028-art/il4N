@@ -29,6 +29,13 @@ Petits commerces, artisans, beauté, restauration et associations autour de Carp
 À vendre la semaine prochaine : 1 offre, 1 métier, 1 raison · À dire : 1 accroche · À poster : 1 format · À arrêter : 1 chose · Preuve : le lien ou notre chiffre.
 La direction s'en sert le lundi pour prospection, visuels et réseaux. Un essai fini : une ligne « gardé » ou « jeté », et le skill concerné est mis à jour.
 
+## Chercher là où les autres ne regardent pas
+Le réflexe : « 10 tendances 2027 », et répéter le premier résultat. À la place :
+- Partir d'**un problème qu'on a eu cette semaine**, avec sa date. Pas de problème : pas de recherche.
+- Chercher ce que les commerçants disent entre eux (avis, groupes, forums de métier) avant ce que les marketeurs disent d'eux.
+- Chercher exprès **qui dit le contraire**, et l'écrire.
+- « Rien trouvé de mieux que ce qu'on fait » est un bon résultat. Une ligne, et on s'arrête.
+
 ## Note de confiance obligatoire
 **Officiel** (la plateforme, Google, la CNIL, l'Insee) · **Mesuré chez nous** · **Étude d'un vendeur** · **Avis de blog**. Les deux derniers ne changent jamais un skill sans essai.
 
@@ -46,3 +53,4 @@ Se noter soi-même ne prouve rien : ce qui compte, c'est les réponses, les part
 
 ## Score : 8 sur 10
 Jugé par le Gardien le 31/12/2026 sur : une entrée de veille refaite. Passages : 7 puis 7 puis 8.
+Texte changé le 31/12/2026 après cette note : à renoter sur un vrai travail.

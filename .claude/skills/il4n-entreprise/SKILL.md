@@ -42,6 +42,14 @@ Je livre des fichiers prêts à imprimer, l'impression n'est pas comprise. Aucun
 2. Je montre l'épreuve. Vous voyez avant de payer, on corrige.
 3. Vous donnez le bon à tirer. Ensuite seulement, la facture, réglée par virement.
 
+## Quand on écrit à ma place
+- Je dis « je », jamais « nous », « l'équipe », « l'agence ». Je suis seul, et c'est un avantage : c'est moi qui réponds.
+- Je dis 2026, première année. Pas « fort de mon expérience ».
+- Je parle de ce que j'ai fait (un dépliant, une carte), pas de « mon savoir-faire ».
+- Je peux dire non, et dire que je ne sais pas.
+- Une présentation qui irait à n'importe quel graphiste est à refaire : il y faut Sarrians, une vraie création, ou le prix.
+- Mon histoire n'est pas encore écrite ici (voir « À compléter ») : on ne l'invente pas, même en plus joli.
+
 ## Ce que je veux dans mes créations
 Unique, illustré, détaillé, aux couleurs du client, peu de texte, une grande idée, et rien qui sente l'IA (skill `il4n-unique`).
 
@@ -56,3 +64,4 @@ Pourquoi je me suis lancé · mon parcours avant 2026 · le client que je préf�
 
 ## Score : 8 sur 10
 Jugé par le Gardien le 31/12/2026 sur : réponse à une fleuriste imaginaire. Passages : 7 puis 8.
+Texte changé le 31/12/2026 après cette note : à renoter sur un vrai travail.

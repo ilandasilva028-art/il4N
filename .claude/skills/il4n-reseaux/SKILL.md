@@ -41,6 +41,14 @@ Chaque post dans la collection `posts` de la page « Le bureau il4n » {jour, he
 ## Avant de programmer, quatre oui
 On comprend sans le son en 1 seconde · un commerçant l'enverrait à un autre · « il4n » écrit et dit dans les 5 premières secondes (en test) · une seule demande à la fin. Un non = on refait l'accroche, pas la vidéo entière.
 
+## Quatre réseaux, quatre personnes
+Le réflexe : une légende, raccourcie trois fois. À la place, dire à qui on parle avant d'écrire :
+- **Facebook** : une voisine de Sarrians qui connaît le boulanger. On raconte.
+- **Instagram** : une coiffeuse entre deux clientes. Une phrase, un détail à regarder.
+- **LinkedIn** : l'imprimeur qui sait si on dit des bêtises. Ce qu'on a raté ou appris en le faisant.
+- **TikTok** : quelqu'un qui ne connaît ni Ilan ni la région. Une phrase.
+Commencer par un moment vrai de la fabrication (la couleur refusée, la version jetée). Pas de moment vrai : décrire ce qu'on voit, rien de plus. **Jamais de récit inventé** (« ce matin un client m'a dit… »). Pas de question à la fin deux jours de suite.
+
 ## Commenter et écrire, sans robot (31/12/2026)
 LinkedIn et Instagram peuvent bloquer un compte qui commente ou écrit par un robot ou une extension : jamais, même gratuit. Règle LinkedIn : https://www.linkedin.com/help/linkedin/answer/a1341387
 - **Messages** : bureau, onglet Messages, « Copier et ouvrir ». Ilan colle et envoie.
@@ -49,3 +57,4 @@ LinkedIn et Instagram peuvent bloquer un compte qui commente ou écrit par un ro
 
 ## Score : 8,3 sur 10
 Jugé par le Gardien le 31/12/2026 sur : les textes de la vidéo du 31/12, notés avec elle, pas à part. Passages : 8,3.
+Texte changé le 31/12/2026 après cette note : à renoter sur un vrai travail.

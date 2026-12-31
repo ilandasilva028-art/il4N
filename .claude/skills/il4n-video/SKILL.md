@@ -38,8 +38,12 @@ Calculer où tombe l'objet principal sur la première image, la dernière et la 
 - Storyboard de 5 cases avant le code : image 0, bascule, preuve, gain, action.
 - Caméra qui a une raison (suit l'objet), mouvements à ressort avec léger dépassement, rythme irrégulier calé sur la voix, une coupe sèche, un silence.
 - Son du métier synthétisé (four, ciseaux, papier) plutôt qu'une nappe.
-- Voix : la vraie voix d'Ilan vaut mieux que tout clone. Sinon texte écrit comme on parle (« ça », « on », une hésitation voulue), une respiration avant la bascule, une phrase dite plus bas. Refuser une prise monocorde (mesurer chaque phrase).
+- Voix : la vraie voix d'Ilan vaut mieux que tout clone. Sinon texte écrit comme on parle (« ça », « on »), sans fausse hésitation, une respiration avant la bascule, une phrase dite plus bas. Refuser une prise monocorde (mesurer chaque phrase).
 - Pas d'images ni de personnages générés par IA, pas de fausse personne filmée.
+- **Ce qui sent la machine** : objet parfait qui flotte et tourne sur lui-même, caméra qui avance sans fin, tout net, tout neuf, chaque mouvement de même durée, musique qui monte pile sur le logo.
+- **À la place** : l'objet a un poids (il tombe, il s'arrête, il bouge encore un peu), il a servi (farine, trace de doigt, coin corné), il est posé quelque part. Un plan tient 2 secondes sans rien d'ajouté.
+- **Couper le son, puis couper l'image** : chacun doit tenir seul. Le son du métier commence avant l'image.
 
 ## Score : 8,3 sur 10
 Jugé par le Gardien le 31/12/2026 sur : la vidéo du 31/12, contrôles 14/14. Passages : 6,5 puis 8,3.
+Texte changé le 31/12/2026 après cette note : à renoter sur un vrai travail.

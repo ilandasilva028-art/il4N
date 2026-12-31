@@ -39,6 +39,13 @@ Les cinq à savoir par cœur (les 25, et les détails : `OBJECTIONS.md`, à lire
 | J'ai pas le temps | « D'accord. C'est quand, votre moment calme ? » |
 | Je vais réfléchir | « Bien sûr. Qu'est-ce qui vous fait hésiter ? » Écouter, puis une date. |
 
+## Au téléphone, écouter se prépare aussi
+Un script lu s'entend en trois secondes. Sur la fiche, écrire **trois mots**, pas des phrases : ce que j'ai cherché, ce qui manquait, ce que je propose.
+- **Reprendre son mot.** Il dit « mes habitués », on dit « vos habitués », jamais « votre clientèle ».
+- **Une réponse apprise ne sort qu'une fois** par appel. La deuxième, on répond à ce qu'il vient de dire, ou on dit « je ne sais pas, je regarde ».
+- **Pas d'enthousiasme de vendeur** : ni « super », ni « génial », ni « parfait » après chaque phrase.
+- Après l'appel, noter **sa phrase exacte**. Elle remplace une réponse du tableau quand elle revient trois fois.
+
 ## Quelqu'un nous écrit
 Réponse le jour même, 6 lignes : le prix du site ou « à partir de » · 3 questions au plus · une date. Des questions sans prix ont déjà été suivies d'un silence.
 
@@ -70,3 +77,4 @@ Chaque issue notée le jour même sur « Le bureau il4n » : intéressé, à rap
 
 ## Score : 8 sur 10
 Jugé par le Gardien le 31/12/2026 sur : 5 appels joués (pizzaïolo, menuisier, coiffeuse, boulangère, garagiste). Passages : 7 puis 8. Pas encore testé sur de vrais commerçants.
+Texte changé le 31/12/2026 après cette note : à renoter sur un vrai travail.

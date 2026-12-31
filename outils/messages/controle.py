@@ -11,7 +11,7 @@ TICS = ["j'espère que vous allez bien", "je me permets", "je suis tombé sur", 
         "booster", "optimiser", "solution", "accompagner", "valoriser", "sublimer", "au cœur de", "imaginez",
         "je reviens vers vous", "je vous dérange", "comment allez-vous", "en quelques clics", "clé en main",
         "votre seule page", "vous n'avez pas de site", "je crée des sites", "je fais des sites"]
-MOTS = {"mail": (50, 90), "dm": (25, 50), "linkedin": (15, 55), "appel": (20, 70), "reponse": (5, 90)}
+MOTS = {"mail": (50, 90), "dm": (12, 50), "linkedin": (10, 55), "appel": (20, 70), "reponse": (5, 90)}
 
 def corps(t):
     """Le message seul : sans objet, signature, ni mention légale."""
@@ -29,7 +29,7 @@ def alertes(genre, brut):
     n, (mini, maxi) = len(re.findall(r"[\wÀ-ÿ'@-]+", c)), MOTS[genre]
     if not mini <= n <= maxi: out.append(f"{n} mots (viser {mini} à {maxi})")
     if genre == "linkedin" and len(c) > 200: out.append(f"{len(c)} signes (200 au plus, pour tenir dans une invitation)")
-    if c.count("?") == 0 and genre not in ("linkedin", "reponse"): out.append("aucune question")
+    if c.count("?") == 0 and genre not in ("dm", "linkedin", "reponse"): out.append("aucune question")
     if c.count("?") > (3 if genre == "reponse" else 2): out.append(f"{c.count('?')} questions")
     if genre != "reponse" and re.search(r"\d\s?(?:€|euros?)\b|\d\s?€", bas): out.append("prix au premier message")
     if genre != "reponse" and re.search(r"https?://|www\.", bas): out.append("lien au premier message")
@@ -39,6 +39,19 @@ def alertes(genre, brut):
         o = re.search(r"(?im)^objet\s*:\s*(.+)$", t)
         if not o: out.append("manque l'objet")
         elif len(o[1].split()) > 7: out.append("objet trop long (7 mots au plus)")
+    return out
+
+def reprises(msgs, taille=5):
+    """Suites de 5 mots reprises d'un message à l'autre, signature mise à part."""
+    vus = {}
+    for i, m in enumerate(msgs):
+        c = re.sub(r"ilan,? (?:graphiste )?à sarrians", " ", corps(m.replace("’", "'")).lower())
+        for ph in re.split(r"[.?!:;\n]", c):
+            w = re.findall(r"[\wÀ-ÿ'@-]+", ph)
+            for k in range(len(w) - taille + 1): vus.setdefault(tuple(w[k:k + taille]), set()).add(i)
+    out, pris = [], set()
+    for s, q in sorted(vus.items(), key=lambda x: -len(x[1])):
+        if len(q) > 1 and not (set(s) & pris): pris |= {x for x in s if len(x) > 3}; out.append((len(q), " ".join(s)))
     return out
 
 if __name__ == "__main__":
@@ -51,4 +64,5 @@ if __name__ == "__main__":
     debuts = [" ".join(corps(m.replace('’', "'")).split()[:6]).lower() for m in msgs]
     for d in {d for d in debuts if debuts.count(d) > 1}:
         total += 1; print(f"{debuts.count(d)} messages commencent pareil : « {d} »")
+    for n, s in reprises(msgs): total += 1; print(f"{n} messages contiennent la même phrase : « {s} »")
     print(f"{total} alerte(s) sur {len(msgs)} message(s)"); sys.exit(1 if total else 0)

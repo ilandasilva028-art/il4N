@@ -18,7 +18,7 @@ Nos chiffres passent avant tout conseil trouvé sur internet. Relevé du 30/12/2
 |---|---|---|
 | Appel | 12 résultats notés, 28 et 29/12 | **2 intéressés, 2 à rappeler**, 2 refus, 5 sans réponse, 1 a déjà un site |
 | Mail froid | envois en masse depuis fin octobre, surtout hors Vaucluse (total non compté) | 0 réponse positive ; 1 seule depuis |
-| Message Instagram | rien d'envoyé | pas mesuré |
+| Message Instagram | 3 envoyés le 31/12 | trop tôt pour le dire |
 **Leçon** : décrocher le téléphone vaut bien plus que le mail. Un appel « intéressé » reçoit sa maquette avant tout nouveau prospect. L'un des deux a donné un rendez-vous en moins de 48 h, préparé avec une maquette à son nom.
 **Ce qui a abîmé les mails** : villes lointaines, « je reviens vers vous » envoyé 2 ou 3 fois à la même personne, doublons à la même minute, texte trop long. Donc : local, un constat vrai, une seule relance, jamais « dernier message, promis ».
 
@@ -40,6 +40,9 @@ Nos chiffres passent avant tout conseil trouvé sur internet. Relevé du 30/12/2
 - Ce qu'il a refusé : dessin plat, « trop simple », geste à apprendre, **« trop enfantin »** (son propre site), bas de page plus faible que le haut.
 - Ce qui n'est pas encore mesuré : combien d'appels un de nos sites rapporte. Le demander au premier client livré.
 
+## Lire un chiffre sans se raconter d'histoire
+Le réflexe : trouver une belle explication à chaque nombre. À la place : le nombre, puis **deux raisons possibles**, puis ce qui les départagerait. Un seul bon post ne fait pas une règle. Un échec s'écrit avec autant de détails qu'une réussite. Et la phrase d'un client, mot pour mot, passe avant une moyenne.
+
 ## Tenir cette page
 Répondre à une question d'Ilan avec ces chiffres : la première phrase dit quoi faire (« On arrête les images fixes », pas « Non »), puis le nombre et la taille de l'échantillon, puis une seule décision. L'état d'un post se lit dans Buffer ou `memoire/`, jamais de mémoire.
 
@@ -52,3 +55,4 @@ Chaque vendredi, la direction met les nombres à jour (Buffer, « Le bureau il4n
 
 ## Score : 8 sur 10
 Jugé par le Gardien le 31/12/2026 sur : « plus d'images fixes en janvier ? ». Passages : 6 puis 8.
+Texte changé le 31/12/2026 après cette note : à renoter sur un vrai travail.

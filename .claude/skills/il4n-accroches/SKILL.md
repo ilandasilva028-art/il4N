@@ -26,6 +26,15 @@ Faible : restaurant épisode 1 (77), carte faite sur Word (40), images fixes (le
 6. Le choix : « A ou B, vous entrez chez qui ? »
 Jamais : « Bonjour », « Découvrez », « N'hésitez pas », chiffre inventé, fausse urgence.
 
+## Trouver l'accroche sans partir du moule
+Un moule rempli s'entend. Le moule sert à **vérifier** à la fin, pas à écrire.
+1. Écrire ce que le commerçant dit vraiment, avec ses mots : « on me demande toujours si je suis ouvert le lundi ».
+2. Garder le mot qu'on voit (le lundi, l'ardoise, le stylo). Jeter le reste.
+3. Le dire à voix haute, une fois, comme à un voisin. C'est cette version qu'on écrit.
+4. Barrer la première idée si elle finit par « ? » : c'est notre réflexe. En garder une seule sur trois en question.
+5. Dire à Ilan **laquelle on jette et pourquoi**, pas « voici 10 accroches ».
+Un script qui marche encore en changeant le métier n'est pas fini.
+
 ## 3 familles à tester (Ilan, 31/12), une vidéo par jour, les chiffres décident
 **Ton doux** : l'accroche rend curieux, puis on montre ce qu'on sait faire, effet waouh. Ni agressif, ni douleur. Le moule 1 (le gâchis) a nos meilleurs chiffres mais il pique : seulement avec le oui d'Ilan.
 | Famille | Ce qu'elle fait | Son idée | À l'antenne |
@@ -43,7 +52,7 @@ Pourquoi changées : « plus de clientes » et « tous les salons auront ça » 
 0-1 s : accroche + mouvement + son au même instant · 1-8 s : la preuve qui se transforme · 8-11 s : ce que le commerçant gagne · fin : une seule action (« Écrivez-moi en privé », ou une vraie question). Plus de « Commentez MENU » : Meta classe les demandes explicites de commentaires ou de partages comme appât à engagement (règle officielle, effet chez nous pas mesuré). La réponse à l'accroche arrive à la fin.
 **Même message partout** dans les 2 premières secondes : l'image, la voix et le texte écrit disent la même chose, avec un mot concret. Si l'accroche ne vient pas, c'est l'idée qui est faible : changer d'idée.
 Pour choisir : écrire 10 accroches, garder celle qu'un commerçant enverrait à un collègue. **La promesse** : l'offre règle-t-elle vraiment le problème de l'accroche, demain aussi ? Sinon, changer d'accroche. (Raté : « Encore un prix corrigé au stylo ? » pour vendre un menu imprimé, qui se rature aussi.) Une phrase du script dit ce que le commerçant y gagne, avec un mot concret.
-**Longueur** : 2,5 mots par seconde au plus, soit 30 mots pour 12 secondes. **Doublon** : lire Buffer et `memoire/etat-actuel.md` avant de choisir et `docs/SCRIPTS-TENDANCE.md` pour les scripts déjà écrits (l'inventaire `reports/videos-inventaire.md` s'arrête au 10/12). Meilleure accroche sur le même sujet : elle **remplace** l'ancien script, le dire. **Un plat, un produit montré = une vraie photo détourée**, jamais un dessin ; même objet ou même idée = autre accroche. Contrôle en option, sur la branche marketing : `git show origin/claude/il4n-studio-marketing-campaign-6z7uld:docs/script_lint.py`, 85 sur 100 au moins.
+**Longueur** : 2,5 mots par seconde au plus, soit 30 mots pour 12 secondes. **Doublon** : lire Buffer et `memoire/etat-actuel.md` avant de choisir et `docs/SCRIPTS-TENDANCE.md` pour les scripts déjà écrits (l'inventaire `reports/videos-inventaire.md` s'arrête au 10/12). Meilleure accroche sur le même sujet : elle **remplace** l'ancien script, le dire. **Un plat, un produit montré = une vraie photo détourée**, jamais un dessin ; même objet ou même idée = autre accroche. Contrôle : `python3 outils/messages/script_lint.py <fichier>`, 85 sur 100 au moins. Il compte, il ne dit pas si c'est bon.
 
 ## Quand Ilan se filme, face caméra (30 s, à tester)
 Seule exception aux 10 à 15 secondes. Consigne validée par Ilan le 31/12/2026, inspirée d'un guide d'Archi IA :
@@ -77,3 +86,4 @@ Chaque lundi : garder les moules au-dessus de la moyenne, arrêter ceux deux foi
 
 ## Score : 8 sur 10
 Jugé par le Gardien le 31/12/2026 sur : 10 accroches et un script de menu. Passages : 6,5 puis 7 puis 8.
+Texte changé le 31/12/2026 après cette note : à renoter sur un vrai travail.

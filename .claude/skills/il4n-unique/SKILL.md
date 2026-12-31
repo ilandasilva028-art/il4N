@@ -6,6 +6,24 @@ description: Obligatoire avant tout site, visuel, logo ou vidéo d'IL4N, et avan
 
 L'IA prend le choix le plus fréquent. Ta seule défense : partir d'un **fait que seul ce commerce a**, et décider exprès.
 
+## Travailler comme quelqu'un du métier (vaut pour tous les skills)
+1. **Regarder avant d'écrire.** Un fait vu chez lui, noté avec sa source, avant la première phrase ou le premier trait.
+2. **Écrire le réflexe, puis le barrer.** Noter en une ligne ce que n'importe quelle IA rendrait. Interdit de le rendre.
+3. **Choisir et dire ce qu'on perd.** « J'ai pris le bleu de l'enseigne, tant pis pour le doré. » Pas de choix refusé = pas de choix.
+4. **Finir par enlever.** Retirer une phrase, un effet ou une partie. Si rien ne manque, elle était en trop.
+5. **Dire où on n'est pas sûr**, en une ligne. Une IA rend tout avec la même assurance.
+
+## Nos tics à nous (mesurés le 31/12/2026)
+Éviter les tics des autres ne suffit pas : les nôtres se voient dès qu'on pose nos travaux côte à côte.
+| Tic | Vu où | À la place |
+|---|---|---|
+| Crème et doré | 4 sites sur 5 (il4n, Bil's Hair, La Fabrique, Pellegrino) | les deux couleurs de SON enseigne ; doré seulement s'il en a |
+| Grande lettre à empattements pour le titre | les mêmes 4 sites | partir de la forme des lettres de son enseigne |
+| Playfair et Inter | La Fabrique | en trouver d'autres au prochain travail dessus |
+| « J'ai fait 75 modèles Canva pour… » | 3 messages sur 5, le même jour | une façon de le dire par personne |
+| Constat, puis offre, puis « je vous le montre ? » | les 5 messages | changer l'ordre, ou ne poser aucune question |
+Un nouveau tic vu deux fois = une ligne ici. Un tic disparu de trois travaux de suite = on l'efface.
+
 ## La signature il4n (tirée de ses travaux, les rouvrir avant de créer)
 | Travail | Ce qui ne pouvait exister que là |
 |---|---|
@@ -33,7 +51,7 @@ La première est celle que tout le monde aurait. Écrire 3 « c'est celui où…
 Puis : toutes les sections voisines dans le même rendu, et texte lisible sur le décor (contraste 4,5 au moins). Méthode reprise de `taste-skill` (Leonxlnx, licence MIT), jamais installé.
 
 ## Liste noire
-**Image** : dégradé violet-bleu ou halo flou · fond noir + un accent fluo · crème + serif + terracotta par réflexe · cartes en verre · 3 cartes identiques à icône · tout centré, mêmes marges partout · emoji en guise de dessin · icônes de bibliothèque · coins arrondis et ombres identiques partout · image générée, mains ou textes déformés · Inter, Poppins, Roboto, Space Grotesk pour un titre.
+**Image** : dégradé violet-bleu ou halo flou · fond noir + un accent fluo · crème + serif + terracotta par réflexe · cartes en verre · 3 cartes identiques à icône · tout centré, mêmes marges partout · emoji en guise de dessin · icônes de bibliothèque · coins arrondis et ombres identiques partout · image générée, mains ou textes déformés · Inter, Poppins, Roboto, Space Grotesk, Playfair pour un titre.
 **Texte** : « Découvrez », « Bienvenue chez », « N'hésitez pas », « Votre partenaire », « Sublimez », « Au cœur de », « Plus qu'un… », « Alliant tradition et modernité », « Pourquoi nous choisir », « Une expérience unique », trio d'adjectifs, tirets longs, majuscule à chaque mot.
 **Mouvement** : tout apparaît en fondu vers le haut · particules · zoom lent sur image fixe · transitions à éclair.
 **Façon de parler** (mails, DM, scripts, appels) : `il4n-parler`.
@@ -54,3 +72,4 @@ https://www.925studios.co/blog/ai-slop-web-design-guide · https://21st.dev/blog
 
 ## Score : 8,2 sur 10
 Jugé par le Gardien le 30/12/2026 sur : jugé à travers le même site, pas à part. Passages : 8,2.
+Texte changé le 31/12/2026 après cette note : à renoter sur un vrai travail.

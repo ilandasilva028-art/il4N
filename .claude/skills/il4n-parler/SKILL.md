@@ -20,6 +20,15 @@ Charger aussi `il4n-preuves` : nos chiffres passent avant ceux du web.
 - « J'espère que vous allez bien », « Je me permets », « Je suis tombé sur votre page », « J'adore votre univers », « N'hésitez pas », « Au plaisir d'échanger ».
 - Tirets longs, gras, emojis en puces, phrases toutes de la même longueur, dix messages bâtis pareil.
 - Une fausse hésitation ou une faute exprès : non plus. On parle simple, on ne joue pas.
+- **Le lot trop bien rangé** : chaque message est bon, mais les cinq disent la même chose dans le même ordre. C'est notre tic du 31/12.
+
+## Une forme par message (jamais deux fois la même dans un lot ; en essai, on compte les réponses)
+1. **La question seule** : « Vous faites encore les plannings au cahier ? »
+2. **Le fait, sans question** : « J'ai cherché vos horaires, j'en ai trouvé deux différents. »
+3. **La chose déjà choisie pour lui** : « J'en ai un avec un balayage, il irait dans votre vitrine. »
+4. **L'aveu** : « Je ne sais pas si ça vous sert, dites-moi non si c'est non. »
+5. **Très court** : deux phrases et le prénom.
+Plus de messages que de formes : en envoyer moins. Le fait de la forme 2 est vrai et vu le jour même.
 
 ## Mail (premier contact)
 Objet : 3 à 6 mots, son nom ou son sujet, sans promesse. Corps : **50 à 90 mots** avant la signature. Lui → ce que j'ai vu → ce que je peux montrer → une question. Pas de prix, pas de pièce jointe, un seul destinataire. D'où vient l'adresse et « stop » : toujours.
@@ -27,7 +36,7 @@ Objet : 3 à 6 mots, son nom ou son sujet, sans promesse. Corps : **50 à 90 mot
 > Bonjour, votre ardoise change tous les jours, mais sur la photo Facebook on n'arrive pas à lire les plats. Je suis graphiste à Sarrians. Je peux vous préparer un exemple de menu à votre nom, lisible sur un téléphone. C'est gratuit, vous regardez et vous décidez. Je vous l'envoie ?
 
 ## DM Instagram : vendre un kit
-**Pack Canva Coiffure = salons de coiffure seulement. Kit page Google = commerces dont la fiche est à remettre au propre (vérifiée avant).** 25 à 50 mots, ni prix ni lien au premier message. On propose d'en montrer un morceau. Le prix vient dès qu'il répond, tout de suite et sans détour.
+**Pack Canva Coiffure = salons de coiffure seulement. Kit page Google = commerces dont la fiche est à remettre au propre (vérifiée avant).** 50 mots au plus, ni prix ni lien au premier message. On propose d'en montrer un morceau. Le prix vient dès qu'il répond, tout de suite et sans détour.
 > Bonjour ! Lissage brésilien ou japonais, on doit souvent vous demander la différence. J'ai fait 75 modèles Canva pour les salons, vous changez le texte et c'est prêt. Je vous montre celui que je prendrais pour l'expliquer ? Ilan, graphiste à Sarrians
 
 ## LinkedIn : faire connaissance, rien à vendre
@@ -48,7 +57,7 @@ Après la question, se taire. Il parle plus que toi. Script entier, ouverture av
 
 ## Avant de dire « prêt »
 1. `python3 outils/messages/controle.py <mail|dm|linkedin|appel|reponse> <fichier>` : 0 alerte.
-2. Relire les messages du jour **à la suite** : même début, même fin, même rythme = réécrire.
+2. Mettre **tout le lot dans le même fichier** : l'outil signale maintenant les phrases reprises d'un message à l'autre. Puis relire à la suite : même ordre, même fin = réécrire.
 3. Changer le nom du commerce : si ça marche encore, refaire.
 
 ## D'où ça vient (lu le 30/12/2026, chiffres de vendeurs d'outils, donc des indices)
@@ -61,3 +70,4 @@ Chez nous : à mesurer chaque vendredi. Dès 20 contacts par canal, nos chiffres
 
 ## Score : 7,9 sur 10
 Jugé par le Gardien le 30/12/2026 sur : les mêmes messages, notés ensemble. Passages : 7,9. **Pas encore à 8** : à repasser sur le prochain lot réel.
+Texte changé le 31/12/2026 après cette note : à renoter sur un vrai travail.

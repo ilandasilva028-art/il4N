@@ -46,7 +46,7 @@ Le détail vient de sa page, daté. Jamais une info privée, jamais un complimen
 
 **Mail** : modèle de `agents/ROUTINE-MATIN.md`, le remplir sans en changer le sens. Le détail personnel est obligatoire. Pas de prix. D'où vient l'adresse et comment dire « stop » : toujours. Adresse jamais devinée.
 
-**Message Instagram** (envoyé à la main par Ilan, aucun outil ne le fait) : 5 par jour au plus. Il vend un kit, un seul : **Pack Canva Coiffure** (salons de coiffure uniquement) ou **kit page Google** (fiche regardée avant, défaut vu). Ni prix ni lien au premier message, une question oui/non. Exemple et longueur : `il4n-parler`. Avant : suivre le compte, un commentaire vrai.
+**Message Instagram** (envoyé à la main par Ilan, aucun outil ne le fait) : 5 par jour au plus. Il vend un kit, un seul : **Pack Canva Coiffure** (salons de coiffure uniquement) ou **kit page Google** (fiche regardée avant, défaut vu). Ni prix ni lien au premier message, une question oui/non ou pas de question (formes : `il4n-parler`). Exemple et longueur : `il4n-parler`. Avant : suivre le compte, un commentaire vrai.
 
 **Message LinkedIn** (à la main aussi) : 10 par jour au plus. But : faire connaissance avec des gens intéressants d'ici (imprimeurs, photographes, artisans, présidents d'association). Une vraie question sur leur métier, **rien à vendre**. Noter qui a répondu : c'est lui qu'on recontacte, pas les autres.
 
@@ -75,7 +75,13 @@ Un « non » = pas prêt. Moins de 10 bons = moins de 10, et on le dit.
 
 **Exemple (commerce imaginaire)**
 Raté : « Bonjour, j'ai vu que vous n'avez pas de site. Je peux vous aider à développer votre visibilité. »
-Bon : « Bonjour ! Je suis Ilan, graphiste à Sarrians. Votre ardoise du midi change tous les jours, mais sur la photo on n'arrive pas à la lire. Je peux vous montrer une idée de menu à votre nom, gratuitement ? »
+Bon : « Bonjour, votre ardoise du midi change tous les jours, mais sur la photo on n'arrive pas à la lire. Je peux vous montrer une idée de menu à votre nom, gratuitement ? Ilan, graphiste à Sarrians »
+
+**Chercher comme un client, pas comme un fichier**
+- Se donner une vraie envie : « il est 19 h, je veux une pizza à Monteux ». Noter où ça coince, mot pour mot. C'est ça, la première phrase.
+- Lire ce que ses clients écrivent, pas seulement sa page : la question qui revient trois fois vaut mieux qu'un défaut de site.
+- Écrire **un** message, l'oublier, puis le suivant depuis une nouvelle recherche. Jamais dix d'un coup avec le nom qui change.
+- Un lot = une forme différente par message (`il4n-parler`). Rien de vrai à dire : on n'écrit pas, et on l'annonce.
 
 ## 8. Mesurer (vendredi)
 Par canal : contactés, réponses, « oui, montrez-moi », ventes. Changer une seule chose à la fois. 20 contacts au moins avant de conclure ; 10 essais sans un oui = on teste une autre première phrase.
@@ -85,3 +91,4 @@ Mail à un pro : dire qui écrit, d'où vient l'adresse, comment arrêter (CNIL 
 
 ## Score : 7,9 sur 10
 Jugé par le Gardien le 30/12/2026 sur : les messages préparés pour janvier. Passages : 6,5 puis 7,2 puis 7,9. Premières phrases d'appel, le 31/12 : 7 puis 7,5, corrigées ensuite, pas renotées. **Pas encore à 8** : à repasser sur le prochain lot réel.
+Texte changé le 31/12/2026 après cette note : à renoter sur un vrai travail.

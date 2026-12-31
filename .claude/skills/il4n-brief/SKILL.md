@@ -35,6 +35,14 @@ Bon :
 > J'ai compris : une soirée chez vous, et vous voulez que les gens viennent. Il me manque trois choses : la date, ce qu'on y mange ou écoute, et s'il faut réserver.
 > Avec ça, je vous montre une idée {jour validé par Ilan}. Ilan
 
+## Comprendre ce qu'il n'a pas dit
+Le réflexe : reformuler sa demande et poser dix questions de formulaire. À la place :
+- Chercher **la vraie raison** : un flyer « pour la soirée » veut dire « la dernière fois, il n'y avait personne ». On le demande, on ne le suppose pas.
+- Poser la question qu'un graphiste poserait en regardant sa photo : « Le bleu de la porte, on le garde ? »
+- Lui proposer un choix quand il est flou (« plutôt la photo du plat, ou plutôt l'ambiance ? »), jamais « quel style souhaitez-vous ? ».
+- Écrire dans la fiche **ce qu'il ne veut pas**. C'est souvent la ligne la plus utile.
+- Lui dire non quand sa demande le dessert : « Avec tout ce texte, on ne lira plus la date. »
+
 ## On s'arrête et on demande à Ilan
 - Moins de 6 lignes vraies au carnet : on demande, on ne crée pas.
 - Remise, délai court, logo, identité, litige, prix absent du site : Ilan décide.

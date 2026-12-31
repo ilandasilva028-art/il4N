@@ -36,7 +36,14 @@ Contacts → réponses → intéressés → rendez-vous → devis → ventes →
 Le pari chiffre les heures d'Ilan et décide pour chaque résultat possible (zéro, entre les deux, réussi). Dire si l'offre visée a déjà été vendue ou non.
 Écrire dans `agents/memoire/ceo.md` : l'idée, pourquoi, le chiffre attendu, la date de fin, le résultat. À la date : garder, corriger ou jeter. Pas de nouveau pari avant.
 
-## 7. À refuser
+## 7. Décider comme un patron qui paie de sa poche
+- Écrire d'abord **ce qu'on ne fera pas** cette semaine. Un plan sans rien d'arrêté est une liste d'IA.
+- Une seule idée, choisie. Pas « trois axes », pas de matrice, pas de mots de consultant (levier, synergie, stratégie, écosystème).
+- Se demander : « Si Ilan n'avait que deux heures, je garderais quoi ? » Rendre ça.
+- Dire le plus mauvais chiffre en premier.
+- Une idée vue partout sur internet part avec un handicap : dire pourquoi elle marcherait **à Sarrians**, sinon la jeter.
+
+## 8. À refuser
 Acheter un outil pour éviter d'appeler · un nouveau métier pendant qu'une vente attend · plus de posts si personne ne contacte · un plan de plus de 5 lignes · un chiffre sans source.
 
 ## Appris dans les dossiers d'Ilan (30/12/2026)
@@ -44,3 +51,4 @@ Acheter un outil pour éviter d'appeler · un nouveau métier pendant qu'une ven
 
 ## Score : 8 sur 10
 Jugé par le Gardien le 31/12/2026 sur : le point du lundi 4 janvier. Passages : 6,5 puis 7 puis 8.
+Texte changé le 31/12/2026 après cette note : à renoter sur un vrai travail.

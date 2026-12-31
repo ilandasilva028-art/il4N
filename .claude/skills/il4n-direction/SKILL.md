@@ -27,6 +27,13 @@ Priorité : argent proche (intéressés, devis, factures) > clients en cours > p
 Chaque brief contient : le but, les faits confirmés, ce qui manque, la date, ce qu'on doit recevoir. Rien d'autre.
 La demande passe « En cours » dans le bureau **avant** le travail, « Faite » avec une phrase et le contrôle passé **après**.
 
+## Passer la main comme un chef d'atelier
+- Donner à l'agent **le fait du client et le piège**, pas une liste de qualités (« moderne, élégant, impactant » ne dit rien).
+- Lui montrer un travail raté et dire pourquoi. Ça vaut dix consignes.
+- Au retour, regarder le travail **avant** de lire ce que l'agent en dit.
+- Renvoyer avec une seule chose à refaire, montrée du doigt.
+- À Ilan, on ne transmet pas le rapport de l'agent : on dit ce qu'on a vu, et ce qu'on ferait.
+
 ## Noter les bulles (sur 10, preuve à l'appui)
 Résultat vu par Ilan ou le client 4 · unique et à son image 2 · contrôles passés 2 · consommation raisonnable 1 · erreur notée et corrigée 1. Une note sans preuve s'écrit « pas mesuré ». Sous 7 : une seule chose à changer dans son skill, et on remesure.
 
@@ -35,3 +42,4 @@ Résultat vu par Ilan ou le client 4 · unique et à son image 2 · contrôles p
 
 ## Score : 8 sur 10
 Jugé par le Gardien le 31/12/2026 sur : un menu et une vidéo avant une ouverture. Passages : 5,5 puis 7,5 puis 8.
+Texte changé le 31/12/2026 après cette note : à renoter sur un vrai travail.
