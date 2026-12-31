@@ -191,7 +191,7 @@ const bloquees=()=>D.demandes.filter(d=>d.etat==="Bloquée"),ouvertes=()=>D.dema
 const enRetard=d=>["En cours","Juge"].includes(d.etat)&&d.date&&Date.now()-new Date(d.date+"T12:00").getTime()>36*36e5;
 const retards=()=>[...D.demandes.filter(enRetard),...D.echeances.filter(e=>!e.fait&&new Date(`${e.jour}T${e.heure||"23:59"}`)<Date.now())];
 let reel=copie.direct||null,vues=0;
-const auTravail=()=>reel&&reel.etat==="au travail"&&Date.now()-reel.maj<45*6e4;
+const auTravail=()=>reel&&reel.etat!=="repos"&&Date.now()-reel.maj<45*6e4;
 const enCoursIds=()=>new Set(auTravail()?(reel.etapes||[]).filter(s=>!s.ok).flatMap(s=>s.n||[]):[]);
 function statut(id){if(bloquees().some(d=>d.pour===id))return["Bloqué","bloque"];if(enCoursIds().has(id))return["En cours","cours"];if(aValider().some(d=>d.pour===id))return["À valider","valider"];return["En attente",""]}
 function badge(id){if(bloquees().some(d=>d.pour===id))return"#ff8674";if(retards().some(d=>(d.pour||d.agent)===id))return"#f2b34c";return null}
@@ -505,6 +505,6 @@ setInterval(()=>{if(document.hidden)return;if(!auTravail()){if(reel&&!$("direct"
  window.claude?.use("downloads").then(x=>fichiers=x,()=>{});let db=null;try{db=await window.claude?.use("db")}catch{}
  base=db&&!db.internet?db:baseLocale(db);dictee();
  COLLECTIONS.forEach(n=>base.collection(n).onSnapshot(s=>recevoir(n,s.docs),()=>dire("Lecture impossible pour le moment. Voici la dernière copie.")));
- base.collection("direct").onSnapshot(s=>{const d=s.docs.find(x=>x.id==="maintenant");if(!d)return;const M=d.data(),E=(M.etapes||[]).map(x=>({...x}));let maj=M.maj;
+ base.collection("direct").onSnapshot(s=>{const d=s.docs.find(x=>x.id==="maintenant");if(!d)return;const M=d.data(),E=(M.etapes||[]).map(x=>({...x}));let maj=M.maj;if(!E.length&&M.etat!=="repos")E.push({n:["direction"],t:M.demande,ok:false});
   s.docs.forEach(x=>{const k=x.data();if(!FIG[x.id]||k.etat!=="au travail"||!(k.maj>Date.now()-45*6e4))return;const e=E.find(y=>!y.ok&&y.n?.[0]===x.id);if(!e)return;Object.assign(e,{t:k.t||e.t,n:[x.id,...(k.n||[]).filter(y=>N[y]&&y!==x.id)]});maj=Math.max(maj,k.maj)});recevoirDirect({...M,etapes:E,maj})},()=>{})})();
 </script></body></html>
