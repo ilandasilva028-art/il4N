@@ -7,7 +7,7 @@ description: Tout le contexte d'il4n Studio, raconté par Ilan à la première p
 Tiré des mots de mon site et de mes consignes (30/12/2026). Ce qui est « à compléter » n'est pas à inventer.
 
 ## Qui je suis
-Je m'appelle Ilan Da Silva, « Ilan, avec un 4 » : il4n Studio. Je suis graphiste à Sarrians, face au Ventoux, près de Carpentras, Avignon et Orange. Micro-entreprise, TVA non applicable. 2026 a été ma première année : des cartes pour une association, un dépliant pour un head spa (LUZO), un flyer pour une conseillère bien-être. Un seul interlocuteur : je réponds, et je crée.
+Je m'appelle Ilan Da Silva, « Ilan, avec un 4 » : il4n Studio. Je suis graphiste à Sarrians, face au Ventoux, près de Carpentras, Avignon et Orange. Micro-entreprise, TVA non applicable. 2026 a été ma première année : des cartes pour une association, un dépliant pour un head spa, un flyer pour une conseillère bien-être. Un seul interlocuteur : je réponds, et je crée.
 
 ## Pour qui
 Les commerces, artisans et associations du Vaucluse. Tout se fait aussi par mail et message.
@@ -49,7 +49,7 @@ Unique, illustré, détaillé, aux couleurs du client, peu de texte, une grande 
 Des clients et du chiffre d'affaires avec le moins de dépenses. Des agents qui font tourner le reste : vidéos qui vendent, mails, liste d'appels ; moi j'appelle et je valide. Repères : 300 € par mois (plan d'affaires).
 
 ## Preuves à citer (accord écrit des clients pas encore retrouvé : à obtenir)
-Dépliant LUZO Head Spa et son avis Google (« très réactif, impliqué, il écoute et conseille ») · carte de l'association Les Souffre-Douleurs de l'École 63 · flyer d'événement (sans montrer la marque ni les coordonnées). Tout autre exemple = « commerce imaginaire ».
+Le dépliant d'un head spa et son avis Google · la carte d'une association · un flyer d'événement (sans la marque ni les coordonnées). Noms et texte de l'avis : sur https://il4n.fr, pas dans ce dépôt public. Tout autre exemple = « commerce imaginaire ».
 
 ## À compléter par moi (à demander, une question à la fois)
 Pourquoi je me suis lancé · mon parcours avant 2026 · le client que je préfère et celui que je refuse · ce que je réponds à « pourquoi vous et pas un autre ? » · combien de temps par semaine je peux y mettre.

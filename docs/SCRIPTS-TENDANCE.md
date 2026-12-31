@@ -1,4 +1,5 @@
-# Scripts tendance : la 2e vidéo du jour
+# Scripts tendance : des idées de vidéos
+> Une seule vidéo par jour depuis le 31/12/2026, ton doux. Ces scripts servent de réserve, à passer par `il4n-accroches`.
 Demande d'Ilan (25/12/2026) : « deux vidéos par jour avec des scripts de tendance qui marchent, que les concurrents ont fait, qui vendent, qui ont de l'interaction ».
 
 **Règle** : on reprend le FORMAT qui a marché, jamais le texte, l'image ni la musique d'un autre. Vues relevées en décembre 2026 dans `docs/AMELIORATION-CONTINUE.md` §1, §11, §15 à §17 de la branche marketing (un seul relevé : pistes, pas preuves).

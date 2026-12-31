@@ -9,7 +9,7 @@ L'IA prend le choix le plus fréquent. Ta seule défense : partir d'un **fait qu
 ## La signature il4n (tirée de ses travaux, les rouvrir avant de créer)
 | Travail | Ce qui ne pouvait exister que là |
 |---|---|
-| `site/` (le sien) | on écrit son nom, le site se met à ses couleurs |
+| `site-luxe/` (le sien, en ligne) | la nuit, le Ventoux, un dépliant qu'on déplie ; nuit, papier, or |
 | `sites/bils-hair` | on passe la tondeuse, on essuie le miroir ; brun cuir, lettres Antonio et Caslon |
 | `sites/la-fabrique` | la maison en coupe, une pièce par prestation ; babyfoot, bar, tabliers avec prénoms |
 | `sites/menuiseries-garcin` | les volets s'ouvrent sur les chantiers ; le bleu de l'entreprise |

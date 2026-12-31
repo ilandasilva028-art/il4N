@@ -1,4 +1,5 @@
 # Pile « design IA » : ce qu'on garde (étudié le 12/12/2026)
+> **Ancienne version, gardée pour mémoire.** Les essais d'outils sont dans `reports/veille.md`.
 
 Source : une publication de réseau social envoyée par Ilan (MotionSites, MotionSites Studio, Google AI Studio, Nano Banana, Claude Code).
 Règle : on ne paie rien tant que ça n'apporte pas un client. Tout reste soumis aux règles de `CLAUDE.md` (rien d'inventé, rien de publié sans accord).

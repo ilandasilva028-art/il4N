@@ -1,4 +1,5 @@
 # Dossier phoning — IL4N STUDIO (prêt à l'emploi)
+> **Les offres −20 %, −10 %, 261 € et 90 € s'arrêtent le 31/12/2026 au soir.** Prix et offres : `memoire/offres-tarifs.md`. Règles : `AGENT.md`.
 Pour : les appelants d'Ilan. Lis ce fichier, puis `01-script-appel.md`, puis appelle avec `02-liste-appels.md`.
 
 ## L'objectif en une phrase

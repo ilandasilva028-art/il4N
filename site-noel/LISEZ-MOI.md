@@ -1,4 +1,5 @@
 # Site IL4N — version Noël (15/11/2026)
+> **Ancienne version, gardée pour mémoire.** **Ne plus déposer ce dossier.** Le site en ligne est `site-luxe/`.
 Dossier **complet et autonome** (page, images, icônes, robots.txt, sitemap) : il remplace le site actuel tel quel.
 
 ## Ce qui change

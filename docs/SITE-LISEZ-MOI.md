@@ -1,4 +1,5 @@
 # Site IL4N (refonte du 23/12/2026)
+> **Ancienne version, gardée pour mémoire.** **Ne plus déposer `site/`** : le site en ligne est `site-luxe/`, sur https://il4n.fr.
 Dossier `site/` **complet** : à déposer en entier sur Netlify (Deploys > glisser-déposer). Il remplace tout le site.
 - Aperçu avec le nom du prospect : `https://il4nstudio.netlify.app/?nom=Chez%20Nine&metier=restaurant` (restaurant, coiffure, artisan, boutique, bienetre, evenement).
 - L'offre de fin d'année s'arrête toute seule le 31/12/2026 à minuit (`app.js`, ligne `const promo`).

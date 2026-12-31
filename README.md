@@ -1,5 +1,5 @@
 # il4n Studio : plan du dépôt
-Les règles : **`AGENT.md`**. Où on en est : `memoire/etat-actuel.md`.
+Les règles : **`AGENT.md`** (`CLAUDE.md` et `AGENTS.md` y renvoient). Où on en est : `memoire/etat-actuel.md`.
 
 | Dossier | À quoi il sert |
 |---|---|

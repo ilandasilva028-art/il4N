@@ -1,4 +1,5 @@
 # Quel outil, quel skill, quand (IL4N STUDIO) — 08/12/2026
+> **Ancienne version, gardée pour mémoire.** À lire à la place : `agents/README.md` (qui fait quoi).
 Principe : **moins d'outils actifs = moins de tokens**. Utilise surtout ceux de ce tableau ; le reste (finance, RH, data, chrome-extension, DataRobot, pitch bancaire…) ne sert pas à ton activité.
 
 | Quand | Skill / outil | Pour quoi |

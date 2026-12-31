@@ -1,4 +1,5 @@
 # Posts « exemples de sites » (à valider par Ilan avant publication)
+> **Ancienne version, gardée pour mémoire.** Le site à 261 € n'existe plus à partir du 01/01/2027. Prix et offres : `memoire/offres-tarifs.md`. Règles : `AGENT.md`.
 
 Règle : ce sont des **maquettes pour des commerces imaginaires**, toujours signalées « Exemple · commerce imaginaire ». Jamais présentées comme de vrais clients, jamais de faux avis, de faux chiffres ni de promesse de résultat.
 Prix : site dès **261 €** pendant l'offre de décembre (jusqu'au 31/12/2026), puis **290 €**. Hébergement + nom de domaine : 100 €/an en option. Validation avant paiement.

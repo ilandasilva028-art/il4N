@@ -1,4 +1,5 @@
 # RDV Le Terrassier du Ventoux — script « Option Tranquillité »
+> **Les offres −20 %, −10 %, 261 € et 90 € s'arrêtent le 31/12/2026 au soir.** Prix et offres : `memoire/offres-tarifs.md`. Règles : `AGENT.md`.
 Date du RDV : **à compléter** (créneau proposé : jeudi 17/12) · Contact : **à compléter** (prénom, tél.) · Site : leterrassierduventoux.com (audit : `06-audit-site-terrassier.md`)
 
 ## Le but en une phrase

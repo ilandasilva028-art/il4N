@@ -1,4 +1,5 @@
 # Tâche — Agent artistique / marketing : vidéos Noël −20 % (15/11/2026)
+> **Ancienne version, gardée pour mémoire.** Offre de Noël terminée. À lire à la place : `systemes/videos/README.md`.
 
 **Objectif** : 2 vidéos verticales 9:16 (Reels / TikTok / Facebook) qui amènent des messages privés pendant l'offre Noël : flash 10 jours du 16 au 25/11, puis offre de décembre du 1er au 31/12.
 **Mesure** : nombre de messages entrants et de maquettes demandées, noté dans `reports/suivi-prospection.md`.

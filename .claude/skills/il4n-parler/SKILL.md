@@ -39,8 +39,8 @@ Le prix est permis, et même attendu. `controle.py` n'a pas de mode « réponse 
 
 ## Appel
 Nom, ville, raison vraie, question, silence. Dire qu'on ne se connaît pas, c'est permis. Jamais « Je vous dérange ? » ni « Comment allez-vous ? » (il entend un vendeur).
-> Bonjour, c'est bien le 17 ? Je m'appelle Ilan, je suis graphiste à Sarrians, on ne se connaît pas. Je vous appelle pour une chose précise : {ce que j'ai vu}. Je peux vous montrer un exemple à votre nom ?
-Après la question, se taire. Il parle plus que toi. Réponses aux « non » : `il4n-vente`.
+> Bonjour, c'est bien {le nom} ? Je m'appelle Ilan, je suis graphiste à Sarrians. Je vous appelle pour une chose. {Ce que j'ai cherché et pas trouvé.} Je peux vous préparer un exemple à votre nom, pour voir. Ça vous dit ?
+Après la question, se taire. Il parle plus que toi. Script entier, ouverture avec humour et réponses aux « non » : `il4n-vente`.
 
 ## Script et accroche de vidéo
 Écrire **en parlant**, puis noter. Une phrase = une image = un souffle (3 à 8 mots). On garde « ça », « on », « là ». La 1re seconde montre l'objet déjà en train de changer et dit la même chose que le texte. Trois accroches différentes à tester, pas trois mots différents. Moules : `il4n-accroches`.

@@ -1,4 +1,5 @@
 # Offre de Noël 2026
+> **Ancienne version, gardée pour mémoire.** Offre terminée le 31/12/2026 au soir.
 **Fenêtres réelles** : flash 10 jours **16/11 → 25/11 (23h59)**, puis **01/12 → 31/12**. Hors de ces dates, prix normaux.
 
 | Offre | Normal | Noël | Remise |

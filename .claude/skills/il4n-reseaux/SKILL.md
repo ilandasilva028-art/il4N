@@ -29,7 +29,7 @@ Chaque post dans la collection `posts` de la page « Le bureau il4n » {jour, he
 |---|---|---|
 | Instagram regarde surtout le temps passé, les « j'aime » et les envois à un ami (Mosseri, janvier 2025) | parole du patron, rapportée | finir sur une chose qu'on a envie d'envoyer à un collègue commerçant |
 | Facebook pousse le contenu fait soi-même et réduit les reprises (Meta, mars 2026) https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/ | officiel | nos rendus, nos chantiers, jamais une vidéo reprise ; pas de logo d'une autre appli dans l'image |
-| Chez nous : l'objet qui se transforme et le problème dit cash (277 et 263 personnes) | mesuré, petit nombre | au moins 3 vidéos sur 7 |
+| Chez nous : l'objet qui se transforme et le problème dit cash (283 et 281 personnes) | mesuré, petit nombre | au moins 3 vidéos sur 7 |
 | « Un envoi vaut 3 à 5 j'aime », « 10 reprises = banni » | avis de blog | ne pas citer |
 
 ## Quatre rendez-vous que les gens reconnaissent (une série vaut mieux que des posts isolés)

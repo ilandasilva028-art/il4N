@@ -1,4 +1,5 @@
 # Objectifs et finances
+> **Les offres −20 %, −10 %, 261 € et 90 € s'arrêtent le 31/12/2026 au soir.** Prix et offres : `memoire/offres-tarifs.md`. Règles : `AGENT.md`.
 **Principe : faire du chiffre d'affaires avec le minimum de dépenses.**
 
 ## 1. Calculs simples (arithmétique sur les prix du site)

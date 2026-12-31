@@ -1,4 +1,5 @@
 # Offre et clients
+> **Les offres −20 %, −10 %, 261 € et 90 € s'arrêtent le 31/12/2026 au soir.** Prix et offres : `memoire/offres-tarifs.md`. Règles : `AGENT.md`.
 ## Gamme (prix du site)
 | Offre | Prix | Offre déc. (jusqu'au 31/12) |
 |---|---|---|

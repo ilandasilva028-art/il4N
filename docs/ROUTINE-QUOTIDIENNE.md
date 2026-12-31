@@ -1,4 +1,5 @@
 # Routine : 1 reel IL4N par jour (livré vers 13h, heure de Paris)
+> **Ancienne version, gardée pour mémoire.** À lire à la place : `docs/ROUTINE-RESEAUX.md`.
 
 Lis d'abord `docs/REFERENCE-REEL.md` et la section « Amendements du client » en bas de ce fichier (le modèle validé) et `reel/` (le film de référence).
 

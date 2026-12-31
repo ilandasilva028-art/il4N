@@ -3,6 +3,7 @@ La plus récente en haut. Une décision nouvelle remplace l'ancienne : barrer ou
 
 | Date | Décision d'Ilan | Pourquoi |
 |---|---|---|
+| 31/12/2026 | Ouverture d'appel avec ses mots : « Si je vous dis que c'est un appel de prospection, vous jetez le téléphone par la fenêtre, ou vous me laissez 20 secondes ? » | plus accrocheur, à tester un appel sur deux |
 | 31/12/2026 | Appels : on dit ce qu'on a cherché et pas trouvé, plus jamais « je crée des sites pour les commerces » ; la maquette se fait après un oui | l'ancienne phrase est un reproche puis une pub |
 | 31/12/2026 | Dessins finis (lumière, matière, ombres) plutôt qu'à plat, comme le fauteuil refait | plus haut de gamme |
 | 31/12/2026 | Un BLOQUÉ ne part jamais, même si le lot est validé | aucun trou dans le contrôle |

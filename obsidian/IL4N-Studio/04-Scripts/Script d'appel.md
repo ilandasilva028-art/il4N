@@ -1,14 +1,60 @@
-# Script d'appel (≈ 45 s)
-Appeler : mar-ven, 10h–11h30 ou 14h30–16h. Un « non » = remerciement, fin.
+> Copie du 31/12/2026. Original : `.claude/skills/il4n-vente/SKILL.md`.
 
-1. **Ouverture** : « Bonjour, Ilan, graphiste à Sarrians. Je ne vous dérange pas deux minutes ? »
-2. **Raison** : « Je vous avais écrit début novembre au sujet de [carte / événements / remorque]. Je préfère vous appeler. »
-3. **Proposition** : « Je crée [menus / flyers / affiches] prêts à imprimer. Je vous propose une **maquette gratuite et sans engagement**, vous validez avant de payer. »
-4. **Question fermée** : « Je peux vous l'envoyer ? À quelle adresse e-mail ? »
-5. **Si oui** : noter e-mail, carte actuelle, prix, logo, date → [[05-Journal/2026-11-15]], puis m'envoyer les infos pour la maquette.
+# Vendre
+Lire `il4n-maison`, `il4n-preuves` et `il4n-parler` avant. **Une seule étape à la fois, avec une date**, sauf si Ilan a dit de ne pas en fixer : on écrit alors « quand Ilan a le temps ». Prix : ceux du site, relus le jour même.
 
-## Objections
-- *Déjà quelqu'un* → « Très bien, je vous laisse mon e-mail pour un essai gratuit. »
-- *Combien ?* → « Flyers dès 21 €, menu 39 €, tarifs sur le site. Maquette gratuite. » ([[03-Offres/Offres et tarifs]])
-- *Envoyez un mail* → « Avec plaisir, à quelle adresse ? »
-- *Pas intéressé* → remercier, noter « refus », ne plus contacter.
+## L'appel : 3 phrases puis se taire
+Avant, 1 minute : Google Maps (numéro, horaires, a-t-il un site ?) et la fiche du prospect. Hors coup de feu : resto 15 h à 17 h, coiffure et beauté mardi à jeudi matin, artisan à midi ou après 17 h 30 (repères à confirmer avec nos résultats).
+1. **Qui** : « Bonjour, c'est bien {nom} ? Je m'appelle Ilan, je suis graphiste à Sarrians. »
+2. **Pourquoi lui** : « Je vous appelle pour une chose. {Ce que j'ai cherché et pas trouvé.} » Phrases prêtes par situation : `il4n-prospection/ACCROCHES.md`. Jamais « Je crée des sites pour les commerces » : c'est une pub, il raccroche.
+3. **Le petit pas** : « Je peux vous préparer {l'offre de sa fiche}, à votre nom, pour voir. Ça vous dit ? » **Puis se taire**, même si c'est long. On dit « préparer » : l'exemple n'est pas encore fait.
+**Ouverture avec humour** (idée d'Ilan, 31/12, à tester) : elle remplace la phrase 1.
+> « Bonjour, c'est Ilan, graphiste à Sarrians. Si je vous dis que c'est un appel de prospection, vous jetez le téléphone par la fenêtre, ou vous me laissez 20 secondes ? »
+Se taire, sourire. **Il rit ou dit « allez-y »** : « Merci ! » puis phrases 2 et 3, en 20 secondes pour de vrai. **« Par la fenêtre »** en riant : « Le pauvre téléphone ! Je fais vite, ou je vous laisse ? » **Ton sec ou « non »** : « Je comprends. Bonne journée. » Stop.
+Plus court si ça bloque : « C'est de la prospection. Vous raccrochez, ou j'ai 20 secondes ? »
+Jamais avec quelqu'un qui a demandé un rappel ou reçu un aperçu : lui, il t'attend. Test : un appel sur deux, 10 avec et 10 sans, on compte ceux qui écoutent jusqu'à la phrase 3. 20 appels donnent une tendance, pas une preuve.
+Il hésite : « On ne se connaît pas. Je vous prends 30 secondes, et vous me dites. » Jamais « Je vous dérange ? ».
+Un mot bloque : pause, « Excusez-moi, je reprends », plus lentement. Une phrase difficile se remplace, on ne la force pas.
+Répondeur : ne rien laisser, une seule autre tentative à une autre heure.
+
+**Il dit oui** : 1. « À quelle adresse je vous l'envoie ? » 2. **Une seule question** : « Qu'est-ce qu'on vous demande le plus au téléphone ? » (sa réponse devient le haut de la maquette) 3. « Vous l'avez dans deux jours. Je vous rappelle {jour réel}, ça va ? » 4. Raccrocher. Ne plus rien vendre.
+**Un appel réussi = un accord pour montrer**, pas une vente.
+
+## Rappeler quelqu'un qui a déjà son aperçu
+Avant : ouvrir le lien sur un téléphone ; lien absent du suivi = le chercher dans tout le dépôt et dans les mails envoyés. Pas de lien qui s'ouvre : pas d'appel.
+> « Bonjour, c'est Ilan, le graphiste de Sarrians. Je vous ai envoyé un exemple pour votre salon. Vous avez réussi à l'ouvrir ? »
+Se taire. **Pas vu** : l'adresse par SMS pendant l'appel, puis un moment pour en reparler. **Vu** : « Qu'est-ce que vous changeriez ? » **Ne plaît pas** : « Qu'est-ce qui ne vous ressemble pas ? »
+**Prix d'une offre finie** : demander sa décision à Ilan **avant** l'appel. Sans décision : « C'était jusqu'au {date}. Je regarde et je vous redis. »
+
+## Ce qu'il dit, ce que tu réponds
+**Se taire 2 secondes · être d'accord · une seule question · un petit pas.** Une objection, une réponse ; à la deuxième, on lui ouvre la porte. **« Non » ou « stop » : « Merci, bonne journée. » Stop définitif.**
+Les cinq à savoir par cœur (les 25, et les détails : `OBJECTIONS.md`, à lire avant tout script) :
+| Il dit | Tu réponds |
+|---|---|
+| J'ai déjà un site | On ne l'avait pas vu : « Ah, je l'ai raté, excusez-moi. C'est quoi, l'adresse ? Merci, bonne journée. » |
+| C'est combien ? | Le prix du site, tout de suite, puis silence : « 290 €. Vous le voyez avant de payer. » |
+| Envoyez-moi un mail | « Avec plaisir, à quelle adresse ? » Le jour même, un mot court et le lien du site. |
+| J'ai pas le temps | « D'accord. C'est quand, votre moment calme ? » |
+| Je vais réfléchir | « Bien sûr. Qu'est-ce qui vous fait hésiter ? » Écouter, puis une date. |
+
+## Quelqu'un nous écrit
+Réponse le jour même, 6 lignes : le prix du site ou « à partir de » · 3 questions au plus · une date. Des questions sans prix ont déjà été suivies d'un silence.
+
+## Du « oui, montrez-moi » à l'argent
+1. **48 h** : l'exemple à son nom, passé au `juge`, montré par Ilan. En vrai ou en visio si possible.
+2. **Trois phrases** : votre client voit ça, il fait ça, vous recevez ça.
+3. **Une offre, un prix, une date** : ce qui est compris, ce qui ne l'est pas. Deux créneaux proposés.
+4. **Devis** : numéro à la suite (`reports/finances.md`), TVA non applicable (art. 293 B). Acompte et conditions : « à valider par Ilan » (`docs/CONDITIONS-DE-VENTE-BROUILLON.md`). Pas de deuxième version complète sans un oui écrit sur le prix.
+5. **Silence** : une seule relance à J+3 ou J+4, avec une question fermée, jamais sur Instagram. Un appel après un mail resté sans réponse compte comme la relance. Puis on laisse.
+6. **Livré** : facture, encaissement noté, avis demandé **sans rien offrir en échange**.
+7. **Une semaine après** : une seule idée pour la suite, et « vous connaissez un commerçant qui vient de s'installer ? ». Chez nous, 2 clients sur 3 viennent du bouche-à-oreille et 2 sur 3 ont racheté.
+
+## À demander avant de produire
+Support imprimé : taille exacte, où il sera vu, distance de lecture, textes obligatoires, ce qui ne doit PAS y figurer. Site : statut, SIRET, photos, horaires, dès le premier jour.
+
+## Jamais
+Fausse urgence, fausse rareté, chiffre de résultat, mot de passe demandé, critique d'un confrère. Remise, litige, facture : Ilan décide.
+Chaque issue notée le jour même sur « Ma journée » : intéressé, à rappeler (date), refus, pas de réponse, a déjà.
+
+## Score : 8 sur 10
+Jugé par le Gardien le 31/12/2026 sur : 5 appels joués (pizzaïolo, menuisier, coiffeuse, boulangère, garagiste). Passages : 7 puis 8. Pas encore testé sur de vrais commerçants.

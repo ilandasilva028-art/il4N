@@ -1,4 +1,5 @@
 # Consignes permanentes : agent artistique, création de sites pour de VRAIS clients
+> **Ancienne version, gardée pour mémoire.** À lire à la place : `systemes/maquettes/README.md`, puis le skill `il4n-sites`.
 > Version courte et à jour : `docs/TECHNIQUES-SITES.md` + `.claude/agents/sites.md`. En cas de désaccord, ce sont elles qui comptent.
 À coller en début de session de l'agent (ou à lui faire lire). Elles complètent `archives/simplification-2026-12-23/taches/prompt-agent-artistique-demos-sites.md`.
 
@@ -57,7 +58,7 @@ Faux avis, faux chiffres, faux client, texte copié d'un concurrent, photos sous
 Après chaque projet, ajouter dans `docs/ENSEIGNEMENTS-SITES.md` : ce qui a plu au client, ce qu'il a fallu corriger, le temps passé. Réutiliser les composants qui marchent (réservation, devis guidé, panier) au lieu de les réécrire.
 
 ## 10. Mises à jour à lire
-`docs/CONVERSION-SITES.md` (conversion) · `docs/ENSEIGNEMENTS-SITES.md` (preuve réelle, carte, avis, garanties) · `docs/PROCEDURE-CLIENT.md` · `docs/CHECKLIST-GOOGLE-BUSINESS-SEO.md` · `docs/blocs/README.md` · `archives/simplification-2026-12-23/taches/AGENT-ARTISTIQUE-MISE-A-JOUR-2026-12-09.md`.
+`docs/CONVERSION-SITES.md` (conversion) · `docs/ENSEIGNEMENTS-SITES.md` (preuve réelle, carte, avis, garanties) · `systemes/clients/README.md` · `docs/CHECKLIST-GOOGLE-BUSINESS-SEO.md` · `docs/blocs/README.md` · `archives/simplification-2026-12-23/taches/AGENT-ARTISTIQUE-MISE-A-JOUR-2026-12-09.md`.
 
 ## Unicité (chaque client = un site à lui) — 12/12/2026
 Avant livraison, les 5 points suivants sont vrais, sinon le site n'est pas livré :

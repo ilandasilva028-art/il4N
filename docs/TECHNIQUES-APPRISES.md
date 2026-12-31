@@ -1,4 +1,5 @@
 # Techniques apprises des 9 sites fictifs d'Ilan (analyse du 12/12/2026)
+> **Ancienne version, gardée pour mémoire.** À lire à la place : `docs/TECHNIQUES-SITES.md`.
 Source : `tous-les-sites-il4n.zip` (9 fichiers HTML autonomes, 15 Mo). Captures : `docs/sites-ilan/`. Méthode : ouverture réelle ordi 1360 px + mobile 390 px, défilement complet, lecture du code (sans les images). Les 9 sites chargent sans erreur, sans débordement horizontal, sans image sans `alt`.
 
 ## Les 9 sites

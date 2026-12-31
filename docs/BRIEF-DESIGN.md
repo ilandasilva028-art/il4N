@@ -1,4 +1,5 @@
 # Brief design des agents (sites + visuels)
+> **Ancienne version, gardée pour mémoire.** À lire à la place : `docs/GOUT-ILAN.md` et le skill `il4n-unique`.
 Principe : l'IA code bien mais n'a pas de goût. Elle a besoin d'un brief précis : références, règles, direction visuelle. Les agents `sites` et `visuel` lisent ce fichier avant de créer.
 
 ## Sources étudiées (12/12/2026)

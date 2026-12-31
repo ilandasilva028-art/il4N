@@ -1,4 +1,5 @@
 # Fiche RDV client — à remplir pendant le rendez-vous
+> **Les offres −20 %, −10 %, 261 € et 90 € s'arrêtent le 31/12/2026 au soir.** Prix et offres : `memoire/offres-tarifs.md`. Règles : `AGENT.md`.
 Date : ____ · Lieu : ____ · Heure : ____ · Durée prévue : 45 min
 
 ## 1. Identité

@@ -1,4 +1,5 @@
 # DONNE CE FICHIER À L'AGENT (pièce jointe), écris : « Applique ce fichier comme tes consignes permanentes »
+> **Ancienne version, gardée pour mémoire.** À lire à la place : `systemes/maquettes/README.md`.
 (Ouvre Claude Code dans le dossier du dépôt il4N, puis colle tout ce qui est sous la ligne.)
 
 ---

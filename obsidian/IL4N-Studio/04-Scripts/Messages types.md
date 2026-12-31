@@ -1,4 +1,5 @@
 # Messages types
+> **Ancienne version, gardée pour mémoire.** Ces messages donnent un prix dès le début, ce qu'on ne fait plus. À lire à la place : [[04-Scripts/Premières phrases]].
 **Restaurant (menu de fêtes)**
 Bonjour [prénom], je suis Ilan, graphiste à Sarrians. J'ai vu votre carte [détail]. Pour les fêtes, je crée des menus prêts à imprimer, à 39 €, que vous validez avant de payer. Je peux vous envoyer une maquette gratuite ? https://il4nstudio.netlify.app
 

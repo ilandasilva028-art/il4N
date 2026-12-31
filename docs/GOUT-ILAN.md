@@ -7,7 +7,7 @@ Tiré de ses vrais retours, décembre 2026. En cas de doute, ce fichier passe av
 | « le début est bien mais la suite trop simple » | Même niveau du haut jusqu'au pied de page. Chaque partie a son propre dessin ou geste. |
 | « comment le rendre plus unique et à leur couleur » | Couleurs prises sur l'enseigne, le logo ou la devanture du client. |
 | « fait un effort sur chaque design » | Pas de partie « remplissage ». Si une partie n'a pas d'idée, on la retire. |
-| « j'ai peur qu'il y ait trop de sections » | Peu de parties (5 à 7), un seul bouton principal répété. |
+| « j'ai peur qu'il y ait trop de sections » | Peu de parties (4 blocs depuis le 30/12), un seul bouton principal répété. |
 | « animations sympas sans trop charger, pas trop de texte, le primordial » | Une grande idée animée, des petits gestes autour. Phrases courtes. |
 | « visuellement être choqué » | Une image forte dès la première seconde. |
 | « réduit la taille du site » | Viser 2 Mo au plus, images comprises. |
