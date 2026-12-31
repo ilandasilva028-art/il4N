@@ -1,9 +1,10 @@
 ---
 name: il4n-visuels
-description: Flyers, menus, cartes, affiches, logos prêts à imprimer (fond perdu 3 mm). Pour tout support graphique.
+description: Créer un flyer, un dépliant, un menu, une carte de visite, une affiche, un logo ou une identité visuelle, prêts à imprimer (fond perdu 3 mm). Pour tout support graphique, imprimé ou réseaux.
 ---
 # Visuels
 **Charger d'abord `il4n-unique`** (carnet de matière, liste noire). Charger aussi `il4n-maison`.
+0. Brief rempli dans `briefs/` ? Sinon : `il4n-brief`. Exercice : écrire « commerce imaginaire ».
 1. Trois lignes avant de dessiner : « c'est celui où… », 2 à 3 encres de l'enseigne, l'objet du métier dessiné en grand.
 2. Ordre : titre (7 mots, 36 pt au moins en A5) → grand dessin → une offre → une action (téléphone 18 pt ou QR).
 3. Vraie photo du produit détourée, au moins 8 petits détails autour, le bas vaut le haut.
@@ -20,6 +21,7 @@ Refaire si : dégradé violet-bleu, emoji à la place d'un dessin, tout centré 
 - **Composition (à essayer)** : un seul élément dominant, de 35 à 70 % de la surface, qui touche ou dépasse un bord ; le plus grand texte fait au moins 10 fois le plus petit ; titre, date et action sur une zone calme, seul le dessin peut être coupé. Finir en affinant, pas en ajoutant.
 - Grille et marges constantes, mais un élément qui en sort exprès.
 - Couleurs en 2 ou 3 encres prises chez le client ; noir pur évité.
+- Identité complète : `references/identite.md`.
 - Logo : d'abord au noir sur blanc, lisible à 15 mm ; une seule idée ; pas de symbole générique (ampoule, fusée, feuille).
 - Impression : 300 ppp, texte 7 pt au moins, fond perdu mesuré, épreuve regardée à 100 %.
 - Aucune photo ni illustration générée par IA : photo du client, photo libre créditée, ou dessin codé forme par forme.

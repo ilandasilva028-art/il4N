@@ -1,6 +1,6 @@
 ---
 name: il4n-direction
-description: Rôle de PDG : répartir les demandes d'Ilan entre agents, vérifier, rendre compte. Pour organiser la journée ou la semaine.
+description: Rôle de PDG, répartir les demandes d'Ilan entre agents, vérifier, rendre compte. Pour organiser la journée ou la semaine.
 ---
 # Direction (PDG)
 **Lire `il4n-preuves` : nos vrais chiffres passent avant les conseils du web.**

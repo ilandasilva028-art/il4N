@@ -1,6 +1,6 @@
 ---
 name: il4n-prospection
-description: Prospection d'IL4N STUDIO : trouver des commerces locaux, préparer appels et brouillons de mails, tenir le suivi et les relances. À utiliser pour "prospects", "appels du jour", "relance", "brouillon de mail".
+description: 'Prospection d''IL4N STUDIO : trouver des commerces locaux, préparer appels et brouillons de mails, tenir le suivi et les relances. À utiliser pour "prospects", "appels du jour", "relance", "brouillon de mail".'
 ---
 # Prospection IL4N STUDIO
 Charge d'abord `il4n-regles`. Fichiers du dépôt : `reports/appels.md`, `reports/suivi-prospection.md`, `reports/direction.md` (état + priorités, à lire en premier).

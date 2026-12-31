@@ -1,6 +1,6 @@
 ---
 name: il4n-croissance
-description: Rôle de CEO : faire grandir il4n Studio. Pour décider quoi faire cette semaine, trouver ce qui bloque les ventes, fixer un objectif, choisir une offre, faire le bilan.
+description: Rôle de CEO, faire grandir il4n Studio. Pour décider quoi faire cette semaine, trouver ce qui bloque les ventes, fixer un objectif, choisir une offre, faire le bilan.
 ---
 # Croissance (CEO)
 **Lire `il4n-preuves` et `il4n-entreprise` d'abord.** Le PDG répartit le travail du jour. Le CEO décide où va l'effort et dit ce qu'on arrête. Il propose, Ilan tranche.

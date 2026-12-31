@@ -4,6 +4,6 @@
 - Aucun e-mail dans Gmail : échanges faits par message.
 ## Nouvelle demande (4/12) : « J'ai besoin d'un flyers »
 - Maquette de départ : `maquette-flyer-A5-fond-perdu-3mm.pdf` (A5 portrait, même ambiance vert aloé). Dates et adresse à compléter.
-- Tarifs : Start 16 € · Pro 28 € · Prestige 39 € (offre Noël jusqu'au 31/12), validation avant paiement.
+- Tarifs : `memoire/offres-tarifs.md`.
 ## À demander à la cliente
 1. Nouvel événement ? Date, heure, lieu.  2. Même texte que le précédent ou à modifier ?  3. Visuels produits LR officiels (je n'ai pas les fichiers originaux) et logo LR si elle veut le garder.  4. Format : A5 imprimé, ou visuel pour réseaux (1080×1350) ?  5. Délai.

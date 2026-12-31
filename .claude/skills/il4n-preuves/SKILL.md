@@ -1,6 +1,6 @@
 ---
 name: il4n-preuves
-description: Ce qui a vraiment marché (ou raté) chez IL4N, chiffres à l'appui : ventes, appels, mails, posts, sites. À lire avant de prospecter, vendre, poster ou proposer une nouvelle idée.
+description: Ce qui a vraiment marché (ou raté) chez IL4N, chiffres à l'appui (ventes, appels, mails, posts, sites). À lire avant de prospecter, vendre, poster ou proposer une nouvelle idée.
 ---
 # Ce qui a marché chez nous
 Nos chiffres passent avant tout conseil trouvé sur internet. Relevé du 30/12/2026. Petits nombres : ce sont des pistes, pas des lois. Aucun nom de prospect ici (dépôt public) : les noms sont sur « Ma journée ».

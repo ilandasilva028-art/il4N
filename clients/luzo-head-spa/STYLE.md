@@ -1,5 +1,5 @@
 # LuZo Head Spa — fiche style (à compléter)
-- Contact : Marie (Marie Abruzo, Noves, d'après la facture). Activité : head spa / bien-être.
+- Contact : voir la page privée « Ma journée ». Activité : head spa / bien-être.
 - Réalisé : dépliant A4 3 volets (21 €), affiche 40×60 (15 €), payés.
 - **Site prévu en janvier** (290 €, gestion 100 €/an) : tarif à confirmer.
 - Couleurs, polices, logo, ambiance : **à compléter** (reprendre ceux du dépliant et de l'affiche livrés).

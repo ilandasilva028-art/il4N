@@ -18,7 +18,7 @@ Accueil « métier + ville + action » · bouton principal + téléphone cliquab
 - **Accroche du client** (`accroche`) en grand titre ; « Métier à Ville » reste dans le surtitre, le titre de page et Google.
 - **Effets repris de la maquette cinématique** (`demos/cinematique/`) : titre qui apparaît mot par mot, lumière qui suit la souris, grain (ordinateur seulement), en-tête en verre dépoli, reflet sur les cartes, bandeau défilant avec les **vrais** services et communes du client (rien d'inventé ; absent s'il y a moins de 3 éléments). Tout est coupé si le visiteur a réduit les animations.
 - **Photos compressées automatiquement** (`photo_accueil`, `realisations[].photo`) : copiées dans `assets/`, ≤ 1600 px, JPEG. Mesuré : photo de 372 Ko → vitesse mobile 88 ; compressée → 97.
-- Ce qui rend un site vraiment unique reste **le contenu du client** : ses photos, son accroche, ses couleurs/logo (`couleurs`, `logo`), ses services. Voir `docs/AGENT-ARTISTIQUE-SITES.md` § Unicité.
+- Ce qui rend un site vraiment unique reste **le contenu du client** : ses photos, son accroche, ses couleurs/logo (`couleurs`, `logo`), ses services. Voir `.claude/skills/il4n-unique/SKILL.md`.
 
 ## Identité de marque pour chaque client (12/12/2026)
 Chaque génération crée aussi un dossier **`<sortie>-marque/`** (à remettre au client, **pas à déployer**) :

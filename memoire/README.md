@@ -8,6 +8,9 @@ Des fichiers courts, un par thème. **Lire d'abord `etat-actuel.md`, puis un seu
 | `clients.md` | dès qu'un client ou un intéressé est concerné |
 | `offres-tarifs.md` | avant d'écrire un prix |
 | `questions-ouvertes.md` | avant de demander quelque chose à Ilan |
+| `../agents/memoire/<métier>.md` | avant de créer : pièges et essais déjà faits |
+| `../docs/GOUT-ILAN.md` | avant tout visuel ou site |
+| `../briefs/` | avant de travailler pour un client |
 
 ## Règles
 - L'agent met à jour le bon fichier après chaque tâche, avec la date. 60 lignes au plus : on remplace, on n'empile pas.

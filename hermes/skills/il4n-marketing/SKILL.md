@@ -1,6 +1,6 @@
 ---
 name: il4n-marketing
-description: Marketing d'IL4N STUDIO : idées et textes de posts Instagram/Facebook, calendrier de contenu, légendes, scripts de reels, offres de saison. À utiliser pour "post", "légende", "calendrier", "reel", "idée de contenu".
+description: 'Marketing d''IL4N STUDIO : idées et textes de posts Instagram/Facebook, calendrier de contenu, légendes, scripts de reels, offres de saison. À utiliser pour "post", "légende", "calendrier", "reel", "idée de contenu".'
 ---
 # Marketing IL4N STUDIO
 Charge d'abord `il4n-regles`. Fichiers du dépôt : `docs/ROUTINE-RESEAUX.md`, `.claude/skills/il4n-accroches/SKILL.md`, `docs/REFERENCE-REEL.md`, `docs/CHECKLIST-GOOGLE-BUSINESS-SEO.md`.

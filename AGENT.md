@@ -44,6 +44,7 @@ Clients : commerces, artisans, associations. Pas de particuliers.
 |---|---|
 | Où on en est | `memoire/etat-actuel.md`, puis le seul thème utile de `memoire/` |
 | Comment faire un métier | `systemes/<métier>/README.md`, puis le skill `.claude/skills/il4n-*` |
+| Une demande de client | skill `il4n-brief`, puis `briefs/` |
 | Qui le fait | `agents/README.md` |
 | Le goût d'Ilan | `docs/GOUT-ILAN.md` |
 | Tout le reste | `README.md` (plan du dépôt) |

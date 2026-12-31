@@ -70,3 +70,13 @@ Objectif : être trouvé et choisi dans sa ville. **Aucune position Google promi
   d'annulation, RGPD validé, migration des rendez-vous existants.
 - Cookies à égalité si traceurs ; analytics inactif sans identifiant réel et accord.
 - Tant que ce n'est pas branché : étiqueter prototype / démo, aucun envoi réel.
+
+## Se faire trouver sur Google (fait en même temps que le dessin, jamais après)
+Nom, téléphone et horaires identiques sur la fiche Google, le site et les données structurées. Catégorie de la fiche : la plus précise, le moins possible (aide officielle Google). Ne jamais vendre un « fichier spécial pour l'IA » : Google dit qu'il n'en faut pas.
+1. **Une phrase de recherche** choisie avant de coder : « métier + ville » comme le dit un client (« onglerie Vedène »). Titre : `Métier à Ville | Nom, service phare` (60 signes), un seul H1, description 150 signes qui donne envie de réserver.
+2. **Du vrai texte dans la page** : noms des services, ville, horaires lisibles sans JavaScript, jamais dans une image ni créés seulement par le code.
+3. **Données structurées** : le type le plus précis (`NailSalon`, `Bakery`, `DaySpa`, `Restaurant`, jamais `LocalBusiness` par paresse), faits confirmés seulement, aucune note Google recopiée. Vérifier avec le test des résultats enrichis.
+4. **Même nom, adresse, téléphone, horaires** au signe près que sur la fiche Google. Dire au client que la fiche compte autant que le site : catégorie principale juste, horaires tenus à jour, adresse visible, avis récents (jamais payés).
+5. Mise en ligne : canonical, sitemap, robots ouvert, `noindex` retiré, Search Console, 404.
+6. Ne jamais promettre une place sur Google. Une ville = une page seulement s'il y a quelque chose de vrai à dire dessus.
+Sources : https://developers.google.com/search/docs/appearance/structured-data/local-business · enquête d'experts, pas une preuve : https://whitespark.ca/local-search-ranking-factors

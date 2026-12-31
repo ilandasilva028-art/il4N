@@ -12,3 +12,7 @@ sites/_sources/menuiseries-garcin/img/
 sites/_sources/menuiseries-garcin/avis.json
 .netlify/
 .controle/
+# Vrais briefs clients : hors dépôt tant qu'il est public
+briefs/*
+!briefs/README.md
+!briefs/_MODELE.md
