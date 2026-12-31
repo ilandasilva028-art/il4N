@@ -85,7 +85,7 @@ function graverMont(c,lum=.35,coul='#d6a96a',pas=5){const w=c.clientWidth,h=c.cl
   g.beginPath();pts.forEach(([x,y,e],i)=>i?g.lineTo(x,y-e/2):g.moveTo(x,y-e/2));pts.reverse().forEach(([x,y,e])=>g.lineTo(x,y+e/2));g.fill()}}
 
 /* ---------- 2. une feuille, cinq métiers ---------- */
-const scene=$('#feuille'),feuille=$('.feuille'),ombre=$('.ombre'),etats=$$('.etat'),leg=$$('.legendes li'),vg=$('.volet.g'),vd=$('.volet.d'),page=$('.page');let formes=[],placeW=0,etatVu=-1;
+const scene=$('#feuille'),feuille=$('.feuille'),ombre=$('.ombre'),etats=$$('.corps .etat'),leg=$$('.legendes li'),vg=$('.volet.g'),vd=$('.volet.d'),page=$('.page');let formes=[],placeW=0,etatVu=-1;
 function mesurer(){const p=$('.plateau').getBoundingClientRect(),W=p.width,H=p.height*(innerWidth<821?.8:.74);placeW=W;const f=(r,mw=.82)=>{let w=Math.min(W*mw,H*r);return[w,w/r]};
  formes=[f(1.5,.9),f(.5625),f(.7),innerWidth<821?f(.62,.31):f(.62,.29),f(1.55,.72)];$$('.grav').forEach(c=>{c.dataset.fait=''})}
 function jouer(p){const n=5,q=borne(p)*(n-1),i=Math.min(n-2,Math.floor(q)),z=q-i,t=doux(borne((z-.3)/.5)),a=t<.5?i:i+1;const F=formes[i],G=formes[i+1];if(!F)return;

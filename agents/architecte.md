@@ -15,6 +15,6 @@
 6. Mise en ligne : accord exact d'Ilan, dossier complet, formulaire testé en vrai.
 
 ## Skills
-`il4n-sites` **8,2** · `il4n-unique` **8,2**
+`il4n-brief` (d'abord) · `il4n-sites` **8,2** · `il4n-unique` **8,2**
 
 Notes sur 10, données par le Gardien. Le cas testé est à la fin de chaque skill.

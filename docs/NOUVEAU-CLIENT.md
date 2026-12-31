@@ -1,27 +1,7 @@
-# Nouveau client site : ce que tu m'envoies, ce que je fais
+# Base rapide de site : styles et générateur
 
-## 1. Copie-colle et remplis (seulement le vrai, sinon laisse vide)
-```
-Nom :
-Métier :                (maçon, restaurant, coiffeur, boutique, boulangerie, barbier…)
-Ville + communes servies :
-Téléphone :            E-mail :
-WhatsApp pro ? (oui/non) :
-Lien de réservation (Planity, TheFork…) s'il en a un :
-Adresse :
-Horaires :
-Ce qui le rend différent (ses mots) :
-Phrase d'accroche (s'il en a une) :
-Services / carte + prix (s'il les donne) :
-Avis réels (copiés de Google, avec prénom) :
-Logo ? couleurs ? (photo de l'enseigne/devanture si pas de logo)
-Photos : accueil + 3 à 10 réalisations
-Photos avant/après d'un même chantier (si artisan) :
-Menu du jour (si restaurant) :
-Ambiance voulue (si dite) : chic, chaleureux, brut, moderne…
-Statut + SIRET + nom légal (mentions légales) :
-Nom de domaine voulu :
-```
+## 1. La fiche
+Le brief unique : `briefs/_MODELE.md`, rempli avec le skill `il4n-brief`. Cette page ne sert plus qu'à la base rapide (`modeles/generer.py`), quand Ilan la demande.
 
 ## 2. Je choisis le style de maquette
 | Style | Démo d'origine | Pour qui |

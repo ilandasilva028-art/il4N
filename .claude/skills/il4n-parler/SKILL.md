@@ -35,7 +35,7 @@ Objet : 3 à 6 mots, son nom ou son sujet, sans promesse. Corps : **50 à 90 mot
 > Bonjour, question de graphiste à imprimeur : quelle erreur voyez-vous le plus dans les fichiers qu'on vous envoie ? Autant l'apprendre de vous. Ilan, à Sarrians
 
 ## Réponse à quelqu'un qui nous écrit
-Le prix est permis, et même attendu. `controle.py` n'a pas de mode « réponse » : ses alertes sur le prix ne comptent pas ici. 90 mots au plus, on répond d'abord à sa question.
+Le prix est permis, et même attendu. Contrôle : `controle.py reponse <fichier>` (prix et lien permis). 90 mots au plus, on répond d'abord à sa question.
 
 ## Appel
 Nom, ville, raison vraie, question, silence. Dire qu'on ne se connaît pas, c'est permis. Jamais « Je vous dérange ? » ni « Comment allez-vous ? » (il entend un vendeur).
@@ -47,7 +47,7 @@ Après la question, se taire. Il parle plus que toi. Script entier, ouverture av
 > « Votre flyer finit en chapeau ? Normal, il en dit trop. »
 
 ## Avant de dire « prêt »
-1. `python3 outils/messages/controle.py <mail|dm|linkedin|appel> <fichier>` : 0 alerte.
+1. `python3 outils/messages/controle.py <mail|dm|linkedin|appel|reponse> <fichier>` : 0 alerte.
 2. Relire les messages du jour **à la suite** : même début, même fin, même rythme = réécrire.
 3. Changer le nom du commerce : si ça marche encore, refaire.
 

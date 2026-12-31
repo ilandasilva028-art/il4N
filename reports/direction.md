@@ -1,5 +1,6 @@
 # Direction — état du studio
 **Mise à jour : 31/12/2026.** Historique : `archives/simplification-2026-12-23/reports/direction-historique.md`.
+**31/12 (test général)** : « Ma journée » refaite avec une fiche complète par appel, 4 appels prêts pour le 4. Bug du site trouvé et réparé en local (message du formulaire invisible). 4 routines réglées. Contrôle des messages : mode « réponse » ajouté. Fiche client unique : `briefs/_MODELE.md`.
 **31/12 (fin de nuit)** : scripts d'appel, objections et accroches refaits. Revue des 402 fichiers .md : nouveau système `clients/`, `AGENTS.md`, mémoire de la vente, Accueil Obsidian réécrit, Hermes remis aux bons prix, avertissement sur les anciens fichiers. Ensuite : 17 fiches pour Ilan, anciens dossiers et notes déplacés dans `archives/`, rien supprimé. Dépôt en privé : oui d'Ilan, reste à faire par lui sur GitHub.
 
 **31/12 (nuit)** : nouvelle structure demandée par Ilan : `AGENT.md` (règle unique), `memoire/`, `systemes/`, 9 fiches d'agents, un README par dossier, 15 skills notés. **Fin des envois et publications automatiques** : tout lot exact est validé par Ilan. Vidéo LinkedIn du 31/12 remise en brouillon. À faire ce jour par Ilan : déclaration de CFE. L'état du jour est désormais dans `memoire/etat-actuel.md`.

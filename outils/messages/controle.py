@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Contrôle un ou plusieurs messages avant envoi (tics d'IA, longueur, question, prix, lien).
-usage : python3 controle.py <mail|dm|linkedin|appel> <fichier texte>
+usage : python3 controle.py <mail|dm|linkedin|appel|reponse> <fichier texte>
+« reponse » : la personne a écrit d'abord, donc prix et lien permis.
 Plusieurs messages dans un fichier : les séparer par une ligne « --- ».
 Ne juge pas si le message est bon : il repère seulement ce qui se compte."""
 import re, sys
@@ -10,7 +11,7 @@ TICS = ["j'espère que vous allez bien", "je me permets", "je suis tombé sur", 
         "booster", "optimiser", "solution", "accompagner", "valoriser", "sublimer", "au cœur de", "imaginez",
         "je reviens vers vous", "je vous dérange", "comment allez-vous", "en quelques clics", "clé en main",
         "votre seule page", "vous n'avez pas de site", "je crée des sites", "je fais des sites"]
-MOTS = {"mail": (50, 90), "dm": (25, 50), "linkedin": (15, 55), "appel": (20, 70)}
+MOTS = {"mail": (50, 90), "dm": (25, 50), "linkedin": (15, 55), "appel": (20, 70), "reponse": (5, 90)}
 
 def corps(t):
     """Le message seul : sans objet, signature, ni mention légale."""
@@ -28,10 +29,10 @@ def alertes(genre, brut):
     n, (mini, maxi) = len(re.findall(r"[\wÀ-ÿ'@-]+", c)), MOTS[genre]
     if not mini <= n <= maxi: out.append(f"{n} mots (viser {mini} à {maxi})")
     if genre == "linkedin" and len(c) > 200: out.append(f"{len(c)} signes (200 au plus, pour tenir dans une invitation)")
-    if c.count("?") == 0 and genre != "linkedin": out.append("aucune question")
+    if c.count("?") == 0 and genre not in ("linkedin", "reponse"): out.append("aucune question")
     if c.count("?") > 2: out.append(f"{c.count('?')} questions")
-    if re.search(r"\d\s?(?:€|euros?)\b|\d\s?€", bas): out.append("prix au premier message")
-    if re.search(r"https?://|www\.", bas): out.append("lien au premier message")
+    if genre != "reponse" and re.search(r"\d\s?(?:€|euros?)\b|\d\s?€", bas): out.append("prix au premier message")
+    if genre != "reponse" and re.search(r"https?://|www\.", bas): out.append("lien au premier message")
     if genre == "mail":
         if "stop" not in t.lower(): out.append("manque « stop »")
         if not re.search(r"trouvé votre adresse sur \S", t): out.append("manque la source de l'adresse")

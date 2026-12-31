@@ -15,6 +15,6 @@ Lecture du fil Gmail · « Ma journée » (`appels`) · https://il4n.fr pour le 
 6. Il n'envoie rien : brouillon ou texte à dire, validé par Ilan.
 
 ## Skills
-`il4n-vente` **8** · `il4n-parler` **7,9**
+`il4n-brief` (d'abord) · `il4n-vente` **8** · `il4n-parler` **7,9**
 
 Notes sur 10, données par le Gardien. Le cas testé est à la fin de chaque skill.

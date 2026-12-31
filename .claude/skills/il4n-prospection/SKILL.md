@@ -63,7 +63,7 @@ Une seule par personne, tous canaux confondus : par mail, à J+7. **Zéro relanc
 **Le guide gratuit « 5 erreurs Google »** : proposé dans les posts, ou envoyé après une réponse. Jamais de lien dans un premier message.
 
 ## 7. Avant de dire « prêt »
-`python3 outils/messages/controle.py <mail|dm|linkedin|appel> <fichier>` : 0 alerte. Puis six questions :
+`python3 outils/messages/controle.py <mail|dm|linkedin|appel|reponse> <fichier>` : 0 alerte. Puis six questions :
 1. Si je change le nom, le texte marche encore ailleurs ? Alors il est à refaire.
 2. Le constat est-il revérifié aujourd'hui ?
 3. A-t-il déjà ce que je propose ?

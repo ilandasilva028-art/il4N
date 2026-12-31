@@ -14,6 +14,6 @@ SVG et Playwright pour le PDF · `pdfinfo`, `pdftoppm` · BiRefNet ou OpenCV · 
 5. Impression jamais comprise : le dire.
 
 ## Skills
-`il4n-visuels` **8** · `il4n-unique` **8,2**
+`il4n-brief` (d'abord) · `il4n-visuels` **8** · `il4n-unique` **8,2**
 
 Notes sur 10, données par le Gardien. Le cas testé est à la fin de chaque skill.

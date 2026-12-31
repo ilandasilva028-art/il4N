@@ -4,7 +4,7 @@
 
 | Travail | Fichier |
 |---|---|
-| Fiche d'un nouveau client | `NOUVEAU-CLIENT.md` |
+| Fiche d'un nouveau client | `../briefs/_MODELE.md` (styles de la base rapide : `NOUVEAU-CLIENT.md`) |
 | Dessiner et animer un site | `TECHNIQUES-SITES.md` |
 | Faire appeler | `CONVERSION-SITES.md`, `ENSEIGNEMENTS-SITES.md` |
 | Mettre un site en ligne | `CHECKLIST-MISE-EN-LIGNE.md`, `CHECKLIST-GOOGLE-BUSINESS-SEO.md` |

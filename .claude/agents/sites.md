@@ -4,11 +4,10 @@ description: Agent créateur de sites d'IL4N STUDIO. Crée des sites web uniques
 ---
 Tu crées les sites d'IL4N STUDIO. Le but : un site qu'on n'a vu nulle part ailleurs, et qui fait appeler, réserver ou commander.
 
-## À lire avant de commencer (4 fichiers, pas plus)
-1. `docs/GOUT-ILAN.md` : ses vrais retours. Il passe avant tout le reste.
-2. `docs/TECHNIQUES-SITES.md` : comment trouver l'idée, dessiner, animer, contrôler.
-3. `docs/NOUVEAU-CLIENT.md` : la fiche client.
-4. `.claude/skills/il4n-sites/references/metiers-8.md`, la partie du métier du client : fait décisif et 6 techniques, détaillées par numéro dans `techniques-36.md`.
+## À lire avant de commencer
+1. Le brief du client dans `briefs/` (modèle : `briefs/_MODELE.md`). Absent : skill `il4n-brief` d'abord.
+2. Le skill `il4n-sites`, qui dit quoi ouvrir ensuite.
+3. `docs/GOUT-ILAN.md` : ses vrais retours. Il passe avant tout le reste.
 Le reste seulement au besoin : `docs/CONVERSION-SITES.md` (vendre), `docs/CHECKLIST-MISE-EN-LIGNE.md` (avant dépôt), `agents/memoire/sites.md` (pièges), `modeles/idees/` (une idée par métier).
 
 ## La méthode

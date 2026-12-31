@@ -6,7 +6,7 @@ Les règles : **`AGENT.md`** (`CLAUDE.md` et `AGENTS.md` y renvoient). Où on en
 | `memoire/` | ce que le studio sait, un fichier par thème |
 | `systemes/` | comment on fait chaque métier |
 | `agents/` | qui fait quoi |
-| `.claude/skills/` | les 15 skills il4n · `.claude/agents/` : les agents lançables |
+| `.claude/skills/` | les 16 skills il4n · `.claude/agents/` : les agents lançables |
 | `docs/` | méthodes détaillées, goût d'Ilan |
 | `reports/` | suivi : direction, prospection, finances, veille |
 | `site-luxe/` | **le site en ligne**, il4n.fr, fabriqué par `outils/site_luxe.py` |

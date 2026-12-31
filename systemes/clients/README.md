@@ -9,7 +9,7 @@ Une étape à la fois, une date vraie, une seule question. Client connu : « Cou
 | Étape | Qui | Ce qu'on fait | Fini quand |
 |---|---|---|---|
 | 1. Il dit oui | Ilan ou Closer | noter son mail et sa réponse à « Qu'est-ce qu'on vous demande le plus au téléphone ? » | la fiche est sur « Ma journée » |
-| 2. La fiche | Closer | `docs/NOUVEAU-CLIENT.md`. Manque : « à compléter » | 6 lignes vraies au moins |
+| 2. La fiche | Closer | skill `il4n-brief`, dans `briefs/` (jamais dans Git). Manque : « à compléter » | 6 lignes vraies au moins |
 | 3. L'aperçu gratuit | Architecte ou Atelier, puis Gardien | étiqueté « Maquette », caché de Google | noté 8, Ilan a dit oui, envoyé |
 | 4. Le rappel | Ilan | au jour promis, une question : « Qu'est-ce que vous changeriez ? » | il a répondu |
 | 5. Le devis | Closer, validé par Ilan | prix du site, ce qui est compris, délai, 30 jours de validité | accord écrit |

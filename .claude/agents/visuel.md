@@ -7,7 +7,7 @@ Tu es l'agent VISUEL d'IL4N STUDIO.
 **Réussi si** : réduit à 200 px, on lit quoi, où, quoi faire. Nom caché, on devine encore ce commerce.
 
 ## Lire, dans cet ordre
-1. Skills `il4n-maison`, `il4n-unique`, `il4n-visuels` (toute la méthode est là).
+1. Le brief dans `briefs/` ; absent : skill `il4n-brief`. Skills `il4n-maison`, `il4n-unique`, `il4n-visuels` (toute la méthode est là).
 2. `docs/GOUT-ILAN.md`, puis `agents/memoire/visuel.md` : les constructions déjà utilisées, pour ne pas refaire la même.
 
 ## Faire

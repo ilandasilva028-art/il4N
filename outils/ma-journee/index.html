@@ -32,6 +32,8 @@ button.oui{background:#1d1740;color:#fff;border-color:#1d1740}button:disabled{op
 summary{cursor:pointer;padding:10px 0;font-weight:600;color:var(--lien)}
 pre{white-space:pre-wrap;font:16px/1.5 Archivo,sans-serif;margin:0 0 12px;overflow-wrap:anywhere}
 .l details{grid-column:1/-1}#err{color:#1d1740;background:#ffb59e;padding:10px 14px;border-radius:10px;margin-top:14px}
+.tais{font-weight:700}.fiche{display:grid;gap:16px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}#carte .fiche{grid-column:1/-1;border-top:2px solid #1d174033;padding-top:18px}
+h4{margin:0 0 4px;font-size:17px}.fiche ul{margin:0;padding-left:18px;display:grid;gap:6px}#carte .fiche small,.l .fiche small{color:inherit;opacity:.8;font-size:14px;display:block}.l .dire{margin:4px 0 16px}.l details .btns{margin:16px 0 8px}
 [hidden]{display:none!important}
 </style></head><body>
 <header class="b"><h1 id="titre">Ma journée</h1><p id="maj">Chargement…</p><p id="err" role="alert" hidden></p><section id="carte" aria-live="polite"></section></header>
@@ -51,21 +53,32 @@ const erreur=t=>{$('err').hidden=!t;$('err').textContent=t||''};
 async function note(id,r,b){b.forEach(x=>x.disabled=true);try{await db.doc('appels/'+id).update({resultat:r,resultatLe:r?new Date().toISOString():''});erreur('')}catch(e){erreur("Pas enregistré. Vérifie ta connexion et réessaie.");b.forEach(x=>x.disabled=false)}}
 function boutons(a){const d=E('div','btns'),b=[];RES.forEach((r,i)=>{const x=E('button',i?'':'oui',r);x.onclick=()=>note(a.id,r,b);b.push(x);d.append(x)});const s=E('button','','Passer');s.onclick=()=>{passe=passe.filter(p=>p!=a.id).concat(a.id);dessine()};b.push(s);d.append(s);return d}
 function liste(id,L,f,vide){const z=$(id);z.replaceChildren();if(!L.length)z.append(E('p','',vide));L.forEach(x=>z.append(f(x)))}
+const OUI=["« À quelle adresse je vous l'envoie\u00a0? »","« Qu'est-ce qu'on vous demande le plus au téléphone\u00a0? »","« Vous l'avez dans deux jours. Je vous rappelle {jour}, ça va\u00a0? »"];
+const BLOQUE=[{il:"J'ai pas le temps",toi:"D'accord. C'est quand, votre moment calme\u00a0?"},{il:"C'est combien\u00a0?",toi:"290 €, le site. Vous le voyez avant de payer."},{il:"Envoyez-moi un mail",toi:"Avec plaisir, à quelle adresse\u00a0?"},{il:"Non, ou stop",toi:"Merci, bonne journée."}];
+const pret=a=>a.pret!==false;
+function fiche(a){const z=E('div','fiche'),bloc=(t,L,f)=>{if(!L||!L.length)return;const d=E('section'),u=E('ul');d.append(E('h4','',t));L.forEach(x=>{const li=E('li');f(li,x);u.append(li)});d.append(u);z.append(d)};
+ const txt=(li,x)=>li.append(String(x));
+ bloc("Ce qu'on sait",a.infos,(li,x)=>{li.append(x.t);if(x.s)li.append(E('small','',x.s))});
+ bloc('À vérifier avant',a.verifier,txt);
+ if(a.offre)bloc('À lui montrer',[a.offre],txt);
+ if(pret(a)){bloc("S'il bloque",(a.bloque||[]).concat(BLOQUE),(li,x)=>li.append(E('b','',x.il+'\u00a0: '),'« '+x.toi+' »'));bloc("S'il dit oui",a.oui||OUI,txt)}
+ return z}
+function script(a){const u=E('ul','dire');[a.ouverture||"Bonjour, c'est bien "+a.nom+"\u00a0? Je m'appelle Ilan, je suis graphiste à Sarrians.",a.phrase].forEach(t=>u.append(E('li','','« '+t+' »')));u.append(E('li','tais','Puis tu te tais.'));return u}
 function dessine(){
  const reste=A.filter(a=>!a.resultat),dus=reste.filter(a=>a.jour<=jour),prochain=reste.map(a=>a.jour).sort()[0];
- const J=dus.length||!prochain?jour:prochain,liste10=reste.filter(a=>a.jour<=J).sort((a,b)=>(passe.indexOf(a.id)-passe.indexOf(b.id))||(b.chaud||0)-(a.chaud||0)||a.jour.localeCompare(b.jour)||h(a.heure)-h(b.heure)).slice(0,10);
+ const J=dus.length||!prochain?jour:prochain,liste10=reste.filter(a=>a.jour<=J).sort((a,b)=>pret(b)-pret(a)||(passe.indexOf(a.id)-passe.indexOf(b.id))||(b.chaud||0)-(a.chaud||0)||a.jour.localeCompare(b.jour)||h(a.heure)-h(b.heure)).slice(0,10);
  const faits=A.filter(a=>a.resultat).sort((a,b)=>String(b.resultatLe).localeCompare(String(a.resultatLe))).slice(0,10);
- $('titre').textContent=liste10.length?liste10.length+(liste10.length>1?' appels ':' appel ')+(J==jour?"aujourd'hui":dit(J)):'Tous les appels sont faits';
+ const prets=liste10.filter(pret).length;$('titre').textContent=prets?prets+(prets>1?' appels ':' appel ')+(J==jour?"aujourd'hui":dit(J)):liste10.length?'Appels à compléter':'Tous les appels sont faits';
  $('maj').textContent=info?info.message:'';
- const c=$('carte');c.replaceChildren();const a=liste10[0];c.hidden=!a;
+ const c=$('carte');c.replaceChildren();const a=liste10.find(pret);c.hidden=!a;
  if(a){const g=E('div'),d=E('div');g.append(E('h3','',a.nom),E('p','',[a.ville,a.heure].filter(Boolean).join(' · ')),tel(a.tel),E('p','',a.constat));
-  const u=E('ul','dire');["« Bonjour, c'est bien "+a.nom+"\u00a0? Je m'appelle Ilan, je suis graphiste à Sarrians. »",'« '+a.phrase+' »',"« Je peux vous envoyer un exemple, ou passer vous voir deux minutes\u00a0? »"].forEach(t=>u.append(E('li','',t)));d.append(u,boutons(a));c.append(g,d)}
+  d.append(script(a),boutons(a));c.append(g,d,fiche(a))}
  $('sa').textContent="Vérifie le numéro et les horaires sur Google Maps avant d'appeler. « Refus » : on ne rappelle jamais.";
- liste('appels',liste10.slice(1).concat(faits),x=>{const l=E('div','l'+(x.resultat?' fait':'')),g=E('div');g.append(E('h3','',x.nom),E('small','',[x.ville,x.heure,x.constat].filter(Boolean).join(' · ')));l.append(g);if(x.resultat){const b=E('button','',x.resultat+' · annuler');b.onclick=()=>note(x.id,'',[b]);l.append(b)}else l.append(tel(x.tel));return l},'Rien à appeler pour le moment.');
+ liste('appels',liste10.filter(x=>x!==a).concat(faits),x=>{const l=E('div','l'+(x.resultat?' fait':'')),g=E('div');g.append(E('h3','',x.nom),E('small','',[x.ville,x.heure,x.constat].filter(Boolean).join(' · ')));l.append(g);if(x.resultat){const b=E('button','',x.resultat+' · annuler');b.onclick=()=>note(x.id,'',[b]);l.append(b)}else{l.append(pret(x)?tel(x.tel):E('span','et','À compléter'));const d=E('details');d.append(E('summary','',pret(x)?'Le script et la fiche':'Ce qui manque'));if(pret(x))d.append(script(x));d.append(fiche(x));if(pret(x))d.append(boutons(x));l.append(d)}return l},'Rien à appeler pour le moment.');
  const mj=M.slice().sort((a,b)=>String(b.jour).localeCompare(String(a.jour))).slice(0,20),env=M.filter(m=>m.jour==jour&&m.etat=='Envoyé').length;
  $('sm').textContent=M.length?env+" envoyé"+(env>1?'s':'')+" aujourd'hui":'';
- liste('mails',mj,x=>{const l=E('div','l'),g=E('div');g.append(E('h3','',x.nom),E('small','',[x.type,x.email,x.ville,dit(x.jour)].filter(Boolean).join(' · ')));l.append(g,E('span','et'+(x.etat=='Envoyé'?' ok':''),x.etat));if(x.corps){const d=E('details'),s=E('summary','','Lire le mail');d.append(s,E('pre','',(x.sujet?x.sujet+'\n\n':'')+x.corps));l.append(d)}return l},'Les prochains mails seront préparés mardi 29 décembre.');
- $('sv').textContent='Midi et soir. Vues et réactions ajoutées après publication.';
+ liste('mails',mj,x=>{const l=E('div','l'),g=E('div');g.append(E('h3','',x.nom),E('small','',[x.type,x.email,x.ville,dit(x.jour)].filter(Boolean).join(' · ')));l.append(g,E('span','et'+(x.etat=='Envoyé'?' ok':''),x.etat));if(x.corps){const d=E('details'),s=E('summary','','Lire le mail');d.append(s,E('pre','',(x.sujet?x.sujet+'\n\n':'')+x.corps));l.append(d)}return l},'Aucun mail préparé pour le moment.');
+ $('sv').textContent='Une vidéo par jour. Vues et réactions ajoutées après publication.';
  liste('videos',V.slice().sort((a,b)=>(a.jour<jour)-(b.jour<jour)||(a.jour<jour?-1:1)*(a.jour+a.heure).localeCompare(b.jour+b.heure)).slice(0,14),x=>{const l=E('div','l'),g=E('div');g.append(E('h3','',x.titre),E('small','',[dit(x.jour),x.heure,x.reseaux,x.chiffres].filter(Boolean).join(' · ')));l.append(g,E('span','et'+(x.etat=='Publiée'?' ok':''),x.etat));return l},'Rien de prévu.');
 }
 (async()=>{const t=setTimeout(()=>erreur('Les données tardent à arriver. Recharge la page.'),10000);
