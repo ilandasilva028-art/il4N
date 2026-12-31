@@ -25,6 +25,8 @@ Titres en Gloock. Signes : le « 4 », le Ventoux, les étoiles, le papier plié
 | Format | Fini | Avec fond perdu 3 mm |
 |---|---|---|
 | Flyer A5 | 148 × 210 mm | 154 × 216 mm |
+| Menu A4 | 210 × 297 mm | 216 × 303 mm |
+| Affiche A2 | 420 × 594 mm | 426 × 600 mm |
 | Affiche A3 | 297 × 420 mm | 303 × 426 mm |
 | Affiche 40×60 | 400 × 600 mm | 406 × 606 mm |
 | Carte de visite | 85 × 55 mm | 91 × 61 mm |

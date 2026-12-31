@@ -30,7 +30,7 @@ def alertes(genre, brut):
     if not mini <= n <= maxi: out.append(f"{n} mots (viser {mini} à {maxi})")
     if genre == "linkedin" and len(c) > 200: out.append(f"{len(c)} signes (200 au plus, pour tenir dans une invitation)")
     if c.count("?") == 0 and genre not in ("linkedin", "reponse"): out.append("aucune question")
-    if c.count("?") > 2: out.append(f"{c.count('?')} questions")
+    if c.count("?") > (3 if genre == "reponse" else 2): out.append(f"{c.count('?')} questions")
     if genre != "reponse" and re.search(r"\d\s?(?:€|euros?)\b|\d\s?€", bas): out.append("prix au premier message")
     if genre != "reponse" and re.search(r"https?://|www\.", bas): out.append("lien au premier message")
     if genre == "mail":

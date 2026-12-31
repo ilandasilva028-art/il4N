@@ -20,6 +20,15 @@ Une question réglée s'enlève d'ici et va dans `decisions.md`.
 
 20. Facture : avant ou après la remise des fichiers finaux ? (`systemes/clients/README.md`, étape 7)
 
+## Prix et règles à fixer une fois (vus au test des 10 demandes, 31/12)
+23. Logo seul : à partir de combien ?
+24. Carte de fidélité à 30 € : confirmée ? L'ajouter au site ?
+25. Menu recto-verso : 39 € aussi, ou plus ?
+26. Petit changement sur un site sans l'option : combien ?
+27. Boutique en ligne : oui ou non, à partir de combien ?
+28. Urgences : délai minimum ? Retouches hors flyers : combien ?
+29. Première version refusée en entier : on refait une fois, ou pas ?
+
 ## Quand il a le temps
 12. Conditions de vente (`docs/CONDITIONS-DE-VENTE-BROUILLON.md`) : à valider.
 13. Accords écrits des clients dont on montre le travail.

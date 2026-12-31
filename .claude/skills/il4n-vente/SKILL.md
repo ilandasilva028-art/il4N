@@ -42,12 +42,22 @@ Les cinq à savoir par cœur (les 25, et les détails : `OBJECTIONS.md`, à lire
 ## Quelqu'un nous écrit
 Réponse le jour même, 6 lignes : le prix du site ou « à partir de » · 3 questions au plus · une date. Des questions sans prix ont déjà été suivies d'un silence.
 
+**Quatre cas à part** (testés le 31/12/2026 sur 10 demandes imaginaires) :
+| Cas | Réponse |
+|---|---|
+| **Urgent** (moins d'une semaine) | Rien promettre : demander à Ilan. Oui : les textes ce soir, l'heure de la première version, l'heure du fichier. Non : « C'est trop court pour vous faire quelque chose de propre. Je préfère vous le dire tout de suite. » |
+| **Hors offre** (particulier, faire-part) | « Je travaille seulement avec les commerces, les artisans et les associations. » Un mot gentil, rien d'autre. |
+| **Client déçu** | « Merci de me le dire franchement. Vous n'avez rien à payer tant que vous n'avez pas validé. Qu'est-ce qui ne vous ressemble pas : les couleurs, la photo, le texte, ou l'idée entière ? » Puis un appel. Nouvelle version complète : Ilan décide. |
+| **Petit changement sans l'option** | « Oui, je peux le faire. Envoyez-moi {les nouveaux horaires}. Je vous donne le prix avant de toucher au site. » Prix : Ilan. |
+
+Réservation ou commande : **bouton ou formulaire compris** dans les 290 € ; système intégré, paiement en ligne, boutique : devis d'Ilan.
+
 ## Du « oui, montrez-moi » à l'argent
 1. **48 h** : l'exemple à son nom, passé au `juge`, montré par Ilan. En vrai ou en visio si possible.
 2. **Trois phrases** : votre client voit ça, il fait ça, vous recevez ça.
 3. **Une offre, un prix, une date** : ce qui est compris, ce qui ne l'est pas. Deux créneaux proposés.
 4. **Devis** : numéro à la suite (`reports/finances.md`), TVA non applicable (art. 293 B). Acompte et conditions : « à valider par Ilan » (`docs/CONDITIONS-DE-VENTE-BROUILLON.md`). Pas de deuxième version complète sans un oui écrit sur le prix.
-5. **Silence** : une seule relance à J+3 ou J+4, avec une question fermée, jamais sur Instagram. Un appel après un mail resté sans réponse compte comme la relance. Puis on laisse.
+5. **Silence** : une seule relance **en tout**, à J+3 ou J+4 après un devis, J+7 après un mail ou un aperçu, avec une question fermée, jamais sur Instagram. Un appel après un mail resté sans réponse compte comme la relance. Puis on laisse.
 6. **Livré** : facture, encaissement noté, avis demandé **sans rien offrir en échange**.
 7. **Une semaine après** : une seule idée pour la suite, et « vous connaissez un commerçant qui vient de s'installer ? ». Chez nous, 2 clients sur 3 viennent du bouche-à-oreille et 2 sur 3 ont racheté.
 

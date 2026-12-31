@@ -23,7 +23,7 @@ Flyers −20 % (16 / 28 / 39 €), site 261 €, Option à 90 € la première a
 
 ## Interdits sans confirmation d'Ilan
 - Toute remise, tout prix rond « pour faire simple », tout acompte ou paiement en plusieurs fois.
-- Logo et identité, boutique en ligne, réservation sur mesure, photo, impression : **sur devis, c'est Ilan qui chiffre**.
+- Logo et identité, boutique en ligne, réservation sur mesure, photo, impression : **sur devis, c'est Ilan qui chiffre**. Bouton ou formulaire de réservation : compris dans le site.
 - Anciens prix : kit à 17 €, logo à 20 €.
 - Nombre de modifications comprises dans l'Option : pas fixé, ne rien promettre.
 - **Aucun prix dans un premier message.** Il vient dès que la personne le demande, sans détour.

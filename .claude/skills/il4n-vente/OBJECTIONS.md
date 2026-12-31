@@ -55,7 +55,7 @@ Des phrases à dire, pas à réciter. Courtes exprès : une idée, un souffle. *
 ## À vérifier avant d'utiliser
 - Prix relu le jour même sur https://il4n.fr. {Constat} revérifié avant l'appel.
 - {jour réel} = 2 ou 3 jours ouvrés après, dit en clair (« vendredi »), et on rappelle vraiment ce jour-là. Un rappel **demandé par lui** n'est pas une relance ; un appel après un mail sans réponse, si.
-- Par écrit (mail, Instagram) : la même réponse, 40 mots au plus, on répond d'abord à sa question.
+- Par écrit (mail, Instagram) : la même réponse, 90 mots au plus, on répond d'abord à sa question.
 
 ## Apprendre
 Après chaque appel, noter **ses mots exacts** dans la fiche (« Ma journée »). Le vendredi : compter les objections. La première de la liste devient une vidéo ou une phrase du site, et on change **une** réponse, pas toutes. Une objection jamais entendue en 30 appels sort de cette page.
