@@ -11,7 +11,7 @@ Avant, 1 minute : Google Maps (numéro, horaires, a-t-il un site ?) et la fiche 
 2. **Pourquoi lui** : « Je vous appelle pour une chose. {Ce que j'ai cherché et pas trouvé.} » Phrases prêtes par situation : `il4n-prospection/ACCROCHES.md`. Jamais « Je crée des sites pour les commerces » : c'est une pub, il raccroche.
 3. **Le petit pas** : « Je peux vous préparer {l'offre de sa fiche}, à votre nom, pour voir. Ça vous dit ? » **Puis se taire**, même si c'est long. On dit « préparer » : l'exemple n'est pas encore fait.
 **Ouverture avec humour** (idée d'Ilan, 31/12, à tester) : elle remplace la phrase 1.
-> « Bonjour, c'est Ilan, graphiste à Sarrians. Je préfère vous le dire : c'est un appel de prospection. Vous jetez le téléphone par la fenêtre, ou vous me laissez 20 secondes ? »
+> « Bonjour, c'est Ilan, graphiste à Sarrians. Si je vous dis que c'est un appel de prospection, vous jetez le téléphone par la fenêtre, ou vous me laissez 20 secondes ? »
 Se taire, sourire. **Il rit ou dit « allez-y »** : « Merci ! » puis phrases 2 et 3, en 20 secondes pour de vrai. **« Par la fenêtre »** en riant : « Le pauvre téléphone ! Je fais vite, ou je vous laisse ? » **Ton sec ou « non »** : « Je comprends. Bonne journée. » Stop.
 Plus court si ça bloque : « C'est de la prospection. Vous raccrochez, ou j'ai 20 secondes ? »
 Jamais avec quelqu'un qui a demandé un rappel ou reçu un aperçu : lui, il t'attend. Test : un appel sur deux, 10 avec et 10 sans, on compte ceux qui écoutent jusqu'à la phrase 3. 20 appels donnent une tendance, pas une preuve.
