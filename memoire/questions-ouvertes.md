@@ -10,7 +10,7 @@ Une question réglée s'enlève d'ici et va dans `decisions.md`.
 21. **OVH** : confirmer l'adresse e-mail du domaine avant le 13/02/2027, sinon il4n.fr est suspendu. C'est à Ilan de toucher le bouton du mail d'OVH.
 4. Les 5 mails du 4 janvier : accord sur le lot ?
 5. **Dépôt GitHub public** : Ilan a dit OUI au passage en privé (31/12). Refusé depuis cette session (réglage non autorisé) : c'est à lui de le faire sur GitHub, Settings, Danger Zone. D'anciens fichiers contiennent des noms et des centaines de numéros de prospects (compté le 31/12). Les effacer ne suffit pas, ils restent dans l'historique. Le passage en privé règle les deux. **À trancher en premier.**
-6. **Adresse du domicile** : retirée des documents du dépôt, mais toujours dans les mentions légales du site et dans l'historique Git. La loi demande une adresse à un entrepreneur individuel. Garder, ou prendre une domiciliation ?
+6. **Adresse du domicile** : réglé le 31/12. Ilan la laisse dans les pages légales du site (la loi demande une adresse). Nulle part ailleurs.
 8. L'autre outil qui envoie des mails depuis Gmail : l'arrêter ? Vu le 31/12 : jusqu'à 3 relances aux mêmes personnes en décembre, la règle en permet une.
 9. Le plafond de 10 nouveaux compte-t-il les messages LinkedIn sans rien à vendre ? En attendant : mails et Instagram ensemble, LinkedIn à part.
 

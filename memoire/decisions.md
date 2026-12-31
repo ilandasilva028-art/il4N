@@ -19,7 +19,7 @@ La plus récente en haut. Une décision nouvelle remplace l'ancienne : barrer ou
 | 31/12/2026 | 10 nouveaux + 10 relances par jour, comptés avant l'envoi. Remplace « 10 mails, relances comprises » | un plafond clair |
 | 31/12/2026 | Zéro relance Instagram | ne pas insister en privé |
 | 31/12/2026 | `AGENT.md` est la règle unique, mémoire découpée | lire moins, se contredire moins |
-| 31/12/2026 | Adresse du domicile jamais publiée | vie privée |
+| 31/12/2026 | Adresse du domicile : seulement dans les pages légales du site, jamais ailleurs | la loi en demande une ; Ilan : « adresse laisse la » |
 | 31/12/2026 | Chaque skill dit le réflexe d'IA de son métier et quoi faire à la place ; nos propres tics sont dans `il4n-unique` | Ilan : « le rendre unique et qu'il travaille pas comme une IA » |
 | 31/12/2026 | Tri des .md et des skills : copies, vieux prix, Hermes et 5 coachs retirés ; 16 skills gardés | Ilan : « garder seulement le nécessaire » |
 | 30/12/2026 | Il s'occupe lui-même du head spa et de l'onglerie | relation directe |

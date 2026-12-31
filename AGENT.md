@@ -33,7 +33,7 @@ Clients : commerces, artisans, associations. Pas de particuliers.
 
 ## Jamais
 - Inventer un chiffre, un client, un avis, un prix, une preuve. Une démo fictive porte l'étiquette « exemple, commerce imaginaire ».
-- Publier l'adresse du domicile d'Ilan.
+- Publier l'adresse du domicile d'Ilan ailleurs que dans les pages légales de son site (gardée là par Ilan le 31/12).
 - Mettre dans ce dépôt, qui est **public** : nom ou téléphone de prospect, IBAN, facture, photo ou avis d'un client sans accord. `comptabilite/` et `.prive/` restent hors du dépôt.
 - Dépenser, supprimer, demander un mot de passe, offrir quelque chose contre un avis Google.
 - Déposer un dossier incomplet sur Netlify : il remplace tout le site.

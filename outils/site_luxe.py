@@ -57,6 +57,8 @@ tete("Création de site internet près de Carpentras","Pour les commerces et les
 <section class="compris"><h2>Compris dans les 290 €</h2><ul><li>Un dessin fait pour votre activité</li><li>Vos services, vos horaires, vos coordonnées</li><li>Lisible sur téléphone et sur ordinateur</li><li>La mise en ligne, faite avec vous</li></ul>
 <p class="option"><b>En option, 100 € par an.</b> L’hébergement, votre nom en .fr s’il est libre, et les mises à jour de l’année : horaires, promotions, changements.</p></section>''',
 "site",("Création de site internet",[("Site internet","290"),("Hébergement, nom de domaine et mises à jour, par an","100")]),questions=[
+("Combien coûte un site pour un commerce ?","290 €, une seule fois. L’hébergement, le nom en .fr et les mises à jour sont en option, à 100 € par an."),
+("Comment je vois mon site avant de payer ?","Vous me dites votre commerce et votre ville. Je vous montre un aperçu à votre nom. S’il ne vous plaît pas, vous ne payez rien."),
 ("Que comprend le site à 290 € ?","La conception de votre site, sa présentation sur mobile et ordinateur et l’accompagnement jusqu’à la mise en ligne. Les pages, les contenus, les fonctions et le délai sont fixés ensemble dans le devis."),
 ("À quoi sert l’option à 100 € par an ?","Elle comprend l’hébergement, un nom de domaine en .fr disponible et les mises à jour de contenu au fil de l’année. Le devis précise ce qui est compris. Elle s’ajoute aux 290 €."),PAIE,ENVOI])
 
