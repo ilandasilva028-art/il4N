@@ -45,6 +45,33 @@ Pourquoi changées : « plus de clientes » et « tous les salons auront ça » 
 Pour choisir : écrire 10 accroches, garder celle qu'un commerçant enverrait à un collègue. **La promesse** : l'offre règle-t-elle vraiment le problème de l'accroche, demain aussi ? Sinon, changer d'accroche. (Raté : « Encore un prix corrigé au stylo ? » pour vendre un menu imprimé, qui se rature aussi.) Une phrase du script dit ce que le commerçant y gagne, avec un mot concret.
 **Longueur** : 2,5 mots par seconde au plus, soit 30 mots pour 12 secondes. **Doublon** : lire Buffer et `memoire/etat-actuel.md` avant de choisir et `docs/SCRIPTS-TENDANCE.md` pour les scripts déjà écrits (l'inventaire `reports/videos-inventaire.md` s'arrête au 10/12). Meilleure accroche sur le même sujet : elle **remplace** l'ancien script, le dire. **Un plat, un produit montré = une vraie photo détourée**, jamais un dessin ; même objet ou même idée = autre accroche. Contrôle en option, sur la branche marketing : `git show origin/claude/il4n-studio-marketing-campaign-6z7uld:docs/script_lint.py`, 85 sur 100 au moins.
 
+## Quand Ilan se filme, face caméra (30 s, à tester)
+Seule exception aux 10 à 15 secondes. Consigne validée par Ilan le 31/12/2026, inspirée d'un guide d'Archi IA :
+```
+Écris le script d'une vidéo que je filme moi-même, face caméra.
+Qui je suis : Ilan, graphiste et créateur de sites à Sarrians (Vaucluse).
+Qui me regarde : [métier, ex. restaurateurs du Vaucluse].
+L'idée : [une phrase].
+
+Règles :
+- 30 secondes, 75 mots au plus.
+- Première phrase : une surprise ou une question, 8 mots au plus.
+- Une seule idée. Phrases courtes, comme au comptoir. Vouvoiement.
+- Ton doux : on ne fait pas la leçon au commerçant.
+- Aucun chiffre, avis, client ou résultat que je n'ai pas donné.
+  S'il en faut un : [à vérifier].
+- Jamais « découvrez », « n'hésitez pas », « site simple »,
+  ni une place promise sur Google.
+- Une seule demande à la fin : « Écrivez-moi en privé »
+  ou une question facile. Jamais « Commentez [MOT] ».
+
+Rends-moi :
+1. 3 premières phrases au choix, et celle que tu gardes.
+2. Le texte à dire, mot pour mot, avec le nombre de mots.
+3. Ce qu'on voit à l'image, phrase par phrase.
+4. La légende : 3 lignes, une question, 3 mots-dièse locaux.
+```
+
 ## Apprendre
 Chaque lundi : garder les moules au-dessus de la moyenne, arrêter ceux deux fois en dessous. Ligne datée dans `agents/memoire/marketing.md`.
 
