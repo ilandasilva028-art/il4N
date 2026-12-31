@@ -27,7 +27,7 @@ Skills : `il4n-prospection`, `il4n-vente`, `il4n-parler`, `il4n-direction`. Lire
    - La page ajoute seule « Bonjour, c'est bien {nom} ? », les objections courantes et la suite.
 5. **Réseaux** : lecture seule de Buffer, en cherchant par dates. Signaler un prix différent du site, un post raté, plus de 2 posts par jour et par réseau. Le reste : `docs/ROUTINE-RESEAUX.md`.
 6. **Messages à coller par Ilan** (`dms`, « À envoyer »), jamais par un robot, jamais un commerce appelé ou écrit le même jour :
-   - LinkedIn, 10 au plus : vraies personnes trouvées avec `allowed_domains: linkedin.com`, pros et associations d'ici, lien dans `compte`, une question sur leur métier, rien à vendre.
+   - LinkedIn, 10 au plus : vraies personnes trouvées avec `allowed_domains: linkedin.com`, pros et associations d'ici, lien dans `compte`, une question sur leur métier, rien à vendre. `compte` contient toujours l'adresse exacte du profil (LinkedIn) ou `@compte` (Instagram) : le bouton « Copier et ouvrir » s'en sert.
    - Instagram, 5 au plus : Pack Canva Coiffure (salons seulement) ou kit page Google (fiche regardée avant). Ni prix ni lien. **Aucune relance.**
 7. **Une maquette au plus**, si une piste a dit oui ou est notée 8 et plus. Skill `il4n-sites`, dans `.prive/`, note du Gardien 8 au moins, envoyée à Ilan par `SendUserFile`, jamais au commerce. Aucune piste chaude ou quota court : pas de maquette, et le dire.
 8. **Contrôle, page, trace, message** :

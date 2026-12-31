@@ -41,5 +41,11 @@ Chaque post dans la collection `posts` de la page « Le bureau il4n » {jour, he
 ## Avant de programmer, quatre oui
 On comprend sans le son en 1 seconde · un commerçant l'enverrait à un autre · « il4n » écrit et dit dans les 5 premières secondes (en test) · une seule demande à la fin. Un non = on refait l'accroche, pas la vidéo entière.
 
+## Commenter et écrire, sans robot (31/12/2026)
+LinkedIn et Instagram peuvent bloquer un compte qui commente ou écrit par un robot ou une extension : jamais, même gratuit. Règle LinkedIn : https://www.linkedin.com/help/linkedin/answer/a1341387
+- **Messages** : bureau, onglet Messages, « Copier et ouvrir ». Ilan colle et envoie.
+- **Commenter chez les autres** : Ilan envoie la capture ou le texte du post, on rend un commentaire de 1 ou 2 phrases, un détail du post, rien à vendre.
+- **Répondre sous nos posts** : Buffer, onglet Community (à essayer, annoncé dans l'offre gratuite).
+
 ## Score : 8,3 sur 10
 Jugé par le Gardien le 31/12/2026 sur : les textes de la vidéo du 31/12, notés avec elle, pas à part. Passages : 8,3.

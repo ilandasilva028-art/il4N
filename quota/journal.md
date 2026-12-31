@@ -22,3 +22,4 @@ Le bonus « x2 » finit le 4/01 : ensuite le compteur peut monter plus vite. Ré
 | 31/12 | Lien Instagram du site, post du 5 janvier | 1 % | |
 | 31/12 | Avis sur les skills et fichiers | 1 % | |
 | 31/12 | Tri des .md et des skills, sans agent | 4 % (estimé) | |
+| 31/12 | Messages : copier et ouvrir, outils gratuits | 2 % (estimé) | |
