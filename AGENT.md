@@ -51,7 +51,7 @@ Clients : commerces, artisans, associations. Pas de particuliers.
 
 ## À chaque tâche
 1. Noter la demande dans la page privée « Le bureau il4n » (`agents/chef-d-orchestre.md`).
-2. Lire seulement le nécessaire. Petite tâche : la faire. Grosse tâche : un agent, deux au plus en même temps.
+2. Tenir le quota de la semaine : règles et compteur dans `quota/journal.md`. Lire seulement le nécessaire. Petite tâche : la faire. Grosse tâche : un agent, deux au plus en même temps.
 3. Faire, regarder, passer au Gardien si un client ou le public doit le voir.
 4. **Mettre `memoire/` à jour**, puis enregistrer dans Git (`git pull --rebase` d'abord).
 
