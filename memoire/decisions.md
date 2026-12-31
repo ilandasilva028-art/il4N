@@ -12,6 +12,7 @@ La plus récente en haut. Une décision nouvelle remplace l'ancienne : barrer ou
 | 31/12/2026 | Dessins finis (lumière, matière, ombres) plutôt qu'à plat, comme le fauteuil refait | plus haut de gamme |
 | 31/12/2026 | Un BLOQUÉ ne part jamais, même si le lot est validé | aucun trou dans le contrôle |
 | 31/12/2026 | Une vidéo par jour, 3 familles d'accroches, ton doux. Remplace « deux par jour » | comparer proprement |
+| 31/12/2026 (soir) | **2 posts par jour** : vidéo, photo, image ou diapo, avec une accroche forte. Remplace « une vidéo par jour ». « Le premier » (TikTok) est un autre projet | demande d'Ilan |
 | 31/12/2026 | Quatre routines : fiche du jour avant 8 h, posts de demain chaque soir, relances le lundi, bilan le vendredi. Elles préparent, Ilan valide | un rythme fixe |
 | 31/12/2026 | Un outil testé à la fois ; pas de packs complets ; pas de publicité payante | budget et simplicité |
 | 31/12/2026 | Ancien contact chaud : une relance après 6 mois | ne pas perdre un devis |

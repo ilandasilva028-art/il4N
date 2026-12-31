@@ -1,4 +1,5 @@
-# Routine réseaux : une vidéo par jour (test de janvier, Ilan 31/12)
+# Routine réseaux : 2 posts par jour (Ilan, 31/12 au soir)
+> **2 posts différents par jour, vers 12h30 et 18h30 : vidéo, photo, image ou diapo, avec une accroche forte.** Deux formats différents dans la journée, une vidéo par jour au plus. Cette ligne gagne sur les points 1 et 2 plus bas.
 > **Règle du 31/12/2026, elle gagne sur tout ce qui suit : rien n'est publié ni programmé sans qu'Ilan valide le lot exact** (vidéo, texte, réseau, heure). La routine fabrique, contrôle, enregistre en brouillon et lui montre. Après son oui, tout le lot est programmé sans redemander.
 
 Demande d'Ilan, 25/12/2026, mot pour mot : « mon but à la fin, c'est que je n'ai plus besoin de rien faire et que ça cherche deux vidéos par jour avec des scripts de tendance qui marchent, que les concurrents ont fait, qui vendent, qui ont de l'interaction » · « Que sa gère les réseau de a a z ».
@@ -10,8 +11,8 @@ Confirmé le 30/12/2026 : « tous les jours, des vidéos avec un potentiel de vi
 **Règles absolues** : aucune dépense ni outil payant · nom « il4n Studio » · prix relus sur https://il4n.fr le jour même (aucune offre −20 % ou −10 % après le 31/12/2026) · aucun faux avis, client, chiffre ou urgence · travail d'un client seulement avec son accord · « Exemple · commerce imaginaire » à l'écran · aucune musique protégée ni personne réelle recréée · on reprend le **format** d'un concurrent, jamais son texte, ses images ni sa musique.
 **Vidéos en motion design Blender (Ilan, 30/12/2026)** : partir de `outils/video-blender/`. Regarder d'abord `reports/video-AAAA-MM-JJ.md` : si la vidéo du jour y est déjà notée « en rendu » ou « prête », la finir, ne pas en refaire une.
 
-1. **Avant** : `git pull --rebase` sur la branche marketing, puis `git fetch origin claude/il4n-studio-direction-yjilkc`. Relire PLAN-VIDEO-QUOTIDIEN §3 et AMELIORATION-CONTINUE §10, §14, §15, §17. `list_posts` : un post déjà programmé compte. **Un seul post par jour et par réseau.**
-2. **Une seule vidéo par jour** (A ou B, à tour de rôle)
+1. **Avant** : `git pull --rebase` sur la branche marketing, puis `git fetch origin claude/il4n-studio-direction-yjilkc`. Relire PLAN-VIDEO-QUOTIDIEN §3 et AMELIORATION-CONTINUE §10, §14, §15, §17. `list_posts` : un post déjà programmé compte. **2 posts par jour et par réseau au plus, 4 h d'écart ; LinkedIn, un seul.**
+2. **Les jours avec vidéo : une seule** (A ou B, à tour de rôle)
    - **A, 12h30, tendance** : le script du jour dans `docs/SCRIPTS-TENDANCE.md` (branche direction). Moins de 3 restants : faire la veille décrite à la fin de ce fichier et écrire 14 scripts.
    - **B, 18h30** : la ligne du jour de PLAN-VIDEO-QUOTIDIEN (après le 31/01/2027, écrire le mois suivant). Une vidéo finie jamais publiée passe d'abord.
    - Script ≥ 85/100 sans ❌. 9:16, 10 à 15 s, une scène, un geste, mise en scène différente des deux jours précédents, mouvement dès l'image 0, tout centré. Réutiliser `kit3d` et `serie-crayon`. 2 tours de planches regardées, puis **QA 14/14** (3 essais) ; sinon non publiée, et le dire.

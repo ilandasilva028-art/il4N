@@ -35,7 +35,7 @@ Un moule rempli s'entend. Le moule sert à **vérifier** à la fin, pas à écri
 5. Dire à Ilan **laquelle on jette et pourquoi**, pas « voici 10 accroches ».
 Un script qui marche encore en changeant le métier n'est pas fini.
 
-## 3 familles à tester (Ilan, 31/12), une vidéo par jour, les chiffres décident
+## 3 familles à tester (Ilan, 31/12), sur les 2 posts du jour, les chiffres décident
 **Ton doux** : l'accroche rend curieux, puis on montre ce qu'on sait faire, effet waouh. Ni agressif, ni douleur. Le moule 1 (le gâchis) a nos meilleurs chiffres mais il pique : seulement avec le oui d'Ilan.
 | Famille | Ce qu'elle fait | Son idée | À l'antenne |
 |---|---|---|---|
