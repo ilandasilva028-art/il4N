@@ -1,0 +1,3 @@
+// prise entière : [début, fin] de chaque phrase, en secondes
+export const V = [[0.02, 1.48], [1.96, 3.9], [4.22, 5.48], [5.94, 7.74], [8.04, 8.94], [9.42, 10.28]];
+export const MOTS = [["un", 0.02], ["client", 0.2], ["vous", 0.54], ["cherche", 0.86], ["sur", 1.04], ["google", 1.26], ["il", 1.96], ["tape", 2.04], ["votre", 2.32], ["nom", 2.62], ["prêt", 3.3], ["à", 3.5], ["acheter", 3.58], ["et", 4.22], ["c'est", 4.293], ["votre", 4.44], ["concurrent", 4.6], ["qu'il", 5.127], ["appelle", 5.38], ["pas", 5.98], ["de", 6.06], ["site", 6.218], ["pas", 6.64], ["de", 6.74], ["photos", 6.86], ["horaires", 7.06], ["faux", 7.5], ["on", 8.08], ["corrige", 8.14], ["ça", 8.46], ["ensemble", 8.66], ["écrivez-moi", 9.43], ["en", 9.86], ["privé", 9.98]];
