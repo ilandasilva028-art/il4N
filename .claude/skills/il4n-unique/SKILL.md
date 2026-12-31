@@ -23,6 +23,15 @@ Point commun : **un geste du métier, des dessins faits pour lui, des couleurs p
 ## Étape 1 : trois idées, jeter la première
 La première est celle que tout le monde aurait. Écrire 3 « c'est celui où… », garder celle qui utilise une ligne du carnet et qu'on ne peut pas coller à un autre commerce.
 
+## Un dessin fini, pas un pictogramme (choisi par Ilan le 31/12, avant 5,3, après 6,7)
+1. **Silhouette** : tout en noir, on reconnaît l'objet. Partir d'une photo du vrai (le fauteuil du salon : coutures fines, soufflet, repose-pied strié).
+2. **Une seule lumière**, en haut à gauche, la même dans toute la page.
+3. **Trois tons par forme** : clair, moyen, sombre. Une seule couleur par forme = pictogramme.
+4. **Reflet et contact** : un reflet net côté lumière, une ombre serrée sous l'objet, une ombre douce plus large.
+5. **La matière se reconnaît** : cuir = reflet doux et long ; chrome = bandes claires et sombres collées ; bois, pierre = grain léger.
+6. **Trois tailles de détail** : grandes formes, pièces, petites marques. Les petites groupées, le reste vide.
+Puis : toutes les sections voisines dans le même rendu, et texte lisible sur le décor (contraste 4,5 au moins). Méthode reprise de `taste-skill` (Leonxlnx, licence MIT), jamais installé.
+
 ## Liste noire
 **Image** : dégradé violet-bleu ou halo flou · fond noir + un accent fluo · crème + serif + terracotta par réflexe · cartes en verre · 3 cartes identiques à icône · tout centré, mêmes marges partout · emoji en guise de dessin · icônes de bibliothèque · coins arrondis et ombres identiques partout · image générée, mains ou textes déformés · Inter, Poppins, Roboto, Space Grotesk pour un titre.
 **Texte** : « Découvrez », « Bienvenue chez », « N'hésitez pas », « Votre partenaire », « Sublimez », « Au cœur de », « Plus qu'un… », « Alliant tradition et modernité », « Pourquoi nous choisir », « Une expérience unique », trio d'adjectifs, tirets longs, majuscule à chaque mot.

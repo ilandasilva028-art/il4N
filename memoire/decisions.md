@@ -3,6 +3,7 @@ La plus récente en haut. Une décision nouvelle remplace l'ancienne : barrer ou
 
 | Date | Décision d'Ilan | Pourquoi |
 |---|---|---|
+| 31/12/2026 | Dessins finis (lumière, matière, ombres) plutôt qu'à plat, comme le fauteuil refait | plus haut de gamme |
 | 31/12/2026 | Un BLOQUÉ ne part jamais, même si le lot est validé | aucun trou dans le contrôle |
 | 31/12/2026 | Une vidéo par jour, 3 familles d'accroches, ton doux. Remplace « deux par jour » | comparer proprement |
 | 31/12/2026 | Un outil testé à la fois ; pas de packs complets ; pas de publicité payante | budget et simplicité |
