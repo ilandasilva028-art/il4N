@@ -55,6 +55,8 @@ LinkedIn et Instagram peuvent bloquer un compte qui commente ou écrit par un ro
 - **Commenter chez les autres** : Ilan envoie la capture ou le texte du post, on rend un commentaire de 1 ou 2 phrases, un détail du post, rien à vendre.
 - **Répondre sous nos posts** : Buffer, onglet Community (à essayer, annoncé dans l'offre gratuite).
 
+- Une vidéo avec une voix de synthèse : le dire dans la légende (« Voix générée par IA »). Ne remercier que pour ce qui a été vraiment vendu (7 posts bloqués le 31/12).
+
 ## Score : 8,3 sur 10
 Jugé par le Gardien le 31/12/2026 sur : les textes de la vidéo du 31/12, notés avec elle, pas à part. Passages : 8,3.
 Texte changé le 31/12/2026 après cette note : à renoter sur un vrai travail.
