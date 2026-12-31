@@ -8,8 +8,8 @@
 
 - **Tests d'outils** : un à la fois, ordre et état dans `reports/veille.md` (31/12). `taste-skill` : 6 règles de dessin gardées dans `il4n-unique`, paquet non installé. Suivant : `claude-motion-design`.
 - **Organisation** : `AGENT.md`, 9 agents, 6 systèmes, 16 skills testés, 13 à 8 ou plus (31/12). Revue de tous les fichiers .md faite le 31/12 : les anciens sont dans `archives/`. **Ilan a 17 fiches** dans `obsidian/IL4N-Studio/Fiches/`.
-- **Appels** : chaque jour d'appel, une fiche complète par commerce sur « Ma journée » (recherche et source, script, réponses s'il bloque). Celles du 4 sont prêtes. À tester dès le 4 janvier.
-- **Site, à remettre en ligne** : le message « Demande reçue » du formulaire était invisible. Réparé et testé dans `site-luxe/`, pas encore en ligne : attend l'accord d'Ilan.
+- **Appels** : chaque jour d'appel, une fiche complète par commerce sur « Ma journée » (recherche et source, script, réponses s'il bloque). Du 4 au 8 janvier : 14 prêtes, 12 à compléter. À tester dès le 4 janvier.
+- **Site** : message « Demande reçue » du formulaire réparé et remis en ligne le 31/12, vérifié sur il4n.fr.
 
 ## Les prochains gestes
 1. Aujourd'hui : déclaration de CFE (`systemes/administratif/README.md`).
