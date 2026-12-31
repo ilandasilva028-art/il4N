@@ -13,6 +13,7 @@ Devis : DEV-2026-001 (Aloe Vera, 30 €, accepté).
 Prochains numéros : **FA-2026-005**, **DEV-2026-002**.
 
 ## 2. Totaux
+- **Liste confirmée complète par Ilan le 31/12/2026** : 5 ventes, 3 clients, 121 €.
 - **Encaissé au 04/12 : 91 €** (30 événement + 25 + 21 + 15).
 - **Avec FA-2026-004 : 121 €** au 09/12/2026.
 - Dates d'encaissement connues : 15 € (17/11) et 30 € (06/12). **Inconnues : 76 €** (FA-001, FA-002, flyer événement).
