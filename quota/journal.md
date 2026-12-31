@@ -27,3 +27,9 @@ Le bonus « x2 » finit le 4/01 : ensuite le compteur peut monter plus vite. Ré
 | 31/12 | Plan IA et Google comparé au site | 2 % (estimé) | |
 | 31/12 | Recherche acquisition triée, test du bon moment | 3 % (estimé) | |
 | 31/12 | Brief IA trié, semaine d'essai préparée | 3 % (estimé) | |
+
+## Ce qui coûte (mesuré le 31/12 sur la longue conversation)
+Chaque geste relit toute la conversation : 290 000 jetons en moyenne, 360 000 à la fin, sur 1 772 réponses.
+- Un sujet = une nouvelle session. La mémoire est dans le dépôt, pas dans la conversation.
+- Plugins et connecteurs inutiles coupés (ils sont rappelés au début de chaque session).
+- Grouper les commandes, couper les longues sorties, regarder une capture seulement si elle décide quelque chose.
