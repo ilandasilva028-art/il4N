@@ -33,7 +33,7 @@ def alertes(chemin):
     return out
 
 cible = pathlib.Path(sys.argv[1])
-fichiers = [cible] if cible.is_file() else [f for f in cible.rglob("*") if f.suffix in (".html", ".css", ".svg", ".txt")]
+fichiers = [cible] if cible.is_file() else [f for f in cible.rglob("*") if f.suffix in (".html", ".css", ".svg", ".txt", ".md")]
 if not fichiers: sys.exit("rien à contrôler")
 total = 0
 for f in sorted(fichiers):

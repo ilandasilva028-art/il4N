@@ -30,7 +30,7 @@ Choix de voix par Ilan : TikTok « Le premier » = narratrice « Femme intime »
 Calculer où tombe l'objet principal sur la première image, la dernière et la plus serrée : dans la zone libre, et assez grand. Le vérifier à l'œil sur une image réduite à la taille d'un téléphone.
 
 ## Contrôle avant envoi
-2 tours de planches **regardées** · transcription = texte exact · `docs/qa_video.py` 14/14 · prix relus sur le site. Raté = non publiée, et le dire.
+2 tours de planches **regardées** · transcription = texte exact · `outils/video-blender/qa_video.py` 14/14 · prix relus sur le site. Raté = non publiée, et le dire.
 Écartés : vidIQ, ElevenLabs payant, tout outil à crédits.
 
 ## Unique comme les sites

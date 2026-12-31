@@ -3,7 +3,7 @@
 Demande d'Ilan (25/12/2026) : « deux vidéos par jour avec des scripts de tendance qui marchent, que les concurrents ont fait, qui vendent, qui ont de l'interaction ».
 
 **Règle** : on reprend le FORMAT qui a marché, jamais le texte, l'image ni la musique d'un autre. Vues relevées en décembre 2026 dans `docs/AMELIORATION-CONTINUE.md` §1, §11, §15 à §17 de la branche marketing (un seul relevé : pistes, pas preuves).
-Une seule scène, un seul geste, 12 à 15 s, commerces imaginaires étiquetés. Prix relus sur le site le jour même. Mot à commenter ou question fermée à chaque fois.
+Une seule scène, un seul geste, 12 à 15 s, commerces imaginaires étiquetés. Prix relus sur le site le jour même. Une question fermée à chaque fois, jamais « Commentez MOT ».
 
 ## 27/12 · Croquis → réel
 Vu chez : @zalabadesign, 3,2 M de vues (99× sa médiane) · Score du script : 100/100
@@ -85,7 +85,7 @@ Une seule pizza, en très grand.
 Le téléphone, lisible de loin.
 Et la carte en un scan.
 Trois idées, zéro blabla.
-Commentez PIZZA, je vous montre l'exemple.
+Écrivez-moi en privé, je vous montre l'exemple.
 ```
 Question sous la vidéo : Commente PIZZA
 

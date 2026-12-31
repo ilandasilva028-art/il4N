@@ -38,7 +38,7 @@ Besoin non prouvé = 6 au plus, même si le reste est parfait. **Chaud** = 8 et 
 
 ## 4. La fiche (6 lignes, page privée)
 1. Qui, ville, distance · 2. Le signe : lien, date · 3. **L'offre** · 4. Le détail que lui seul reconnaît (un plat, une prestation, un mot de sa page, sa rue) · 5. La première phrase · 6. Canal, note, ce qui reste à vérifier.
-**Le numéro** : le chercher sur le web, il doit sortir au nom de ce commerce. Au nom d'un autre : « à vérifier », on n'appelle pas.
+**Le numéro** : le chercher sur le web, il doit sortir au nom de ce commerce. Au nom d'un autre : « à vérifier », on n'appelle pas. Où regarder : provenceguide.com, bottin.fr, la fiche Google, Fresha ou Planity pour la beauté.
 Le détail vient de sa page, daté. Jamais une info privée, jamais un compliment vague (« j'adore votre univers »).
 
 ## 5. Les textes : même offre partout
@@ -57,7 +57,7 @@ Le détail vient de sa page, daté. Jamais une info privée, jamais un complimen
 **Groupe Facebook** (publié à la main) : une chose utile ou un avant/après, 4 lignes, une question facile, ni lien ni prix. Un par jour au plus, règles du groupe lues. On parle de ce qu'on vend une fois sur trois.
 
 ## 6. Relance
-Une seule par personne, tous canaux confondus : par mail, à J+7. **Zéro relance Instagram** (Ilan, 31/12/2026). Plafond : 10 nouveaux et 10 relances par jour, comptés avant. Elle apporte du neuf : le visuel fait, ou une question plus simple. Jamais « je reviens vers vous ». Avant : liste stop et « Envoyés » (un autre outil d'Ilan écrit aussi). « Non » ou « stop » = plus jamais, sur aucun canal.
+Une seule par personne, tous canaux confondus : par mail, à J+7. **Zéro relance Instagram** (Ilan, 31/12/2026). Plafond : 10 nouveaux et 10 relances par jour, comptés avant. Elle apporte du neuf : le visuel fait, ou une question plus simple. Jamais « je reviens vers vous ». Avant : `reports/suivi-prospection.md`, la collection `stop` de « Ma journée » et « Envoyés » (un autre outil d'Ilan écrit aussi). « Non » ou « stop » = plus jamais, sur aucun canal.
 **Ancien contact chaud ou devis sans réponse** : une dernière fois après 6 mois, une seule, avec du neuf, si la personne n'a jamais dit non et n'est pas exclue. Compte dans les 10 relances.
 **Le patron et le commerce sur deux canaux** : c'est la même personne pour nous. Deux jours différents, chaque message compte dans le plafond, et un « non » de l'un vaut pour les deux.
 **Le guide gratuit « 5 erreurs Google »** : proposé dans les posts, ou envoyé après une réponse. Jamais de lien dans un premier message.

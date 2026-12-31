@@ -18,6 +18,8 @@
 | **Resto, carte illisible** | « J'ai voulu lire votre ardoise sur la photo. Sur mon téléphone, je n'y arrive pas. » | l'ardoise du midi |
 | **Boutique ou pizzeria, Facebook seul** | « J'ai trouvé votre Facebook. Je cherchais {la carte}, et je ne l'ai pas vue tout de suite. » | la carte de {Nom} |
 | **Lien mort** | « Je vous signale un truc : {lien} affiche une erreur. » Puis se taire. | le lien de {Nom} est cassé |
+| **Horaires qui se contredisent** | « Je voulais savoir jusqu'à quelle heure vous ouvrez le {jeudi}. Un annuaire dit {23 h}, un autre {21 h}. » | vos horaires du {jeudi} |
+| **Page faite sans lui** | « J'ai trouvé une page {Fresha} à votre nom. La photo n'est pas de vous. » | la page à votre nom |
 | **Événement bientôt** | « Votre {concert} du {date}, vous avez déjà l'affiche ? » | l'affiche du {date} |
 
 Puis toujours la même fin : « **Je peux vous préparer {l'offre}, à votre nom, pour voir. Ça vous dit ?** » À l'écrit : « Je vous le prépare ? ». Varier la fin d'un message à l'autre.
