@@ -9,6 +9,8 @@ Demandé par Ilan le 31/12/2026. Claude ne voit pas le compteur : les coûts son
 5. Réponses courtes, seulement les fichiers nécessaires.
 
 ## Compteur
+**Relevé du 31/12 vers 15 h 20 : 54 % utilisés** (7 points depuis 4 h 51, budget du jour atteint). Reste 46 %, moins 10 de réserve = **36 %** jusqu'au mercredi 6/01 à 12 h. Répartition : 3 % par jour du 1er au 3/01, 11 % les 4 et 5, le reste le 6 au matin.
+Relevé précédent :
 Relevé du 31/12 à 4 h 51 : **47 % utilisés**, renouvellement **mercredi 6/01 à 12 h**. Reste 53 %, moins 10 de réserve = 43 % pour 6 jours, soit **7 % par jour**.
 Le bonus « x2 » finit le 4/01 : ensuite le compteur peut monter plus vite. Répartition conseillée : 5 % par jour du 31/12 au 3/01, 10 % les 4 et 5/01, le reste le 6 au matin.
 
@@ -27,6 +29,7 @@ Le bonus « x2 » finit le 4/01 : ensuite le compteur peut monter plus vite. Ré
 | 31/12 | Plan IA et Google comparé au site | 2 % (estimé) | |
 | 31/12 | Recherche acquisition triée, test du bon moment | 3 % (estimé) | |
 | 31/12 | Brief IA trié, semaine d'essai préparée | 3 % (estimé) | |
+| 31/12 | Bureau refait (accueil, plus d'or), groupes espacés, 2 vidéos, tâches rattachées | 4 % (estimé) | |
 
 ## Ce qui coûte (mesuré le 31/12 sur la longue conversation)
 Chaque geste relit toute la conversation : 290 000 jetons en moyenne, 360 000 à la fin, sur 1 772 réponses.

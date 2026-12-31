@@ -55,7 +55,7 @@ Le détail vient de sa page, daté. Jamais une info privée, jamais un complimen
 
 **Appel** : script entier et réponses aux objections dans `il4n-vente` et son `OBJECTIONS.md`.
 
-**Groupe Facebook** (publié à la main ; collection `groupes` du bureau, texte seul, **5 par jour** (Ilan, 31/12), cinq textes et cinq groupes différents, le groupe conseillé écrit dans `angle`) : une chose utile ou un avant/après, 4 lignes, une question facile, ni lien ni prix. Espacées dans la journée, règles du groupe lues ; un groupe qui supprime ou refuse : on le retire. On parle de ce qu'on vend une fois sur trois.
+**Groupe Facebook** (publié à la main ; collection `groupes` du bureau, texte seul, **5 par jour** (Ilan, 31/12), cinq textes et cinq groupes différents, **espacés** (champ `heure` : 08:30, 12:15, 15:00, 17:30, 20:00), jamais le même groupe deux jours de suite, le groupe conseillé écrit dans `angle`) : une chose utile ou un avant/après, 4 lignes, une question facile, ni lien ni prix. Espacées dans la journée, règles du groupe lues ; un groupe qui supprime ou refuse : on le retire. On parle de ce qu'on vend une fois sur trois.
 
 ## 6. Relance
 Une seule par personne, tous canaux confondus : par mail, à J+7. **Zéro relance Instagram** (Ilan, 31/12/2026). Les nombres du jour : `AGENT.md`, comptés avant. Elle apporte du neuf : le visuel fait, ou une question plus simple. Jamais « je reviens vers vous ». Avant : `reports/suivi-prospection.md`, la collection `stop` de « Ma journée » et « Envoyés » (un autre outil d'Ilan écrit aussi). « Non » ou « stop » = plus jamais, sur aucun canal.

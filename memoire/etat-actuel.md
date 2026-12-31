@@ -11,8 +11,9 @@
 - **Appels** : chaque jour d'appel, une fiche complète par commerce sur « Le bureau il4n », onglet Appels (recherche et source, script, réponses s'il bloque). Du 4 au 8 janvier : 14 prêtes, 12 à compléter. À tester dès le 4 janvier.
 - **Site** : message « Demande reçue » du formulaire réparé et remis en ligne le 31/12, vérifié sur il4n.fr.
 
-- **Bureau** : une seule page pour tout piloter (appels, mails, messages, groupes Facebook, posts). Un mail part seulement quand Ilan appuie, après le Gardien du jour, sous le plafond de 10. Messages et groupes : collés à la main. Testé avec un faux Gmail le 31/12 ; **vrai envoi et iPhone pas encore testés**.
-- **Groupes Facebook** : 5 phrases par jour à partir du 4 janvier (demande du 31/12), 7 déjà prêtes. Groupes où Ilan a posté (capture du 31/12) : Monteux-ma-ville, Tu es d'Orange si…, Tu es de Carpentras si…, Tu es de Sarrians…, Tu es de Monteux…, Tu es de Sainte-Cécile…, Tu es Entrepreneur…, si tu aimes le Vaucluse…, Offres de mission…. Règles de pub : à vérifier.
+- **Bureau** : refait le 31/12. Accueil « Aujourd'hui » : la chose à faire maintenant, puis une ligne par canal (à valider, appels, mails, messages, groupes, vidéos et posts). Menu : Aujourd'hui, Demandes, L'équipe, Tout. Plus de doré. Un mail part seulement quand Ilan appuie, après le Gardien du jour, sous le plafond de 10. Messages et groupes : collés à la main. Testé avec un faux Gmail le 31/12 ; **vrai envoi et iPhone pas encore testés**.
+- **2 vidéos par jour (projet « Le premier »)** : fabriquées par une autre session (branche `claude/eloquent-cannon-imoft7`, `tiktok/CALENDRIER.md` et `DESCRIPTIONS.md`), postées à la main par Ilan à 12h30 et 18h30. Elles sont dans le bureau, « Vidéos et posts » : `posts/tt-*`, état « À poster à la main » quand la vidéo existe, sinon « À faire ».
+- **Groupes Facebook** : 5 phrases par jour à partir du 4 janvier (demande du 31/12), espacées de 8h30 à 20h, jamais le même groupe deux jours de suite ; 11 déjà prêtes. Groupes où Ilan a posté (capture du 31/12) : Monteux-ma-ville, Tu es d'Orange si…, Tu es de Carpentras si…, Tu es de Sarrians…, Tu es de Monteux…, Tu es de Sainte-Cécile…, Tu es Entrepreneur…, si tu aimes le Vaucluse…, Offres de mission…. Règles de pub : à vérifier.
 
 ## Les prochains gestes
 1. Aujourd'hui : déclaration de CFE (`systemes/administratif/README.md`).
