@@ -1,9 +1,10 @@
 ---
 name: il4n-veille
-description: Veille quotidienne des techniques (prospection, vente, accroches, vidéo, voix off). Utilisé par l'agent veille.
+description: Veille quotidienne des techniques et outils (prospection, scripts, vidéos, factures, réseaux, sites). Utilisé par l'agent veille.
 ---
 # Veille du jour
-Un thème par jour : lundi prospection · mardi vente · mercredi accroches · jeudi qualité vidéo · vendredi voix off · samedi concurrents locaux (formats, jamais copier) · dimanche bilan des essais.
+Un thème par jour : lundi prospection · mardi scripts d'appel et vente · mercredi vidéos, voix et accroches · jeudi factures, devis, comptabilité et administratif · vendredi réseaux et concurrents locaux (formats, jamais copier) · samedi sites et visuels · dimanche tri des essais, sans recherche.
+**Outil** : gratuit, MacBook Pro Intel 16 Go ou iPhone, licence, où vont les données, mieux que ce qu'on a. **Facture, impôt, Urssaf** : source officielle et date, sinon on ne garde pas. Un seul essai ouvert à la fois.
 1. Lire `reports/veille.md` (ne pas répéter).
 2. 3 à 4 recherches web. Préférer les sources officielles et les chiffres datés ; un chiffre de vendeur d'outil = le dire.
 3. Garder **une seule** technique : gratuite, applicable cette semaine par un agent.
