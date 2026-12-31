@@ -19,7 +19,7 @@ Charger aussi `il4n-maison`, `il4n-accroches`, `il4n-video`. Détail : `docs/ROU
 3 avant/après · 1 à 2 preuves vraies (avec accord) · 1 à 2 conseils ou humour · 1 offre claire.
 
 ## Buffer
-`list_posts` d'abord (éviter les doublons) → `upload_asset` (envoi direct du fichier) → `create_post` → `get_post` pour vérifier. **Aucune publication seule** : montrer à Ilan le lot exact (vidéo, texte, réseau, heure), attendre son oui, puis tout programmer. En attendant : brouillon. QA 14/14. Ne rien supprimer. Buffer ne répond pas aux commentaires : les signaler.
+`list_posts` d'abord (éviter les doublons) : chercher par dates (`dueAt`), un seul `status` à la fois, car plusieurs ensemble ont répondu « vide » à tort le 31/12 → `upload_asset` (envoi direct du fichier) → `create_post` → `get_post` pour vérifier. **Aucune publication seule** : montrer à Ilan le lot exact (vidéo, texte, réseau, heure), attendre son oui, puis tout programmer. En attendant : brouillon. QA 14/14. Ne rien supprimer. Buffer ne répond pas aux commentaires : les signaler.
 
 ## Trace
 Chaque post dans la collection `posts` de la page « Le bureau il4n » {jour, heure, reseau, titre, accroche, legende, etat : « Brouillon » / « Programmé » / « Publié » / « À poster à la main » / « Pas prêt », chiffres}. L'état vient de Buffer, jamais supposé.

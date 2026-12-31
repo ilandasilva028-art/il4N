@@ -18,3 +18,4 @@ Le bonus « x2 » finit le 4/01 : ensuite le compteur peut monter plus vite. Ré
 | 31/12 | Bureau, briefs d'appels | pas estimé, règle arrivée après | |
 | 31/12 | Groupes notés, calcul du quota | moins de 1 % | |
 | 31/12 | Essai menu et carte de fidélité | en pause, à reprendre plus tard | |
+| 31/12 | Phase de test (site, Buffer, bureau, mails), sans agent | 3 % annoncés | |

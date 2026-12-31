@@ -21,3 +21,4 @@
 4. Janvier : le site du head spa, promis par la cliente pour ce mois.
 
 Historique détaillé : `reports/direction.md`.
+- **Test du 31/12 (11 h)** : site 7 pages sur 2 tailles d'écran sans erreur ; bureau, tous les cas passent avec données et Gmail simulés ; 21 posts programmés retrouvés. Jamais testé en vrai : un mail envoyé depuis le bureau. Essai menu et carte de fidélité en pause.
