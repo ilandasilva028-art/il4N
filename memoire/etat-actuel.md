@@ -12,7 +12,7 @@
 - **Site** : message « Demande reçue » du formulaire réparé et remis en ligne le 31/12, vérifié sur il4n.fr.
 
 - **Bureau** : une seule page pour tout piloter (appels, mails, messages, groupes Facebook, posts). Un mail part seulement quand Ilan appuie, après le Gardien du jour, sous le plafond de 10. Messages et groupes : collés à la main. Testé avec un faux Gmail le 31/12 ; **vrai envoi et iPhone pas encore testés**.
-- **Groupes Facebook** : une phrase par jour, sans image, 7 prêtes du 4 au 10 janvier. Noms des groupes : à compléter par Ilan.
+- **Groupes Facebook** : une phrase par jour, sans image, 7 prêtes du 4 au 10 janvier. Groupes où Ilan a posté (capture du 31/12) : Monteux-ma-ville, Tu es d'Orange si…, Tu es de Carpentras si…, Tu es de Sarrians…, Tu es de Monteux…, Tu es de Sainte-Cécile…, Tu es Entrepreneur…, si tu aimes le Vaucluse…, Offres de mission…. Règles de pub : à vérifier.
 
 ## Les prochains gestes
 1. Aujourd'hui : déclaration de CFE (`systemes/administratif/README.md`).

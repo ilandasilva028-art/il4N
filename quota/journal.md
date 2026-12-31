@@ -9,9 +9,12 @@ Demandé par Ilan le 31/12/2026. Claude ne voit pas le compteur : les coûts son
 5. Réponses courtes, seulement les fichiers nécessaires.
 
 ## Compteur
-Déjà utilisé : à compléter · Renouvellement : à compléter · Budget par jour : à compléter
+Relevé du 31/12 à 4 h 51 : **47 % utilisés**, renouvellement **mercredi 6/01 à 12 h**. Reste 53 %, moins 10 de réserve = 43 % pour 6 jours, soit **7 % par jour**.
+Le bonus « x2 » finit le 4/01 : ensuite le compteur peut monter plus vite. Répartition conseillée : 5 % par jour du 31/12 au 3/01, 10 % les 4 et 5/01, le reste le 6 au matin.
 
 ## Journal
 | Date | Tâche | Estimé | Réel (si Ilan le donne) |
 |---|---|---|---|
 | 31/12 | Bureau, briefs d'appels | pas estimé, règle arrivée après | |
+| 31/12 | Groupes notés, calcul du quota | moins de 1 % | |
+| 31/12 | Essai menu et carte de fidélité | en pause, à reprendre plus tard | |
