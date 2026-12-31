@@ -18,10 +18,10 @@ Ilan au comptoir : poli, court, vrai. Lui d'abord (son plat, sa rue), Ilan ensui
 **Objections réelles**
 | Il dit | On répond |
 |---|---|
-| « J'ai déjà un site » (la plus fréquente) | « Très bien, gardez-le. Il vous manque quelque chose en ce moment ? » |
+| « J'ai déjà un site » (la plus fréquente) | « Ah, je l'ai raté, excusez-moi. C'est quoi, l'adresse ? » Puis merci, au revoir. |
 | « Stop » ou « non » | « Merci, bonne journée. » Exclusion verrouillée. |
 
-Autres réponses prêtes, pas encore entendues chez nous : skill `il4n-vente`.
+Les 25 réponses, à tester : `.claude/skills/il4n-vente/OBJECTIONS.md`. Les premières phrases : `.claude/skills/il4n-prospection/ACCROCHES.md`.
 
 **Le modèle à suivre** (commerce imaginaire, taux de réponse pas encore mesuré)
 > Bonjour, votre ardoise change tous les jours, mais sur la photo Facebook on n'arrive pas à lire les plats. Je suis graphiste à Sarrians. Je peux vous préparer un exemple de menu à votre nom. C'est gratuit, vous regardez et vous décidez. Je vous l'envoie ?

@@ -7,12 +7,15 @@ Lire `il4n-maison`, `il4n-preuves` et `il4n-parler` avant. **Une seule étape à
 
 ## L'appel : 3 phrases puis se taire
 Avant, 1 minute : Google Maps (numéro, horaires, a-t-il un site ?) et la fiche du prospect. Hors coup de feu : resto 15 h à 17 h, coiffure et beauté mardi à jeudi matin, artisan à midi ou après 17 h 30 (repères à confirmer avec nos résultats).
-1. « Bonjour, c'est bien {nom} ? Je m'appelle Ilan, je suis graphiste à Sarrians. »
-2. « Je vous appelle parce que {le constat vérifié, en une phrase}. »
-3. « Je peux vous montrer un exemple de {l'offre de sa fiche} à votre nom, ou passer 2 minutes ? »
-Il hésite : « On ne se connaît pas, je vous prends 30 secondes, vous me dites si ça vaut le coup ? » Jamais « Je vous dérange ? ».
-Un mot bloque : « Excusez-moi, je reprends. » Répondeur : ne rien laisser, une seule autre tentative à une autre heure.
-**Un appel réussi = un accord pour montrer**, pas une vente. Finir par : « Je vous l'envoie à quelle adresse ? » et « Je vous rappelle jeudi vers 15 h, ça va ? ».
+1. **Qui** : « Bonjour, c'est bien {nom} ? Je m'appelle Ilan, je suis graphiste à Sarrians. »
+2. **Pourquoi lui** : « Je vous appelle pour une chose. {Ce que j'ai cherché et pas trouvé.} » Phrases prêtes par situation : `il4n-prospection/ACCROCHES.md`. Jamais « Je crée des sites pour les commerces » : c'est une pub, il raccroche.
+3. **Le petit pas** : « Je peux vous préparer {l'offre de sa fiche}, à votre nom, pour voir. Ça vous dit ? » **Puis se taire**, même si c'est long. On dit « préparer » : l'exemple n'est pas encore fait.
+Il hésite : « On ne se connaît pas. Je vous prends 30 secondes, et vous me dites. » Jamais « Je vous dérange ? ».
+Un mot bloque : pause, « Excusez-moi, je reprends », plus lentement. Une phrase difficile se remplace, on ne la force pas.
+Répondeur : ne rien laisser, une seule autre tentative à une autre heure.
+
+**Il dit oui** : 1. « À quelle adresse je vous l'envoie ? » 2. **Une seule question** : « Qu'est-ce qu'on vous demande le plus au téléphone ? » (sa réponse devient le haut de la maquette) 3. « Vous l'avez dans deux jours. Je vous rappelle {jour réel}, ça va ? » 4. Raccrocher. Ne plus rien vendre.
+**Un appel réussi = un accord pour montrer**, pas une vente.
 
 ## Rappeler quelqu'un qui a déjà son aperçu
 Avant : ouvrir le lien sur un téléphone ; lien absent du suivi = le chercher dans tout le dépôt et dans les mails envoyés. Pas de lien qui s'ouvre : pas d'appel.
@@ -21,18 +24,15 @@ Se taire. **Pas vu** : l'adresse par SMS pendant l'appel, puis un moment pour en
 **Prix d'une offre finie** : demander sa décision à Ilan **avant** l'appel. Sans décision : « C'était jusqu'au {date}. Je regarde et je vous redis. »
 
 ## Ce qu'il dit, ce que tu réponds
+**Se taire 2 secondes · être d'accord · une seule question · un petit pas.** Une objection, une réponse ; à la deuxième, on lui ouvre la porte. **« Non » ou « stop » : « Merci, bonne journée. » Stop définitif.**
+Les cinq à savoir par cœur (les 25, et les détails : `OBJECTIONS.md`, à lire avant tout script) :
 | Il dit | Tu réponds |
 |---|---|
-| C'est combien ? | Le prix, tout de suite : « Un {offre}, c'est {prix du site}. Vous voyez l'exemple avant de décider. » |
-| C'est trop cher | « Je comprends. On peut commencer plus petit : {offre moins chère du site qui aide vraiment}. » Jamais de remise de toi-même. |
-| J'ai déjà un site / un graphiste | « Très bien, gardez-le. Il vous manque quelque chose en ce moment ? » Sinon : merci, au revoir. |
-| J'ai Facebook, ça suffit | « Gardez-le. Et quelqu'un qui vous cherche sur Google, il trouve quoi ? » (vérifié avant) |
-| Envoyez un mail | « Avec plaisir, à quelle adresse ? » Envoi le jour même. |
-| J'ai pas le temps | « Je vous envoie une image, 10 secondes à regarder. » |
-| Je vais réfléchir | « Bien sûr. Qu'est-ce qui vous fait hésiter : le prix, le moment, ou l'idée ? » Puis une date. |
-| Un proche s'en occupe | « Parfait. Si un jour ça bloque, gardez mon numéro. » |
-| Vous avez mon numéro comment ? | La vérité : « Il est sur votre fiche Google. Je le retire si vous préférez. » |
-| Non | « Merci, bonne journée. » Stop définitif. |
+| J'ai déjà un site | On ne l'avait pas vu : « Ah, je l'ai raté, excusez-moi. C'est quoi, l'adresse ? Merci, bonne journée. » |
+| C'est combien ? | Le prix du site, tout de suite, puis silence : « 290 €. Vous le voyez avant de payer. » |
+| Envoyez-moi un mail | « Avec plaisir, à quelle adresse ? » Le jour même, un mot court et le lien du site. |
+| J'ai pas le temps | « D'accord. C'est quand, votre moment calme ? » |
+| Je vais réfléchir | « Bien sûr. Qu'est-ce qui vous fait hésiter ? » Écouter, puis une date. |
 
 ## Quelqu'un nous écrit
 Réponse le jour même, 6 lignes : le prix du site ou « à partir de » · 3 questions au plus · une date. Des questions sans prix ont déjà été suivies d'un silence.
@@ -54,4 +54,4 @@ Fausse urgence, fausse rareté, chiffre de résultat, mot de passe demandé, cri
 Chaque issue notée le jour même sur « Ma journée » : intéressé, à rappeler (date), refus, pas de réponse, a déjà.
 
 ## Score : 8 sur 10
-Jugé par le Gardien le 31/12/2026 sur : rappel d'un intéressé après son aperçu. Passages : 7 puis 8.
+Jugé par le Gardien le 31/12/2026 sur : 5 appels joués (pizzaïolo, menuisier, coiffeuse, boulangère, garagiste). Passages : 7 puis 8. Pas encore testé sur de vrais commerçants.

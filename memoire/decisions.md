@@ -3,6 +3,7 @@ La plus récente en haut. Une décision nouvelle remplace l'ancienne : barrer ou
 
 | Date | Décision d'Ilan | Pourquoi |
 |---|---|---|
+| 31/12/2026 | Appels : on dit ce qu'on a cherché et pas trouvé, plus jamais « je crée des sites pour les commerces » ; la maquette se fait après un oui | l'ancienne phrase est un reproche puis une pub |
 | 31/12/2026 | Dessins finis (lumière, matière, ombres) plutôt qu'à plat, comme le fauteuil refait | plus haut de gamme |
 | 31/12/2026 | Un BLOQUÉ ne part jamais, même si le lot est validé | aucun trou dans le contrôle |
 | 31/12/2026 | Une vidéo par jour, 3 familles d'accroches, ton doux. Remplace « deux par jour » | comparer proprement |

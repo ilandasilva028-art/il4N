@@ -1,4 +1,6 @@
 # IL4N STUDIO — TOUT-EN-UN (08/12/2026)
+> **Ancienne version (décembre 2026), ne plus utiliser** : prix, adresse du site et phrases dépassés. Script à jour : `.claude/skills/il4n-vente/SKILL.md`, réponses : `OBJECTIONS.md` à côté.
+
 *Un seul fichier : appels du jour, entraînement, rendez-vous, règles, planning.*
 
 ## Sommaire

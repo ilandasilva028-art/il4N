@@ -8,7 +8,8 @@ import re, sys
 TICS = ["j'espère que vous allez bien", "je me permets", "je suis tombé sur", "j'adore votre", "n'hésitez pas",
         "au plaisir d'échanger", "découvrez", "visibilité", "présence en ligne", "image de marque", "sur mesure",
         "booster", "optimiser", "solution", "accompagner", "valoriser", "sublimer", "au cœur de", "imaginez",
-        "je reviens vers vous", "je vous dérange", "comment allez-vous", "en quelques clics", "clé en main"]
+        "je reviens vers vous", "je vous dérange", "comment allez-vous", "en quelques clics", "clé en main",
+        "votre seule page", "vous n'avez pas de site", "je crée des sites", "je fais des sites"]
 MOTS = {"mail": (50, 90), "dm": (25, 50), "linkedin": (15, 55), "appel": (20, 70)}
 
 def corps(t):

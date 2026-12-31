@@ -1,4 +1,6 @@
 # Script d'appel (≈ 45 secondes)
+> **Ancienne version (décembre 2026), ne plus utiliser** : prix, adresse du site et phrases dépassés. Script à jour : `.claude/skills/il4n-vente/SKILL.md`, réponses : `OBJECTIONS.md` à côté.
+
 Sourire, voix posée, phrases courtes. Lis le script les 2 premières fois, puis parle naturellement.
 
 ## 1. Ouverture (5 s)

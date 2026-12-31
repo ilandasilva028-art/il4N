@@ -1,4 +1,6 @@
 # Entraînement aux appels — liste de 100 commerces (sites internet)
+> **Ancienne version (décembre 2026), ne plus utiliser** : prix, adresse du site et phrases dépassés. Script à jour : `.claude/skills/il4n-vente/SKILL.md`, réponses : `OBJECTIONS.md` à côté.
+
 Objectif : appeler sans pression, à ton rythme. **Tu peux arrêter quand tu veux.** Un appel raté ne coûte rien : on passe au suivant.
 Cette liste vend un **site internet** (pas des flyers). **Aucun prix à l'appel** : « devis gratuit, sans engagement ».
 

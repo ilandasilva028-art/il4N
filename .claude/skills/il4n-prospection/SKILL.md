@@ -34,10 +34,11 @@ Une preuve = lien + date + ce qu'on voit, en une phrase.
 
 ## 3. Noter sur 10 (à partir de 7 on garde)
 Besoin prouvé et contre-test passé 4 · signe de moins de 90 jours 2 · contact public et décideur joignable 2 · métier qui vit du passage ou de Google 1 · ni chaîne ni agence 1.
-Besoin non prouvé = 6 au plus, même si le reste est parfait. **Chaud** = 8 et plus : on appelle d'abord ceux-là, eux seuls ont droit à une maquette.
+Besoin non prouvé = 6 au plus, même si le reste est parfait. **Chaud** = 8 et plus : on appelle d'abord ceux-là. **La maquette se fait après un oui**, quelle que soit la note ; avant un oui, seulement pour un 8 et plus.
 
 ## 4. La fiche (6 lignes, page privée)
 1. Qui, ville, distance · 2. Le signe : lien, date · 3. **L'offre** · 4. Le détail que lui seul reconnaît (un plat, une prestation, un mot de sa page, sa rue) · 5. La première phrase · 6. Canal, note, ce qui reste à vérifier.
+**Le numéro** : le chercher sur le web, il doit sortir au nom de ce commerce. Au nom d'un autre : « à vérifier », on n'appelle pas.
 Le détail vient de sa page, daté. Jamais une info privée, jamais un compliment vague (« j'adore votre univers »).
 
 ## 5. Les textes : même offre partout
@@ -49,7 +50,9 @@ Le détail vient de sa page, daté. Jamais une info privée, jamais un complimen
 
 **Message LinkedIn** (à la main aussi) : 10 par jour au plus. But : faire connaissance avec des gens intéressants d'ici (imprimeurs, photographes, artisans, présidents d'association). Une vraie question sur leur métier, **rien à vendre**. Noter qui a répondu : c'est lui qu'on recontacte, pas les autres.
 
-**Appel**, phrase 3 : « Je peux vous montrer un exemple de {offre} à votre nom, ou passer 2 minutes ? » Script entier : `il4n-vente`.
+**La première phrase** (appel, mail, message) : `ACCROCHES.md`, une par situation. Ce que j'ai cherché + ce que son client ne trouve pas + je peux vous le montrer. Jamais « votre seule page est Facebook, je crée des sites ».
+
+**Appel** : script entier et réponses aux objections dans `il4n-vente` et son `OBJECTIONS.md`.
 
 **Groupe Facebook** (publié à la main) : une chose utile ou un avant/après, 4 lignes, une question facile, ni lien ni prix. Un par jour au plus, règles du groupe lues. On parle de ce qu'on vend une fois sur trois.
 
@@ -81,4 +84,4 @@ Par canal : contactés, réponses, « oui, montrez-moi », ventes. Changer une s
 Mail à un pro : dire qui écrit, d'où vient l'adresse, comment arrêter (CNIL : https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique). Appel : numéro professionnel publié, jamais un numéro personnel ni un numéro caché dans le code d'une page.
 
 ## Score : 7,9 sur 10
-Jugé par le Gardien le 30/12/2026 sur : les messages préparés pour janvier. Passages : 6,5 puis 7,2 puis 7,9. **Pas encore à 8** : à repasser sur le prochain lot réel.
+Jugé par le Gardien le 30/12/2026 sur : les messages préparés pour janvier. Passages : 6,5 puis 7,2 puis 7,9. Premières phrases d'appel, le 31/12 : 7 puis 7,5, corrigées ensuite, pas renotées. **Pas encore à 8** : à repasser sur le prochain lot réel.
