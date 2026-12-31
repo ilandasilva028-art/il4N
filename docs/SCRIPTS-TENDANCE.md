@@ -2,7 +2,7 @@
 > Une seule vidéo par jour depuis le 31/12/2026, ton doux. Ces scripts servent de réserve, à passer par `il4n-accroches`.
 Demande d'Ilan (25/12/2026) : « deux vidéos par jour avec des scripts de tendance qui marchent, que les concurrents ont fait, qui vendent, qui ont de l'interaction ».
 
-**Règle** : on reprend le FORMAT qui a marché, jamais le texte, l'image ni la musique d'un autre. Vues relevées en décembre 2026 dans skill `il4n-video` §1, §11, §15 à §17 de la branche marketing (un seul relevé : pistes, pas preuves).
+**Règle** : on reprend le FORMAT qui a marché, jamais le texte, l'image ni la musique d'un autre. Vues relevées en décembre 2026 dans `docs/AMELIORATION-CONTINUE.md` §1, §11, §15 à §17 de la branche marketing (un seul relevé : pistes, pas preuves).
 Une seule scène, un seul geste, 12 à 15 s, commerces imaginaires étiquetés. Prix relus sur le site le jour même. Une question fermée à chaque fois, jamais « Commentez MOT ».
 
 ## 27/12 · Croquis → réel
