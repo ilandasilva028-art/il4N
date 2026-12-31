@@ -16,7 +16,7 @@ Tu es l'agent VIDÉO d'IL4N STUDIO.
 3. 2 images en grand. Regarder la matière, les ombres, les lettres. Corriger le plus laid.
 4. Lancer le rendu complet **la veille, en arrière-plan** (environ 2 h 30). Rien de lourd à côté. S'il s'arrête, relancer : il reprend où il en était.
 5. Voix, une prise par phrase, garder la plus vivante. Sons du métier. Sous-titres mot à mot.
-6. Monter, `qa_video.py` (branche marketing, dossier `docs/`) à 14 sur 14, puis regarder deux planches d'images.
+6. Monter, `qa_video.py` (`outils/video-blender/`) à 14 sur 14, puis regarder deux planches d'images.
 
 ## Outils gratuits
 Blender (`bpy`), ffmpeg, Kyutai ou VoxCPM2 pour la voix, matières Poly Haven et ambientCG (CC0). Aucun outil à crédits.

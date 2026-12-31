@@ -23,10 +23,10 @@ description: Fabriquer des vidéos verticales de qualité avec une belle voix of
 4. Prise entière d'abord (intonation), puis réparer les phrases ratées ; 4 prises, garder la juste et la plus vivante ; débit ≥ 2,5 mots/s ; accélération 1,15 au plus, jamais ralentie.
 5. Aucun bruitage de transition posé sur un mot clé.
 6. Voix générée = le signaler à la publication (étiquette IA).
-Choix de voix par Ilan : TikTok « Le premier » = narratrice « Femme intime » (clones jugés « bof »). il4n Studio : clone provisoire, **à trancher par Ilan**.
+Choix de voix par Ilan : TikTok « Le premier » = narratrice « Femme intime » (clones jugés « bof »). il4n Studio : voix de synthèse CML-TTS 928_486 (CC-BY, à créditer), utilisée depuis le 26/12, provisoire, **à trancher par Ilan**.
 
 ## Le cadre
-**Un seul texte à l'écran, en haut** (sous les 8 % du bord), sujet compris sans le son. **Une voix validée par Ilan est verrouillée** : on n'en change plus sans lui.
+**Un seul texte à l'écran, en haut** (sous les 8 % du bord ; seule l'étiquette « exemple, commerce imaginaire » s'ajoute, en petit, sans rien cacher), sujet compris sans le son. **Une voix validée par Ilan est verrouillée** : on n'en change plus sans lui.
 Calculer où tombe l'objet principal sur la première image, la dernière et la plus serrée : dans la zone libre, et assez grand. Le vérifier à l'œil sur une image réduite à la taille d'un téléphone.
 
 ## Contrôle avant envoi

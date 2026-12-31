@@ -7,7 +7,8 @@ import os
 import sys, json, re, subprocess, unicodedata
 
 def run(cmd):
-    return subprocess.run(cmd, capture_output=True, text=True).stdout + subprocess.run(cmd, capture_output=True, text=True).stderr
+    x = subprocess.run(cmd, capture_output=True, text=True)
+    return x.stdout + x.stderr
 
 def norm(s):
     s = unicodedata.normalize("NFD", s.lower())
@@ -36,6 +37,9 @@ NUM = {"10": "dix", "15": "quinze", "16": "seize", "20": "vingt", "21": "vingt e
        "45": "quarante cinq", "49": "quarante neuf", "59": "cinquante neuf", "90": "quatre vingt dix", "97": "quatre vingt dix sept",
        "100": "cent", "129": "cent vingt neuf", "261": "deux cent soixante et un", "290": "deux cent quatre vingt dix",
        "2026": "deux mille vingt six", "2027": "deux mille vingt sept", "5": "cinq", "3": "trois", "4": "quatre", "24": "vingt quatre", "48": "quarante huit", "14": "quatorze", "31": "trente et un", "72": "soixante douze"}
+
+for _i, _m in enumerate("six sept huit neuf dix onze douze treize quatorze quinze seize dix_sept dix_huit dix_neuf vingt vingt_et_un vingt_deux vingt_trois vingt_quatre vingt_cinq vingt_six vingt_sept vingt_huit vingt_neuf trente trente_et_un".split(), 6):
+    NUM.setdefault(str(_i), _m.replace("_", " "))
 
 def spell(s):
     # Whisper lit « deux cent soixante et un » comme « 260 et 1 » ou « de 160 et 1 » (même son)
