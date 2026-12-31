@@ -33,7 +33,7 @@ Nos chiffres passent avant tout conseil trouvé sur internet. Relevé du 30/12/2
 5 522 personnes, 112 partages, **1 seul commentaire** sur Facebook : on nous regarde, on ne nous parle pas.
 - **Partagés 10 ou 11 fois** : les morceaux qui s'assemblent · « votre flyer finit à la poubelle ? » · « votre nom, dessiné en 2 secondes ? » · le même menu, avant et après. Point commun : **un objet ordinaire se transforme sous nos yeux.**
 - **Vus mais pas partagés** : les avis Google, « Google dit fermé », les prix. Utiles, pas virals.
-- **Leçon** : vidéo toujours ; une transformation au moins un jour sur deux ; une image fixe ne part plus seule sur Facebook. Question à laquelle on répond d'un mot, sinon personne n'écrit.
+- **Leçon** : la vidéo d'abord, sinon une diapo ; une transformation au moins un jour sur deux ; une image fixe ne part plus seule sur Facebook. Question à laquelle on répond d'un mot, sinon personne n'écrit.
 
 ## Les sites et visuels
 - Ce qu'Ilan a aimé : l'idée tirée du métier (tondeuse, maison en coupe, volets, gâteau qui vole dans sa boîte), la vraie photo détourée, l'envoi d'une photo de modèle.

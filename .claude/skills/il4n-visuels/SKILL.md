@@ -8,6 +8,7 @@ description: Créer un flyer, un dépliant, un menu, une carte de visite, une af
 1. Trois lignes avant de dessiner : « c'est celui où… », 2 à 3 encres de l'enseigne, l'objet du métier dessiné en grand.
 2. Ordre : titre (7 mots, 36 pt au moins en A5) → grand dessin → une offre → une action (téléphone 18 pt ou QR).
 3. Vraie photo du produit détourée, au moins 8 petits détails autour, le bas vaut le haut.
+   **Petit format (carte 85 × 55)** : un seul dessin, pas de détails autour, texte à 4 mm du bord, rien sous 7 pt, même les « e » en exposant. L'action se lit au recto.
 4. Style imprimé : multiply sur fond clair seulement, trame SVG, décalage 0,5 à 1 mm sur les gros titres.
 5. PDF Playwright : tout dans un conteneur `overflow:hidden`, mesurer (`pdfinfo` : A5 = 154×216 mm avec fond perdu), texte à 5 mm du bord, `pdftoppm` et REGARDER à 25 %.
 6. Menu : prix juste après la description, pas de colonne ; allergènes demandés au client.

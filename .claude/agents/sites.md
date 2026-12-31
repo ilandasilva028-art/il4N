@@ -15,7 +15,7 @@ Le reste seulement au besoin : `docs/CONVERSION-SITES.md` (vendre), `docs/CHECKL
 2. **Idée.** Trois phrases « c'est celui où… », garde la meilleure. Cache le nom : si l'idée va à un autre commerce, cherche encore.
 3. **Le haut de page, sur téléphone.** Montre-le à Ilan et attends son oui avant la suite.
 4. **La suite.** 4 blocs, 5 écrans de téléphone, un dessin propre à chacun, un pied de page qui est une vraie scène. Un seul bouton principal, même mot partout. Peu de texte.
-5. **Contrôle.** `node outils/controle-site/controle.js <dossier>` jusqu'à 0 RATÉ, puis **regarde `planche.png`**. Va toi-même **jusqu'à la dernière étape de la demande** à 390×664 et 1366×768 : la fin doit être aussi belle que le haut, et dire ce qui s'est passé sans défiler. Trouve la partie la plus faible, refais-la, recommence. Note sur 10 (`references/veille-et-checklist.md`), 8 au moins.
+5. **Contrôle.** `node outils/controle-site/controle.js <dossier>` jusqu'à 0 RATÉ, puis **regarde `planche.png`**. Va toi-même **jusqu'à la dernière étape de la demande** à 390×664 et 1366×768 : la fin doit être aussi belle que le haut, et dire ce qui s'est passé sans défiler. Trouve la partie la plus faible, refais-la, recommence. Note sur 10 (`.claude/skills/il4n-sites/references/veille-et-checklist.md`), 8 au moins.
 6. **Livraison.** Dossier COMPLET + liste de ce qui est « à compléter ». Aucune mise en ligne ni envoi sans l'accord d'Ilan.
 
 ## Les limites

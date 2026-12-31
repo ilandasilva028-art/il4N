@@ -36,7 +36,7 @@ Un nouveau tic vu deux fois = une ligne ici. Un tic disparu de trois travaux de 
 Point commun : **un geste du métier, des dessins faits pour lui, des couleurs prises chez lui, des détails à découvrir jusqu'en bas.** On reprend la méthode, jamais le dessin d'un client pour un autre.
 
 ## Étape 0 : le carnet de matière (avant toute création)
-10 lignes, sourcées : 3 objets du métier vus chez lui · 2 couleurs relevées sur enseigne ou logo · ses mots à lui (avis, posts, ce qu'il dit) · un détail local (rue, place, fontaine, horaire drôle) · sa vraie photo. **Moins de 6 lignes remplies = on ne crée pas, on demande ou on cherche.**
+10 lignes, sourcées : 3 objets du métier vus chez lui · 2 couleurs relevées sur enseigne ou logo · ses mots à lui (avis, posts, ce qu'il dit) · un détail local (rue, place, fontaine, horaire drôle) · sa vraie photo. **Moins de 6 lignes remplies = on ne crée pas, on demande ou on cherche.** Seule exception : un essai demandé par la direction, étiqueté « exemple, commerce imaginaire ».
 
 ## Étape 1 : trois idées, jeter la première
 La première est celle que tout le monde aurait. Écrire 3 « c'est celui où… », garder celle qui utilise une ligne du carnet et qu'on ne peut pas coller à un autre commerce.

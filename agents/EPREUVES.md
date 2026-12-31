@@ -6,12 +6,16 @@
 - Chaque bouton fait quelque chose, même sans numéro.
 - Aucun dessin coupé, aucun raccord visible, rien de caché sous la barre du bas.
 - Idée propre au métier, pas transposable ailleurs.
+- À 390×844 : aucun grand vide entre le titre et l'action (essai caviste, 31/12). La demande : 3 réponses au plus sur le premier écran. Une erreur corrigée s'efface dès la frappe.
 
 ## Visuels
 - Le bas vaut le haut ; action lisible en petit ; vraies photos du produit.
 - PDF mesuré : fond perdu 3 mm.
+- Carte de fidélité : chaque case se tamponne pour de vrai ; à 200 px, une carte vide ne ressemble pas à une carte entamée ; aucune date qui périme.
+- Un pli ou un trait de décor ne coupe jamais un mot.
 
 ## Marketing
+- Texte : une question ET « écrivez en privé » = deux demandes, à refaire. Aucune intention prêtée à Ilan sans qu'il l'ait dite.
 - Comprise sans le son ; accroche de 8 mots au plus ; aucun chiffre ni avis inventé ; prix relu sur le site.
 
 ## Prospection

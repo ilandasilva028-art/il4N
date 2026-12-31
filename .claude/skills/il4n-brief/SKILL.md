@@ -11,11 +11,12 @@ Charger aussi `il4n-parler` (le ton). But : une réponse le jour même, et rien 
 3. Trier : confirmé, supposé, manquant. Une supposition se demande, elle ne s'écrit pas comme un fait.
 4. Demande floue ou contradictoire : le dire avant de dessiner.
 5. Préparer UN message (ci-dessous). S'il a demandé le prix, il vient en premier, relu le jour même sur https://il4n.fr.
-6. Préparer 3 idées « c'est celui où… », en recommander une à Ilan.
+6. Six lignes vraies au carnet : préparer 3 idées « c'est celui où… », en recommander une à Ilan. Elle part d'un fait à lui, pas de son métier en général. Moins de six : les idées attendent ses réponses.
+   Il a déjà vu un aperçu : on part de ce qui lui a plu, pas de zéro.
 7. Ilan valide le message et l'idée. Ensuite : imprimé ou identité → `il4n-visuels`, site → `il4n-sites`.
 
 ## Les questions qui comptent
-Trois au plus par message. Commencer par ce qui bloque, ne jamais demander ce qu'on peut lire sur sa page.
+Trois au plus par message. Commencer par ce qui bloque, ne jamais demander ce qu'on peut lire sur sa page. Si la réponse change le prix, le dire dans la même phrase (« compter les places, c'est à part, je vous le chiffre »).
 | Il demande | À demander en premier |
 |---|---|
 | Flyer, affiche | Pour quelle date ? Où sera-t-il donné ou posé ? Que doit faire la personne qui le lit ? |
@@ -51,5 +52,5 @@ Le réflexe : reformuler sa demande et poser dix questions de formulaire. À la 
 ## Avant de dire « prêt »
 `python3 outils/messages/controle.py reponse <fichier>` : 0 alerte. Puis : ai-je répondu à sa question en premier ? Chaque question sert-elle au dessin ? La date est-elle tenable ? Le Gardien, puis Ilan.
 
-## Score : pas encore noté
-Réécrit le 31/12/2026. À noter par le Gardien sur la première vraie demande de janvier.
+## Score : 7 sur 10
+Jugé par le Gardien le 31/12/2026 sur : un caviste imaginaire, un seul cas. Passages : 7. **Pas encore à 8** : corrigé ensuite, à renoter sur la première vraie demande de janvier.

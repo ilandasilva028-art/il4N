@@ -41,7 +41,8 @@ Objet : 3 à 6 mots, son nom ou son sujet, sans promesse. Corps : **50 à 90 mot
 
 ## LinkedIn : faire connaissance, rien à vendre
 200 signes au plus. Une vraie question sur **son** métier, dont la réponse intéresse Ilan. Pas d'offre, pas de site, pas de « j'aide les… ». Une fois sur trois, pas de question du tout : une raison simple de se connaître. Dix questions malignes d'affilée, ça se voit. S'il répond : répondre à ce qu'il dit, encore sans vendre. On parle travail quand **lui** demande.
-> Bonjour, question de graphiste à imprimeur : quelle erreur voyez-vous le plus dans les fichiers qu'on vous envoie ? Autant l'apprendre de vous. Ilan, à Sarrians
+Bloqué par le Juge le 31/12, car il va à n'importe quel imprimeur : « quelle erreur voyez-vous le plus dans les fichiers qu'on vous envoie ? ». Il manque un détail vu chez lui :
+> Bonjour, j'ai vu que vous faites de la dorure à chaud. Pour la partie dorée, il vous faut un fichier à part ? Ilan, graphiste à Sarrians
 
 ## Réponse à quelqu'un qui nous écrit
 Le prix est permis, et même attendu. Contrôle : `controle.py reponse <fichier>` (prix et lien permis). 90 mots au plus, on répond d'abord à sa question.

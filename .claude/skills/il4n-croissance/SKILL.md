@@ -11,7 +11,7 @@ Contacts → réponses → intéressés → rendez-vous → devis → ventes →
 ## 2. Trouver LE blocage (un seul)
 | Ce qu'on voit | Le blocage | Le geste de la semaine |
 |---|---|---|
-| Peu de contacts | volume | tenir le nombre d'appels du pari en cours (`agents/memoire/ceo.md`), du mardi au vendredi |
+| Peu de contacts | volume | tenir le nombre d'appels du pari en cours (`agents/memoire/ceo.md`), du lundi au vendredi (Ilan, 31/12 : on commence le lundi 4) |
 | Contacts, peu de réponses | mauvaise cible ou première phrase | changer UN des deux, garder l'autre |
 | Intéressés, pas de rendez-vous | on répond trop tard | proposer deux créneaux dans l'heure |
 | Rendez-vous, pas de vente | offre ou preuve | maquette à son nom, prix dit clairement, relance datée |
@@ -34,7 +34,7 @@ Contacts → réponses → intéressés → rendez-vous → devis → ventes →
 
 ## 6. Un pari à la fois
 Le pari chiffre les heures d'Ilan et décide pour chaque résultat possible (zéro, entre les deux, réussi). Dire si l'offre visée a déjà été vendue ou non.
-Écrire dans `agents/memoire/ceo.md` : l'idée, pourquoi, le chiffre attendu, la date de fin, le résultat. À la date : garder, corriger ou jeter. Pas de nouveau pari avant.
+Écrire dans `agents/memoire/ceo.md` : l'idée, pourquoi, le chiffre attendu, la date de fin, le résultat. À la date : garder, corriger ou jeter. Un pari sans le oui d'Ilan ne compte pas. Pas de nouveau pari avant.
 
 ## 7. Décider comme un patron qui paie de sa poche
 - Écrire d'abord **ce qu'on ne fera pas** cette semaine. Un plan sans rien d'arrêté est une liste d'IA.

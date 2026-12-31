@@ -13,7 +13,7 @@ Skills `il4n-brief` (toute nouvelle demande), `il4n-maison`, `il4n-vente`, `il4n
 ## Faire
 1. Écrire en une ligne où en est la personne : a répondu / veut voir / veut un prix / hésite / a dit oui.
 2. Préparer **une seule** étape suivante, avec une date.
-3. Relire le prix sur https://il4n.fr. S'il n'y est pas : « à chiffrer par Ilan ».
+3. Prix : `memoire/offres-tarifs.md`. S'il n'y est pas : « à chiffrer par Ilan ». Tu n'as ni web ni terminal : écris « à relire sur il4n.fr et à passer dans `controle.py` », le chef d'orchestre le fait avant le Juge.
 4. Vérifier que l'offre est la même que dans le premier message.
 
 ## Rendre

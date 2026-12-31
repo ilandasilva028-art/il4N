@@ -58,3 +58,9 @@ Rien installé dans le dépôt. Licences vues : MIT, sauf mention. Reddit refuse
 - **Contre** : comparer 50 contacts avec signe à d'anciens mails ne prouve rien, le texte, la zone et le canal ont changé aussi. On compare deux groupes de la même semaine.
 - **Pas vérifié** : les chiffres Afnic, Solocal, BrightLocal et Prospectio.
 - État : à tester du 4 au 17 janvier.
+
+## 31/12/2026 · Confirmer qu'une personne dirige l'entreprise avant de lui écrire
+- **Officiel, essayé une fois** : l'annuaire des entreprises (https://annuaire-entreprises.data.gouv.fr, données par https://www.data.gouv.fr/dataservices/api-recherche-dentreprises) donne le dirigeant, l'état et la commune. Gratuit, sans compte. Au premier essai, le dirigeant n'était pas notre destinataire : le Juge avait raison de bloquer.
+- **Contre** : dirigeants et élus seulement, pas les salariés ; homonymes ; fiche protégée = on s'arrête ; peut être en retard.
+- **Essai** : les 5 prochains messages LinkedIn. Mesure : combien passent à « confirmé ». Gardé à partir de 3 sur 5.
+- État : à tester dès le 4 janvier.

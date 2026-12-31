@@ -31,7 +31,8 @@ Chasseur, Architecte, Atelier ou Réalisateur → **Gardien** (deux reprises au 
 **Pour ne pas travailler comme une IA** : partir d'une chose vue, pas d'un modèle · relire les cinq derniers textes pour ne pas refaire le même · en jeter un sur trois · dire « je n'ai pas trouvé » · le Gardien passe avant Ilan.
 
 ## Où en sont les skills (31/12/2026)
-16 skills : 13 à 8 ou plus. `il4n-prospection` et `il4n-parler` : 7,9, à repasser sur le lot du 4 janvier. `il4n-brief` : réécrit, à noter sur la première vraie demande.
+16 skills : 13 à 8 ou plus. `il4n-prospection` et `il4n-parler` : 7,9, à repasser sur le lot du 4 janvier. `il4n-brief` : 7, à renoter sur la première vraie demande.
+Essai du 31/12 au soir (un petit travail par agent, caviste imaginaire et vrais messages) : aucun rendu bon du premier coup sauf les textes Instagram et LinkedIn (8). Mail 6,5 · brief 6,5 · carte et page « à refaire » · 2 messages LinkedIn bloqués. Le passage par le Juge n'est pas une formalité.
 
 ## Règles du dossier
 - Une fiche ici dit **qui**. La méthode est dans le skill, sans la recopier.

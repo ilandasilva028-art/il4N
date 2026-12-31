@@ -26,7 +26,7 @@ Je crée des sites internet, des vidéos, des flyers, des menus, des cartes, des
 | Plaquette | 45 € | |
 | Visuel réseaux | 15 € (5 pour 59 €) | |
 | Pack Lancement / Pack Artisan | 97 € / 129 € | flyer Pro, 3 visuels, story, bannière / logo, cartes, plaquette |
-| Carte de fidélité + QR + autocollant | 30 € | design seul |
+| Carte de fidélité | 25 € | design seul (pas encore sur le site) |
 | Vidéo motion design / 3D avec voix | 90 € / 140 € | |
 | À faire soi-même | Pack Canva Coiffure 39 € · Kit Visibilité 24 € (site) · guide « 5 erreurs Google » gratuit | |
 | Logo et identité | sur devis | |

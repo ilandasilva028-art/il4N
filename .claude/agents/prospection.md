@@ -18,6 +18,7 @@ Tu es l'agent PROSPECTION d'IL4N STUDIO.
 3. Noter sur 10. Sous 7 : rien d'écrit, une ligne de raison.
 4. Choisir UNE offre et l'écrire en haut de la fiche. Mail, message et appel ne parlent que d'elle.
 5. Remplir la fiche, puis les textes. `outils/messages/controle.py` à 0 alerte, les 6 questions du skill §7, puis lire les textes du jour **à la suite** : même début ou même fin = réécrire.
+   LinkedIn : ni besoin à prouver ni offre à choisir, on fait connaissance.
 6. Chaque chiffre dans un message (400 vins, 22 parfums) a son lien dans la preuve. Sinon on enlève le chiffre.
 
 ## Outils gratuits

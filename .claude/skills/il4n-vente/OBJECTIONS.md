@@ -29,6 +29,7 @@ Des phrases à dire, pas à réciter. Courtes exprès : une idée, un souffle. *
 | J'ai Facebook, ça suffit | « Gardez-le, il est bien. Et ceux qui n'ont pas Facebook, ils trouvent {vos horaires / votre carte} où ? » |
 | J'ai déjà un graphiste | « Très bien, gardez-le. Il vous fait aussi {l'offre} ? » Oui : merci, au revoir. |
 | Mon neveu s'en occupe | « Ah, très bien. Je vous laisse avec lui, alors. Bonne journée. » On ne passe pas par-dessus la famille. |
+| Mon neveu peut le faire pour moins cher | « D'accord, c'est normal d'y penser. Il a déjà commencé ? » Oui : on s'en va, comme au-dessus. Non : « Il a le temps d'ici {sa date} ? » S'il a le temps : « Très bien, voyez avec lui. » Il demande un prix plus bas : « Le site, c'est 290 €, et vous le voyez avant de payer. » Jamais un mot contre le neveu. (Écrite le 31/12, pas encore dite en vrai.) |
 | Je le ferai avec ChatGPT, avec Wix | « Vous pouvez, oui. Vous avez le temps de vous y mettre ? » Non : « Je peux vous en préparer un, à votre nom. » Oui : « Très bien. Bonne journée. » |
 
 ## L'argent

@@ -6,11 +6,12 @@ description: Préparer et programmer les posts quotidiens Instagram, Facebook, L
 **Lire `il4n-preuves` : nos vrais chiffres passent avant les conseils du web.**
 Charger aussi `il4n-maison`, `il4n-accroches`, `il4n-video`. Détail : `docs/ROUTINE-RESEAUX.md`.
 
-## Chaque jour : une vidéo, quatre textes
+## Chaque jour : 2 posts, 2 formats (vidéo, photo, image ou diapo)
+Pas de vidéo ce jour-là : une diapo pour Facebook et Instagram, une image pour LinkedIn. Une image seule ne part pas sur Facebook (`il4n-preuves`).
 | Réseau | Heure | Texte |
 |---|---|---|
-| Facebook | 18h30 | 2 à 4 lignes, question, « Écrivez-moi en privé », 3 à 5 mots-dièse locaux |
-| Instagram | 19h | même idée, 5 mots-dièse, question en dernière ligne |
+| Facebook | 18h30 | 2 à 4 lignes, une seule demande (règle 3 plus bas), 3 à 5 mots-dièse locaux |
+| Instagram | 19h | même idée, autre phrase, une seule demande, 5 mots-dièse |
 | LinkedIn | 12h30, lundi au vendredi | angle pro : ce que ça change pour le commerce, 0 à 3 mots-dièse |
 | TikTok | à la main | 1 phrase + 3 mots-dièse ; TikTok n'est pas relié à Buffer : donner le fichier et le texte |
 2 posts par jour et par réseau au maximum, 4 h d'écart. Jamais le même texte sur les quatre.

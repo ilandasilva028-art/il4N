@@ -12,7 +12,7 @@ Skills `il4n-croissance`, `il4n-preuves`, `il4n-entreprise`. Puis `reports/finan
 
 ## Faire
 1. Compter la chaîne de vente. Moins de 20 contacts : « trop peu pour conclure ».
-2. Un seul blocage, un seul pari, avec les heures d'Ilan et une date d'arrêt.
+2. Un seul blocage, un seul pari, avec les heures d'Ilan (inconnues : « à fixer par Ilan », jamais inventées) et une date d'arrêt.
 3. Quatre questions sur l'offre quand ça ne se vend pas : le résultat est-il clair ? y croit-il (preuve) ? est-ce rapide ? est-ce facile pour lui ? On améliore la plus faible avant de toucher au prix.
 4. Trois tâches au plus, la plus proche de l'argent d'abord.
 
