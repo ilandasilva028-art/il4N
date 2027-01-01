@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Contrôle un ou plusieurs messages avant envoi (tics d'IA, longueur, question, prix, lien).
-usage : python3 controle.py <mail|dm|linkedin|appel|reponse> <fichier texte>
+usage : python3 controle.py <mail|relance|dm|linkedin|appel|reponse> <fichier texte>
 « reponse » : la personne a écrit d'abord, donc prix et lien permis.
 Plusieurs messages dans un fichier : les séparer par une ligne « --- ».
 Ne juge pas si le message est bon : il repère seulement ce qui se compte."""
@@ -11,7 +11,7 @@ TICS = ["j'espère que vous allez bien", "je me permets", "je suis tombé sur", 
         "booster", "optimiser", "solution", "accompagner", "valoriser", "sublimer", "au cœur de", "imaginez",
         "je reviens vers vous", "je vous dérange", "comment allez-vous", "en quelques clics", "clé en main",
         "votre seule page", "vous n'avez pas de site", "je crée des sites", "je fais des sites"]
-MOTS = {"mail": (50, 90), "dm": (12, 50), "linkedin": (10, 55), "appel": (20, 70), "reponse": (5, 90)}
+MOTS = {"mail": (35, 75), "relance": (10, 55), "dm": (12, 50), "linkedin": (10, 55), "appel": (20, 70), "reponse": (5, 90)}
 
 def corps(t):
     """Le message seul : sans objet, signature, ni mention légale."""
@@ -34,6 +34,8 @@ def alertes(genre, brut):
     if genre != "reponse" and re.search(r"\d\s?(?:€|euros?)\b|\d\s?€", bas): out.append("prix au premier message")
     if genre != "reponse" and re.search(r"https?://|www\.", bas): out.append("lien au premier message")
     if genre == "mail":
+        if re.search(r"^(?:bonjour[^\n]*\s+)?(?:je m'appelle|je suis|ilan|nous sommes)", bas): out.append("le mail commence par toi : commencer par lui")
+        if re.search(r"(?:votre|le) (?:site|lien|page|menu|carte)[^.?!]{0,30}(?:est (?:cassé|mort|vieux|illisible|mauvais)|affiche une (?:page d')?erreur)", t.lower()): out.append("pointe une faute (surtout des « stop » chez nous) : dire ce que le client cherchait")
         if "stop" not in t.lower(): out.append("manque « stop »")
         if not re.search(r"trouvé votre adresse sur \S", t): out.append("manque la source de l'adresse")
         o = re.search(r"(?im)^objet\s*:\s*(.+)$", t)
@@ -45,7 +47,7 @@ def reprises(msgs, taille=5):
     """Suites de 5 mots reprises d'un message à l'autre, signature mise à part."""
     vus = {}
     for i, m in enumerate(msgs):
-        c = re.sub(r"ilan,? (?:graphiste )?à sarrians", " ", corps(m.replace("’", "'")).lower())
+        c = re.sub(r"(?:je m'appelle )?(?:ilan)?,? ?(?:je suis )?(?:graphiste )?à sarrians", " ", corps(m.replace("’", "'")).lower())
         for ph in re.split(r"[.?!:;\n]", c):
             w = re.findall(r"[\wÀ-ÿ'@-]+", ph)
             for k in range(len(w) - taille + 1): vus.setdefault(tuple(w[k:k + taille]), set()).add(i)

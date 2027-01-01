@@ -31,7 +31,7 @@ Charger aussi `il4n-preuves` : nos chiffres passent avant ceux du web.
 Plus de messages que de formes : en envoyer moins. Le fait de la forme 2 est vrai et vu le jour même.
 
 ## Mail (premier contact)
-Objet : 3 à 6 mots, son nom ou son sujet, sans promesse. Corps : **50 à 90 mots** avant la signature. Lui → ce que j'ai vu → ce que je peux montrer → une question. Pas de prix, pas de pièce jointe, un seul destinataire. D'où vient l'adresse et « stop » : toujours.
+Objet : 3 à 6 mots, son nom ou son sujet, sans promesse. Corps : **35 à 75 mots** avant la signature (six formes : `il4n-prospection/ACCROCHES.md`). Lui → ce que j'ai vu → ce que je peux montrer → une question. Pas de prix, pas de pièce jointe, un seul destinataire. D'où vient l'adresse et « stop » : toujours.
 > Objet : l'ardoise du midi
 > Bonjour, votre ardoise change tous les jours, mais sur la photo Facebook on n'arrive pas à lire les plats. Je suis graphiste à Sarrians. Je peux vous préparer un exemple de menu à votre nom, lisible sur un téléphone. C'est gratuit, vous regardez et vous décidez. Je vous l'envoie ?
 

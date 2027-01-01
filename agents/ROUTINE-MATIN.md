@@ -22,7 +22,7 @@ Skills : `il4n-prospection`, `il4n-vente`, `il4n-parler`, `il4n-direction`. Lire
    Sur le bureau : `reponses/<nom>` {nom, canal, recuLe (heure en millisecondes), dit, texte (la réponse prête, vue par le Juge), lien (le fil), etat « À répondre »} · `promesses/<nom>` {nom, texte, jour, etat « À tenir »} pour toute promesse écrite dans un mail · `clients` {etape : Contact, Maquette, Devis, Signé ou Livré ; prochain ; jour} · `argent` {nom, montant, jour, etat : Encaissé, Attendu ou Devis}. Seulement ce qui est vu ou dit par Ilan.
 3. **Le lot de mails**. D'abord les relances (le lundi, une seule par personne, 7 jours après, tous canaux confondus ; après une maquette envoyée sans réponse : à 2 jours puis à 1 semaine, le jour où ça tombe, lundi à vendredi), puis les premiers mails avec le modèle plus bas. Avant chacun : liste `stop`, `reports/suivi-prospection.md`, « Envoyés », constat revu le jour même. Jamais un commerce appelé le même jour.
 4. **Les appels** : 5 à 10 fiches complètes pour aujourd'hui, et demain déjà commencé.
-   - **Trouver** : `python3 -I outils/prospects/nouveaux.py 120 <fichier hors dépôt>`, puis recherche web. Mail : `WebSearch` limité à facebook.com avec nom + ville, puis provenceguide.com. Deux adresses différentes : ne pas écrire, demander au téléphone.
+   - **Trouver** : `python3 -I outils/prospects/cribler.py <fichier hors dépôt> <exclus.txt>` (`il4n-prospection` §1), puis recherche web sur les mieux notés : encore ouvert, déjà un site, un détail à lui. Mail : `WebSearch` limité à facebook.com avec nom + ville, puis provenceguide.com. Deux adresses différentes : ne pas écrire, demander au téléphone.
    - **Garder** : note 7 et plus (`il4n-prospection` §3), Vaucluse et voisins à 25 km au plus, numéro vu sur une page publique au nom du commerce, absent de `stop`. Le lundi, artisans et bureaux : beaucoup de commerces sont fermés.
    - **Champs** : `jour`, `heure` (hors coup de feu, vérifiée avec ses horaires), `nom`, `ville`, `tel`, `constat`, `phrase` (finit par une question), `offre`, `resultat` "", `chaud` 0 ou 1, `pret`.
    - **La recherche** : `brief` {qui, vu, propose, attention}, une ou deux phrases chacun, écrit après une recherche `extended` et les pages sources ouvertes. `infos` [{t: le fait, s: source et date}]. `verifier` [ce qu'Ilan regarde en 1 minute]. `bloque` [{il, toi}] tiré de `.claude/skills/il4n-vente/OBJECTIONS.md`. Si besoin `ouverture` (déjà parlé ensemble) et `oui`.
@@ -40,21 +40,5 @@ Skills : `il4n-prospection`, `il4n-vente`, `il4n-parler`, `il4n-direction`. Lire
    - `reports/suivi-prospection.md` : une ligne de nombres, sans nom. Une ligne dans `quota/journal.md`. Commit et push.
    - **À Ilan, 5 lignes** : ses appels prêts, le lot à valider (nombre, verdict), ce qui attend son oui.
 
-## Modèle du premier mail (validé par Ilan le 25/12/2026, détail personnel ajouté le 30/12)
-> **Objet** : {Nom} : une idée pour vous
->
-> Bonjour,
->
-> Je m'appelle Ilan, je suis graphiste à Sarrians, à {X} km de chez vous.
-> {Le détail que lui seul reconnaît, vu sur sa page : un plat, une prestation, sa rue…}
-> En cherchant {Nom} sur Internet, j'ai vu que {constat vérifié : pas de site / seulement une page Facebook / menu illisible en photo}.
->
-> Je peux vous préparer un exemple de {l'offre de sa fiche : page d'accueil / menu / carte de fidélité} à votre nom. C'est gratuit : vous regardez, puis vous décidez.
-> Je vous l'envoie ?
->
-> Bonne journée,
-> Ilan Da Silva, il4n Studio · 06 10 55 71 25 · il4n.fr
->
-> J'ai trouvé votre adresse sur {source}. Pour ne plus recevoir de message, répondez « stop ».
-
-Pas de détail vrai, ou une offre différente de la fiche : le mail ne part pas.
+## Le premier mail
+Une des six formes de `.claude/skills/il4n-prospection/ACCROCHES.md` (« Les mails »), choisie d'après ce qu'on a vu. 35 à 75 mots, jamais deux fois la même forme à la suite, `controle.py mail` à 0 alerte. Pas de détail vrai, ou une offre différente de la fiche : le mail ne part pas.

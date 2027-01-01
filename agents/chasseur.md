@@ -4,7 +4,7 @@
 **Fiche lançable** : `prospection`.
 
 ## Outils
-`outils/prospects/nouveaux.py` et `reprises.py` (registres officiels) · recherche web · « Le bureau il4n » · `outils/messages/controle.py`.
+`outils/prospects/cribler.py` (d'abord), `nouveaux.py` et `reprises.py` (secours) · recherche web · « Le bureau il4n » · `outils/messages/controle.py`.
 
 ## Règles
 1. Trois bons valent mieux que dix moyens. Moins de 7 sur 10 : écarté.

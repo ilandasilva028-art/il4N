@@ -36,6 +36,7 @@ Le bonus « x2 » finit le 4/01 : ensuite le compteur peut monter plus vite. Ré
 | 31/12 | Essai des 9 agents, un petit travail chacun, Juge 2 passages | pas estimé avant (oubli) | pas mesuré, environ 1,2 million de jetons côté agents |
 | 01/01 | Récap, mise à jour du matin, production (vidéo 3D, maquette, 5 textes, 4 images), Juge 3 passages | pas estimé avant (oubli) | pas mesuré, budget de 3 % sans doute atteint |
 | 01/01 (après-midi) | 4 posts programmés, maquette 3D refaite, 9 outils regardés, règle des relances | pas estimé avant (oubli) | pas mesuré, budget du jour sûrement dépassé |
+| 01/01 (soir) | Crible des prospects, modèles de mails, 6 mails, Juge 4 passages | pas estimé avant (oubli) | pas mesuré, encore au-dessus du budget |
 
 ## Ce qui coûte (mesuré le 31/12 sur la longue conversation)
 Chaque geste relit toute la conversation : 290 000 jetons en moyenne, 360 000 à la fin, sur 1 772 réponses.

@@ -20,8 +20,8 @@ Chasseur, Architecte, Atelier ou Réalisateur → **Gardien** (deux reprises au 
 ## Le travail de chaque jour (lire sa ligne avant de commencer, rien de plus)
 | Travail | Pourquoi | Lire | Outil | Rendu attendu |
 |---|---|---|---|---|
-| Appels, 5 à 10 | le plus près de l'argent | `il4n-prospection`, `il4n-vente` + `OBJECTIONS.md` | `outils/prospects/nouveaux.py`, recherche web, pages sources | qui c'est, ce qu'on a vu et où, numéro public, offre, script à lire, réponses s'il bloque |
-| Mails, 10 au plus | montrer un aperçu gratuit | `il4n-prospection`, `il4n-parler` | Gmail, `outils/messages/controle.py` | un détail que lui seul reconnaît, 50 à 90 mots, aucun prix, une question, « stop » |
+| Appels, 5 à 10 | le plus près de l'argent | `il4n-prospection`, `il4n-vente` + `OBJECTIONS.md` | `outils/prospects/cribler.py`, recherche web, pages sources | qui c'est, ce qu'on a vu et où, numéro public, offre, script à lire, réponses s'il bloque |
+| Mails, 10 au plus | montrer un aperçu gratuit | `il4n-prospection`, `il4n-parler` | Gmail, `outils/messages/controle.py` | un détail que lui seul reconnaît, 35 à 75 mots, aucun prix, une question, « stop » |
 | Instagram, 5 | vendre un kit | `il4n-parler` | bureau, « Copier et ouvrir » | 12 à 50 mots, cinq débuts différents |
 | LinkedIn, 5 | connaître des gens d'ici | `il4n-parler` | recherche web, bureau | une vraie question sur son métier, rien à vendre |
 | Groupes Facebook, 5 | être connu près d'ici | `il4n-parler` | bureau | 4 lignes, utile ou question, cinq textes et cinq groupes différents |

@@ -7,7 +7,10 @@ Lire `il4n-maison`, `il4n-preuves` et `il4n-parler` avant : nos vrais chiffres p
 **La règle d'or : un besoin vu et daté, une seule offre, une phrase que lui seul peut recevoir.** Trois bons valent mieux que dix moyens.
 
 ## 1. Où chercher
-- **Ouvertures** : `python3 -I outils/prospects/nouveaux.py 120 <fichier hors dépôt>` (registre officiel, refus de prospection déjà écartés). Sa colonne `tri` sert seulement à classer : ce n'est pas la note sur 10. `lieu = local` se déduit du métier ; une adresse de lotissement, résidence ou villa = domicile, on n'y passe pas.
+- **Le crible, en premier** : `python3 -I outils/prospects/cribler.py <sortie.csv hors dépôt> <exclus.txt>` (environ 40 secondes). Il lit 8 000 commerces à 25 km sur OpenStreetMap, enlève chaînes, exclus et sites ouverts, ouvre les autres sites un par un et cherche un site caché sous une autre adresse. `exclus.txt` = les noms, téléphones et mails de `stop`, `appels`, `mails` et `reports/suivi-prospection.md`. Prendre les notes 8, 7 puis 6.
+- **Il dégrossit, il ne choisit pas.** Essai du 01/01/2027, 12 regardés à la main : 2 bons, 1 possible, 9 à écarter ou à confirmer. Pour chacun, dans l'ordre : encore ouvert ? déjà un site ? un détail à lui ? Un seul « non » = suivant.
+- **Site mort** : on appelle plutôt qu'on n'écrit, et on ne dit pas « cassé ».
+- **Ouvertures** (secours) : depuis fin 2026, presque toutes les entreprises de ce registre refusent la prospection (24 sur 25 dans un essai) : l'outil les écarte, c'est la règle, il rend donc peu. `python3 -I outils/prospects/nouveaux.py 120 <fichier hors dépôt>` (registre officiel, refus de prospection déjà écartés). Sa colonne `tri` sert seulement à classer : ce n'est pas la note sur 10. `lieu = local` se déduit du métier ; une adresse de lotissement, résidence ou villa = domicile, on n'y passe pas.
 - **Reprises** (lundi) : `python3 -I outils/prospects/reprises.py 60 <fichier hors dépôt>` (journal officiel). Contact dans les 60 jours. Ne jamais parler du prix de vente ni de l'ancien patron.
 - **Vus en ligne** : `métier + ville` sur le web, Facebook, Instagram ; provenceguide.
 - **Zone** : 25 km autour de Sarrians, Vaucluse et communes voisines. Professionnels et associations seulement.
@@ -45,7 +48,7 @@ Le détail vient de sa page, daté. Jamais une info privée, jamais un complimen
 ## 5. Les textes : même offre partout
 **Ordre des canaux** : passage avec un visuel à son nom, appel, message Instagram, mail. Un seul canal par jour et par commerce.
 
-**Mail** : modèle de `agents/ROUTINE-MATIN.md`, le remplir sans en changer le sens. Le détail personnel est obligatoire. Pas de prix. D'où vient l'adresse et comment dire « stop » : toujours. Adresse jamais devinée.
+**Mail** : une des six formes de `ACCROCHES.md`, avec les relances et les réponses. Le détail personnel est obligatoire, 35 à 75 mots. Pas de prix. D'où vient l'adresse et comment dire « stop » : toujours. Adresse jamais devinée.
 
 **Message Instagram** (envoyé à la main par Ilan, aucun outil ne le fait) : 5 par jour au plus. Il vend un kit, un seul : **Pack Canva Coiffure** (salons de coiffure uniquement) ou **kit page Google** (fiche regardée avant, défaut vu). Ni prix ni lien au premier message, une question oui/non ou pas de question (formes : `il4n-parler`). Exemple et longueur : `il4n-parler`. Avant : suivre le compte, un commentaire vrai.
 
@@ -64,7 +67,7 @@ Après un premier message : une seule par personne, tous canaux confondus, par m
 **Le guide gratuit « 5 erreurs Google »** : proposé dans les posts, ou envoyé après une réponse. Jamais de lien dans un premier message.
 
 ## 7. Avant de dire « prêt »
-`python3 outils/messages/controle.py <mail|dm|linkedin|appel|reponse> <fichier>` : 0 alerte. Puis six questions :
+`python3 outils/messages/controle.py <mail|relance|dm|linkedin|appel|reponse> <fichier>` : 0 alerte. Puis six questions :
 1. Si je change le nom, le texte marche encore ailleurs ? Alors il est à refaire.
 2. Le constat est-il revérifié aujourd'hui ?
 3. A-t-il déjà ce que je propose ?
@@ -93,3 +96,4 @@ Mail à un pro : dire qui écrit, d'où vient l'adresse, comment arrêter (CNIL 
 ## Score : 7,9 sur 10
 Jugé par le Gardien le 30/12/2026 sur : les messages préparés pour janvier. Passages : 6,5 puis 7,2 puis 7,9. Premières phrases d'appel, le 31/12 : 7 puis 7,5, corrigées ensuite, pas renotées. **Pas encore à 8** : à repasser sur le prochain lot réel.
 Texte changé le 31/12/2026 après cette note : à renoter sur un vrai travail.
+Le 01/01/2027 : les modèles de mails (`ACCROCHES.md`) ont eu 8, et 6 mails réels de 8 à 8,5. Le reste du skill n'a pas été renoté.

@@ -4,7 +4,7 @@ Aucun nom ici (dépôt public). Noms, adresses et textes : page privée « Le bu
 ## Lots
 | Lot | Contenu | Gardien | Ilan | Envoi |
 |---|---|---|---|---|
-| Mails du 04/01 | 5 premiers mails, un par commerce | à repasser le matin même | **attend son accord** | non |
+| Mails du 04/01 | 6 premiers mails réécrits le 01/01, un par commerce ; un 7e mis de côté (agence déjà en place) | Juge OK le 01/01 (8 à 8,5) ; faits et Gardien à repasser le matin même | **attend son accord** | non |
 | LinkedIn du 31/12 | 10 textes, dont 1 contact à confirmer | 1 BLOQUÉ (contact à confirmer), les 9 autres à repasser | à valider, puis à coller par lui | non vérifié |
 | Instagram du 31/12 | 5 premiers messages | à repasser (juge : 7,9 sur l'ensemble) | à valider, puis à coller par lui | non vérifié |
 
