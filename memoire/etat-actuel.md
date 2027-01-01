@@ -34,3 +34,4 @@
 Historique détaillé : `reports/direction.md`.
 - **Test du 31/12 (11 h)** : site 7 pages sur 2 tailles d'écran sans erreur ; bureau, tous les cas passent avec données et Gmail simulés ; 21 posts programmés retrouvés. Jamais testé en vrai : un mail envoyé depuis le bureau. Essai menu et carte de fidélité en pause.
 - **Instagram** : le bon compte est @il4n.studio (confirmé par Ilan le 31/12). Lien du site et post du 5/01 corrigés, en ligne.
+- **Vidéo prête, pas programmée** : « Encore 1 000 € pour un site ? », à valider par Ilan. Fichier envoyé dans la conversation du 01/01, scène dans `outils/video-blender/livre-anime/`.

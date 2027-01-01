@@ -1,21 +1,21 @@
 # Réserve de posts : vidéos, carrousels, conseils, textes
 Refaite en entier le 01/01/2027 à la demande d'Ilan. Les 14 anciens scripts sont retirés (ils restent dans l'historique Git) : trop de questions en ouverture, « Commentez SALON », aucune relance. Méthode : skill `il4n-accroches`.
 **Réseaux** : texte seul = Facebook et LinkedIn. Sur Instagram, un conseil devient un carrousel. V1 finit comme la vidéo du mètre (12/01) : pas avant le 12/02.
-**Textes acceptés par le Juge le 01/01 (8 à 8,5) ; pas encore validés par Ilan, rien de fabriqué ni programmé.** Chaque pièce fabriquée repasse au Juge. Avant de fabriquer : Buffer (pas de doublon), prix relus sur https://il4n.fr, puis Juge, puis Ilan. `> ` marque la relance. Un post utilisé est barré avec sa date.
+**Textes acceptés par le Juge le 01/01 (V1 à V4, carrousels, conseils, textes : 8 à 8,5 ; test « 1 000 € » : version 1 finie à 8, version 3 à 8, versions 2 et 4 corrigées avec ses phrases) ; pas encore validés par Ilan, rien de fabriqué ni programmé.** Chaque pièce fabriquée repasse au Juge. Avant de fabriquer : Buffer (pas de doublon), prix relus sur https://il4n.fr, puis Juge, puis Ilan. `> ` marque la relance. Un post utilisé est barré avec sa date.
 
 ## Test « 1 000 € » : une vidéo, 4 versions, 14 jours (Ilan, 01/01/2027)
 Idée reprise d'un podcast : exploiter ce qui marche au lieu d'inventer 28 sujets. Le chiffre de l'invité (800 000 à 1 million d'abonnés en 3 mois) n'est pas vérifié. **On ne republie jamais le même fichier recoupé.**
 **Commun** : sous-titres nuit et or (la série se reconnaît), boutique en papier qui sort du téléphone, voix Hugo, 18h30, ardoise « 290 € » et option, fin « Écrivez-moi en privé ». **Différent à chaque fois** : la première seconde, le premier écran, le métier, l'angle, la légende.
 | Version | Métier imaginaire | Première seconde | Angle |
 |---|---|---|---|
-| 1 | Primeur | l'ardoise « 1 000 € » tombe sur le téléphone | le prix |
+| 1 (finie) | Primeur | l'ardoise « 1 000 € » tombe sur le téléphone | le prix |
 | 2 | Coiffeuse | le téléphone vibre entre les ciseaux et le peigne | pas le temps de décrocher |
 | 3 | Pizzeria | une photo de carte floue, poussée par la vraie | on cherche la carte |
 | 4 | Boucherie | la pancarte « Fermé » qui se retourne | les horaires |
 
-**Version 2** : « Ça sonne, et vous coupez. Impossible de décrocher. Pas grave. Vos tarifs sont en ligne. Vos coupes, vos horaires, votre adresse. Un bouton pour vous rappeler. Votre site vitrine, deux cent quatre-vingt-dix euros. Écrivez-moi en privé. »
+**Version 2** : « Ça sonne. Vous avez les ciseaux en main. Impossible de décrocher. Pas grave. Vos tarifs sont en ligne. Vos coupes, vos horaires, votre adresse. Un bouton pour vous écrire. Vous répondez entre deux coupes. Votre site vitrine, deux cent quatre-vingt-dix euros. Écrivez-moi en privé. »
 **Version 3** : « Vendredi soir, on a faim. Votre carte ? Une photo floue. Poussez-la. Voilà la vraie. Vos pizzas, vos prix, vos horaires. Un bouton pour commander au téléphone. Votre site vitrine, deux cent quatre-vingt-dix euros. Écrivez-moi en privé. »
-**Version 4** : « Vous ouvrez le dimanche ? On ne devrait pas vous le demander. Tournez la pancarte. C'est écrit. Vos horaires, vos viandes, votre rue. Un bouton pour commander par téléphone. Votre site vitrine, deux cent quatre-vingt-dix euros. Écrivez-moi en privé. »
+**Version 4** : « Vous ouvrez le dimanche ? On ne devrait pas vous le demander. Tournez la pancarte. C'est écrit. Vos horaires, vos viandes, votre rue. Un bouton pour réserver le rôti. Votre site vitrine, deux cent quatre-vingt-dix euros. Écrivez-moi en privé. »
 
 **Dates proposées** : 11, 14, 18 et 22 janvier, Facebook 18h30 et Instagram 19h. Rien n'est programmé. Avant chaque départ : Juge, oui d'Ilan sur le lot exact, bon compte vérifié dans Buffer, aucun doublon.
 **Mesure** : 7 jours après chaque version, personnes touchées, partages, enregistrements, durée regardée (capture d'Ilan si Buffer ne la donne pas), demandes en privé. Décision le 29 janvier.

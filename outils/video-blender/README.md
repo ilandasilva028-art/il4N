@@ -6,3 +6,7 @@ Environnement : `uv venv --python 3.11 /home/user/bpy-env`, puis `uv pip install
 **Jamais la voix et le rendu en même temps** : ils se bloquent (rendu deux fois plus lent, voix arrêtée ; mesuré le 31/12).
 Avant le rendu complet : 6 images d'essai en 270×480, 6 échantillons, regardées, puis 2 en grand.
 Mesuré le 31/12 : 396 images en 2 h 05 (la tâche de fond s'arrête à 2 h, relancer). Deux pièges vus au dernier contrôle : un bruitage posé sur un mot le rend incompréhensible (rien pendant la voix, ou très bas) ; une étiquette ajoutée au montage ne cache jamais un mot de l'image. Écouter la transcription mot à mot, même quand la note est bonne.
+
+## livre-anime/ : la boutique en papier qui sort du téléphone (01/01/2027)
+Base des 4 versions du test « 1 000 € ». Changer le métier = changer `tex.js` (enseigne, produits, prix, couleurs). Ordre : photos détourées (`decoupe.py`, Pixabay), `node tex.js`, prise ElevenLabs, `cale.py` (phrases posées sur les repères), `scene.py img 720 1280 8 0-331`, `son.py`, `monte.py final.mp4`, `qa_video.py`. Images 233 à 282 figées exprès. Compter environ 45 minutes de calcul. À télécharger : polices Shrikhand et Familjen Grotesk (Fontsource), texture de bois dans `dl/`.
+Piège vu : une ardoise posée trop bas passe sous le store pendant 5 images. Regarder l'instant du prix image par image.
