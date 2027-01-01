@@ -73,3 +73,4 @@ Rien installé dans le dépôt. Licences vues : MIT, sauf mention. Reddit refuse
 Écartés : packs complets (Superpowers, top 20, localseoskills), geo-seo-claude (garder l'idée du score de citabilité), toute installation ou mise à jour automatique, tout agent qui envoie seul.
 Ensuite : le Gardien, 20 cas pièges, 20 sur 20 attendu.
 Tranché par Ilan le 01/01 : 10 mails nouveaux par jour (pas 15) ; deux relances après une maquette, à 2 jours et à 1 semaine.
+- **OpenBot** (`openbot-hub/openbot`, capture d'Ilan, 01/01) : écarté. Licence PolyForm Noncommercial, usage pro payant (prix pas trouvé) ; ordinateur allumé en permanence ; accès complet à l'ordinateur par défaut. Marche sur Mac Intel (macOS 13). Lu sur https://www.bitdoze.com/openbot-review/ et https://news.livedoor.com/article/detail/33184007/, pas dans le dépôt lui-même. À revoir seulement si Ilan travaille avec plusieurs IA payantes.
