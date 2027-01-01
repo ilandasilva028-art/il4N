@@ -82,14 +82,14 @@ def image(t):
     for o in C:o.location=(0,-60,0)
     G.racine.rotation_euler=(0,0,0);roc.location=(0,-60,0);gerbe(t,-9,(0,0,0));fr(t,-9,(0,0,0));clin=math.sin(t*2.1+.6)>.985
     gv=t<T4 or T6<=t<T8;cache(G.racine,not gv);hv=not(T4<=t<T5 or T6<=t<T7 or t>=T8);cache(h.racine,not hv)
-    cache(E2,True);cache(bv,True);cache(bout,True);cache(E1,not hv);cache(L1,not(hv and t<T3))
+    cache(E2,True);cache(bv,True);cache(E1,not hv);cache(bout,True);cache(L1,not(hv and t<T3))
     if gv and t>=CASSE:
         for o in griffes:o.hide_render=True
     ro=1-S(seg(t,7.4,8.25));nu=S(seg(t,T7-.1,T7+.9))   # l'orage s'en va, puis la nuit tombe d'un coup
     bg=bpy.context.scene.world.node_tree.nodes['Background'];bg.inputs[1].default_value=lerp(lerp(.85,.34,ro),.20,nu);soleil.data.energy=lerp(lerp(3.6,1.25,ro),.7,nu);contre.data.energy=lerp(lerp(1.6,3.0,ro),2.2,nu);contre.data.color=(1,lerp(.6,.32,ro),lerp(.36,.16,ro))
     devant.data.energy=0;or_.data.energy=0;rouge.data.energy=0
     if t<T1:    # image 0 : le poing tombe sur lui
-        p=S(seg(t,-.5,1.9));h.racine.location=(-.25,-2.3,0);h.racine.rotation_euler=(0,0,g(158));h.pose((118,-12),(12,-12),0,-14-6*p,0,0,8);h.visage('decide')
+        p=S(seg(t,-.5,1.9));h.racine.location=(-.25,-2.3,0);h.racine.rotation_euler=(0,0,g(158));h.pose((98+6*p,-12),(12,-12),0,-14-6*p,0,0,8);h.b[0].rotation_euler.z=g(-38);h.visage('decide')
         G.racine.location=(.1,lerp(5.3,4.4,p),0);G.pose((175-82*p,30),36,lerp(-2,20,p),lerp(-8,10,p),0,8);G.b[0].rotation_euler.z=g(34*p);rouge.location=(.3,-1.2,6);rouge.data.energy=620;or_.location=(-.1,-2.7,3.0);or_.data.energy=210
         cam(L3((1.3,-6.7,.72),(.9,-5.9,.62),S(t/T1)),(.05,1.2,3.75),22,(0,-2,2),9,.02+.05*p,t)
     elif t<T2:  # il ne recule pas
@@ -97,7 +97,7 @@ def image(t):
         G.racine.location=(.5,5.2,0);G.pose((165-12*k,40),34,8,4,0,10);rouge.location=(0,1.5,5);rouge.data.energy=520;devant.data.energy=130;or_.location=(-.9,-3,2.6);or_.data.energy=90
         cam(L3((.55,-7.0,1.25),(.3,-5.7,1.45),k),(-.05,-1.7,1.95),29,(0,-2.3,1.8),5,.012,t);met('h',(.15,-2.0,3.2),rebond(seg(u,.1,.4)),'NIV. 999')
     elif t<T3:  # le poing casse
-        u=t-CASSE;f=seg(t,T2,CASSE)**2;h.racine.location=(-.25,-2.3,0);h.racine.rotation_euler=(0,0,g(128));h.pose((lerp(95,150,f) if u<0 else 150,-14),(16,-16),0,-12,-4,0,6);h.visage('decide')
+        u=t-CASSE;f=seg(t,T2,CASSE)**2;h.racine.location=(-.25,-2.3,0);h.racine.rotation_euler=(0,0,g(128));h.pose((lerp(80,112,f) if u<0 else 112-14*math.exp(-u*9),-14),(16,-16),0,-12,-4,0,6);h.visage('decide');h.b[0].rotation_euler.z=g(-20)
         rec=S(seg(u,.0,.5));G.racine.location=(.35,lerp(3.9,4.9,rec),0);G.pose((lerp(lerp(128,62,f),128,rec),lerp(30,95,rec)),36,lerp(lerp(2,20,f),-14,rec),lerp(4,-16,rec),0,8);G.b[0].rotation_euler.z=g(lerp(lerp(14,40,f),0,rec))
         rouge.location=(.8,-1.5,6);rouge.data.energy=420;or_.location=(-.2,-2.9,3.1);or_.data.energy=160+(1500*math.exp(-u*4) if u>=0 else 0);fr(t,CASSE,(-.1,-2.3,3.35));gerbe(t,CASSE,(-.2,-2.4,2.9),1.5);sec=.14*math.exp(-u*5) if u>=0 else .02
         cam(L3((2.9,-8.0,1.0),(2.6,-7.5,1.1),seg(t,T2,T3)),(-.5,.0,2.9),20,(0,-2,2),9,sec,t)

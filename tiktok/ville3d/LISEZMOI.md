@@ -13,3 +13,10 @@ Ensuite, dans l'ordre : choix d'Ilan, script, voix, plan des images, aperçu bas
 
 **Décision d'Ilan (27/12) : vidéos de 20 secondes jusqu'aux 10 000 abonnés, et la règle 1 d'abord.** Épisode 1 = `videos/30-le-monstre/` : `film3d.py` (scènes Blender) puis `scene.js` (textes, niveau, sons) et `rendre.cjs`.
 Ne jamais lancer la voix et le rendu Blender en même temps : chacun devient 10 fois plus lent.
+
+## Leçons de l'épisode 3 (32 · Niveau mille)
+- `cache(objet)` agit aussi sur les enfants : cacher le parent d'abord, l'enfant ensuite (sinon le bout de lame cassé réapparaît).
+- Avant le rendu long, comparer chaque image à la phrase dite (« une moitié d'épée » = on doit voir une moitié).
+- L'objet de l'accroche doit être visible à l'image 0, sur un fond qui le détache.
+- Aucun mot à l'écran ne doit couvrir l'indice de fin : le descendre dans ce plan.
+- Un mot court en fin de phrase (« mille ») est vite avalé par la voix : le placer au milieu.

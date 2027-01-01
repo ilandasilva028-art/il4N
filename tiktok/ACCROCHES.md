@@ -33,7 +33,7 @@ Après 24 h, noter dans `CALENDRIER.md` la part de gens encore là à 3 s, la du
 ## Prochaines accroches (à fabriquer)
 | Vidéo | Image 0 | Titre |
 |---|---|---|
-| 23 Pour qui | une main gribouille son projet en rouge | ILS ONT RI. IL A GARDÉ LA FEUILLE. |
+| 23 Pour qui | une main gribouille son projet en rouge | BLEU A RI. TROP VITE. |
 | 24 Zéro vue | le compteur tombe à 0 et rebondit | ZÉRO VUE. UN MESSAGE. |
 | 25 Le frigo | une facture claque, l'aimant saute | SA MÈRE CACHE ÇA. |
 | 26 Le plan B | une corde craque au-dessus du vide | NEUF CHUTES. REGARDE SES MAINS. |
