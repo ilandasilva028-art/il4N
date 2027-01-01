@@ -3,8 +3,9 @@ La plus récente en haut. Une décision nouvelle remplace l'ancienne : barrer ou
 
 | Date | Décision d'Ilan | Pourquoi |
 |---|---|---|
+| 01/01/2027 (soir) | **Semaine simple du 4 au 8/01** : 15 min le matin pour valider le lot en une fois, 1 h pour vendre (intéressés, 5 appels, mails et messages), contenu validé une fois par semaine, une seule grosse vidéo par semaine, une idée choisie le vendredi, trois chiffres (réponses, aperçus, ventes). Aucun outil ni règle en plus. La tâche « 2 posts par jour » reste éteinte cette semaine | trop d'outils, pas assez de contacts |
 | 01/01/2027 | **Quatre formats de posts : vidéo unique, carrousel de ce qu'il sait faire, conseil, texte simple.** Plus d'image seule. Remplace « vidéo, photo, image ou diapo » | demande d'Ilan |
-| 01/01/2027 | Test : la vidéo « 1 000 € » en 4 versions vraiment différentes sur 14 jours, décision le 29/01 | garder à 432 personnes sur Facebook ou 1 demande de commerçant, sinon arrêter |
+| 01/01/2027 | Test : la vidéo « 1 000 € » en 4 versions vraiment différentes, **une grosse vidéo par semaine** (11/01, 18/01, 01/02, 08/02), décision le 15/02 | garder à 432 personnes sur Facebook ou 1 demande de commerçant, sinon arrêter |
 | 01/01/2027 | Voix de la maison : **Hugo** (ElevenLabs, « Punchy French Creator »), choisie par Ilan après écoute | une seule voix pour toutes les vidéos |
 | 01/01/2027 | Voix : abonnement ElevenLabs pris par Ilan. Équivalent gratuit gardé en secours : VoxCPM2 | de meilleures voix, plus vite |
 | 31/12/2026 | Carte de fidélité 25 € ; logo seul, petit changement sans l'Option et boutique en ligne : sur devis | prix fixés par Ilan |

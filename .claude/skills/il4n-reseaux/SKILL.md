@@ -6,6 +6,8 @@ description: Préparer et programmer les posts quotidiens Instagram, Facebook, L
 **Lire `il4n-preuves` : nos vrais chiffres passent avant les conseils du web.**
 Charger aussi `il4n-maison`, `il4n-accroches`, `il4n-video`. Détail : `docs/ROUTINE-RESEAUX.md`.
 
+**Du 4 au 8/01** : pas de préparation chaque jour. Un lot par semaine, validé le vendredi, une seule grosse vidéo (`memoire/decisions.md`).
+
 ## Chaque jour : 2 posts, 2 formats différents (Ilan, 01/01/2027)
 **Quatre formats, rien d'autre : vidéo unique, carrousel de ce qu'il sait faire, conseil, texte simple.** Plus d'image seule. Instagram n'accepte pas le texte seul : là, le conseil devient un carrousel. Réserve prête : `docs/SCRIPTS-TENDANCE.md`.
 | Réseau | Heure | Texte |

@@ -3,7 +3,7 @@ Refaite en entier le 01/01/2027 à la demande d'Ilan. Les 14 anciens scripts son
 **Réseaux** : texte seul = Facebook et LinkedIn. Sur Instagram, un conseil devient un carrousel. V1 finit comme la vidéo du mètre (26/01) : pas avant le 26/02.
 **Textes acceptés par le Juge le 01/01 (V1 à V4, carrousels, conseils, textes : 8 à 8,5 ; test « 1 000 € » : version 1 finie à 8, version 3 à 8, versions 2 et 4 corrigées avec ses phrases) ; pas encore validés par Ilan, rien de fabriqué ni programmé.** Chaque pièce fabriquée repasse au Juge. Avant de fabriquer : Buffer (pas de doublon), prix relus sur https://il4n.fr, puis Juge, puis Ilan. `> ` marque la relance. Un post utilisé est barré avec sa date.
 
-## Test « 1 000 € » : une vidéo, 4 versions, 14 jours (Ilan, 01/01/2027)
+## Test « 1 000 € » : une vidéo, 4 versions, une par semaine (Ilan, 01/01/2027)
 Idée reprise d'un podcast : exploiter ce qui marche au lieu d'inventer 28 sujets. Le chiffre de l'invité (800 000 à 1 million d'abonnés en 3 mois) n'est pas vérifié. **On ne republie jamais le même fichier recoupé.**
 **Commun** : sous-titres nuit et or (la série se reconnaît), boutique en papier qui sort du téléphone, voix Hugo, 18h30, ardoise « 290 € » et option, fin « Écrivez-moi en privé ». **Différent à chaque fois** : la première seconde, le premier écran, le métier, l'angle, la légende.
 | Version | Métier imaginaire | Première seconde | Angle |
@@ -17,8 +17,8 @@ Idée reprise d'un podcast : exploiter ce qui marche au lieu d'inventer 28 sujet
 **Version 3** : « Vendredi soir, on a faim. Votre carte ? Une photo floue. Poussez-la. Voilà la vraie. Vos pizzas, vos prix, vos horaires. Un bouton pour commander au téléphone. Votre site vitrine, deux cent quatre-vingt-dix euros. Écrivez-moi en privé. »
 **Version 4** : « Vous ouvrez le dimanche ? On ne devrait pas vous le demander. Tournez la pancarte. C'est écrit. Vos horaires, vos viandes, votre rue. Un bouton pour réserver le rôti. Votre site vitrine, deux cent quatre-vingt-dix euros. Écrivez-moi en privé. »
 
-**Dates proposées** : 11, 14, 18 et 22 janvier, Facebook 18h30 et Instagram 19h. Rien n'est programmé. Avant chaque départ : Juge, oui d'Ilan sur le lot exact, bon compte vérifié dans Buffer, aucun doublon.
-**Mesure** : 7 jours après chaque version, personnes touchées, partages, enregistrements, durée regardée (capture d'Ilan si Buffer ne la donne pas), demandes en privé. Décision le 29 janvier.
+**Dates** : version 1 le 11 janvier (validée), version 2 le 18 janvier, version 3 le 1er février, version 4 le 8 février ; la semaine du 25 est prise par le mètre (26/01). Facebook 18h30, Instagram 19h. Versions 2 à 4 : ni fabriquées ni programmées. Avant chaque départ : Juge, oui d'Ilan sur le lot exact, bon compte vérifié dans Buffer, aucun doublon.
+**Mesure** : 7 jours après chaque version, personnes touchées, partages, enregistrements, durée regardée (capture d'Ilan si Buffer ne la donne pas), demandes en privé. Décision le 15 février.
 **On garde** si une version touche 432 personnes sur Facebook (3 fois 144, le milieu de nos vidéos de décembre) **ou** si un commerçant demande pour son commerce. **Sinon on arrête** et on change d'accroche. Pas de repêchage.
 **Attention** : si le meilleur chiffre vient des partages d'Ilan dans ses groupes, il ne compte pas. Ne pas partager ces quatre vidéos dans les groupes pendant le test, ou les partager toutes pareil.
 Les réponses aux intéressés suivent les plafonds et le Gardien ; aucun prix dans un premier message de prospection.
