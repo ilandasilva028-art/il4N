@@ -28,7 +28,7 @@ L'état du jour est dans `memoire/etat-actuel.md`, les questions pour Ilan dans 
 - Vidéos Facebook : souvent 80 à 250 personnes ; images et textes 2 à 23 (relevé du 23/12).
 
 ## Journal
-- **01/01/2027** : récap et 5 façons de vendre, mise à jour du matin créée (6h41), production du jour passée au Juge et envoyée à Ilan, rien programmé. Le bouton « Lancer la prod » du bureau ne marche pas : sa session n'a ni le dépôt ni Buffer.
+- **01/01/2027** : récap et 5 façons de vendre, mise à jour du matin créée (9h52), production du jour passée au Juge, 4 posts sur 5 programmés. Maquette du menuisier refaite en scène 3D animée (Juge OK, 8). Relances après maquette : 2 jours puis 1 semaine. Neuf outils regardés, rien installé. Le bouton « Lancer la prod » du bureau ne marche pas : sa session n'a ni le dépôt ni Buffer.
 - **31/12 (midi)** : tri des fichiers demandé par Ilan : copies et vieux prix retirés, `il4n-brief`, routine du matin et ce fichier réécrits. Lien Instagram du site et post du 5/01 corrigés.
 - **31/12 (11 h)** : phase de test du site, de Buffer et du bureau, sans panne trouvée. Jamais essayé en vrai : un mail envoyé depuis le bureau. Tâches automatiques en pause jusqu'au dimanche 3/01, 20 h.
 - **31/12 (nuit)** : `AGENT.md` devient la règle unique. Fin des envois et publications automatiques.
