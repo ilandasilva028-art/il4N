@@ -1,4 +1,4 @@
-# Un client vous cherche sur Google (proposition, rien de publié)
+# Un client vous cherche sur Google (programmé avec l'accord d'Ilan : vendredi 8 janvier 2027, Facebook 18h30, Instagram 19h)
 
 ## Facebook et LinkedIn
 Un client vous cherche sur Google ?
