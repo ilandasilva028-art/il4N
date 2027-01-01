@@ -33,7 +33,7 @@ Voix : Il montre son projet. Bleu éclate de rire. / Tu te prends pour qui ? / O
 Fin : « Garde la feuille. » · Qui a rigolé de ton idée ?
 
 **32 Niveau mille** (3D, suite du 31) · Choc : le poing du géant tombe. Titre : « Une demi-épée. Contre ça. »
-Voix : Le poing du géant tombe. / Il n'a qu'une moitié d'épée. / Et c'est le poing qui casse. / Le géant s'écroule. / Comment t'as fait ? / J'ai raté 998 fois. / Alors, toute la ville essaie. / Mais derrière, quelqu'un applaudit. / Niveau mille.
+Voix : Le poing du géant tombe. / Il n'a qu'une moitié d'épée. / Et c'est le poing qui casse. / Le géant s'écroule. / Comment t'as fait ? / J'ai raté 998 fois. / Alors, tout le monde tombe exprès. / Mais derrière, quelqu’un applaudit. / Lui, il est niveau mille.
 Piste pour la suite (à garder secrète dans les commentaires) : l'inconnu porte la même écharpe jaune. C'est lui, plus tard, qui a continué à rater.
 
 **24 Zéro vue** LÂCHE PAS · Choc : le compteur tombe à 0 et rebondit par terre.

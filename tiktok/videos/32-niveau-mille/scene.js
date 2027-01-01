@@ -3,7 +3,7 @@
  const charge=async t=>{const i=Math.min(NI-1,Math.max(0,Math.floor(t*FI+1e-4)));if(i===pr)return;const o=new Image();o.src='/videos/32-niveau-mille/3d/'+String(i).padStart(5,'0')+'.png';await o.decode();im=o;pr=i};
  const gros=(s,x,y,sz,c,k=1,rot=0)=>{X.save();X.translate(x,y);X.rotate(rot);X.scale(k,k);X.font=`900 ${sz}px Inter`;X.letterSpacing=(-sz*.03)+'px';const w=X.measureText(s).width;if(w>850)X.scale(850/w,850/w);X.textAlign='center';X.textBaseline='middle';X.lineJoin='round';X.lineWidth=sz*.24;X.strokeStyle='#111018';X.shadowColor='rgba(0,0,0,.5)';X.shadowBlur=20;X.shadowOffsetY=8;X.strokeText(s,0,0);X.shadowColor='transparent';X.fillStyle=c;X.fillText(s,0,0);X.restore()};
  // un seul mot à la fois, énorme, au centre ; les petits mots restent collés au suivant
- const PETIT=/^(le|la|les|un|une|il|ne|se|son|sa|dans|cette|l'|s'|la|de|puis|plus|mais)$/i,FORT=/poing|géant|moitié|épée|casse|écroule|raté|neuf|cent|quatre|dix|ville|applaudit|mille/i;
+ const PETIT=/^(le|la|les|un|une|il|ne|se|son|sa|dans|cette|l'|s'|la|de|puis|plus|mais)$/i,FORT=/exprès|poing|géant|moitié|épée|casse|écroule|raté|neuf|cent|quatre|dix|ville|applaudit|mille/i;
  const G=[];for(const p of window.MOTS||[]){let c=null;p.mots.forEach((m,i)=>{const s=m.m.replace(/'/g,'’').replace(/[.,:]$/,'');if(c&&c.petit&&(c.s+' '+s).length<13){c.s+=' '+s;c.b=m.b;c.petit=PETIT.test(m.m)}else{c={s,a:m.a,b:m.b,petit:PETIT.test(m.m)};G.push(c)}})}
  G.forEach((m,i)=>{m.f=Math.min(G[i+1]?G[i+1].a-.03:99,m.b+.30)});
  const mot=t=>{const m=G.find(m=>t>=m.a-.04&&t<m.f);if(!m)return;const k=1+.22*(1-S(seg(t,m.a-.04,m.a+.09)));gros(m.s.toUpperCase(),540,1250,150,FORT.test(m.s)?OR:B,k)};
@@ -16,7 +16,7 @@
   if(t<2.0){gros('UNE DEMI-ÉPÉE.',540,190,124,OR);gros('CONTRE ÇA.',540,318,112,RO)}
   if(t>=10.05&&t<12.95)gros('ÉCHECS',540,235,130,B,pop(t,10.1));
   if(t>=18.6)gros('NIVEAU',540,235,130,B,pop(t,18.6));
-  if(t<18.25&&!(t>=10.9&&t<12.45))mot(t);
+  if(t<19.6&&!(t>=10.9&&t<12.45))mot(t);
   for(const c of[4.95,7.5,18.6]){const f=Math.max(0,1-Math.abs(t-c-.03)*9);if(f>0){X.fillStyle=`rgba(255,244,214,${(c===4.95?.9:.4)*f})`;X.fillRect(0,0,1080,1920)}}
   if(t>=20.05){X.fillStyle='#0b0a14';X.fillRect(0,0,1080,1920)}
   if(t>=19.6){gros('C’EST QUI ?',540,1250,172,OR,pop(t,19.6));gros('Dis ton idée 👇'.replace(' 👇',''),540,1395,84,B,pop(t,19.75))}
