@@ -27,6 +27,5 @@ Une question réglée s'enlève d'ici et va dans `decisions.md`.
 13. Accords écrits des clients dont on montre le travail.
 14. Le kit affiche-t-il bien 24 € sur Payhip ?
 15. il4n.fr sur la fiche Google et dans les bios.
-16. ElevenLabs marche depuis le 01/01 par le connecteur ElevenLabs de Claude. La clé enregistrée dans l'environnement est refusée et ne sert plus. Reste à choisir LA voix : « Paul K » (voix de pub, utilisée dans la vidéo « 1 000 € ») ou « Hugo » (créateur, plus vif). Ilan tranche à l'oreille.
 17. Son propre avis Google à retirer (Google l'interdit).
 18. Finances : dates d'encaissement manquantes, une facture à retrouver (`reports/finances.md`, partie 4).
