@@ -1,5 +1,5 @@
 # Direction : état du studio
-**Mise à jour : 31/12/2026.** 60 lignes au plus : la ligne la plus ancienne part dans `archives/simplification-2026-12-23/reports/direction-historique.md`.
+**Mise à jour : 01/01/2027.** 60 lignes au plus : la ligne la plus ancienne part dans `archives/simplification-2026-12-23/reports/direction-historique.md`.
 L'état du jour est dans `memoire/etat-actuel.md`, les questions pour Ilan dans `memoire/questions-ouvertes.md`. Ici : qui tient quoi, et ce qui a changé.
 
 ## Qui tient quoi (un seul responsable par sujet)
@@ -9,6 +9,7 @@ L'état du jour est dans `memoire/etat-actuel.md`, les questions pour Ilan dans 
 | Mails, appels, messages | fiche du matin, 7h11, lundi à vendredi | `agents/ROUTINE-MATIN.md` |
 | Refus, historique des contacts | collection `stop` du bureau et fichier | `reports/suivi-prospection.md` |
 | Réseaux | posts préparés à 19h23, programmés après l'accord d'Ilan | `docs/ROUTINE-RESEAUX.md` |
+| Point du matin | 6h41, tous les jours, lecture et mémoire | `memoire/etat-actuel.md` |
 | Veille | 13h23 | `agents/ROUTINE-VEILLE.md` |
 | Un client, du oui à l'avis | | `systemes/clients/README.md` |
 | Argent | Ilan | `reports/finances.md` |
@@ -27,6 +28,7 @@ L'état du jour est dans `memoire/etat-actuel.md`, les questions pour Ilan dans 
 - Vidéos Facebook : souvent 80 à 250 personnes ; images et textes 2 à 23 (relevé du 23/12).
 
 ## Journal
+- **01/01/2027** : récap et 5 façons de vendre, mise à jour du matin créée (6h41), production du jour passée au Juge et envoyée à Ilan, rien programmé. Le bouton « Lancer la prod » du bureau ne marche pas : sa session n'a ni le dépôt ni Buffer.
 - **31/12 (midi)** : tri des fichiers demandé par Ilan : copies et vieux prix retirés, `il4n-brief`, routine du matin et ce fichier réécrits. Lien Instagram du site et post du 5/01 corrigés.
 - **31/12 (11 h)** : phase de test du site, de Buffer et du bureau, sans panne trouvée. Jamais essayé en vrai : un mail envoyé depuis le bureau. Tâches automatiques en pause jusqu'au dimanche 3/01, 20 h.
 - **31/12 (nuit)** : `AGENT.md` devient la règle unique. Fin des envois et publications automatiques.
