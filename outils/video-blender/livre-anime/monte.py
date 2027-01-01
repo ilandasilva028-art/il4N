@@ -21,10 +21,10 @@ def sous(o,t):
     if not w[0]: return
     px=150 if fort else 112; L=lambda p:ImageFont.truetype('f/bold.ttf',p).getlength(' '.join(w))
     while L(px)>850: px-=2
-    f=ImageFont.truetype('f/bold.ttf',px); act=max([n for n,q in enumerate(d) if t>=q-.03] or [0]); x=490-L(px)/2; q=t-d[0]+.05; z=1+.13*math.exp(-q*16)*math.cos(q*26) if g is not GR[0] else 1
+    f=ImageFont.truetype('f/bold.ttf',px); act=max([n for n,q in enumerate(d) if t>=q-.03] or [0]); x=540-L(px)/2; q=t-d[0]+.05; z=1+.13*math.exp(-q*16)*math.cos(q*26) if g is not GR[0] else 1
     c=Image.new('RGBA',(W,300)); 
     for n,m in enumerate(w): k=mot(m,px,(255,210,94) if n==act or fort else (255,255,255)); c.alpha_composite(k,(int(x)-40,150-k.height//2)); x+=f.getlength(m+' ')
-    if abs(z-1)>.002: r=c.resize((int(W*z),int(300*z)),Image.BICUBIC); c=Image.new('RGBA',(W,300)); ox,oy=int(490*(1-z)),int(150*(1-z)); c.paste(r,(ox,oy)) 
+    if abs(z-1)>.002: r=c.resize((int(W*z),int(300*z)),Image.BICUBIC); c=Image.new('RGBA',(W,300)); ox,oy=int(540*(1-z)),int(150*(1-z)); c.paste(r,(ox,oy)) 
     p=o.convert('RGBA'); p.alpha_composite(c,(0,228-150)); o.paste(p.convert('RGB'))
 C=np.float32([[x*W,y*H] for x,y in json.load(open('coins.json'))])
 def px(x,y): q=cv2.perspectiveTransform(np.float32([[[x,y]]]),cv2.getPerspectiveTransform(np.float32([[0,0],[1400,0],[1400,3000],[0,3000]]),C))[0,0]; return q
