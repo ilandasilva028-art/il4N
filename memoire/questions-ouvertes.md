@@ -14,7 +14,7 @@ Une question réglée s'enlève d'ici et va dans `decisions.md`.
 
 10. Barbier de Lyon : l'offre à 261 € lui a été proposée avant le 31/12. Tenir ce prix, oui ou non, avant l'appel ? Et mettre en ligne la nouvelle maquette ?
 
-19. Deux veilles tournent : celle de 12h49 (son récap) et la mienne à 13h23. En garder une ?
+19. Deux veilles tournent : celle de 12h49 (son récap) et la mienne à 9h58. En garder une ?
 
 20. Facture : avant ou après la remise des fichiers finaux ? (`systemes/clients/README.md`, étape 7)
 
@@ -30,3 +30,4 @@ Une question réglée s'enlève d'ici et va dans `decisions.md`.
 16. Voix des vidéos : la sienne ou la voix générée ? Relier TikTok à Buffer ?
 17. Son propre avis Google à retirer (Google l'interdit).
 18. Finances : dates d'encaissement manquantes, une facture à retrouver (`reports/finances.md`, partie 4).
+25. Récap de veille du 01/01 : 10 ou 15 mails nouveaux par jour ? Une ou deux relances après une maquette (J+2 et J+7) ? En attendant : 10 et une seule.

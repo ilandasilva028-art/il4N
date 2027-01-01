@@ -49,6 +49,12 @@ Exemple à ouvrir avant de coder : le site de la table ci-dessus le plus proche 
 Avant de coder, écrire à Ilan : l'idée, **les deux qu'on a jetées**, et ce que ce site ne fera pas.
 Les textes viennent de ses phrases à lui. Une phrase qu'il ne dirait pas à un client sort de la page.
 
+## Toute maquette (demande d'Ilan, 01/01/2027 : « plus unique avec des animation et un vrai bon cta »)
+1. **Une vraie scène animée** qui part du problème du client (la porte coince), pas un dessin à plat ni des réglages. Elle avance en défilant et finit sur le problème réglé.
+2. **Le bouton est un objet du métier** qu'on actionne (la poignée s'abaisse), avec un verbe du client et l'effort annoncé (« 3 questions »).
+3. **La demande continue la scène** : chaque réponse la fait avancer.
+4. Sans animation ni JavaScript, la page dit la même chose. Images légères, 2 à 3 Mo au plus en tout.
+
 ## Un seul bouton
 Test des 5 secondes : quelqu'un qui ne connaît pas dit ce que c'est et pourquoi ça compte. Le bouton dit ce qu'on obtient (« Voir mon exemple »), jamais « En savoir plus ».
 Un verbe du client (« Prendre rendez-vous », « Commander »), le même partout : haut de page, après l'offre, après les preuves, avant la fin, fixe en bas sur téléphone (caché quand un autre est visible). Trois questions au plus avant la confirmation, erreurs en mots simples, récapitulatif visible.

@@ -1,4 +1,4 @@
-# Routine veille (chaque jour, 13h23)
+# Routine veille (chaque jour, 9h58)
 Demandes d'Ilan : meilleurs de jour en jour (30/12), infos à jour entre elles, un skill amélioré par jour, nouveaux outils utiles (31/12).
 Rien d'envoyé, publié, installé, acheté ni supprimé. Une seule tâche pour les deux veilles : deux sessions coûteraient deux démarrages.
 

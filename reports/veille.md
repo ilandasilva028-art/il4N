@@ -64,3 +64,12 @@ Rien installé dans le dépôt. Licences vues : MIT, sauf mention. Reddit refuse
 - **Contre** : dirigeants et élus seulement, pas les salariés ; homonymes ; fiche protégée = on s'arrête ; peut être en retard.
 - **Essai** : les 5 prochains messages LinkedIn. Mesure : combien passent à « confirmé ». Gardé à partir de 3 sur 5.
 - État : à tester dès le 4 janvier.
+
+## 01/01/2027 · Récap de veille apporté par Ilan (29/12 au 01/01) · rien installé, rien relu à la source ici
+À tester, un à la fois, lu en entier avant, avec son oui :
+1. `pbakaus/impeccable` (Apache-2.0) : repère les rendus trop IA. Essai sur une copie de base client, sans hook.
+2. `stevekim00` boring-marketing-skills (MIT) : deux idées seulement, commerces classés par fuite visible, contrôle du premier écran de téléphone.
+3. `anthropics/skills` frontend-design (licence à lire). 4. `coreyhaines31/marketingskills` (MIT) : seo-audit, schema, cro. 5. `emilkowalski/skills` (MIT) : 1 skill d'animation. 6. `AccessLint/skills` (MIT) : accessibilité. 7. `vercel-labs/agent-skills` web-design-guidelines (MIT). 8. `nityanand-dev` seo-audit-agent (MIT), sites d'Ilan ou autorisés. 9. `mangollc/claude-seo-skill` : lecture seule, licence à lire. 10. `remotion-dev/skills` remotion-captions : licence pas claire, sur copie.
+Écartés : packs complets (Superpowers, top 20, localseoskills), geo-seo-claude (garder l'idée du score de citabilité), toute installation ou mise à jour automatique, tout agent qui envoie seul.
+Ensuite : le Gardien, 20 cas pièges, 20 sur 20 attendu.
+**Deux points contredisent `AGENT.md`, Ilan tranche** : 15 mails nouveaux par jour (ici 10) ; deux messages après une maquette, J+2 et J+7 (ici une seule relance). D'ici là, `AGENT.md` gagne.

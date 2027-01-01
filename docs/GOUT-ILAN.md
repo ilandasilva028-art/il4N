@@ -26,3 +26,4 @@ Tiré de ses vrais retours, décembre 2026. En cas de doute, ce fichier passe av
 Ce fichier grandit seulement avec de vrais retours d'Ilan ou d'un client (date + phrase exacte).
 - 30/12/2026 (son site) : aime l'animation des étoiles au début, **pas les lettres en or 3D** ; pas de bloc « Pas d'accord, pas de facture » ; prix en tableau ; avis et kits mis en avant.
 - 31/12/2026 (son bureau) : « J'aime bien l'idée de la montagne, mais j'aime pas trop le fait gold ». Garder le Ventoux de nuit, **pas de doré** : crème, encre, un bleu clair discret. Accueil simple, sans bulles devant.
+- 01/01/2027 (maquette du menuisier, dessin à plat avec curseurs de taille) : « J'aimerais des maquette plus unique avec des animation et un vrai bon cta ». Un dessin propre ne suffit pas : il veut une scène, du mouvement, un bouton qui donne envie.

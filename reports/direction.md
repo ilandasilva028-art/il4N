@@ -9,8 +9,8 @@ L'état du jour est dans `memoire/etat-actuel.md`, les questions pour Ilan dans 
 | Mails, appels, messages | fiche du matin, 7h11, lundi à vendredi | `agents/ROUTINE-MATIN.md` |
 | Refus, historique des contacts | collection `stop` du bureau et fichier | `reports/suivi-prospection.md` |
 | Réseaux | posts préparés à 19h23, programmés après l'accord d'Ilan | `docs/ROUTINE-RESEAUX.md` |
-| Point du matin | 6h41, tous les jours, lecture et mémoire | `memoire/etat-actuel.md` |
-| Veille | 13h23 | `agents/ROUTINE-VEILLE.md` |
+| Point du matin | 9h52, tous les jours, lecture et mémoire | `memoire/etat-actuel.md` |
+| Veille | 9h58 | `agents/ROUTINE-VEILLE.md` |
 | Un client, du oui à l'avis | | `systemes/clients/README.md` |
 | Argent | Ilan | `reports/finances.md` |
 

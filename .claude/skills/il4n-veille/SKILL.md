@@ -3,7 +3,7 @@ name: il4n-veille
 description: Veille quotidienne des techniques et outils (prospection, scripts, vidéos, factures, réseaux, sites). Utilisé par l'agent veille.
 ---
 # Veille du jour
-**Tâche de 13h23** : `agents/ROUTINE-VEILLE.md` gagne pour l'ordre et le skill du jour.
+**Tâche de 9h58** : `agents/ROUTINE-VEILLE.md` gagne pour l'ordre et le skill du jour.
 Un thème par jour : lundi prospection · mardi scripts d'appel et vente · mercredi vidéos, voix et accroches · jeudi factures, devis, comptabilité et administratif · vendredi réseaux et concurrents locaux (formats, jamais copier) · samedi sites et visuels · dimanche tri des essais, sans recherche.
 **Outil** : gratuit, MacBook Pro Intel 16 Go ou iPhone, licence, où vont les données, mieux que ce qu'on a. **Facture, impôt, Urssaf** : source officielle et date, sinon on ne garde pas. Un seul essai ouvert à la fois.
 1. Lire `reports/veille.md` (ne pas répéter).
