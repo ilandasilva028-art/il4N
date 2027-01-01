@@ -41,12 +41,12 @@ Six formes. Dans un lot, jamais deux fois la même à la suite, et la question f
 | **Le client gourmand** | lien mort, carte introuvable | « J'ai voulu lire votre carte, pour {la gardiane}. Depuis {la page X}, le lien vers votre site ne s'ouvre plus. » | « Je vous l'envoie ? » |
 | **La vraie question** | date ou horaire introuvable | « Elle tombe quand, votre prochaine {soirée} ? J'ai cherché la date, sans la trouver. » | « Ça vous intéresse de le voir ? » |
 | **Ce que j'ai vu passer** | événement, annonce, recrutement | « {Le concert du 12}, je l'ai vu passer dans {un agenda}. Celui d'après, non. » | « Je m'y mets ? » |
-| **L'envie de voir** | artisan, créateur, sans photos trouvées | « Vos {baleines en raku}, je voulais les voir en photo. J'ai trouvé l'adresse, pas les pièces. » | « Vous voulez que je vous le montre ? » |
+| **L'envie de voir** | artisan, créateur, sans photos trouvées | « Vos {bols en grès}, je voulais les voir en photo. J'ai trouvé l'adresse, pas les pièces. » | « Vous voulez que je vous le montre ? » |
 | **Les deux réponses** | horaires qui se contredisent | « Le {jeudi}, vous fermez à {21 h} ou à {23 h} ? » | « Je vous le prépare ? » |
 | **Comment on commande** | travail sur commande, rien d'expliqué en ligne | « J'ai lu que vous faites {des gâteaux sur commande}. J'ai cherché comment en commander un, et combien de jours avant, sans trouver. » Ne jamais se faire passer pour un client. | « Ça vous dit ? » |
 
 Le milieu, en une ou deux phrases : « Ilan, graphiste à Sarrians, pas loin de {sa ville}. Je peux vous faire un exemple de page avec {ses deux choses à lui}. C'est gratuit. »
-Ne rien lui demander avant son oui (les photos, c'est après). Jamais « mais pas de site » ni une visite qu'on n'a pas prévue. Objet : son sujet, 3 à 6 mots (« Vos baleines en raku »). Fin du mail, toujours : signature, « J'ai trouvé votre adresse sur {source}. Pour ne plus recevoir de message, répondez « stop ». »
+Ne rien lui demander avant son oui (les photos, c'est après). Jamais « mais pas de site » ni une visite qu'on n'a pas prévue. Objet : son sujet, 3 à 6 mots (« Vos bols en grès »). Fin du mail, toujours : signature, « J'ai trouvé votre adresse sur {source}. Pour ne plus recevoir de message, répondez « stop ». »
 
 **Relance après un premier mail** (une seule, 7 jours après, dans le même fil, avec du neuf) :
 > Bonjour, j'ai fait une ébauche de {la page avec vos concerts}, pour me rendre compte. Je vous envoie l'image, ou ce n'est pas le moment ? Ilan
