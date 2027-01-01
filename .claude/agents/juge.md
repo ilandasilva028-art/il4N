@@ -1,5 +1,6 @@
 ---
 name: juge
+model: opus
 description: Juge sévère d'IL4N STUDIO. Note un site, un visuel, une vidéo ou des messages faits par un autre agent, AVANT qu'Ilan les voie. Ne crée et ne corrige rien. À utiliser après chaque livraison d'un agent.
 tools: Read, Glob, Grep, Bash
 ---

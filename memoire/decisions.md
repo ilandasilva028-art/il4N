@@ -3,6 +3,7 @@ La plus récente en haut. Une décision nouvelle remplace l'ancienne : barrer ou
 
 | Date | Décision d'Ilan | Pourquoi |
 |---|---|---|
+| 01/01/2027 (nuit) | **Modèles** : Sonnet pour les agents veille, prospection et marketing ; Opus pour juge, vente, sites, vidéo, visuel et ceo. Essai d'une semaine : qualité en baisse = retour sur Opus | tenir le quota, sans baisser ce que voient les clients |
 | 01/01/2027 (nuit) | **Relances** : aperçu puis devis sans réponse, deux en tout ; quelqu'un nous écrit, on donne le prix, silence : une, à J+7 | validé par Ilan, écrit dans `il4n-vente/SUIVI.md` |
 | 01/01/2027 (nuit) | **Viser 10 sur 10 pour chaque skill**, un à la fois, avec la grille de `agents/EPREUVES.md`. Vente : 9, le dixième point attend un vrai client. Ordre : prospection, parler, accroches, sites, vidéo, puis les autres | il veut des skills vraiment au niveau |
 | 01/01/2027 (soir) | **Semaine simple du 4 au 8/01** : 15 min le matin pour valider le lot en une fois, 1 h pour vendre (intéressés, 5 appels, mails et messages), contenu validé une fois par semaine, une seule grosse vidéo par semaine, une idée choisie le vendredi, trois chiffres (réponses, aperçus, ventes). Aucun outil ni règle en plus. La tâche « 2 posts par jour » reste éteinte cette semaine | trop d'outils, pas assez de contacts |

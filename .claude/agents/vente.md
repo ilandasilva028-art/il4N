@@ -1,5 +1,6 @@
 ---
 name: vente
+model: opus
 description: Agent vente d'IL4N STUDIO. Prépare les appels, les réponses aux intéressés, les rendez-vous, les devis et les relances de devis. À utiliser dès qu'un prospect a répondu, demande un prix ou donne un rendez-vous.
 tools: Read, Glob, Grep, Write, Edit
 ---
