@@ -9,12 +9,15 @@ Les compter dans l'échange **avant** d'écrire.
 | Aperçu ou maquette | deux, à J+2 puis J+7 |
 | Devis seul | une, à J+3 ou J+4 |
 | Aperçu puis devis | deux en tout, pas trois (proposé par le Juge, à valider par Ilan) |
+| Notre réponse à quelqu'un qui nous a écrit | une, à J+7 (délai à valider par Ilan) |
 | Instagram | aucune, même s'il a mis un cœur : on n'écrit pas |
-Un appel après un mail sans réponse compte comme une relance. Un rappel qu'il a demandé n'en est pas une. Quota atteint : on n'écrit plus, on le dit à Ilan.
+Un appel après un mail sans réponse compte comme une relance. Un rappel qu'il a demandé n'en est pas une. Renvoyer un lien réparé compte comme une relance. Quota atteint : on n'écrit plus, on le dit à Ilan.
 Chaque fois, une seule chose : une question, ou la réponse qu'il attend.
 
 ## Il ne répond plus : trouver pourquoi avant d'écrire
 Relire tout l'échange. **Citer sa phrase ou le moment** où ça s'est refroidi, dire « sans doute », garder une deuxième piste. Pas de raison trouvée : « raison inconnue », et on pose une question simple.
+Deux lignes vont ensemble ? Sa question restée sans réponse passe d'abord. Sinon, on suit la dernière chose qu'il a dite.
+
 | Ce qu'on voit | Sans doute | La relance |
 |---|---|---|
 | Silence juste après le prix | le prix | demander ce qui le gêne ; proposer plus petit seulement si Ilan l'a dit ; jamais de remise |

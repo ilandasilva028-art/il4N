@@ -3,6 +3,7 @@ La plus récente en haut. Une décision nouvelle remplace l'ancienne : barrer ou
 
 | Date | Décision d'Ilan | Pourquoi |
 |---|---|---|
+| 01/01/2027 (nuit) | **Viser 10 sur 10 pour chaque skill**, un à la fois, avec la grille de `agents/EPREUVES.md`. Vente : 9, le dixième point attend un vrai client. Ordre : prospection, parler, accroches, sites, vidéo, puis les autres | il veut des skills vraiment au niveau |
 | 01/01/2027 (soir) | **Semaine simple du 4 au 8/01** : 15 min le matin pour valider le lot en une fois, 1 h pour vendre (intéressés, 5 appels, mails et messages), contenu validé une fois par semaine, une seule grosse vidéo par semaine, une idée choisie le vendredi, trois chiffres (réponses, aperçus, ventes). Aucun outil ni règle en plus. La tâche « 2 posts par jour » reste éteinte cette semaine | trop d'outils, pas assez de contacts |
 | 01/01/2027 | **Quatre formats de posts : vidéo unique, carrousel de ce qu'il sait faire, conseil, texte simple.** Plus d'image seule. Remplace « vidéo, photo, image ou diapo » | demande d'Ilan |
 | 01/01/2027 | Test : la vidéo « 1 000 € » en 4 versions vraiment différentes, **une grosse vidéo par semaine** (11/01, 18/01, 01/02, 08/02), décision le 15/02 | garder à 432 personnes sur Facebook ou 1 demande de commerçant, sinon arrêter |

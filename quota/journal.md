@@ -39,6 +39,7 @@ Le bonus « x2 » finit le 4/01 : ensuite le compteur peut monter plus vite. Ré
 | 01/01 (soir) | Crible des prospects, modèles de mails, 6 mails, Juge 4 passages | pas estimé avant (oubli) | pas mesuré, encore au-dessus du budget |
 | 01/01 (fin de journée) | Accroches et réserve de 13 posts refaites, 12 fichiers alignés, voix gratuite comparée, bureau, Juge 2 passages | pas estimé avant (oubli) | pas mesuré, encore au-dessus du budget |
 | 01/01 (soir) | Vidéo unique « 1 000 € » : voix ElevenLabs, scène Blender, montage, Juge | ~4 % (estimé) | pas mesuré, budget du jour déjà dépassé |
+| 01/01 (nuit) | Site onglerie sombre, bibliothèque de skills lue, skill vente réécrit et examiné (Juge 6 passages, un agent neuf) | pas estimé avant (oubli) | pas mesuré, budget du jour largement dépassé |
 
 ## Ce qui coûte (mesuré le 31/12 sur la longue conversation)
 Chaque geste relit toute la conversation : 290 000 jetons en moyenne, 360 000 à la fin, sur 1 772 réponses.

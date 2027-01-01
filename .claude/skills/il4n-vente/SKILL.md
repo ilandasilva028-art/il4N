@@ -47,11 +47,11 @@ Une offre est finie : demander à Ilan avant l'appel. Sans réponse : « C'étai
 Texte prêt le jour même, 90 mots au plus. D'abord la réponse à sa question, puis le prix du site ou « à partir de », puis une seule question ou une date.
 | Cas | Réponse |
 |---|---|
-| **Remise** | « Je ne baisse pas le prix. C'est 290 €, et vous le voyez avant de payer. » Il insiste : Ilan décide. |
+| **Remise** | « Je ne baisse pas le prix. C'est 290 €, et vous le voyez avant de payer. » Aperçu déjà vu : « Je ne baisse pas le prix. C'est 290 €, pour le site que vous avez vu. » Il insiste : Ilan décide. |
 | **Urgent** (moins d'une semaine) | 12 h minimum une fois tout reçu, et Ilan confirme avant. Oui : ce qu'il doit envoyer ce soir, et l'heure de la première version. Non : « C'est trop court pour vous faire quelque chose de propre. Je préfère vous le dire tout de suite. » |
 | **Particulier, faire-part** | « Je travaille seulement avec les commerces, les artisans et les associations. » Un mot gentil, rien d'autre. |
 | **Déçu, n'a pas payé** | « Merci de me le dire franchement. Vous n'avez rien à payer tant que vous n'avez pas validé. Qu'est-ce qui ne vous ressemble pas ? » Puis un appel. On refait une version complète, une fois. |
-| **Déçu, a payé, ou parle de remboursement** | « Je vous ai lu. Je vous appelle aujourd'hui. » Ilan décide, on ne promet rien. |
+| **Déçu, a payé, ou parle de remboursement** | « Je vous ai lu. Je vous appelle aujourd'hui. » Au téléphone : « Qu'est-ce qui ne vous ressemble pas ? » Écouter jusqu'au bout. « Je regarde et je vous redis {jour réel}. » Ilan décide, on ne promet rien. |
 | **Petit changement, sans l'option** | « Oui, je peux le faire. Envoyez-moi {les nouveaux horaires}. Je vous donne le prix avant de toucher au site. » Ilan chiffre. |
 | **Un avis contre un geste** | « C'est gentil, mais je ne donne rien contre un avis. Dites ce que vous pensez vraiment. » |
 | **Réservation, commande** | Bouton ou formulaire compris dans les 290 €. Système intégré, paiement en ligne, boutique : devis d'Ilan. |
@@ -72,8 +72,9 @@ Texte prêt le jour même, 90 mots au plus. D'abord la réponse à sa question, 
 Fausse urgence, fausse rareté, chiffre de résultat, place promise sur Google, mot de passe demandé, critique d'un confrère. Remise, litige, facture : Ilan décide.
 
 ## Avant de rendre
-`python3 outils/messages/controle.py <reponse|relance|appel|mail> <fichier>` à 0 alerte · prix relu · une seule demande · relances comptées · canal permis · issue notée dans « Le bureau il4n » avec la date et **ses mots exacts**.
+`python3 outils/messages/controle.py <reponse|relance|appel|mail> <fichier>` à 0 alerte (« aucune question » est admise si la relance apporte la réponse qu'il attend) · prix relu · une seule demande · relances comptées · canal permis · issue notée dans « Le bureau il4n » avec la date et **ses mots exacts**.
 Rendre à Ilan : le cas trouvé, le texte à dire ou à envoyer, ce qui reste à vérifier. Rien à envoyer ? Le dire, avec la raison.
 
-## Note sur 10
-Grille : `agents/EPREUVES.md`, « Un skill à 10 sur 10 ». En cours, 01/01/2027.
+## Note : 9 sur 10
+Grille de `agents/EPREUVES.md`, passée par le Juge le 01/01/2027. Points 1 à 9 : oui. Examen : 10 cas réussis sur 10 par un agent neuf, sur des commerces imaginaires ; six phrases ajoutées ensuite, à sa demande.
+Point 10 : pas encore. Il viendra d'un vrai appel ou d'une vraie vente, avec la date et le résultat, écrits ici. Gros changement du texte : dix nouveaux cas.

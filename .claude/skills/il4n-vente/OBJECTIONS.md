@@ -38,7 +38,7 @@ Des phrases à dire, pas à réciter. Courtes exprès : une idée, un souffle. *
 | **C'est combien ?** | Le prix, tout de suite, puis silence : « 290 €, le site. Vous le voyez avant de payer. » |
 | C'est trop cher | « Je comprends. C'est le prix, ou il y a autre chose qui vous gêne ? » Écouter. « Vous avez le site, il marche sur téléphone et sur ordinateur, et on le met en ligne ensemble. » Une offre plus petite, seulement si Ilan l'a dit. Jamais de remise. |
 | On m'en propose un à 99 € | « C'est possible. Regardez ce qui est compris, et ce que vous payez chaque mois. Je vous montre le mien et vous comparez. » |
-| Vous me faites un prix ? | « Je ne baisse pas le prix. C'est 290 €, et vous le voyez avant de payer. » |
+| Vous me faites un prix ? | « Je ne baisse pas le prix. C'est 290 €, et vous le voyez avant de payer. » Aperçu déjà vu : « C'est 290 €, pour le site que vous avez vu. » |
 | Il y a un abonnement ? | « Le site, c'est 290 €. Après, il faut un hébergement. Je peux m'en occuper, c'est 100 € par an. Ou vous prenez le vôtre. » |
 | Pourquoi c'est gratuit, l'exemple ? | « Parce que c'est plus simple à montrer qu'à expliquer. Ça ne vous plaît pas, vous ne me devez rien. » |
 
@@ -50,6 +50,7 @@ Des phrases à dire, pas à réciter. Courtes exprès : une idée, un souffle. *
 | Je me suis déjà fait avoir | « Qu'est-ce qui s'est passé ? » Écouter jusqu'au bout. « Je comprends. Regardez d'abord mon site, il4n.fr. Je vous prépare un exemple, et vous ne payez rien pour le voir. » |
 | Ça va me ramener des clients ? | « Je ne peux pas vous le promettre. Ce que je peux faire, c'est qu'on trouve {vos horaires, votre carte, votre numéro} tout de suite. » |
 | Je serai premier sur Google ? | « Personne ne peut le garantir. Je fais le site pour que Google comprenne votre métier et votre ville. » |
+| Je ferme, je vends | « D'accord, merci de me l'avoir dit. Bonne journée. » Rien à vendre, pas de relance. Un repreneur est un nouveau contact, une fois ouvert. |
 | J'ai assez de travail | « Tant mieux ! Et au téléphone, on vous demande souvent la même chose ? » Oui : « Ça, un site peut y répondre à votre place. » Non : merci, au revoir. |
 | Pas maintenant, après la saison | « D'accord. Quel mois vous arrange ? » Noter le mois, rappeler ce mois-là. En attendant : « Je peux vous envoyer mon guide gratuit sur la fiche Google, si ça vous sert. » |
 | Vous avez d'autres clients ? | La vérité : « Je débute. J'ai fait des supports pour un head spa et une association. Le mieux, c'est que je vous montre. » |
