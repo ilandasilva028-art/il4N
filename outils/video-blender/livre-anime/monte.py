@@ -1,11 +1,31 @@
 import json,sys,os,subprocess,math,numpy as np,cv2
-from PIL import Image,ImageDraw,ImageFont
+from functools import lru_cache
+from PIL import Image,ImageDraw,ImageFont,ImageFilter
 W,H=1080,1920; T=json.load(open('temps.json')); D=json.load(open('duree.json')); r=json.load(open('reperes.json'))
 F=ImageFont.truetype('f/bold.ttf',92); F2=ImageFont.truetype('f/bold.ttf',32)
+# sous-titres : (texte montré, mots dits couverts par chaque mot montré, fort)
 GR=[];i=0
-for g in ['Vous payez','encore votre','site mille','euros ?','Moi,','je vous','propose ça.','Votre boutique,','vos produits,','vos prix.','Un bouton','pour vous','appeler.','Votre site','vitrine,','deux cent','quatre-vingt-dix','euros.','Je vous fais','un exemple','gratuit.','Écrivez-moi','en privé.']:
-    w=g.split(' '); mots=[x for x in w if x!='?']; GR.append((w,[T[i+min(k,len(mots)-1)][1] for k in range(len(w))])); i+=len(mots)
+for g,n,fort in [('Vous payez encore',(1,1,1),0),('votre site',(1,1),0),('1 000 € ?',(2,),1),('Moi, je vous propose',(1,1,1,1),0),('ça.',(1,),1),('Votre boutique,',(1,1),0),('vos produits,',(1,1),0),('vos prix.',(1,1),0),('Un bouton',(1,1),0),('pour vous appeler.',(1,1,1),0),('Votre site vitrine,',(1,1,1),0),('290 €',(4,),1),('Je vous fais',(1,1,1),0),('un exemple',(1,1),0),('gratuit.',(1,),1),('',(1,1,1),0)]:
+    w=[g] if fort else g.split(' '); d=[]
+    for k in n: d.append(T[i][1]); i+=k
+    GR.append((w,d,fort))
 assert i==len(T),(i,len(T))
+@lru_cache(None)
+def mot(txt,px,col):
+    f=ImageFont.truetype('f/bold.ttf',px); w=int(f.getlength(txt))+80; h=int(px*1.7); o=Image.new('RGBA',(w,h)); ImageDraw.Draw(o).text((40,h//2),txt,font=f,anchor='lm',fill=(0,0,0,150),stroke_width=int(px*.10),stroke_fill=(0,0,0,150)); o=o.filter(ImageFilter.GaussianBlur(9)); ImageDraw.Draw(o).text((40,h//2),txt,font=f,anchor='lm',fill=col,stroke_width=int(px*.085),stroke_fill=(17,16,24)); return o
+def sous(o,t):
+    g=GR[0]
+    for x in GR[1:]:
+        if t>=x[1][0]-.05: g=x
+    w,d,fort=g
+    if not w[0]: return
+    px=150 if fort else 112; L=lambda p:ImageFont.truetype('f/bold.ttf',p).getlength(' '.join(w))
+    while L(px)>850: px-=2
+    f=ImageFont.truetype('f/bold.ttf',px); act=max([n for n,q in enumerate(d) if t>=q-.03] or [0]); x=490-L(px)/2; q=t-d[0]+.05; z=1+.13*math.exp(-q*16)*math.cos(q*26) if g is not GR[0] else 1
+    c=Image.new('RGBA',(W,300)); 
+    for n,m in enumerate(w): k=mot(m,px,(255,210,94) if n==act or fort else (255,255,255)); c.alpha_composite(k,(int(x)-40,150-k.height//2)); x+=f.getlength(m+' ')
+    if abs(z-1)>.002: r=c.resize((int(W*z),int(300*z)),Image.BICUBIC); c=Image.new('RGBA',(W,300)); ox,oy=int(490*(1-z)),int(150*(1-z)); c.paste(r,(ox,oy)) 
+    p=o.convert('RGBA'); p.alpha_composite(c,(0,228-150)); o.paste(p.convert('RGB'))
 C=np.float32([[x*W,y*H] for x,y in json.load(open('coins.json'))])
 def px(x,y): q=cv2.perspectiveTransform(np.float32([[[x,y]]]),cv2.getPerspectiveTransform(np.float32([[0,0],[1400,0],[1400,3000],[0,3000]]),C))[0,0]; return q
 def src(k): return k if k<=232 else 232 if k<283 else min(k,331)
@@ -36,12 +56,7 @@ def base(t):
     if u>.3: f=cv2.warpAffine(f,np.float32([[1,0,0],[0,1,-u]]),(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT)
     return Image.fromarray(f[...,::-1])
 def im(t):
-    o=base(t); d=ImageDraw.Draw(o); g=GR[0]
-    for x in GR[1:]:
-        if t>=x[1][0]-.05: g=x
-    act=max([n for n,q in enumerate(g[1]) if t>=q-.03] or [0]); cx=490; w=d.textlength(' '.join(g[0]),font=F); d.rounded_rectangle((cx-w/2-30,196,cx+w/2+30,312),16,fill=(17,16,24)); x=cx-w/2
-    for n,mo in enumerate(g[0]): d.text((x,252),mo,font=F,anchor='lm',fill=(255,210,94) if n==act else (255,255,255)); x+=d.textlength(mo+' ',font=F)
-    s='exemple, commerce imaginaire  ·  voix générée par IA'; d.text((cx,170),s,font=F2,anchor='mm',fill=(255,255,255),stroke_width=4,stroke_fill=(17,16,24))
+    o=base(t); sous(o,t); d=ImageDraw.Draw(o); cx=490
     if t>T[-3][1]-.1:
         u=ez((t-T[-3][1]+.1)/.25); y=int(1408+60*(1-u)); s='Écrivez-moi en privé'; w=d.textlength(s,font=F)*.72; F3=ImageFont.truetype('f/bold.ttf',66); d.rounded_rectangle((cx+50-w/2-46,y-66,cx+50+w/2+46,y+66),66,fill=(255,210,94)); d.text((cx+50,y-2),s,font=F3,anchor='mm',fill=(17,16,24))
     return o

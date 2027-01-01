@@ -13,7 +13,7 @@ description: Fabriquer des vidéos verticales de qualité avec une belle voix of
 - Un changement visible toutes les 1,5 s au plus ; une idée par écran ; un fil (un objet qui devient le suivant).
 - Zones sûres : rien d'utile dans les 8 % du haut, les 25 % du bas, les 16 % de droite.
 - **À essayer sur la prochaine vidéo (pas encore prouvé chez nous)** : flou de mouvement réel sur les objets rapides (4 sous-images par image, jamais sur le texte) ; matières et lumières photographiées Poly Haven ou ambientCG (CC0, téléchargées à la main) ; une grande lumière douce sur le côté, un appoint faible, un contre-jour étroit ; objectif de 50 à 85 mm ; usure seulement là où la main passe. Avant/après à montrer.
-- Sous-titres 2 à 4 mots, le mot dit s'allume.
+- **Sous-titres (Ilan, 01/01)** : gros, sans boîte noire, contour nuit, le mot dit en or. 2 à 4 mots coupés par le sens (« pour vous appeler », jamais « pour vous » puis « appeler »). Prix en chiffres, plus grand. Quand le bouton final arrive, le sous-titre s'en va. Modèle : `outils/video-blender/livre-anime/monte.py`.
 
 ## Voix off
 1. Meilleure : la vraie voix d'Ilan si un mémo existe (nettoyage, découpe, calage).
@@ -28,7 +28,7 @@ description: Fabriquer des vidéos verticales de qualité avec une belle voix of
 Choix de voix par Ilan : TikTok « Le premier » = narratrice « Femme intime » (clones jugés « bof »). il4n Studio : voix de synthèse CML-TTS 928_486 (CC-BY, à créditer), utilisée depuis le 26/12, provisoire, **à trancher par Ilan**.
 
 ## Le cadre
-**Un seul texte à l'écran, en haut** (sous les 8 % du bord ; seule l'étiquette « exemple, commerce imaginaire » s'ajoute, en petit, sans rien cacher), sujet compris sans le son. **Une voix validée par Ilan est verrouillée** : on n'en change plus sans lui.
+**Un seul texte à l'écran, en haut** (sous les 8 % du bord ; pas de petit titre au-dessus : Ilan l'a fait enlever le 01/01. « Commerce imaginaire » et « voix générée par IA » s'écrivent alors toujours dans la légende), sujet compris sans le son. **Une voix validée par Ilan est verrouillée** : on n'en change plus sans lui.
 Calculer où tombe l'objet principal sur la première image, la dernière et la plus serrée : dans la zone libre, et assez grand. Le vérifier à l'œil sur une image réduite à la taille d'un téléphone.
 
 ## Contrôle avant envoi
