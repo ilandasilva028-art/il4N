@@ -1,7 +1,7 @@
-# État actuel, au 31/12/2026
+# État actuel, au 01/01/2027
 - **Argent** : 121 € encaissés depuis le début (registre du 09/12, `reports/finances.md`). Objectif 300 € par mois : pas encore atteint.
 - **Clients** : 3 ont payé, 2 ont racheté. Voir `clients.md`.
-- **Site** : https://il4n.fr en ligne depuis le 30/12, 8 pages. L'offre de Noël s'efface seule le 01/01.
+- **Site** : https://il4n.fr en ligne depuis le 30/12, 8 pages. L'offre de Noël ne s'affiche plus (vu en taille téléphone le 01/01).
 - **Prospection** : en pause jusqu'au 4 janvier (demande d'Ilan). 5 mails réécrits attendent son accord. Voir `prospection.md`.
 - **Réseaux** : la vidéo du 31/12 est finie (contrôles 14/14, juge 8,3). Elle est en **brouillon**, non programmée. Des posts plus anciens restent programmés, voir `questions-ouvertes.md`.
 - **Tâches automatiques** : fiche du jour 7h11 (lundi à vendredi ; relances le lundi), veille 13h23, **2 posts par jour**, préparés la veille à 19h23 (vidéo, photo, image ou diapo, deux sujets et deux formats différents), bilan 19h52 le vendredi. Depuis ce jour elles **préparent seulement**. En pause jusqu'au dimanche 3/01 à 20 h, puis rattachées à une session à part, « Bureau il4n : tâches de chaque jour » (Gmail, Buffer, bureau et dépôt lus le 31/12 ; premier vrai passage dimanche soir).
@@ -19,10 +19,11 @@
 - **11 posts réécrits le 31/12**, tous à 8 au Juge. **7 validés par Ilan et programmés** : paysagiste Facebook et Instagram 02/01 18h30, galette Instagram 04/01, camion Facebook 05/01, fleuriste Instagram 07/01, vitrine Facebook et Instagram 09/01. Les 4 posts Saint-Valentin sont programmés les 16 et 23/01.
 - **« 2 vidéos par jour » (« Le premier ») est un autre projet d'Ilan**, pas il4n Studio (dit le 31/12) : rien dans le bureau, ni dans la mémoire, ni dans les tâches il4n.
 - **Groupes Facebook** : 5 phrases par jour à partir du 4 janvier (demande du 31/12), espacées de 8h30 à 20h, jamais le même groupe deux jours de suite ; 11 déjà prêtes. Groupes où Ilan a posté (capture du 31/12) : Monteux-ma-ville, Tu es d'Orange si…, Tu es de Carpentras si…, Tu es de Sarrians…, Tu es de Monteux…, Tu es de Sainte-Cécile…, Tu es Entrepreneur…, si tu aimes le Vaucluse…, Offres de mission…. Règles de pub : à vérifier.
+- **Posts sortis hors du circuit, 01/01 à 10h21** : « Artisan sans boutique ? » (kit, 24 €) sur les 3 réseaux, créé dans Buffer hors de cette session, sans passage ici par le Juge. Origine à confirmer par Ilan.
+- **« Votre flyer finit à la poubelle ? »** : déjà publié sur Facebook le 24/12 (284 personnes, 11 partages). La vidéo du 5/01 est une autre version, avec l'ancienne adresse du site (elle renvoie bien vers il4n.fr).
 
 ## Les prochains gestes
 1. Aujourd'hui : déclaration de CFE (`systemes/administratif/README.md`).
-2. 01/01 : retirer les offres finies de `memoire/offres-tarifs.md`. Les skills sont à jour, les vieux dossiers sont retirés.
 3. 04/01 : montrer le lot de 5 mails à Ilan, avec le verdict du Gardien.
 4. Janvier : le site du head spa, promis par la cliente pour ce mois.
 

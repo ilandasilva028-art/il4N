@@ -3,8 +3,6 @@ Une question réglée s'enlève d'ici et va dans `decisions.md`.
 
 ## Urgent
 1. **CFE** : la déclaration initiale (formulaire 1447-C-SD) est à déposer au plus tard le 31/12/2026. Est-ce fait ?
-2. **Vidéo du 31/12** : Facebook, Instagram et LinkedIn, oui ou non, à quelle heure ? Elle est en brouillon.
-3. **Posts programmés avant la nouvelle règle** : vœux du 31/12 à 19h (3 réseaux), Facebook le 02/01, Instagram le 05/01 (montre encore l'ancienne adresse du site), Facebook et LinkedIn les 16 et 23/01. Garder ou retirer ?
 
 ## Cette semaine
 21. **OVH** : confirmer l'adresse e-mail du domaine avant le 13/02/2027, sinon il4n.fr est suspendu. C'est à Ilan de toucher le bouton du mail d'OVH.

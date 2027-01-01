@@ -20,8 +20,8 @@ Le site https://il4n.fr fait foi : **le relire le jour même** avant d'écrire u
 | Kit Visibilité Locale | 24 € |
 | Guide « 5 erreurs Google » | gratuit |
 
-## Se terminent le 31/12/2026 au soir
-Flyers −20 % (16 / 28 / 39 €), site 261 €, Option à 90 € la première année. **Interdits dès le 01/01/2027.**
+## Offre de Noël : finie le 31/12/2026
+Aucune remise en cours. Les prix remisés (flyers, site, Option) ne s'écrivent plus nulle part.
 
 ## Interdits sans confirmation d'Ilan
 - Toute remise, tout prix rond « pour faire simple », tout acompte ou paiement en plusieurs fois.
