@@ -76,7 +76,7 @@ Choisir UN niveau avant d'écrire.
 | **Pas clair** | Un inconnu fatigué peut-il le redire après une écoute ? |
 | **Pas pour lui** | Ça parle du commerçant, ou de nous ? |
 | **Déjà vu** | Qu'est-ce qu'il croyait avant, et qui change ? |
-Puis deux essais : **sans le son**, et **les yeux fermés**. Le sujet se comprend dans les deux cas. Enfin se mettre à la place du commerçant qui pourrait payer, et de celui qui n'y connaît rien : ils restent, ou ils passent, à quel mot ? C'est une façon de réfléchir, jamais un chiffre à citer.
+Puis deux essais : **sans le son**, et **les yeux fermés**. Le sujet se comprend dans les deux cas. Enfin se mettre à la place du commerçant qui pourrait payer, et de celui qui n'y connaît rien : ils restent, ou ils passent, à quel mot ?
 Corriger le plus gros défaut seulement. Juste après l'accroche, une phrase qui commence à tenir la promesse.
 
 ## Écrire un script, dans cet ordre
