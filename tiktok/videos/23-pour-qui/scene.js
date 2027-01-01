@@ -67,14 +67,13 @@ dessine(t){const X=E.X,an=S(seg(t,AN+.5,VIENT+.2)),q=t<.9?Math.exp(-t*5):Math.ex
    // pouces par-dessus la feuille
    if(t<GARDE||(t>VOIT&&t<MAIN-.5)){C.fillStyle='#0a0c15';const hx=fx+FW/2*fe*Math.max(.1,Math.abs(Math.cos(Math.PI*tour)));C.beginPath();C.arc(hx,fy+70,29,0,7);C.fill();C.fillStyle=ORANGE;C.beginPath();C.arc(hx,fy+70,23,0,7);C.fill()}}
   if(t>MAIN+.4){const u=seg(t,MAIN+.45,MAIN+1);if(u<1)for(let i=0;i<12;i++){const a=i/12*6.28,C=E.C;C.strokeStyle=`rgba(255,226,150,${1-u})`;C.lineWidth=8;C.lineCap='round';C.beginPath();C.moveTo(540+Math.cos(a)*(40+70*out(u)),1062+Math.sin(a)*(40+70*out(u)));C.lineTo(540+Math.cos(a)*(60+120*out(u)),1062+Math.sin(a)*(60+120*out(u)));C.stroke()}}
-  if(rb){E.bulle('Tu te prends pour qui ?',rb.tete[0]+85,rb.tete[1]-165,ap(t,QUI,4.85),{col:'#cfe3ff',sz:50});E.bulle('Tu recrutes ?',rb.tete[0]+40,rb.tete[1]-78,ap(t,DEM,SORT-.2),{col:'#cfe3ff',sz:50});
+  if(rb){E.bulle('Tu te prends pour qui ?',rb.tete[0]+150,rb.tete[1]-165,ap(t,QUI,4.85),{col:'#cfe3ff',sz:50});E.bulle('Tu recrutes ?',rb.tete[0]+40,rb.tete[1]-78,ap(t,DEM,SORT-.2),{col:'#cfe3ff',sz:50});
    if(t>1.2&&t<QUI-.1)for(let i=0;i<3;i++){const u=((t-1.2)*.9+i/3)%1;ecrit('HA',rb.tete[0]+70+i*40+30*u,rb.tete[1]-90-90*u,46,`rgba(207,227,255,${Math.sin(Math.PI*u)})`,-.15+.2*i)}}
  },.14);
  X.restore();
  {const g=X.createLinearGradient(0,0,0,500);g.addColorStop(0,'rgba(7,9,20,.86)');g.addColorStop(.75,'rgba(7,9,20,.5)');g.addColorStop(1,'rgba(7,9,20,0)');X.fillStyle=g;X.fillRect(0,0,1080,500)}
  const b=(a,c,f)=>E.bloc(t,a,c,f);
  b(0,QUI-.05,k=>{E.texte('BLEU A RI.',540,205,128,BLANC,{k});E.texte('TROP VITE.',540,335,118,ROUGE,{k})});
- b(AN,DEM-.25,k=>E.texte('UN AN APRÈS',540,345,76,OR,{k}));
  b(FIN,99,k=>E.texte('GARDE LA FEUILLE.',540,215,104,BLANC,{k}));b(QUEST,99,k=>E.texte('Qui a rigolé de ton idée ?',540,335,62,OR,{k}));
  if(t>QUI-.03&&t<FIN-.05)E.soustitres(t,215,{sz:80,reste:.3});
  E.signature();E.grain(t)}}})();

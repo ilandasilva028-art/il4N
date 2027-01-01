@@ -29,7 +29,7 @@ Voix : Ils creusent depuis cent jours. Rien. / Bleu dit : y'a rien ici. / Il pos
 Fin : « Encore un coup. » · T'as lâché quoi trop tôt ?
 
 **23 « Tu te prends pour qui ? »** (faite) LANCE-TOI · Choc : BLEU écrit « MDR » en rouge sur le projet. Titre : « Bleu a ri. Trop vite. »
-Voix : Il a montré son projet. Bleu a ri. / Tu te prends pour qui ? / Orange a gardé la feuille. / Un an après. Même table. / Bleu demande : tu recrutes ? [silence] / Orange retourne la feuille. / Depuis le début, ils étaient deux. / Garde la feuille.
+Voix : Il montre son projet. Bleu éclate de rire. / Tu te prends pour qui ? / Orange a gardé la feuille. / Un an après. Même table. / Bleu demande : tu recrutes ? [silence] / Orange retourne la feuille. / Depuis le début, ils étaient deux. / Garde la feuille.
 Fin : « Garde la feuille. » · Qui a rigolé de ton idée ?
 
 **32 Niveau mille** (3D, suite du 31) · Choc : le poing du géant tombe. Titre : « Une demi-épée. Contre ça. »
