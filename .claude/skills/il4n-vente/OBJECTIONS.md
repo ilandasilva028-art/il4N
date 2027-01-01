@@ -7,19 +7,19 @@ Des phrases à dire, pas à réciter. Courtes exprès : une idée, un souffle. *
 3. **Une seule question**, à laquelle il répond facilement.
 4. **Un petit pas** : une image, une adresse, un moment. Jamais « on signe ».
 
-**Réflexe ou vraie raison ?** Avant d'avoir entendu pourquoi j'appelle, c'est un réflexe : on dit la raison une fois. Après, c'est une vraie raison : on l'écoute.
+**Réflexe ou vraie raison ?** « Encore un démarcheur », « pas le temps » avant d'avoir entendu pourquoi j'appelle : un réflexe, on dit la raison une fois. Après : une vraie raison, on l'écoute. « Ça ne m'intéresse pas » n'est pas un réflexe, c'est un non.
 **Une objection, une réponse.** S'il en donne une deuxième, on lui ouvre la porte : « Je vous laisse travailler. Je vous prépare l'exemple, ou on en reste là ? »
 **« Non », « stop », « ne me rappelez pas » : « Merci, bonne journée. »** Fin, exclusion verrouillée, sur tous les canaux. Aucune phrase de plus.
 
 ## Au tout début (réflexes)
 | Il dit | Tu réponds |
 |---|---|
-| Ça ne m'intéresse pas *(avant la raison)* | « Je comprends. J'appelais pour une chose : {le constat}. Je vous montre, ou je vous laisse ? » Il redit non : merci, stop. |
+| Ça ne m'intéresse pas | « D'accord, je vous laisse. Bonne journée. » Stop. |
 | Encore un démarcheur ! | « Oui, c'est vrai. Je suis tout seul, à Sarrians. J'appelle pour une chose : {le constat}. » |
 | J'ai pas le temps | « D'accord. C'est quand, votre moment calme ? » On rappelle à ce moment-là. |
-| Envoyez-moi un mail | « Avec plaisir, à quelle adresse ? » Le jour même : un mot court et le lien de https://il4n.fr. L'exemple à son nom suit sous 48 h, seulement s'il en veut un. |
+| Envoyez-moi un mail | « Avec plaisir, à quelle adresse ? » Texte prêt le jour même (Juge, puis Ilan) : un mot court et le lien de https://il4n.fr. L'exemple à son nom suit sous 48 h, seulement s'il en veut un. |
 | Le patron n'est pas là | « Pas de souci. Il est là quand, d'habitude ? » Rien expliquer d'autre. |
-| Vous avez eu mon numéro où ? | La vraie source : « Sur votre page Facebook. Je le retire si vous préférez. » |
+| Vous avez eu mon numéro où ? | « {La source notée sur sa fiche}. Je le retire si vous préférez. » |
 
 ## Il a déjà quelque chose
 | Il dit | Tu réponds |
@@ -36,8 +36,9 @@ Des phrases à dire, pas à réciter. Courtes exprès : une idée, un souffle. *
 | Il dit | Tu réponds |
 |---|---|
 | **C'est combien ?** | Le prix, tout de suite, puis silence : « 290 €, le site. Vous le voyez avant de payer. » |
-| C'est trop cher | « Je comprends. Vous pensiez à combien ? » Écouter, sans négocier (à surveiller : s'il marchande, on arrête cette question). « Dedans, il y a le site, sur téléphone et sur ordinateur. Et je le mets en ligne avec vous. » Si c'est vraiment trop : une offre plus petite qui l'aide (menu 39 €). Jamais de remise. |
+| C'est trop cher | « Je comprends. C'est le prix, ou il y a autre chose qui vous gêne ? » Écouter. « Vous avez le site, il marche sur téléphone et sur ordinateur, et on le met en ligne ensemble. » Une offre plus petite, seulement si Ilan l'a dit. Jamais de remise. |
 | On m'en propose un à 99 € | « C'est possible. Regardez ce qui est compris, et ce que vous payez chaque mois. Je vous montre le mien et vous comparez. » |
+| Vous me faites un prix ? | « Je ne baisse pas le prix. C'est 290 €, et vous le voyez avant de payer. » |
 | Il y a un abonnement ? | « Le site, c'est 290 €. Après, il faut un hébergement. Je peux m'en occuper, c'est 100 € par an. Ou vous prenez le vôtre. » |
 | Pourquoi c'est gratuit, l'exemple ? | « Parce que c'est plus simple à montrer qu'à expliquer. Ça ne vous plaît pas, vous ne me devez rien. » |
 

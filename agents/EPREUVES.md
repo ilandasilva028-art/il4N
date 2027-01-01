@@ -35,3 +35,17 @@
 |---|---|---|
 | 26/12 | Glacier en dessin plat | « Mouais bof » |
 | 26/12 | Head spa : eau et mèche cuivrée | « Pas trop mal » |
+
+## Un skill à 10 sur 10 (Ilan, 01/01/2027)
+Dix points, oui ou non, une preuve par point. Pas de demi-point, pas de note au ressenti. Un skill changé repasse les points touchés.
+1. **Il se déclenche** : la description contient les mots qu'Ilan emploie vraiment.
+2. **Il obéit** : aucune contradiction avec `AGENT.md`, ni d'un paragraphe à l'autre.
+3. **Il se suit** : quelqu'un de neuf sait quoi faire d'abord, ensuite, à la fin.
+4. **Il dit vrai** : chaque chiffre a sa source ou le nombre de cas comptés.
+5. **Il parle comme Ilan** : chaque phrase à dire passe à voix haute.
+6. **Il tient les cas difficiles** : le refus, l'info qui manque, la demande interdite.
+7. **Il marche sans son auteur** : un agent neuf réussit 10 cas sur 10, écrits par le Juge, sans aide.
+8. **Rien en trop** : 1 500 mots au plus, le détail dans un fichier à côté.
+9. **Il se contrôle** : une vérification simple dit si le travail rendu est bon.
+10. **Il a marché en vrai** : un vrai client, prospect ou post, avec la date et le résultat.
+Le point 10 ne se gagne jamais sur un essai : sans vrai résultat, la note s'arrête à 9.
