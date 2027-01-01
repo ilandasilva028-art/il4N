@@ -10,7 +10,7 @@
 ## Règles
 **Pour un lot de messages : OK ou BLOQUÉ, un par un.** BLOQUÉ dès qu'un seul point rate :
 1. Plafond du jour dépassé, relances et autres outils compris.
-2. Personne exclue, déjà contactée, hors zone, ou deuxième relance. Toute relance Instagram.
+2. Personne exclue, déjà contactée, hors zone, ou relance en trop (une après un premier message ; deux après une maquette, à 2 jours et à 1 semaine). Toute relance Instagram.
 3. Un fait sans source relue le jour même.
 4. Un prix, un lien ou une pièce jointe dans un premier message.
 5. Le même texte marcherait pour un autre commerce.

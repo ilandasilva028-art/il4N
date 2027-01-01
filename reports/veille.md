@@ -72,4 +72,4 @@ Rien installé dans le dépôt. Licences vues : MIT, sauf mention. Reddit refuse
 3. `anthropics/skills` frontend-design (licence à lire). 4. `coreyhaines31/marketingskills` (MIT) : seo-audit, schema, cro. 5. `emilkowalski/skills` (MIT) : 1 skill d'animation. 6. `AccessLint/skills` (MIT) : accessibilité. 7. `vercel-labs/agent-skills` web-design-guidelines (MIT). 8. `nityanand-dev` seo-audit-agent (MIT), sites d'Ilan ou autorisés. 9. `mangollc/claude-seo-skill` : lecture seule, licence à lire. 10. `remotion-dev/skills` remotion-captions : licence pas claire, sur copie.
 Écartés : packs complets (Superpowers, top 20, localseoskills), geo-seo-claude (garder l'idée du score de citabilité), toute installation ou mise à jour automatique, tout agent qui envoie seul.
 Ensuite : le Gardien, 20 cas pièges, 20 sur 20 attendu.
-**Deux points contredisent `AGENT.md`, Ilan tranche** : 15 mails nouveaux par jour (ici 10) ; deux messages après une maquette, J+2 et J+7 (ici une seule relance). D'ici là, `AGENT.md` gagne.
+Tranché par Ilan le 01/01 : 10 mails nouveaux par jour (pas 15) ; deux relances après une maquette, à 2 jours et à 1 semaine.

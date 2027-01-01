@@ -21,7 +21,7 @@ Une étape à la fois, une date vraie, une seule question. Client connu : « Cou
 
 ## Règles exactes
 1. Un intéressé passe avant tout nouveau prospect.
-2. Pas de nouvelles après l'aperçu : une seule relance par mail, à 7 jours. Ensuite on laisse : une seule relance par personne (`AGENT.md`).
+2. Pas de nouvelles après l'aperçu : deux relances par mail, à 2 jours (une question à choix) puis à 1 semaine (dernier message). Ensuite on laisse (`AGENT.md`, Ilan, 01/01/2027).
 3. Trop court pour la date voulue : le dire tout de suite.
 4. Remise, acompte, litige, délai plus court que le site : Ilan.
 5. Numéros de devis et de facture : `systemes/administratif/README.md`.

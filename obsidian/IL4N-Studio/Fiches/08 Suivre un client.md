@@ -15,4 +15,4 @@ Copie cette liste pour chaque client.
 - [ ] **Une semaine après** : une idée pour la suite, et « vous connaissez un commerçant qui en aurait besoin ? »
 
 **Pourquoi la fin compte** : 2 clients sur 3 ont racheté, et 2 sur 3 sont venus par le bouche-à-oreille.
-Aperçu sans réponse : une seule relance, à 7 jours.
+Aperçu sans réponse : deux relances, à 2 jours puis à 1 semaine. Après, on laisse.

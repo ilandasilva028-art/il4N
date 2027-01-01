@@ -30,4 +30,3 @@ Une question réglée s'enlève d'ici et va dans `decisions.md`.
 16. Voix des vidéos : la sienne ou la voix générée ? Relier TikTok à Buffer ?
 17. Son propre avis Google à retirer (Google l'interdit).
 18. Finances : dates d'encaissement manquantes, une facture à retrouver (`reports/finances.md`, partie 4).
-25. Récap de veille du 01/01 : 10 ou 15 mails nouveaux par jour ? Une ou deux relances après une maquette (J+2 et J+7) ? En attendant : 10 et une seule.

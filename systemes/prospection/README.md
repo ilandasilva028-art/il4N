@@ -34,7 +34,7 @@ Les 25 réponses, à tester : `.claude/skills/il4n-vente/OBJECTIONS.md`. Les pre
 3. Exclusions lues dans les deux listes (`memoire/prospection.md`).
 4. Gardien : **OK** ou **BLOQUÉ** pour chaque message. Un BLOQUÉ sort du lot.
 5. Ilan valide le lot exact. Ensuite seulement, envoi du lot entier.
-6. Relance : une seule, par mail, à 7 jours, avec quelque chose de neuf. **Instagram : zéro.**
+6. Relance après un premier message : une seule, par mail, à 7 jours, avec quelque chose de neuf. **Instagram : zéro.**
 7. Jamais de prix, de lien ni de pièce jointe dans le premier message.
 8. Instagram et LinkedIn : collés à la main par Ilan, jamais par un robot.
 9. Ni le 24, 25, 31/12, 01/01, ni un jour férié.

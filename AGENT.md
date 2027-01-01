@@ -21,7 +21,7 @@ Clients : commerces, artisans, associations. Pas de particuliers.
 ## Prospection
 - Par jour (Ilan, 31/12) : **10 mails** nouveaux (et 10 relances au plus), **5 messages Instagram**, **5 LinkedIn**, **5 phrases de groupes Facebook**, **5 à 10 appels**. Des plafonds, pas des quotas à remplir : moins de bons contacts, on en fait moins. Comptés **avant** le premier envoi, autres outils compris. Les mails partent quand Ilan appuie ; le reste, il le colle.
 - Le **Gardien** contrôle chaque lot : OK ou BLOQUÉ, message par message. Un BLOQUÉ ne part jamais, même validé.
-- **Zéro relance Instagram.** Ailleurs : une seule relance par personne. Refus ou « stop » : plus jamais.
+- **Zéro relance Instagram.** Ailleurs : une seule relance par personne après un premier message ; **après une maquette ou un aperçu envoyé sans réponse, deux : à 2 jours, puis à 1 semaine** (Ilan, 01/01/2027), ensuite on arrête. Refus ou « stop » : plus jamais.
 - Ton humain, un détail vrai, **aucun prix dans le premier message**, l'aperçu gratuit d'abord.
 - Vaucluse et communes voisines. Mail : dire d'où vient l'adresse et comment dire stop.
 

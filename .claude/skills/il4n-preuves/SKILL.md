@@ -20,7 +20,7 @@ Nos chiffres passent avant tout conseil trouvé sur internet. Relevé du 30/12/2
 | Mail froid | envois en masse depuis fin octobre, surtout hors Vaucluse (total non compté) | 0 réponse positive ; 1 seule depuis |
 | Message Instagram | 3 envoyés le 31/12 | trop tôt pour le dire |
 **Leçon** : décrocher le téléphone vaut bien plus que le mail. Un appel « intéressé » reçoit sa maquette avant tout nouveau prospect. L'un des deux a donné un rendez-vous en moins de 48 h, préparé avec une maquette à son nom.
-**Ce qui a abîmé les mails** : villes lointaines, « je reviens vers vous » envoyé 2 ou 3 fois à la même personne, doublons à la même minute, texte trop long. Donc : local, un constat vrai, une seule relance, jamais « dernier message, promis ».
+**Ce qui a abîmé les mails** : villes lointaines, « je reviens vers vous » envoyé 2 ou 3 fois à la même personne, doublons à la même minute, texte trop long. Donc : local, un constat vrai, une seule relance après un premier message, jamais « dernier message, promis ».
 
 ## Les réseaux (100 derniers posts publiés, 2 au 29/12 ; le reste non relu)
 | Réseau | Posts | Personnes touchées au milieu du classement |
