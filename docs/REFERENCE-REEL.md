@@ -33,19 +33,8 @@ Rendu : `out/reel/final.mp4` (non versionné, se régénère).
 - Pour le réalisme : phrases courtes et orales, ponctuation expressive (« ! », « … »), ≤ 32 mots
   pour 15 s, jamais de chiffres écrits (les écrire en lettres), noms propres testés à l'oreille (Whisper).
 
-## Accroche (à améliorer à chaque vidéo)
-Les 1,5 premières secondes décident de tout. Règles :
-1. Commencer **en mouvement à l'image 0** (pas de fondu), mot qui claque sur le beat 0.
-2. Parler à un problème ou une envie précise du commerçant, en ≤ 7 mots.
-3. Une seule idée, lisible sur téléphone à bout de bras.
-Pistes testées / à tester :
-- « Votre site web, de A à Z. » (référence)
-- « Pas de site ? Vous perdez des clients. »
-- « Votre site… sans rien gérer. »
-- « Combien de clients vous cherchent sur Google ? »
-- « Un site pro, sans prise de tête. »
-- « Votre vitrine ouverte 24h sur 24. »
-- « Fini le site jamais mis à jour. »
+## Accroche
+Voir `il4n-accroches` (refait le 01/01/2027). Ici, une règle technique : le mouvement commence à l'image 0, sans fondu.
 
 ## Images
 Si un plan a besoin d'une image qui n'existe pas : la **dessiner en code** (typo, formes, icônes

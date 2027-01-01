@@ -7,3 +7,4 @@ Une ligne par apprentissage : date · technique/script · source · résultat r�
 2026-12-30 · accroche : nom il4n + message à l'écran ET à la voix dans les 5 premières secondes · étude Meta/Toluna sur des publicités, citée par blogdumoderateur.com/bonnes-pratiques-meta-reels-efficaces (05/01/2026) · 4 sujets x 2 versions, part passée à 3 s + messages à 7 j · à tester.
 
 2026-12-30 · ce qui a fait monter le script d'essai : une seule transformation, plus de phrase qui contredit l'image, plus d'offre qui expire · note pas redonnée : la preuve sera la vidéo Blender du 31/12.
+2027-01-01 · accroche « juste assez » + relance vers 5-7 s + chute · sources dans `il4n-accroches` (titres d'articles : mesuré ; relance : aucune mesure trouvée) · à tester : 4 posts par forme, courbe lue sur une capture d'Ilan.

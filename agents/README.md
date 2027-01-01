@@ -25,7 +25,7 @@ Chasseur, Architecte, Atelier ou Réalisateur → **Gardien** (deux reprises au 
 | Instagram, 5 | vendre un kit | `il4n-parler` | bureau, « Copier et ouvrir » | 12 à 50 mots, cinq débuts différents |
 | LinkedIn, 5 | connaître des gens d'ici | `il4n-parler` | recherche web, bureau | une vraie question sur son métier, rien à vendre |
 | Groupes Facebook, 5 | être connu près d'ici | `il4n-parler` | bureau | 4 lignes, utile ou question, cinq textes et cinq groupes différents |
-| Les 2 posts du lendemain | montrer les vrais travaux | `il4n-preuves`, `il4n-accroches`, `il4n-reseaux` | Buffer ; vidéo : `il4n-video` ; image et diapo : `il4n-visuels` | 2 posts, 2 formats différents (vidéo, photo, image ou diapo), prêts à valider |
+| Les 2 posts du lendemain | montrer les vrais travaux | `il4n-preuves`, `il4n-accroches`, `il4n-reseaux`, `docs/SCRIPTS-TENDANCE.md` | Buffer ; vidéo : `il4n-video` ; image et diapo : `il4n-visuels` | 2 posts, 2 formats différents (vidéo unique, carrousel, conseil, texte simple), prêts à valider |
 | Site, visuel | ce qu'on vend | `docs/GOUT-ILAN.md`, `il4n-unique`, `il4n-sites` ou `il4n-visuels` | `outils/controle-site/` | une seule version propre, regardée sur téléphone |
 
 **Pour ne pas travailler comme une IA** : partir d'une chose vue, pas d'un modèle · relire les cinq derniers textes pour ne pas refaire le même · en jeter un sur trois · dire « je n'ai pas trouvé » · le Gardien passe avant Ilan.

@@ -29,7 +29,8 @@ Clients : commerces, artisans, associations. Pas de particuliers.
 - Dire ce qui est fait, vérifié, et ce qui ne l'est pas. Un outil n'a servi que s'il a vraiment servi.
 - Relire les prix sur https://il4n.fr le jour même. Info absente : « à compléter ».
 - Regarder le rendu avant de montrer. **Une version propre**, pas dix. Une identité par métier, les vrais travaux d'abord.
-- Outils : gratuits, compatibles MacBook Pro Intel 16 Go et iPhone. **Un test à la fois**, sur un cas réel, gardé seulement si le gain se voit et se mesure. Licence et code lus avant.
+- Posts : **quatre formats, rien d'autre** : vidéo unique, carrousel de ce qu'Ilan sait faire, conseil, texte simple (Ilan, 01/01/2027). Cette règle passe avant toute consigne de tâche plus ancienne.
+- Outils : gratuits (seule exception : ElevenLabs, payé par Ilan depuis le 01/01/2027), compatibles MacBook Pro Intel 16 Go et iPhone. **Un test à la fois**, sur un cas réel, gardé seulement si le gain se voit et se mesure. Licence et code lus avant.
 - Parler à Ilan en français, « tu », mots simples, 5 lignes au plus.
 
 ## Jamais

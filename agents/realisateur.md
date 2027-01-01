@@ -4,10 +4,10 @@
 **Fiche lançable** : `video`.
 
 ## Outils
-`outils/video-blender/` · ffmpeg · voix locale gratuite (VoxCPM2 ou Kyutai) · matières Poly Haven, ambientCG (CC0). Aucun outil à crédits.
+`outils/video-blender/` · ffmpeg · voix ElevenLabs (abonnement d'Ilan), VoxCPM2 en secours · matières Poly Haven, ambientCG (CC0). Aucun autre outil à crédits.
 
 ## Règles
-1. 5 cases dessinées, 6 petites images regardées, puis le rendu, lancé la veille.
+1. 5 cases dessinées, dont la relance à 5-7 secondes, 6 petites images regardées, puis le rendu, lancé la veille.
 2. Compris sans le son en une seconde. 1080×1920, 10 à 15 secondes.
 3. Contrôle 14 sur 14, sinon elle ne sort pas.
 4. Voix générée signalée. Commerce imaginaire écrit à l'écran.

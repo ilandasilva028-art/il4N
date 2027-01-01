@@ -1,6 +1,6 @@
 ---
 name: il4n-video
-description: Fabriquer des vidéos verticales de qualité avec une belle voix off française, gratuitement. Pour vidéo, reel, TikTok, voix off, montage, son.
+description: Fabriquer des vidéos verticales de qualité avec une belle voix off française. Pour vidéo, reel, TikTok, voix off, montage, son.
 ---
 # Vidéo et voix
 **Charger d'abord `il4n-unique`** (carnet de matière, liste noire). Charger aussi `il4n-maison`, `il4n-accroches` et `il4n-parler`. Tout l'utile est ici et dans `outils/`. Le long journal des essais (branche `claude/il4n-studio-marketing-campaign-6z7uld`, `docs/AMELIORATION-CONTINUE.md`) n'est à ouvrir que pour une panne.
@@ -15,10 +15,12 @@ description: Fabriquer des vidéos verticales de qualité avec une belle voix of
 - **À essayer sur la prochaine vidéo (pas encore prouvé chez nous)** : flou de mouvement réel sur les objets rapides (4 sous-images par image, jamais sur le texte) ; matières et lumières photographiées Poly Haven ou ambientCG (CC0, téléchargées à la main) ; une grande lumière douce sur le côté, un appoint faible, un contre-jour étroit ; objectif de 50 à 85 mm ; usure seulement là où la main passe. Avant/après à montrer.
 - Sous-titres 2 à 4 mots, le mot dit s'allume.
 
-## Voix off (0 €)
+## Voix off
 1. Meilleure : la vraie voix d'Ilan si un mémo existe (nettoyage, découpe, calage).
-2. Sinon moteur local Chatterbox **v3** (MIT) ou VoxCPM2 (Apache-2.0). Jamais la voix d'une personne sans accord.
+2. Sinon **ElevenLabs** (ci-dessous). En secours **VoxCPM2** (Apache-2.0, usage commercial permis, français), gratuit, déjà installé, mais lent : environ 20 minutes par prise le 01/01. Jamais la voix d'une personne sans accord.
    **Si l'environnement a disparu** : `uv venv --python 3.11 /home/user/vox-env`, puis `uv pip install --python /home/user/vox-env/bin/python --torch-backend cpu voxcpm==2.0.3 torch==2.8.0 torchaudio==2.8.0 "torchcodec<0.8" soundfile` (torch plus récent = plantage, vu le 30/12). Voix : `outils/voix/voix_voxcpm.py`. Contrôle des mots et du débit : `outils/voix/controle.py` (avec `/home/user/tts-env/bin/python`).
+   **ElevenLabs : Ilan a pris l'abonnement le 01/01/2027.** C'est la voix générée à utiliser dès qu'elle est reliée ; VoxCPM2 reste en secours. Une seule voix choisie par lui, puis gardée. 4 prises au plus par script (Starter : 30 000 signes par mois, à vérifier sur son compte). Cloner seulement sa voix à lui, avec son accord. Jamais de clé dans un fichier ni dans une conversation : carte sécurisée.
+   Écartés le 01/01 : VoiceStudio (modèle livré non commercial, rien pour un Mac Intel), MOSS-TTS-Nano (licence contradictoire). À surveiller : Qwen3-TTS.
 3. Texte parlé : phrases de 3 à 8 mots, nombres en lettres, silence avant le retournement. Écrire « flailleur » pour flyer et « vingt-té-un » pour vingt et un, dans le texte de la voix seulement. Contrôle du script : `python3 outils/messages/script_lint.py <fichier>`, une phrase par ligne.
 4. Prise entière d'abord (intonation), puis réparer les phrases ratées ; 4 prises, garder la juste et la plus vivante ; débit ≥ 2,5 mots/s ; accélération 1,15 au plus, jamais ralentie.
 5. Aucun bruitage de transition posé sur un mot clé.
@@ -31,11 +33,12 @@ Calculer où tombe l'objet principal sur la première image, la dernière et la 
 
 ## Contrôle avant envoi
 2 tours de planches **regardées** · transcription = texte exact · `outils/video-blender/qa_video.py` 14/14 · prix relus sur le site. Raté = non publiée, et le dire.
-Écartés : vidIQ, ElevenLabs payant, tout outil à crédits.
+Écartés : vidIQ et les autres outils à crédits. ElevenLabs : voir « Voix off ».
 
 ## Unique comme les sites
 - Avant le script : le carnet de matière, puis « la vidéo où… » (une transformation d'objet vue nulle part ailleurs dans nos vidéos ; lire la liste des vidéos passées).
-- Storyboard de 5 cases avant le code : image 0, bascule, preuve, gain, action.
+- Storyboard de 5 cases avant le code : image 0, **relance (5 à 7 s, une deuxième surprise à l'image)**, preuve, chute, action. Méthode : `il4n-accroches`.
+- Trois vidéos par semaine au plus. Pas d'idée neuve : un carrousel ou un conseil à la place.
 - Caméra qui a une raison (suit l'objet), mouvements à ressort avec léger dépassement, rythme irrégulier calé sur la voix, une coupe sèche, un silence.
 - Son du métier synthétisé (four, ciseaux, papier) plutôt qu'une nappe.
 - Voix : la vraie voix d'Ilan vaut mieux que tout clone. Sinon texte écrit comme on parle (« ça », « on »), sans fausse hésitation, une respiration avant la bascule, une phrase dite plus bas. Refuser une prise monocorde (mesurer chaque phrase).

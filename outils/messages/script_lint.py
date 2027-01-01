@@ -1,6 +1,6 @@
 # Contrôle du script AVANT de produire la vidéo (rétention). Idée reprise du « Script Doctor » de
 # purffle-shorts (MIT) ; règles réécrites pour le français, la voix clonée et les vidéos il4n Studio.
-# Usage : python3 outils/messages/script_lint.py <fichier>   (une phrase par ligne)
+# Usage : python3 outils/messages/script_lint.py <fichier>   (une phrase par ligne ; la relance commence par « > »)
 # Sortie : score /100 + liste des problèmes. Code retour 1 si un problème BLOQUANT (❌) est trouvé.
 import re, sys, unicodedata
 
@@ -20,7 +20,9 @@ TRAPS = {"amateur": "dit « fermateur »", "redessine": "dit « redessinez-ne »
          "artisan": "liaison « pack artisan » fragile : écrire « le pack » ou « pour artisans »", "quincaillerie": "long, souvent haché"}
 
 def main(path):
-    lines = [l.strip() for l in open(path, encoding="utf-8") if l.strip()]
+    raw = [l.strip() for l in open(path, encoding="utf-8") if l.strip()]
+    relances = [i for i, l in enumerate(raw) if l.startswith(">")]
+    lines = [l.lstrip("> ").strip() for l in raw]
     text = " ".join(lines)
     n = len(words(text))
     out, penalty = [], 0
@@ -33,15 +35,21 @@ def main(path):
     if nh > 8: blocking |= bad(f"Accroche de {nh} mots : au-dessus de 8, on décroche (idéal ≤ 6).", 25, True)
     elif nh > 6: bad(f"Accroche de {nh} mots : essayer ≤ 6.", 6)
     if GREETING.search(plain(hook)): blocking |= bad("L'accroche commence par une salutation : mettre la phrase la plus forte en premier.", 25, True)
-    if not ("?" in hook or re.search(r"\b(pov|stop|erreur|plus jamais|arretez|attention)\b", plain(hook)) or NUMBER.search(plain(hook))):
-        bad("L'accroche n'est ni une question, ni un chiffre, ni un « stop / erreur » : elle ne coupe pas le défilement.", 10)
-    if not 24 <= n <= 40: bad(f"{n} mots : pour 12-15 s il en faut entre 26 et 38 (≈ 2,6 à 2,9 mots/s).", 12 if n > 40 or n < 20 else 5)
+    if re.search(r"\b(pas y croire|change tout|regardez bien|un secret|une astuce|decouvrez)\b", plain(hook)): bad("Accroche trop vague : montrer la chose précise, cacher ce qui lui arrive.", 15)
+    if sum("?" in l for l in lines) > 2: bad("Plus de deux questions : on interroge au lieu de montrer.", 8)
+    if not relances: blocking |= bad("Pas de relance : mettre « > » devant la phrase qui surprend une deuxième fois, vers 5 à 7 s.", 20, True)
+    elif len(relances) > 1: bad("Plusieurs relances : en garder une.", 8)
+    else:
+        t = sum(len(words(l)) for l in lines[:relances[0]]) / 2.6
+        if not 4 <= t <= 8: bad(f"La relance arrive vers {t:.0f} s : viser 5 à 7 s.", 10)
+    if re.search(r"\b(attendez la fin|le meilleur arrive|restez jusqu)", plain(text)): bad("Fausse relance : elle ne montre rien.", 15)
+    if not 24 <= n <= 40: bad(f"{n} mots : pour 12-15 s il en faut entre 24 et 40 (≈ 2,6 à 2,9 mots/s).", 12 if n > 40 or n < 20 else 5)
     for i, l in enumerate(lines, 1):
         if len(words(l)) > 9: bad(f"Phrase {i} de {len(words(l))} mots (« {l[:40]}… ») : couper, une idée par phrase, ≤ 8 mots.", 6)
     fill = FILLER.findall(plain(text))
     if len(fill) > 2: bad(f"{len(fill)} mots de remplissage ({', '.join(sorted(set(fill)))}) : les supprimer.", 5 * (len(fill) - 2))
-    if not NUMBER.search(plain(text)): bad("Aucun chiffre / prix : une donnée précise retient mieux.", 8)
-    if not CTA.search(plain(lines[-1])): blocking |= bad("La dernière phrase n'appelle à rien faire (« Écrivez-moi en privé ! »).", 20, True)
+    if not CTA.search(plain(lines[-1])) and not lines[-1].endswith("?"): blocking |= bad("La dernière phrase n'appelle à rien faire (« Écrivez-moi en privé ! »).", 20, True)
+    if re.search(r"\bcommentez\b", plain(text)): blocking |= bad("« Commentez … » : appât à engagement pour Meta.", 20, True)
     reps = {}
     for w in words(plain(text)):
         if len(w) > 4 and w not in {"votre", "vous", "vos", "avant", "payer", "meme", "cartes", "logo", "parfait", "privee", "ecrivez"}: reps[w] = reps.get(w, 0) + 1

@@ -28,6 +28,7 @@ L'état du jour est dans `memoire/etat-actuel.md`, les questions pour Ilan dans 
 - Vidéos Facebook : souvent 80 à 250 personnes ; images et textes 2 à 23 (relevé du 23/12).
 
 ## Journal
+- **01/01/2027 (soir)** : quatre formats de posts seulement (Ilan). Skill accroches refait (accroche, relance, chute), réserve de 13 posts acceptée par le Juge, 6 textes en brouillon dans le bureau. Lecture de nos chiffres Facebook corrigée. ElevenLabs pris par Ilan, à relier. À faire : la consigne de la tâche de 19h23 parle encore des anciens formats, elle ne se change pas depuis cette session ; `AGENT.md` passe avant.
 - **01/01/2027** : récap et 5 façons de vendre, mise à jour du matin créée (9h52), production du jour passée au Juge, 4 posts sur 5 programmés. Maquette du menuisier refaite en scène 3D animée (Juge OK, 8). Relances après maquette : 2 jours puis 1 semaine. Neuf outils regardés, rien installé. Le bouton « Lancer la prod » du bureau ne marche pas : sa session n'a ni le dépôt ni Buffer.
 - **31/12 (midi)** : tri des fichiers demandé par Ilan : copies et vieux prix retirés, `il4n-brief`, routine du matin et ce fichier réécrits. Lien Instagram du site et post du 5/01 corrigés.
 - **31/12 (11 h)** : phase de test du site, de Buffer et du bureau, sans panne trouvée. Jamais essayé en vrai : un mail envoyé depuis le bureau. Tâches automatiques en pause jusqu'au dimanche 3/01, 20 h.

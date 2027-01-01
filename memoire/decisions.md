@@ -3,6 +3,8 @@ La plus récente en haut. Une décision nouvelle remplace l'ancienne : barrer ou
 
 | Date | Décision d'Ilan | Pourquoi |
 |---|---|---|
+| 01/01/2027 | **Quatre formats de posts : vidéo unique, carrousel de ce qu'il sait faire, conseil, texte simple.** Plus d'image seule. Remplace « vidéo, photo, image ou diapo » | demande d'Ilan |
+| 01/01/2027 | Voix : abonnement ElevenLabs pris par Ilan. Équivalent gratuit gardé en secours : VoxCPM2 | de meilleures voix, plus vite |
 | 31/12/2026 | Carte de fidélité 25 € ; logo seul, petit changement sans l'Option et boutique en ligne : sur devis | prix fixés par Ilan |
 | 31/12/2026 | Urgence : 12 h minimum. Première version refusée : on refait une fois | règles client |
 | 31/12/2026 | Vidéo du flyer en chapeau refusée ; les 5 autres vidéos du 4 au 10/01 validées | son choix |

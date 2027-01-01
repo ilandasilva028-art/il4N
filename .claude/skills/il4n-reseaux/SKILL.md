@@ -6,8 +6,8 @@ description: Préparer et programmer les posts quotidiens Instagram, Facebook, L
 **Lire `il4n-preuves` : nos vrais chiffres passent avant les conseils du web.**
 Charger aussi `il4n-maison`, `il4n-accroches`, `il4n-video`. Détail : `docs/ROUTINE-RESEAUX.md`.
 
-## Chaque jour : 2 posts, 2 formats (vidéo, photo, image ou diapo)
-Pas de vidéo ce jour-là : une diapo pour Facebook et Instagram, une image pour LinkedIn. Une image seule ne part pas sur Facebook (`il4n-preuves`).
+## Chaque jour : 2 posts, 2 formats différents (Ilan, 01/01/2027)
+**Quatre formats, rien d'autre : vidéo unique, carrousel de ce qu'il sait faire, conseil, texte simple.** Plus d'image seule. Instagram n'accepte pas le texte seul : là, le conseil devient un carrousel. Réserve prête : `docs/SCRIPTS-TENDANCE.md`.
 | Réseau | Heure | Texte |
 |---|---|---|
 | Facebook | 18h30 | 2 à 4 lignes, une seule demande (règle 3 plus bas), 3 à 5 mots-dièse locaux |
@@ -16,8 +16,8 @@ Pas de vidéo ce jour-là : une diapo pour Facebook et Instagram, une image pour
 | TikTok | à la main | 1 phrase + 3 mots-dièse ; TikTok n'est pas relié à Buffer : donner le fichier et le texte |
 2 posts par jour et par réseau au maximum, 4 h d'écart. Jamais le même texte sur les quatre.
 
-## Semaine
-3 avant/après · 1 à 2 preuves vraies (avec accord) · 1 à 2 conseils ou humour · 1 offre claire.
+## Semaine (à tester)
+3 vidéos uniques · 5 carrousels · 4 conseils · 2 textes. Chaque vendredi, garder ce qui amène des messages.
 
 ## Buffer
 `list_posts` d'abord (éviter les doublons) : chercher par dates (`dueAt`), un seul `status` à la fois, car plusieurs ensemble ont répondu « vide » à tort le 31/12 → `upload_asset` (envoi direct du fichier) → `create_post` → `get_post` pour vérifier. **Aucune publication seule** : montrer à Ilan le lot exact (vidéo, texte, réseau, heure), attendre son oui, puis tout programmer. En attendant : brouillon. QA 14/14. Ne rien supprimer. Buffer ne répond pas aux commentaires : les signaler.
