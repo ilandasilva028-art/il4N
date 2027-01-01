@@ -19,6 +19,8 @@ Charger aussi `il4n-maison`, `il4n-accroches`, `il4n-video`. Détail : `docs/ROU
 ## Semaine (à tester)
 3 vidéos uniques · 5 carrousels · 4 conseils · 2 textes. Chaque vendredi, garder ce qui amène des messages.
 
+**Un gagnant se décline, il ne se republie pas** (Ilan, 01/01) : gagnant = 3 fois le milieu de nos vidéos, ou une demande de commerçant. Alors 4 versions en 14 jours : autre première seconde, autre premier écran, autre métier, autre angle. Jamais le même fichier recoupé. Pas de gagnant : changer d'accroche. Test en cours : `docs/SCRIPTS-TENDANCE.md`.
+
 ## Buffer
 `list_posts` d'abord (éviter les doublons) : chercher par dates (`dueAt`), un seul `status` à la fois, car plusieurs ensemble ont répondu « vide » à tort le 31/12 → `upload_asset` (envoi direct du fichier) → `create_post` → `get_post` pour vérifier. **Aucune publication seule** : montrer à Ilan le lot exact (vidéo, texte, réseau, heure), attendre son oui, puis tout programmer. En attendant : brouillon. QA 14/14. Ne rien supprimer. Buffer ne répond pas aux commentaires : les signaler.
 

@@ -4,6 +4,7 @@ La plus récente en haut. Une décision nouvelle remplace l'ancienne : barrer ou
 | Date | Décision d'Ilan | Pourquoi |
 |---|---|---|
 | 01/01/2027 | **Quatre formats de posts : vidéo unique, carrousel de ce qu'il sait faire, conseil, texte simple.** Plus d'image seule. Remplace « vidéo, photo, image ou diapo » | demande d'Ilan |
+| 01/01/2027 | Test : la vidéo « 1 000 € » en 4 versions vraiment différentes sur 14 jours, décision le 29/01 | garder à 432 personnes sur Facebook ou 1 demande de commerçant, sinon arrêter |
 | 01/01/2027 | Voix de la maison : **Hugo** (ElevenLabs, « Punchy French Creator »), choisie par Ilan après écoute | une seule voix pour toutes les vidéos |
 | 01/01/2027 | Voix : abonnement ElevenLabs pris par Ilan. Équivalent gratuit gardé en secours : VoxCPM2 | de meilleures voix, plus vite |
 | 31/12/2026 | Carte de fidélité 25 € ; logo seul, petit changement sans l'Option et boutique en ligne : sur devis | prix fixés par Ilan |
