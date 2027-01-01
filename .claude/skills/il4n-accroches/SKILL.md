@@ -26,6 +26,17 @@ Faible : restaurant épisode 1 (77), carte faite sur Word (40), images fixes (le
 6. Le choix : « A ou B, vous entrez chez qui ? »
 Jamais : « Bonjour », « Découvrez », « N'hésitez pas », chiffre inventé, fausse urgence.
 
+## À qui on parle : 5 niveaux, même offre (Ilan, 01/01/2027, d'après Eugene Schwartz)
+Avant d'écrire, choisir UN niveau. Un message qui parle aux cinq ne parle à personne.
+| Niveau | On le reconnaît à | On lui dit | Où |
+|---|---|---|---|
+| 1. Prêt | a dit oui, a vu l'aperçu | un rendez-vous, deux jours au choix. Jamais de fausse urgence | appel, passage |
+| 2. Il compare | demande un prix, parle d'un autre | le prix clair, l'option à part, un exemple de son métier | réponse privée |
+| 3. Il sait qu'il lui faut un site | « faudrait que je m'y mette » | les 3 étapes, l'aperçu gratuit, puis le prix | post, groupe |
+| 4. Il a un problème | horaires faux, appels répétés | le problème vécu, un conseil gratuit | post, groupe, premier message |
+| 5. Il ne voit rien | rien demandé, rien remarqué | une scène où son client va ailleurs, rien à vendre | vidéo, post |
+Le premier message reste **sans prix** : les niveaux 2 et 3 n'en donnent un que dans une réponse ou un post. Avis : aucun à citer tant qu'un vrai client n'en a pas laissé. Noter le niveau sur chaque post, comparer au bout de 4 par niveau.
+
 ## Trouver l'accroche sans partir du moule
 Un moule rempli s'entend. Le moule sert à **vérifier** à la fin, pas à écrire.
 1. Écrire ce que le commerçant dit vraiment, avec ses mots : « on me demande toujours si je suis ouvert le lundi ».

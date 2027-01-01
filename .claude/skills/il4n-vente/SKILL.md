@@ -5,6 +5,8 @@ description: Appels, objections, rendez-vous, devis et passage à la vente pour 
 # Vendre
 Lire `il4n-maison`, `il4n-preuves` et `il4n-parler` avant. **Une seule étape à la fois, avec une date**, sauf si Ilan a dit de ne pas en fixer : on écrit alors « quand Ilan a le temps ». Prix : ceux du site, relus le jour même.
 
+**Où il en est** : prêt, il compare, il sait, il a un problème, il ne voit rien. Le tableau des 5 niveaux est dans `il4n-accroches`.
+
 ## L'appel : 3 phrases puis se taire
 Avant, 1 minute : Google Maps (numéro, horaires, a-t-il un site ?) et la fiche du prospect. Hors coup de feu : resto 15 h à 17 h, coiffure et beauté mardi à jeudi matin, artisan à midi ou après 17 h 30 (repères à confirmer avec nos résultats).
 1. **Qui** : « Bonjour, c'est bien {nom} ? Je m'appelle Ilan, je suis graphiste à Sarrians. »
