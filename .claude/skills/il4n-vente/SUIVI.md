@@ -8,8 +8,8 @@ Les compter dans l'échange **avant** d'écrire.
 | Premier message ou mail | une, à J+7 |
 | Aperçu ou maquette | deux, à J+2 puis J+7 |
 | Devis seul | une, à J+3 ou J+4 |
-| Aperçu puis devis | deux en tout, pas trois (proposé par le Juge, à valider par Ilan) |
-| Notre réponse à quelqu'un qui nous a écrit | une, à J+7 (délai à valider par Ilan) |
+| Aperçu puis devis | deux en tout, pas trois (Ilan, 01/01/2027) |
+| Notre réponse à quelqu'un qui nous a écrit | une, à J+7 (Ilan, 01/01/2027) |
 | Instagram | aucune, même s'il a mis un cœur : on n'écrit pas |
 Un appel après un mail sans réponse compte comme une relance. Un rappel qu'il a demandé n'en est pas une. Renvoyer un lien réparé compte comme une relance. Quota atteint : on n'écrit plus, on le dit à Ilan.
 Chaque fois, une seule chose : une question, ou la réponse qu'il attend.
