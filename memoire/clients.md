@@ -12,7 +12,7 @@ Sans nom de prospect (dépôt public). Détail : « Le bureau il4n », `clients/
 | Qui | Où ça en est | Il manque |
 |---|---|---|
 | Pâtissier | cartes prêtes, maquette de site prête | sa validation, ses prix, ses allergènes |
-| Onglerie | maquette remise à Ilan | son retour. **Ilan gère** |
+| Onglerie | retour reçu le 01/01 : elle préfère sombre et minimaliste ; version 3 faite | Ilan la regarde, puis la montre lui-même. **Ilan gère** |
 | Menuiserie | maquette prête, hors dépôt | Ilan la propose lui-même |
 
 ## Prospects chauds
