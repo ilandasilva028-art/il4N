@@ -8,8 +8,8 @@ description: Accroches (hook), relances au milieu (rehook), chutes, scripts de v
 ## Quatre formats, rien d'autre (Ilan, 01/01/2027)
 | Format | Ce que c'est | Par semaine (à tester) |
 |---|---|---|
-| **Vidéo unique** | un objet du métier se transforme, jamais vu chez nous | 3, tous réseaux |
-| **Carrousel** | ce que je peux faire : un travail montré étape par étape | 5, surtout Instagram et LinkedIn |
+| **Vidéo unique** | un objet du métier se transforme, jamais vu chez nous | 1 grosse, tous réseaux |
+| **Carrousel** | ce que je peux faire : un travail montré étape par étape | 2 ou 3 simples, surtout Instagram et LinkedIn |
 | **Conseil** | une chose que le commerçant fait ce soir, sans nous | 4 : texte sur Facebook et LinkedIn, carrousel sur Instagram |
 | **Texte simple** | un métier nommé, ou une vraie question, sans image | 2, Facebook et LinkedIn. Un texte y touche 8 personnes au milieu du classement : c'est un pari, pas une base |
 Pas d'image seule. Une vidéo qui ressemble à une ancienne ne se fait pas : on fait un conseil à la place.
@@ -90,6 +90,7 @@ Corriger le plus gros défaut seulement. Juste après l'accroche, une phrase qui
 **La promesse** : l'offre règle vraiment le problème de l'accroche, demain aussi. Aucune offre qui expire. Un plat ou un produit vendu = vraie photo, jamais un dessin. Dire de quoi on donne le prix.
 
 ## Carrousel
+**Le simple d'abord** (Ilan, 01/01/2027) : 3 à 5 images, un seul travail, rien de nouveau à dessiner. Un gros plan qui intrigue, le travail qui s'éloigne, puis l'entier avec la demande. Une ligne de texte par image au plus. Les jours sans vidéo, c'est lui. Le grand carrousel dessiné, ci-dessous, seulement quand le sujet le mérite.
 Page 1 : l'objet en très grand, 8 mots au plus, rien d'autre. Une idée par page, 15 mots au plus, lisible à bout de bras. Le dessin **continue d'une page à l'autre** (un trait, un ruban, une table qui dépasse) : on tourne pour voir la suite. Avant-dernière page : le résultat entier. Dernière : une demande. « Exemple, commerce imaginaire » sur chaque page où il y en a un.
 
 ## Texte simple et conseil

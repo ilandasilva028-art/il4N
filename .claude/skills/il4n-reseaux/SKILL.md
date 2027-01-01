@@ -19,7 +19,7 @@ Charger aussi `il4n-maison`, `il4n-accroches`, `il4n-video`. Détail : `docs/ROU
 2 posts par jour et par réseau au maximum, 4 h d'écart. Jamais le même texte sur les quatre.
 
 ## Semaine (à tester)
-3 vidéos uniques · 5 carrousels · 4 conseils · 2 textes. Chaque vendredi, garder ce qui amène des messages.
+**Une seule grosse vidéo**, 2 ou 3 carrousels simples les autres jours, des conseils et des textes entre les deux. Un jour sans bonne idée : rien. Chaque vendredi, garder ce qui amène des messages.
 
 **Un gagnant se décline, il ne se republie pas** (Ilan, 01/01) : gagnant = 3 fois le milieu de nos vidéos, ou une demande de commerçant. Alors 4 versions en 14 jours : autre première seconde, autre premier écran, autre métier, autre angle. Jamais le même fichier recoupé. Pas de gagnant : changer d'accroche. Test en cours : `docs/SCRIPTS-TENDANCE.md`.
 

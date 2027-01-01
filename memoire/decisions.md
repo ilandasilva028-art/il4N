@@ -3,6 +3,7 @@ La plus récente en haut. Une décision nouvelle remplace l'ancienne : barrer ou
 
 | Date | Décision d'Ilan | Pourquoi |
 |---|---|---|
+| 01/01/2027 (nuit) | **Certains jours, un carrousel simple** : 3 à 5 images d'un seul travail, à la place d'une vidéo | demande d'Ilan |
 | 01/01/2027 (nuit) | **Modèles** : Sonnet pour les agents veille, prospection et marketing ; Opus pour juge, vente, sites, vidéo, visuel et ceo. Essai d'une semaine : qualité en baisse = retour sur Opus | tenir le quota, sans baisser ce que voient les clients |
 | 01/01/2027 (nuit) | **Relances** : aperçu puis devis sans réponse, deux en tout ; quelqu'un nous écrit, on donne le prix, silence : une, à J+7 | validé par Ilan, écrit dans `il4n-vente/SUIVI.md` |
 | 01/01/2027 (nuit) | **Viser 10 sur 10 pour chaque skill**, un à la fois, avec la grille de `agents/EPREUVES.md`. Vente : 9, le dixième point attend un vrai client. Ordre : prospection, parler, accroches, sites, vidéo, puis les autres | il veut des skills vraiment au niveau |
