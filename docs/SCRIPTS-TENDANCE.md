@@ -1,6 +1,6 @@
 # Réserve de posts : vidéos, carrousels, conseils, textes
 Refaite en entier le 01/01/2027 à la demande d'Ilan. Les 14 anciens scripts sont retirés (ils restent dans l'historique Git) : trop de questions en ouverture, « Commentez SALON », aucune relance. Méthode : skill `il4n-accroches`.
-**Réseaux** : texte seul = Facebook et LinkedIn. Sur Instagram, un conseil devient un carrousel. V1 finit comme la vidéo du mètre (12/01) : pas avant le 12/02.
+**Réseaux** : texte seul = Facebook et LinkedIn. Sur Instagram, un conseil devient un carrousel. V1 finit comme la vidéo du mètre (26/01) : pas avant le 26/02.
 **Textes acceptés par le Juge le 01/01 (V1 à V4, carrousels, conseils, textes : 8 à 8,5 ; test « 1 000 € » : version 1 finie à 8, version 3 à 8, versions 2 et 4 corrigées avec ses phrases) ; pas encore validés par Ilan, rien de fabriqué ni programmé.** Chaque pièce fabriquée repasse au Juge. Avant de fabriquer : Buffer (pas de doublon), prix relus sur https://il4n.fr, puis Juge, puis Ilan. `> ` marque la relance. Un post utilisé est barré avec sa date.
 
 ## Test « 1 000 € » : une vidéo, 4 versions, 14 jours (Ilan, 01/01/2027)
