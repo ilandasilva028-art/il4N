@@ -28,9 +28,13 @@ Fin : « Lâche pas. » · Le premier, c'est toi ?
 Voix : Ils creusent depuis cent jours. Rien. / Bleu dit : y'a rien ici. / Il pose sa pioche. Il s'en va. / Orange est fatigué aussi. / Il donne un coup de plus. [silence, un caillou brille] / Bleu s'est arrêté à un mètre. / Il ne le saura jamais.
 Fin : « Encore un coup. » · T'as lâché quoi trop tôt ?
 
-**23 « Tu te prends pour qui ? »** LANCE-TOI · Choc : une main gribouille en rouge sur son affiche de projet.
-Voix : Il a montré son projet. Ils ont ri. / Tu te prends pour qui ? / Il a gardé la feuille. / Un an après, même table. Mêmes gens. / Ils demandent : tu recrutes ? [silence] / Il ressort la feuille. / Pour lui. Il s'est pris pour lui.
+**23 « Tu te prends pour qui ? »** (faite) LANCE-TOI · Choc : BLEU écrit « MDR » en rouge sur le projet. Titre : « Bleu a ri. Trop vite. »
+Voix : Il a montré son projet. Bleu a ri. / Tu te prends pour qui ? / Orange a gardé la feuille. / Un an après. Même table. / Bleu demande : tu recrutes ? [silence] / Orange retourne la feuille. / Depuis le début, ils étaient deux. / Garde la feuille.
 Fin : « Garde la feuille. » · Qui a rigolé de ton idée ?
+
+**32 Niveau mille** (3D, suite du 31) · Choc : le poing du géant tombe. Titre : « Une demi-épée. Contre ça. »
+Voix : Le poing du géant tombe. / Il n'a qu'une moitié d'épée. / Et c'est le poing qui casse. / Le géant s'écroule. / Comment t'as fait ? / J'ai raté 998 fois. / Alors, toute la ville essaie. / Mais derrière, quelqu'un applaudit. / Niveau mille.
+Piste pour la suite (à garder secrète dans les commentaires) : l'inconnu porte la même écharpe jaune. C'est lui, plus tard, qui a continué à rater.
 
 **24 Zéro vue** LÂCHE PAS · Choc : le compteur tombe à 0 et rebondit par terre.
 Voix : Première vidéo. Zéro vue. / Dixième. Quatre vues. Dont sa mère. / Bleu supprime tout. / Orange publie la onzième. / Un message arrive. Un seul. [silence] / « Grâce à toi, j'ai commencé. » / Il ne parlait pas à zéro personne.
