@@ -70,12 +70,38 @@ Réservation ou commande : **bouton ou formulaire compris** dans les 290 € ; s
 6. **Livré** : facture, encaissement noté, avis demandé **sans rien offrir en échange**.
 7. **Une semaine après** : une seule idée pour la suite, et « vous connaissez un commerçant qui vient de s'installer ? ». Chez nous, 2 clients sur 3 viennent du bouche-à-oreille et 2 sur 3 ont racheté.
 
+## Il ne répond plus : trouver pourquoi avant d'écrire
+Relire tout l'échange. **Citer sa phrase ou le moment** où ça s'est refroidi, dire « sans doute », garder une deuxième piste. Pas de raison trouvée : « raison inconnue », et on pose une question simple.
+| Ce qu'on voit | Sans doute | La relance |
+|---|---|---|
+| Silence juste après le prix | le prix | demander ce qui le gêne ; proposer plus petit seulement si Ilan l'a dit ; jamais de remise |
+| Il avait donné une date, une saison | pas le moment | un mot à sa date, rien avant |
+| « J'en parle à mon associé, ma femme » | quelqu'un d'autre décide | trois lignes faciles à lui montrer |
+| Une question pratique restée sans vraie réponse | il a peur d'un souci | répondre à cette question, et rien d'autre |
+| « Je réfléchis », il voulait voir plusieurs choix | il hésite | un seul choix conseillé, avec la raison |
+| Chaleureux puis plus rien, sans raison | occupé | rappeler la seule chose à faire, en deux lignes |
+| « Super, envoyez », sans jamais fixer de date | il ne s'est jamais engagé | une petite question sur lui, peu de temps dessus |
+| « On se débrouille comme ça » | il n'en voit pas le besoin | « Qu'est-ce qui se passe si ça reste comme ça ? » |
+| Il avait promis, puis il a raté | il est gêné | ne pas parler du retard, laisser une sortie facile |
+| Il a pris quelqu'un d'autre, ou dit non | un vrai non | stop |
+Jamais « je reviens vers vous » ni « avez-vous vu mon message ». Le dernier message parle du projet, pas de lui, et rend le non facile : « On laisse le site de côté pour l'instant ? Aucun souci. » Le nombre de relances ne change pas (point 5 plus haut).
+
+## Demander une recommandation
+2 clients sur 3 viennent de là : ça passe avant un mail à froid.
+1. **Remercier d'abord** celui qui a déjà envoyé quelqu'un, et lui dire ce que ça a donné.
+2. **Demander à un client content, un seul à la fois**, juste après qu'il l'a dit. Jamais pendant un travail, un problème ou une facture en attente.
+3. **Dire qui envoyer**, pas « si vous connaissez quelqu'un » : « un commerçant de votre rue qui ouvre, ou qui refait son menu ».
+4. **Lui donner deux lignes à transférer.** Rien à vendre pour nous, rien en échange d'un avis. Une relance au plus.
+5. Le jour même où il envoie quelqu'un : merci. Trois semaines après : ce que c'est devenu.
+
 ## À demander avant de produire
 Support imprimé : taille exacte, où il sera vu, distance de lecture, textes obligatoires, ce qui ne doit PAS y figurer. Site : statut, SIRET, photos, horaires, dès le premier jour.
 
 ## Jamais
 Fausse urgence, fausse rareté, chiffre de résultat, mot de passe demandé, critique d'un confrère. Remise, litige, facture : Ilan décide.
 Chaque issue notée le jour même sur « Le bureau il4n » : intéressé, à rappeler (date), refus, pas de réponse, a déjà.
+
+Silence et recommandation : méthodes de Liam Johnston (licence MIT), lues dans github.com/hippovlt/bibliotheque-des-skills le 01/01/2027, réécrites pour nous. Rien d'installé, pas encore testées sur un vrai client.
 
 ## Score : 8 sur 10
 Jugé par le Gardien le 31/12/2026 sur : 5 appels joués (pizzaïolo, menuisier, coiffeuse, boulangère, garagiste). Passages : 7 puis 8. Pas encore testé sur de vrais commerçants.

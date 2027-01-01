@@ -68,6 +68,17 @@ Choisir UN niveau avant d'écrire.
 
 **Ton doux** (Ilan, 31/12) : curieux puis bluffé. On ne fait pas honte au commerçant. Le moule « votre flyer finit à la poubelle » a bien marché mais il pique : seulement avec son oui. Ses trois familles (mise en garde, contre-intuitif, prédiction) restent permises, sans promesse : une prédiction s'écrit en question.
 
+## Les 3 premières secondes : quatre défauts à chercher
+Écrire ce qu'on voit, lit et entend, puis **citer le mot ou l'image** en cause.
+| Défaut | La question |
+|---|---|
+| **Trop tard** | Combien de mots avant de savoir de quoi ça parle ? |
+| **Pas clair** | Un inconnu fatigué peut-il le redire après une écoute ? |
+| **Pas pour lui** | Ça parle du commerçant, ou de nous ? |
+| **Déjà vu** | Qu'est-ce qu'il croyait avant, et qui change ? |
+Puis deux essais : **sans le son**, et **les yeux fermés**. Le sujet se comprend dans les deux cas. Enfin se mettre à la place du commerçant qui pourrait payer, et de celui qui n'y connaît rien : ils restent, ou ils passent, à quel mot ? C'est une façon de réfléchir, jamais un chiffre à citer.
+Corriger le plus gros défaut seulement. Juste après l'accroche, une phrase qui commence à tenir la promesse.
+
 ## Écrire un script, dans cet ordre
 1. **L'objet** et ce qu'il devient. « La vidéo où… » en une ligne. Vérifier qu'elle n'existe pas (Buffer, `reports/videos-inventaire.md`).
 2. **La chute d'abord** : la dernière image et ce que le commerçant y gagne.
@@ -91,7 +102,10 @@ Page 1 : l'objet en très grand, 8 mots au plus, rien d'autre. Une idée par pag
 ## Mesurer
 Une seule chose change à la fois (l'accroche **ou** la relance). Quatre posts par forme avant de conclure. Regarder : la part encore là à 3 secondes, **le creux de la courbe** (creux avant la relance : elle arrive trop tard ; creux juste après : elle ne montre rien), les messages reçus. Buffer ne donne pas cette courbe : Ilan envoie une capture des statistiques d'une vidéo, le lundi. Ligne datée dans `agents/memoire/marketing.md`.
 
+**Une vidéo a-t-elle vraiment marché ?** La comparer à la vidéo du milieu de notre classement, sur le même réseau, jamais à la moyenne. Attendre 7 jours. 3 fois plus : on cherche ce qu'elle a de spécial. Moins de 10 vidéos dans le classement : on ne conclut rien.
+
 ## D'où ça vient (lu le 01/01/2027)
+Quatre défauts et comparaison au milieu du classement : Liam Johnston et Melvyn Malherbe (licence MIT), lus dans github.com/hippovlt/bibliotheque-des-skills, réécrits, rien d'installé.
 **Mesuré sérieusement**, mais sur des titres d'articles américains, pas sur des vidéos :
 - 8 977 essais de titres : trop vague perd, trop complet perd aussi, le juste milieu gagne. https://pmc.ncbi.nlm.nih.gov/articles/PMC11704130/
 - 105 000 titres : chaque mot négatif ajoute 2,3 % de clics. Petit gain : il ne justifie pas de faire peur. https://pmc.ncbi.nlm.nih.gov/articles/PMC10202797/
