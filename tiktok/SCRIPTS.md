@@ -41,7 +41,7 @@ Voix : Première vidéo. Zéro vue. / La dixième. Une vue. La sienne. / Bleu, l
 Fin : « Une personne suffit. » · Qui t'a donné envie ?
 
 **33 Un échec de plus** (3D, suite du 32) · Choc : l'inconnu marche sur nous, lame levée. Titre : « Regarde son écharpe. »
-Voix : L'inconnu sort de l'ombre. / Il a l'autre moitié de l'épée. / T'es qui, toi ? / Je suis toi. Avec un échec de plus. / Les deux moitiés se recollent. / Toute la ville crie victoire. / Mais ici, chaque échec fait monter. / Et le géant vient d'échouer. / Alors, il se relève.
+Voix : L'inconnu sort de l'ombre. / Il a l'autre moitié de l'épée. / Il demande : qui es-tu ? / Je suis toi. Avec un échec de plus. / Les deux moitiés se recollent. / Toute la ville crie victoire. / Mais ici, chaque échec fait monter. / Et le géant vient d'échouer. / Alors, il se relève.
 Piste pour la suite : on ne bat pas quelqu'un qui progresse en perdant. Il faut lui donner envie de construire avec eux.
 
 **25 Le frigo** LE PREMIER · Choc : une facture claque sur le frigo, l'aimant saute.
