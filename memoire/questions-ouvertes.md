@@ -2,15 +2,13 @@
 Une question réglée s'enlève d'ici et va dans `decisions.md`.
 
 ## Urgent
-1. **CFE** : la déclaration initiale (formulaire 1447-C-SD) est à déposer au plus tard le 31/12/2026. Est-ce fait ?
+1. **CFE** : la déclaration initiale (formulaire 1447-C-SD) était à déposer au plus tard le 31/12/2026. Est-ce fait ? Sinon, la déposer vite.
 
 ## Cette semaine
 21. **OVH** : confirmer l'adresse e-mail du domaine avant le 13/02/2027, sinon il4n.fr est suspendu. C'est à Ilan de toucher le bouton du mail d'OVH.
-4. Les 5 mails du 4 janvier : accord sur le lot ?
+4. Les 6 mails du 4 janvier : accord sur le lot ?
 5. **Dépôt GitHub public** : Ilan a dit OUI au passage en privé (31/12). Refusé depuis cette session (réglage non autorisé) : c'est à lui de le faire sur GitHub, Settings, Danger Zone. D'anciens fichiers contiennent des noms et des centaines de numéros de prospects (compté le 31/12). Les effacer ne suffit pas, ils restent dans l'historique. Le passage en privé règle les deux. **À trancher en premier.**
-6. **Adresse du domicile** : réglé le 31/12. Ilan la laisse dans les pages légales du site (la loi demande une adresse). Nulle part ailleurs.
-8. L'autre outil qui envoie des mails depuis Gmail : l'arrêter ? Vu le 31/12 : jusqu'à 3 relances aux mêmes personnes en décembre, la règle en permet une.
-9. Plafond : réglé le 31/12. Mails, Instagram, LinkedIn et groupes comptés à part, nombres dans `AGENT.md`.
+8. L'autre outil qui envoie des mails depuis Gmail : l'arrêter ? Jusqu'à 3 relances aux mêmes personnes en décembre (la règle en permet une). Le 01/01, 16 mails partis en deux rafales, hors du bureau : est-ce lui ?
 
 10. Barbier de Lyon : l'offre à 261 € lui a été proposée avant le 31/12. Tenir ce prix, oui ou non, avant l'appel ? Et mettre en ligne la nouvelle maquette ?
 

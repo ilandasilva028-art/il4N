@@ -1,12 +1,12 @@
-# État actuel, au 01/01/2027
+# État actuel, au 02/01/2027
 - **Argent** : 121 € encaissés depuis le début (registre du 09/12, `reports/finances.md`). Objectif 300 € par mois : pas encore atteint.
 - **Clients** : 3 ont payé, 2 ont racheté. Voir `clients.md`.
 - **Site** : https://il4n.fr en ligne depuis le 30/12, 8 pages. L'offre de Noël ne s'affiche plus (vu en taille téléphone le 01/01).
-- **Prospection** : en pause jusqu'au 4 janvier (demande d'Ilan). 5 mails réécrits attendent son accord. Voir `prospection.md`.
+- **Prospection** : en pause jusqu'au 4 janvier (demande d'Ilan). 6 mails réécrits attendent son accord. **Mais 16 mails sont partis de son Gmail le 01/01** (6 à 11h01 pour des modèles Canva, 10 à 11h51 pour un site), jour férié, au-dessus du plafond de 10, absents du bureau. Un est revenu : adresse introuvable. Aucune réponse vue le 2/01 au matin. Origine à confirmer par Ilan. Voir `prospection.md`.
 - **Réseaux** : la vidéo du 31/12 est finie (contrôles 14/14, juge 8,3). Elle est en **brouillon**, non programmée. Des posts plus anciens restent programmés, voir `questions-ouvertes.md`.
 - **Tâches automatiques** : fiche du jour 7h11 (lundi à vendredi ; relances le lundi), veille 9h58, **2 posts par jour**, préparés la veille à 19h23 (vidéo unique, carrousel, conseil ou texte simple ; deux sujets, deux formats), bilan 19h52 le vendredi. Depuis ce jour elles **préparent seulement**. En pause jusqu'au dimanche 3/01 à 20 h, puis rattachées à une session à part, « Bureau il4n : tâches de chaque jour » (Gmail, Buffer, bureau et dépôt lus le 31/12 ; premier vrai passage dimanche soir).
 
-- **Mise à jour du matin** (demandée par Ilan le 01/01) : tous les jours à 9h52 (Ilan, 01/01 : les veilles à 10 h), même pendant la pause. Relit la veille, donne 3 actions du jour au plus, n'envoie rien. Premier passage le 2/01.
+- **Mise à jour du matin** (demandée par Ilan le 01/01) : tous les jours à 9h52, même pendant la pause. Relit la veille, donne 3 actions au plus, n'envoie rien. Premier passage fait le 2/01.
 - **Production du 01/01** : vidéo du mètre de menuisier (décalée au 26/01), affiche du bal et carte de fidélité (06/01), maquette du menuisier (commerce imaginaire), refaite l'après-midi en scène 3D animée (Juge OK, 8 ; le paysage n'est pas d'ici, fichier hors dépôt). Passées au Juge. Accord d'Ilan le 01/01 : 4 posts sur 5 programmés (06/01 et Instagram du 12/01). Facebook du 12/01 : ajout le 2/01 à 18 h 50, **Buffer gratuit s'arrête à 10 posts d'avance par réseau**.
 - **Posts** : méthode des accroches refaite le 01/01 (accroche, relance, chute) ; réserve neuve de 13 posts dans `docs/SCRIPTS-TENDANCE.md`, rien de fabriqué ni validé.
 - **Flyers** : les deux posts sont en brouillon (oui d'Ilan le 01/01), à refaire fin janvier avec il4n.fr.
@@ -23,13 +23,15 @@
 - **11 posts réécrits le 31/12**, tous à 8 au Juge. **7 validés par Ilan et programmés** : paysagiste Facebook et Instagram 02/01 18h30, galette Instagram 04/01, camion Facebook 05/01, fleuriste Instagram 07/01, vitrine Facebook et Instagram 09/01. Les 4 posts Saint-Valentin sont programmés les 16 et 23/01.
 - **« 2 vidéos par jour » (« Le premier ») est un autre projet d'Ilan**, pas il4n Studio (dit le 31/12) : rien dans le bureau, ni dans la mémoire, ni dans les tâches il4n.
 - **Groupes Facebook** : 5 phrases par jour à partir du 4 janvier (demande du 31/12), espacées de 8h30 à 20h, jamais le même groupe deux jours de suite ; 11 déjà prêtes. Groupes où Ilan a posté (capture du 31/12) : Monteux-ma-ville, Tu es d'Orange si…, Tu es de Carpentras si…, Tu es de Sarrians…, Tu es de Monteux…, Tu es de Sainte-Cécile…, Tu es Entrepreneur…, si tu aimes le Vaucluse…, Offres de mission…. Règles de pub : à vérifier.
-- **Posts sortis hors du circuit, 01/01 à 10h21** : « Artisan sans boutique ? » (kit, 24 €) sur les 3 réseaux, créé dans Buffer hors de cette session, sans passage ici par le Juge. Origine à confirmer par Ilan.
+- **Posts sortis hors du circuit le 01/01** : « Artisan sans boutique ? » (kit, 24 €) à 10h21 et « Pas de site internet pour ton commerce ? » (site, 290 €) à 11h55, chacun sur les 3 réseaux par Buffer, absents du bureau, sans trace du Juge. Le soir, une vidéo de 15 s publiée directement sur Instagram (22h14) et Facebook (22h23). Origine à confirmer par Ilan.
 - **« Votre flyer finit à la poubelle ? »** : déjà publié sur Facebook le 24/12 (284 personnes, 11 partages). La vidéo du 5/01 est une autre version, avec l'ancienne adresse du site (elle renvoie bien vers il4n.fr).
 
 ## Les prochains gestes
-1. Aujourd'hui : déclaration de CFE (`systemes/administratif/README.md`).
-3. 04/01 : montrer le lot de 5 mails à Ilan, avec le verdict du Gardien.
-4. Janvier : le site du head spa, promis par la cliente pour ce mois.
+1. Cartes du pâtissier : avoir sa validation, puis facturer.
+2. CFE : la date (31/12) est passée, rien ne dit que c'est fait (`systemes/administratif/README.md`).
+3. Dire d'où viennent les mails et posts du 01/01 partis hors du bureau ; arrêter cet outil ou non.
+4. 04/01 : montrer le lot de 6 mails à Ilan, avec le verdict du Gardien.
+5. Janvier : le site du head spa, promis par la cliente pour ce mois.
 
 Historique détaillé : `reports/direction.md`.
 - **Test du 31/12 (11 h)** : site 7 pages sur 2 tailles d'écran sans erreur ; bureau, tous les cas passent avec données et Gmail simulés ; 21 posts programmés retrouvés. Jamais testé en vrai : un mail envoyé depuis le bureau. Essai menu et carte de fidélité en pause.
