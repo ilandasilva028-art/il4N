@@ -17,5 +17,5 @@
   if(t<19.55)mot(t);
   for(const[c,a]of[[7.05,.75],[9.95,.9],[16.55,.5],[18.95,.35]]){const f=Math.max(0,1-Math.abs(t-c-.03)*8);if(f>0){X.fillStyle=`rgba(255,244,214,${a*f})`;X.fillRect(0,0,1080,1920)}}
   if(t>=20.05){X.fillStyle='#0b0a14';X.fillRect(0,0,1080,1920)}
-  if(t>=19.6){gros('ON FAIT QUOI ?',540,1250,150,OR,pop(t,19.6));gros('Dis-leur.',540,1385,84,B,pop(t,19.75))}
+  if(t>=19.6){gros('ON FAIT QUOI ?',540,1250,150,OR,pop(t,19.6));gros('Ton idée ?',540,1385,84,B,pop(t,19.75))}
   return document.getElementById('c').toDataURL(ty||'image/jpeg',.95)}})();
