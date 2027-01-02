@@ -10,8 +10,9 @@ Scripts complets : `SCRIPTS.md`. Depuis le 27/12, niche « Le premier » : LANCE
 | 28 au 30/12 | rien (session arrêtée par une erreur) | | | |
 | 31/12 | 31 Niveau 999 (3D « La ville », mécanique de référence) | envoyée le 31/12 | 22 À un mètre (LÂCHE PAS) | envoyée le 30/12 |
 | 01/01 | 23 « Tu te prends pour qui ? » (LANCE-TOI) | envoyée le 01/01 | 32 Niveau mille (suite 3D du 31) | envoyée le 01/01 |
-| 02/01 | 24 Zéro vue (LÂCHE PAS) | envoyée le 02/01 | 33 Un échec de plus (suite 3D du 32) | en cours |
-| ensuite | 25 Le frigo · 26 Le plan B · 27 Lundi · 28 La chaise du chef · 29 Les spectateurs | à faire | | |
+| 02/01 | 24 Zéro vue (LÂCHE PAS) | envoyée le 02/01 | 33 Un échec de plus (suite 3D du 32) | envoyée le 02/01 |
+| 03/01 | 25 Le frigo (LE PREMIER) | à faire | suite 3D : le géant niveau 1001 | à faire |
+| ensuite | 26 Le plan B · 27 Lundi · 28 La chaise du chef · 29 Les spectateurs | à faire | | |
 | 03/01 | **bilan des 3 familles (LANCE-TOI, LÂCHE PAS, LE PREMIER)** avec les captures d'Ilan | | | |
 
 Secours si une vidéo du jour n'est pas au niveau (déjà faites) : 02 Le feu · 03 Le sac · 05 Le parapluie · 08 L'ascenseur.

@@ -20,3 +20,9 @@ Ne jamais lancer la voix et le rendu Blender en même temps : chacun devient 10 
 - L'objet de l'accroche doit être visible à l'image 0, sur un fond qui le détache.
 - Aucun mot à l'écran ne doit couvrir l'indice de fin : le descendre dans ce plan.
 - Un mot court en fin de phrase (« mille ») est vite avalé par la voix : le placer au milieu.
+
+## Leçons de l'épisode 4 (33 · Un échec de plus)
+- Le meilleur rebondissement applique la règle du monde à l'adversaire (le géant échoue, donc il monte).
+- Plan sur le visage du géant : tête à z ≈ 9, caméra z ≈ 8, y ≈ -4. Yeux éteints puis allumés = choc gratuit.
+- Ne pas mettre en pause (`kill -STOP`) un rendu lancé par une tâche de fond : elle se termine. Faire toutes les voix avant le rendu.
+- Largeur maxi d'un mot : 770 px (il grossit de 22 % en apparaissant).
