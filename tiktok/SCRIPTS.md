@@ -36,9 +36,13 @@ Fin : « Garde la feuille. » · Qui a rigolé de ton idée ?
 Voix : Le poing du géant tombe. / Il n'a qu'une moitié d'épée. / Et c'est le poing qui casse. / Le géant s'écroule. / Comment t'as fait ? / J'ai raté 998 fois. / Alors, tout le monde tombe exprès. / Mais derrière, quelqu’un applaudit. / Lui, il a mille niveaux.
 Piste pour la suite (à garder secrète dans les commentaires) : l'inconnu porte la même écharpe jaune. C'est lui, plus tard, qui a continué à rater.
 
-**24 Zéro vue** LÂCHE PAS · Choc : le compteur tombe à 0 et rebondit par terre.
-Voix : Première vidéo. Zéro vue. / Dixième. Quatre vues. Dont sa mère. / Bleu supprime tout. / Orange publie la onzième. / Un message arrive. Un seul. [silence] / « Grâce à toi, j'ai commencé. » / Il ne parlait pas à zéro personne.
-Fin : « Une personne, ça suffit. » · Qui t'a donné envie ?
+**24 Zéro vue** (faite) LÂCHE PAS · Choc : un zéro géant tombe sur ORANGE. Titre : « Personne ne regarde. Sauf un. »
+Voix : Première vidéo. Zéro vue. / La dixième. Une vue. La sienne. / Bleu, lui, supprime tout. / Orange publie la onzième. / Puis une vue. Une seule. / Et un message. / Grâce à toi, j'ai recommencé. / C'était Bleu. / Une seule personne, ça suffit.
+Fin : « Une personne suffit. » · Qui t'a donné envie ?
+
+**33 Un échec de plus** (3D, suite du 32) · Choc : l'inconnu marche sur nous, lame levée. Titre : « Regarde son écharpe. »
+Voix : L'inconnu sort de l'ombre. / Il a l'autre moitié de l'épée. / T'es qui, toi ? / Je suis toi. Avec un échec de plus. / Les deux moitiés se recollent. / Toute la ville crie victoire. / Mais ici, chaque échec fait monter. / Et le géant vient d'échouer. / Alors, il se relève.
+Piste pour la suite : on ne bat pas quelqu'un qui progresse en perdant. Il faut lui donner envie de construire avec eux.
 
 **25 Le frigo** LE PREMIER · Choc : une facture claque sur le frigo, l'aimant saute.
 Voix : Sa mère cache les factures. / Il les a toutes vues. / Il n'a rien dit. Il a bossé. / Le soir. Le week-end. En silence. / Un matin, le frigo est vide de papiers. [silence] / Sa mère cherche. / Il dit : t'inquiète. C'est fait.

@@ -93,6 +93,44 @@ Toute la journée, on lui demande « Ça va ? » sans attendre la réponse. Un s
 À qui tu vas demander deux fois ?
 #Shorts #amitié #émotion
 
+## 33 · Un échec de plus (suite du 32)
+**TikTok** : L'inconnu, c'était lui. Mais regarde le géant à la fin… On fait quoi ? 👇 #histoire #animation3d #motivation #pourtoi
+**Instagram** :
+Il avait l'autre moitié de l'épée.
+
+« Je suis toi. Avec un échec de plus. »
+
+Toute la ville crie victoire.
+Sauf qu'ici, chaque échec fait monter de niveau.
+Et le géant vient d'échouer… 😳
+
+On fait quoi, maintenant ?
+
+#animation3d #histoire #motivation #nelacherien
+**YouTube, titre** : « Je suis toi, avec un échec de plus » ⚔️
+**YouTube, description** :
+La suite de « 998 échecs, une demi-épée, un géant ».
+La ville a oublié sa propre règle. Le géant, non.
+#Shorts #animation #histoire
+
+## 24 · Zéro vue
+**TikTok** : Il parlait dans le vide. Une seule personne regardait. Tu devines qui ? Qui t'a donné envie, toi ? 👇 #motivation #créateur #projet #pourtoi
+**Instagram** :
+Première vidéo. Zéro vue.
+La dixième : une vue. La sienne. 😅
+
+À la onzième, quelqu'un regarde. En silence.
+Et il lui écrit un message.
+
+Qui t'a donné envie de commencer ? Envoie-lui cette vidéo. 🧡💙
+
+#motivation #projet #amitié #animation
+**YouTube, titre** : Zéro vue… et pourtant quelqu'un regardait 👁️
+**YouTube, description** :
+Dix vidéos dans le vide, puis une onzième. Son seul spectateur n'était pas loin.
+Qui t'a donné envie de commencer ?
+#Shorts #motivation #projet
+
 ## 32 · Niveau mille (suite du 999)
 **TikTok** : Une demi-épée contre un géant. Mais c'est qui, derrière ? 👀 Dis ton idée 👇 #histoire #animation3d #motivation #pourtoi
 **Instagram** :
